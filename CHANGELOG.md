@@ -2,6 +2,17 @@
 
 ---
 
+## v17.0 — Clarity and compatibility
+**Date:** 2026-10-27 · repository release; site deployment separate
+
+- Preserve all historical releases and 948 lexical meanings; correct passive pronunciation and teaching defects.
+- Add versioned schema, grammar reference, reader v2, migration notes, regression checks and deterministic generated references.
+- Test only the established Day 58 solo meaning; leave general focus, unsupported global scope/slot and derivation/number decisions open.
+- Separate EXPERIMENTAL structured intent/evidence declarations from conversational roots and external permission/provenance verification.
+- Bound README claims: source markers do not prove truth, generation does not prove semantics, and live deployment is not established by repository data.
+
+See `v17.0/auma-v17-release-notes.md` and migration notes. Version 17 preparation/publication was authorized; this does not assert individual owner review of every rule.
+
 ## v16.0 — The Launch Canon
 **Date:** 2026-07-07
 

@@ -1,16 +1,18 @@
 // AUMA doc renderer — generates the human-readable references in /docs from the
-// canon JSON, so prose and canon can never drift apart. Do not hand-edit the
+// canon JSON, so references can be reproducibly synchronized with data. Do not hand-edit the
 // generated files; change the canon (through a versioned release) and re-run:
 //
 //   bun tools/renderDocs.ts
 //
 import { readFileSync, writeFileSync, mkdirSync } from 'fs';
+import { dirname, join } from 'path';
 
-const CANON_PATH = 'v16.0/auma-canon-v16.json';
-const READERS_PATH = 'v16.0/auma-readers-v1.json';
+const CANON_PATH = process.argv[2] ?? 'v17.0/auma-canon-v17.json';
+const READERS_PATH = join(dirname(CANON_PATH), CANON_PATH.includes('v17') ? 'auma-readers-v2.json' : 'auma-readers-v1.json');
+const OUT = process.argv[3] ?? 'docs';
 const canon = JSON.parse(readFileSync(CANON_PATH, 'utf8'));
 const readers = JSON.parse(readFileSync(READERS_PATH, 'utf8'));
-mkdirSync('docs', { recursive: true });
+mkdirSync(OUT, { recursive: true });
 
 const STAMP = `> **Generated from \`${CANON_PATH}\` (${canon.version}, ${canon.exportDate}) by \`tools/renderDocs.ts\` — do not hand-edit.**\n> The canon JSON is the source of truth; if this file and the canon disagree, the canon wins.\n\n`;
 
@@ -18,21 +20,20 @@ const STAMP = `> **Generated from \`${CANON_PATH}\` (${canon.version}, ${canon.e
 // GRAMMAR.md
 // ---------------------------------------------------------------------------
 {
-  const g = canon.grammarFreeze_v15;
+  const g = canon.grammarReference_v17 ?? canon.grammarFreeze_v15;
   const p = canon.pronunciationPolicy;
   const kd = canon.curriculumPolicy?.knownDerivedPatterns ?? {};
   const markerRows = Object.entries(g.tenseAspect.markers)
     .map(([m, meaning]) => `| \`${m}\` | ${meaning} |`).join('\n');
   const vowelRows = Object.entries(p.vowels).map(([l, s]) => `| \`${l}\` | ${s} |`).join('\n');
   const consRows = Object.entries(p.consonants).map(([l, s]) => `| \`${l}\` | ${s} |`).join('\n');
-  const md = `# AUMA Grammar — the frozen core
+  const md = `# AUMA Grammar — the v17 reference
 
-${STAMP}AUMA's grammar fits on one page, on purpose. Every rule below is frozen (\`${g.version}\`):
-no irregulars, no exceptions, no conjugation tables. Learn the pattern once and it holds forever.
+${STAMP}Reference version: \`${g.version}\`. v17 is a versioned release. The historical v15 freeze is retained in the JSON; v17 adds evidence-bounded clarifications and explicit open issues. These checks do not prove every sentence or translation correct.
 
 ## The sentence
 
-**Subject · Verb · Object — always.** Verbs never change form.
+${g.sentence ?? "Basic declarative order is subject + verb + object/complement. Verbs do not conjugate."}
 
 > \`mi esi bona\` — I am good · \`tu esi bona\` — you are good · \`ta esi bona\` — they are good
 
@@ -48,11 +49,13 @@ Small markers stand before the unchanging verb:
 | --- | --- |
 ${markerRows}
 
-**Stacking order:** ${g.tenseAspect.stackingOrder}
+**Attested stacking order:** ${g.tenseAspect.stackingOrder}
+
+${g.unmarkedTense ?? ''}
 
 ## Questions
 
-${g.questions.order}. ${g.questions.note}
+${g.questions.order.trim().replace(/[.!?]$/, '')}. ${g.questions.note}
 
 > ${g.questions.example}
 
@@ -87,13 +90,13 @@ Pattern: **${g.comparison.pattern}**
 
 ## Transparent patterns
 
-- **Numbers:** ten sounds + \`des\` build everything — \`des-un\` = 11, \`du-des\` = 20, \`du-des-tri\` = 23, \`sento\` = 100, \`mila\` = 1000, \`milona\` = 1,000,000.
+- **Numbers:** digit words + \`des\` build the attested early patterns — \`des-un\` = 11, \`du-des\` = 20, \`du-des-tri\` = 23, \`sento\` = 100, \`mila\` = 1000, \`milona\` = 1,000,000.
 - **Days:** ${kd.day_names ?? 'dina + number'} — \`dina-un\` = Monday … \`dina-seti\` = Sunday.
 - **Root families:** \`ama\` (love) → \`amala\` (unconditional), \`amara\` (romantic), \`amana\` (communal).
 
 ## Pronunciation
 
-Every letter always sounds the same. ${p.vowelSequenceRule}
+The pronunciation policy assigns stable letter sounds. ${p.vowelSequenceRule}
 
 **Vowels**
 
@@ -111,7 +114,47 @@ Not used: ${p.excludedLetters.map((l: string) => `\`${l}\``).join(', ')}.
 
 ${p.interjectionNote}
 `;
-  writeFileSync('docs/GRAMMAR.md', md);
+  const extra = g.predicatePatterns ? `
+## Predicate patterns and scope
+
+${g.predicatePatterns.map((x: any) => `- **${x.pattern}** — ${x.scope}. Evidence: ${x.evidence}.`).join('\n')}
+
+${g.scopeStatus}
+
+${g.temporalFrames}
+
+## Evidentiality — claimed source
+
+Pattern: ${g.evidentials.pattern}. ${g.evidentials.limit}
+
+${Object.entries(g.evidentials.forms).map(([k,v]) => `- **${k}**: ${v}`).join('\n')}
+
+## Registered derivation and final vowels
+
+${g.derivationReference.principle}
+
+${Object.entries(g.derivationReference.families).map(([k,v]) => `- **${k}**: ${v}`).join('\n')}
+
+${g.derivationReference.open}
+
+## Number and plurality reference
+
+${Object.entries(g.numberReference.digits).map(([k,v]) => `${k} = ${v}`).join(' · ')}.
+
+${Object.entries(g.numberReference.attested).map(([k,v]) => `${k} = ${v}`).join(' · ')}.
+
+${g.numberReference.standalone}
+
+${g.numberReference.limit}
+
+${g.numberReference.plurality}
+
+## Open issues — no implied new rule
+
+${g.openIssues.map((x: any) => `- **${x.id}: ${x.topic}** — ${x.decisionNeeded}`).join('\n')}
+` : '';
+  writeFileSync(join(OUT, 'GRAMMAR.md'), md + extra);
+  if (canon.version === 'canon-v17' && !process.argv[3]) writeFileSync(join(dirname(CANON_PATH), 'GRAMMAR-v17.md'), md + extra);
   console.log('docs/GRAMMAR.md');
 }
 
@@ -182,10 +225,11 @@ Keep dynamic, outside weights: ${t.keepDynamicOutsideWeights.join('; ')}.
 ## The gate
 
 Since v16, no canon ships without \`bun tools/aumaCanonLint.ts\` passing at **0 errors** —
-duplicates, pronunciation drift, words taught out of order, deprecated forms in teaching
-surfaces, ghost tokens, quiz integrity, and the corpus day gates are all machine-checked.
+the gate covers duplicates, specified pronunciation consistency, introduction-day references,
+deprecated production forms, quiz shape and reader vocabulary gates. It is bounded validation,
+not a proof of grammar completeness, translation truth or operational safety.
 `;
-  writeFileSync('docs/GOVERNANCE.md', md);
+  writeFileSync(join(OUT, 'GOVERNANCE.md'), md);
   console.log('docs/GOVERNANCE.md');
 }
 
@@ -203,16 +247,15 @@ surfaces, ghost tokens, quiz integrity, and the corpus day gates are all machine
   const md = `# The AUMA Corpus — graded readers
 
 ${STAMP.replace(CANON_PATH, READERS_PATH)}A language lives in texts, not word lists. These are AUMA's first six texts — **graded readers**,
-each hard-gated to a day range of the 84-day Journey: every AUMA word in reader *N* is introduced
-on or before its declared day, enforced by \`tools/aumaCanonLint.ts\`. If you can read a reader,
-those days are truly yours.
+each hard-gated to a day range of the 84-day Journey: every lexical token in reader *N* is checked as introduced
+on or before its declared day, enforced by \`tools/aumaCanonLint.ts\`. The gate checks vocabulary coverage, not comprehension or semantic truth.
 ${body}
 ---
 
 *Want to write the seventh? Texts are proposals too — see [CONTRIBUTING](../CONTRIBUTING.md). A
 submitted text must pass the same day-gate lint as these.*
 `;
-  writeFileSync('docs/CORPUS.md', md);
+  writeFileSync(join(OUT, 'CORPUS.md'), md);
   console.log('docs/CORPUS.md');
 }
 
@@ -234,10 +277,10 @@ submitted text must pass the same day-gate lint as these.*
 
 ${STAMP}Every canonical word, alphabetically. **Day** is the lesson day that introduces it
 (— means it is recognition canon outside the 84-day course). **Mode** is how it is taught:
-\`card\` (flashcard lesson), \`pattern\` (derived by rule — never memorized), \`recognition\`
+\`card\` (flashcard lesson), \`pattern\` (pattern teaching, with registered exemplars), \`recognition\`
 (in the canon for models and the community).
 ${body}`;
-  writeFileSync('docs/DICTIONARY.md', md);
+  writeFileSync(join(OUT, 'DICTIONARY.md'), md);
   console.log('docs/DICTIONARY.md (' + entries.length + ' entries)');
 }
 

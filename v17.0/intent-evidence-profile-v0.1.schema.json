@@ -1,0 +1,149 @@
+{
+  "type": "object",
+  "properties": {
+    "profile": {
+      "const": "auma-intent-evidence/0.1-experimental"
+    },
+    "canonVersion": {
+      "const": "canon-v17"
+    },
+    "intent": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "inform",
+            "ask",
+            "propose_action"
+          ]
+        },
+        "operation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "operation",
+        "target"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "basis": {
+            "enum": [
+              "observed",
+              "reported",
+              "inferred",
+              "intuitive",
+              "unknown"
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "supports",
+              "contradicts",
+              "inconclusive",
+              "not_observed",
+              "searched_no_match",
+              "not_applicable"
+            ]
+          },
+          "sourceRef": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contentSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "verification": {
+            "enum": [
+              "unverified",
+              "verified",
+              "rejected"
+            ]
+          },
+          "verifierRef": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "validUntil": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "basis",
+          "outcome",
+          "sourceRef",
+          "contentSha256",
+          "verification"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "permission": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "enum": [
+            "unknown",
+            "granted",
+            "denied"
+          ]
+        },
+        "authorityRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grantRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expiresAt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "decision",
+        "authorityRef",
+        "scope"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "profile",
+    "canonVersion",
+    "intent",
+    "claim",
+    "evidence",
+    "permission"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EXPERIMENTAL intent/evidence envelope — structure only; no enforcement or authenticity guarantee"
+}

@@ -1,11 +1,11 @@
 # The AUMA Dictionary — all 948 words
 
-> **Generated from `v16.0/auma-canon-v16.json` (canon-v16, 2026-07-07) by `tools/renderDocs.ts` — do not hand-edit.**
+> **Generated from `v17.0/auma-canon-v17.json` (canon-v17, 2026-10-27) by `tools/renderDocs.ts` — do not hand-edit.**
 > The canon JSON is the source of truth; if this file and the canon disagree, the canon wins.
 
 Every canonical word, alphabetically. **Day** is the lesson day that introduces it
 (— means it is recognition canon outside the 84-day course). **Mode** is how it is taught:
-`card` (flashcard lesson), `pattern` (derived by rule — never memorized), `recognition`
+`card` (flashcard lesson), `pattern` (pattern teaching, with registered exemplars), `recognition`
 (in the canon for models and the community).
 
 ### I
@@ -13,7 +13,7 @@ Every canonical word, alphabetically. **Day** is the lesson day that introduces 
 | Word | Pronunciation | Meaning | Day | Mode |
 | --- | --- | --- | --- | --- |
 | `-imo` | ee-moh | ordinal suffix, written with a hyphen after the number (un-imo = first, du-imo = second) | 83 | pattern |
-| `-iva` | ee-tah | passive suffix, always written with a hyphen after the verb root (was -ita in v14) | 58 | pattern |
+| `-iva` | ee-vah | passive suffix, always written with a hyphen after the verb root (was -ita in v14) | 58 | pattern |
 
 ### L
 

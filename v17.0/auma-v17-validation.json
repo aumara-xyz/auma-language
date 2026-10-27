@@ -1,0 +1,38 @@
+{
+  "version": "canon-v17",
+  "date": "2026-10-27",
+  "status": "release",
+  "baseGitSha": "823a422ba59e0971d17d954a677454f134a66d04",
+  "lint": {
+    "errors": 0,
+    "warnings": 4
+  },
+  "expandedAudit": {
+    "errors": 0,
+    "reviewObservations": 14,
+    "sourceDistributionObservations": 1
+  },
+  "summary": {
+    "totalDays": 84,
+    "totalLessonDays": 84,
+    "totalVocabEntries": 948,
+    "totalSteps": 1464,
+    "totalQuizzes": 354,
+    "totalWordCards": 847,
+    "totalExplains": 263,
+    "teachingModes": {
+      "card": 846,
+      "pattern": 26,
+      "recognition": 76
+    },
+    "gradedReaders": 6,
+    "readerLines": 79,
+    "deprecationRecords": 16
+  },
+  "limits": [
+    "Bounded structural/schema and targeted regression checks; not complete language or translation validation.",
+    "Source/provenance/permission declarations are not authenticated by schemas.",
+    "No site deployment, model training or operational enforcement is included.",
+    "Historical training/eval freeze remains v13.1."
+  ]
+}

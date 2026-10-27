@@ -1,6 +1,6 @@
 # AUMA Governance — how the language evolves without breaking
 
-> **Generated from `v16.0/auma-canon-v16.json` (canon-v16, 2026-07-07) by `tools/renderDocs.ts` — do not hand-edit.**
+> **Generated from `v17.0/auma-canon-v17.json` (canon-v17, 2026-10-27) by `tools/renderDocs.ts` — do not hand-edit.**
 > The canon JSON is the source of truth; if this file and the canon disagree, the canon wins.
 
 ## Purpose
@@ -94,5 +94,6 @@ Keep dynamic, outside weights: future community-garden terms; user-specific memo
 ## The gate
 
 Since v16, no canon ships without `bun tools/aumaCanonLint.ts` passing at **0 errors** —
-duplicates, pronunciation drift, words taught out of order, deprecated forms in teaching
-surfaces, ghost tokens, quiz integrity, and the corpus day gates are all machine-checked.
+the gate covers duplicates, specified pronunciation consistency, introduction-day references,
+deprecated production forms, quiz shape and reader vocabulary gates. It is bounded validation,
+not a proof of grammar completeness, translation truth or operational safety.

@@ -1,12 +1,11 @@
 # The AUMA Corpus — graded readers
 
-> **Generated from `v16.0/auma-readers-v1.json` (canon-v16, 2026-07-07) by `tools/renderDocs.ts` — do not hand-edit.**
+> **Generated from `v17.0/auma-readers-v2.json` (canon-v17, 2026-10-27) by `tools/renderDocs.ts` — do not hand-edit.**
 > The canon JSON is the source of truth; if this file and the canon disagree, the canon wins.
 
 A language lives in texts, not word lists. These are AUMA's first six texts — **graded readers**,
-each hard-gated to a day range of the 84-day Journey: every AUMA word in reader *N* is introduced
-on or before its declared day, enforced by `tools/aumaCanonLint.ts`. If you can read a reader,
-those days are truly yours.
+each hard-gated to a day range of the 84-day Journey: every lexical token in reader *N* is checked as introduced
+on or before its declared day, enforced by `tools/aumaCanonLint.ts`. The gate checks vocabulary coverage, not comprehension or semantic truth.
 
 ---
 
@@ -48,7 +47,7 @@ those days are truly yours.
 > I sleep in my house.
 
 > **doma, we anda anke. adio, ami!**
-> Tomorrow, we walk again. Goodbye, friend!
+> Tomorrow, we walk too. Goodbye, friend!
 
 
 ---

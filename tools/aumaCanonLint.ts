@@ -12,7 +12,7 @@
 
 import { readFileSync } from 'fs';
 
-const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'v16.0/auma-canon-v16.json';
+const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'v17.0/auma-canon-v17.json';
 const canon = JSON.parse(readFileSync(path, 'utf8'));
 const V: any[] = canon.vocab;
 const L: Record<string, any[]> = canon.lessons;
@@ -27,11 +27,11 @@ const EXEMPT = new Set(['auma', 'hm', 'sh']);
 // Deprecated forms must never appear in Auma production surfaces (cards,
 // example text, correct answers). Distractor options and explains that
 // *discuss* deprecated forms are allowed.
-const DEPRECATED = ['deja', 'todi', 'pasuna', 'agon', 'skirvi', 'lingua', 'kanita', 'skrivita', 'kokata', 'lavita'];
+const DEPRECATED = ['deja', 'todi', 'pasuna', 'agon', 'skirvi', 'lingua', 'kanita', 'skrivita', 'kokata', 'lavita', 'na', 'nu', 'justa', 'despues', 'siti'];
 
 const tokenize = (t: unknown): string[] =>
   String(t ?? '')
-    .replace(/\b[A-Z][a-z]+\b/g, ' ') // proper names (Nami) are not lexicon entries
+    .replace(/\b(?:Nami|Kano)\b/g, ' ') // proper names (Nami) are not lexicon entries
     .toLowerCase()
     .replace(/[^a-z\- ]/g, ' ')
     .split(/\s+/)
@@ -119,7 +119,7 @@ for (const day of canon.journey ?? []) {
 // and no deprecated forms. The corpus must never outrun the curriculum.
 {
   let readers: any = null;
-  for (const name of ['readers-v1.json', 'auma-readers-v1.json']) {
+  for (const name of ['auma-readers-v2.json', 'readers-v1.json', 'auma-readers-v1.json']) {
     try { readers = JSON.parse(readFileSync(path.replace(/[^/\\]+$/, name), 'utf8')); break; } catch { /* optional */ }
   }
   if (readers?.readers) {
@@ -158,6 +158,27 @@ for (const day of canon.journey ?? []) {
     for (let k = i + 1; k < dated.length; k++)
       if (Math.abs(dated[i].introducedDay - dated[k].introducedDay) <= 2 && ed1(dated[i].token, dated[k].token)) close++;
   warnings.push(`confusability: ${close} near-homophone pairs introduced within 2 days of each other (design metric, not a failure)`);
+}
+
+// ---- v17 additional structural gates (not a complete language parser) ----------
+if (canon.version === 'canon-v17') {
+  const normalized = new Map<string, string>();
+  for (const v of V) {
+    const key = v.token.normalize('NFKC').toLowerCase().trim();
+    if (normalized.has(key)) errors.push(`normalized token collision: ${v.token}`);
+    normalized.set(key, v.token);
+    if (v.token !== v.token.normalize('NFC') || v.token !== v.token.trim()) errors.push(`token normalization: ${v.token}`);
+    if (v.introducedDay != null && !Number.isInteger(v.introducedDay)) errors.push(`noninteger introduction: ${v.token}`);
+  }
+  forEachStep((s, d) => {
+    if (s.type === 'word') {
+      const v = V.find(v => v.token === s.word);
+      if (v && s.pronunciation !== v.pronunciation) errors.push(`day ${d}: card/vocab pronunciation mismatch: ${s.word}`);
+    }
+    if (s.type === 'quiz' && !Number.isInteger(s.correctIndex)) errors.push(`day ${d}: correctIndex must be integer`);
+    if (s.type === 'quiz' && new Set(s.options).size !== s.options.length) errors.push(`day ${d}: duplicate quiz options`);
+  });
+  if (V.find(v => v.token === '-iva')?.pronunciation !== 'ee-vah') errors.push('passive -iva pronunciation must reflect /v/: ee-vah');
 }
 
 // ---- report ------------------------------------------------------------------

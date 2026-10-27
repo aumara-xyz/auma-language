@@ -1,0 +1,24 @@
+{
+  "profile": "auma-intent-evidence/0.1-experimental",
+  "canonVersion": "canon-v17",
+  "intent": {
+    "kind": "inform",
+    "operation": "describe",
+    "target": "example-only"
+  },
+  "claim": "Example declaration; not authenticated evidence.",
+  "evidence": [
+    {
+      "basis": "unknown",
+      "outcome": "not_applicable",
+      "sourceRef": "example:non-operational",
+      "contentSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "verification": "unverified"
+    }
+  ],
+  "permission": {
+    "decision": "unknown",
+    "authorityRef": "example:no-authority",
+    "scope": "no-operation"
+  }
+}

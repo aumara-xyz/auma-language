@@ -28,9 +28,9 @@ The dream did not fail. It was early.
 
 Zamenhof built for a world of letters and border posts. AUMA is built for the world that actually arrived — one where **humans and artificial minds share every conversation**, and where the new common language must be learnable by both.
 
-## 3 · A grammar where honesty is syntax
+## 3 · A practice of naming your source
 
-AUMA's deepest design choice is **evidentiality**: the grammar asks a speaker to mark *how they know* what they claim. Not as politeness — as syntax. Four small words, met on day 54 of the Journey:
+AUMA makes room for **evidentiality**: a speaker can mark *how they claim to know*. These optional conversational forms invite source awareness; they are not proof or mandatory authentication syntax. Four small words, met on day 54 of the Journey:
 
 | word | spoken | meaning |
 |---|---|---|
@@ -41,18 +41,18 @@ AUMA's deepest design choice is **evidentiality**: the grammar asks a speaker to
 
 For humans, this is a practice of self-honesty — you feel the difference between what you saw and what you assumed.
 
-For artificial minds, it is something stronger: **a language in which every claim declares its source.** An AI that speaks AUMA fluently cannot blur "I verified this" into "this sounds right." *Hallucination becomes a syntax error.*
+For artificial minds, the same distinction is useful: **state a claimed source and preserve uncertainty.** A source word does not authenticate evidence or make a statement true. Hallucinations can be grammatically well formed; trust also needs evidence checking, external policy and human judgment. The v17 intent/evidence profile is experimental specification work, not an implemented guarantee.
 
-Natural languages weren't designed for AI honesty. AUMA is.
+AUMA aims to make source awareness easy to practice in conversation.
 
 ## 4 · Radically learnable, on purpose
 
 - **84 days** from first sentence to graduation
 - **~950 words** in the living canon
-- **1 sentence shape** — who · does · what — never broken
-- **0 exceptions** — every letter always sounds the same; nothing conjugates
+- **A simple declarative base** — who · does · what — with documented question forms and explicit open issues
+- **Stable pronunciation goals and unchanging verbs** — pronunciation data is checked, while incomplete grammar decisions remain visible
 
-Research on Esperanto learners found something beautiful — the *propaedeutic effect*: a transparent constructed language doesn't just teach itself quickly, it **accelerates every language learned after it**. A first language that shows you how languages work is a gift that keeps paying forward.
+The Esperanto tradition invites another hope: learning a transparent language can be practice in noticing how languages work. AUMA has not been evaluated for an effect on later language learning, so this remains an aspiration rather than a universal promise.
 
 ## 5 · An open-source language, owned by everyone
 

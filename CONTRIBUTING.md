@@ -103,5 +103,9 @@ neighbours), pronunciation under the AUMA phonology, and a suggested introductio
 
 - All tokens lowercase
 - Keep proposals focused — one word per Issue
-- Cite the canon file version you are working against (current: **v16**)
+- Cite the canon file version you are working against (current release: **v17**; historical baseline: **v16**)
 - Be direct. AUMA's voice does not flatter. Neither should proposals.
+
+## v17 release gate
+
+In addition to lint, run `python3 tools/releaseCheck.py` and `python3 -m unittest discover -s tests -v`, regenerate with `bun tools/renderDocs.ts`, and compare `docs/` and `v17.0/GRAMMAR-v17.md`. Schema success is structural, not semantic proof. See v17 migration notes for compatibility boundaries and open decisions. Canon authority and independent review govern publication; version-level authorization must not be misrepresented as individual owner review of every rule. Consumer deployment is separate. Historical release directories must remain unchanged.
