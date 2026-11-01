@@ -20,12 +20,24 @@
   },
   "historicalFilesPreserved": 33,
   "reproducible": true,
-  "publicationStatus": "pending root review; not published",
-  "reviewRounds": "3 full +1 delta, each through all3 actual clients",
+  "publicationStatus": "published candidate; not locked canon; root review and publication authorization completed",
+  "reviewRounds": "3 full + 1 final-delta confirmation completed, each through all 3 actual clients",
   "runtimeModels": {
     "claude": "claude-opus-5-5",
     "grok": "grok-4.7-build",
     "kimi": "unknown"
   },
-  "limits": "Not native/audio/universal-cultural/semantic-completeness validation. No runtime authority."
+  "limits": "Not native/audio/universal-cultural/semantic-completeness validation. No runtime authority.",
+  "publicationCommit": "99c31f69118cae66293b20a8e38e2d931a467e84",
+  "publicationCi": {
+    "runId": 41321684108,
+    "headSha": "99c31f69118cae66293b20a8e38e2d931a467e84",
+    "conclusion": "success",
+    "url": "https://github.com/aumara-xyz/auma-language/actions/runs/41321684108"
+  },
+  "remoteVerification": {
+    "addedFilesMatched": 21,
+    "baselineFilesUnchanged": 57
+  },
+  "postReviewDocumentationDelta": "Factual publication status and prose spacing only; canon and language bytes unchanged."
 }

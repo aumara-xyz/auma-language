@@ -1,6 +1,6 @@
 # v17 to v18 candidate
 
-No deployment or runtime migration is included. Existing consumers may continue v17. Version17 readers remain baseline material, not newly tested v18 reader coverage. New vocabulary/cards use candidate metadata; no existing roots or grammar are silently rewritten.
+No deployment or runtime migration is included. Existing consumers may continue v17. Version 17 readers remain baseline material, not newly tested v18 reader coverage. New vocabulary/cards use candidate metadata; no existing roots or grammar are silently rewritten.
 
 No productive new affix or global noun/verb conversion is implied. laboristo/gidisto are individually registered -isto exemplars after their bases. bovino/galino/makino do not define -ino. labori has two explicitly listed uses only. Thief noun, brigade institution, individual bag, generic power, beer/wine, nonownership have and cultural nation remain unresolved. Spatial via/across/toward extensions are deferred.
 
