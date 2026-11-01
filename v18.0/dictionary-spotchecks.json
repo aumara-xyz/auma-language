@@ -1,0 +1,12 @@
+{
+  "status": "primary-dictionary spot checks only; not a comprehensive multilingual or native-speaker screen",
+  "checked": "2026-11-01",
+  "sources": [
+    {"url":"https://dle.rae.es/polvo","publisher":"Real Academia Española","finding":"Spanish polvo has a sexual-intercourse sense as well as dust. This supports withholding the raw polvo dust proposal; it does not validate all alternative forms."},
+    {"url":"https://dicionario.priberam.org/polvo","publisher":"Priberam","finding":"Portuguese polvo denotes an octopus, confirming an ordinary cross-language false friend."},
+    {"url":"https://www.treccani.it/vocabolario/papero/","publisher":"Treccani","finding":"Italian papero is a young goose and can denote an adult goose, particularly the male. Reviewer shorthand duckling is imprecise. This is an ordinary foreign-language meaning, not proof of offensiveness."},
+    {"url":"https://dicionario.priberam.org/gelo","publisher":"Priberam","finding":"Portuguese gelo denotes solid water/ice. This supports the lexical inspiration of a possible gelo alternative; Auma would retain its own hard-g policy, not import Portuguese pronunciation."},
+    {"url":"https://dle.rae.es/equipo","publisher":"Real Academia Española","finding":"Spanish equipo includes an organized group for a task and also equipment-related senses. A proposed ekipo team loan would need its own restricted gloss and collision/reviewer checks."}
+  ],
+  "limits":"No dictionary assertion establishes Auma grammar, native-speaker acceptance, learner comprehension, speech accuracy, or universal safety. Other provider multilingual flags remain unverified assertions. No long source text is reproduced."
+}

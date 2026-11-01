@@ -1,0 +1,4315 @@
+[
+  {
+    "token": "objeto",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "doktoro",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "nursa",
+    "neighbors": [
+      {
+        "token": "nula",
+        "gloss": "zero",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "forsa",
+        "gloss": "force / power",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dulsa",
+        "gloss": "sugar / sweet",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nuna",
+        "gloss": "I know by seeing",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nuri",
+        "gloss": "baby / infant",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nusi",
+        "gloss": "nuts",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kurta",
+        "gloss": "short (length)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dura",
+        "gloss": "hard / tough",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sura",
+        "gloss": "angry (sustained) / furious",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "susa",
+        "gloss": "arid / dried-out",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nuba",
+        "gloss": "cloud",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fura",
+        "gloss": "future / ahead",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nera",
+        "gloss": "black",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nubosa",
+        "gloss": "cloudy",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kura",
+        "gloss": "care / caring",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "usa",
+        "gloss": "use",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "turna",
+        "gloss": "turn (change direction)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "hospitalo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "enferma",
+    "neighbors": [
+      {
+        "token": "eneria",
+        "gloss": "energy",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "enverda",
+        "gloss": "truly / in truth",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "vulnera",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "lesiona",
+    "neighbors": [
+      {
+        "token": "lesono",
+        "gloss": "lesson / learning unit",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sesiono",
+        "gloss": "session",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "febro",
+    "neighbors": [
+      {
+        "token": "metro",
+        "gloss": "meter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "debio",
+        "gloss": "weak",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lero",
+        "gloss": "learn / study",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pero",
+        "gloss": "but",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "libro",
+        "gloss": "book",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ofero",
+        "gloss": "offering",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tuse",
+    "neighbors": [
+      {
+        "token": "tu",
+        "gloss": "you",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tuli",
+        "gloss": "you all",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pude",
+        "gloss": "can / able to",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "te",
+        "gloss": "just (past) / recently",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nusi",
+        "gloss": "nuts",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tupa",
+        "gloss": "hit / strike / knock",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "susa",
+        "gloss": "arid / dried-out",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tasa",
+        "gloss": "cup / small vessel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "usa",
+        "gloss": "use",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "buso",
+        "gloss": "bus",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "vomita",
+    "neighbors": [
+      {
+        "token": "vita",
+        "gloss": "life",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "verita",
+        "gloss": "truthfulness / factual truth",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "pilula",
+    "neighbors": [
+      {
+        "token": "pluva",
+        "gloss": "rain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "farmasia",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "emerjensa",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "ambulansa",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "gravida",
+    "neighbors": [
+      {
+        "token": "granda",
+        "gloss": "big / large",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rapida",
+        "gloss": "fast / quick",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "diarea",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bruluro",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "vertiga",
+    "neighbors": [
+      {
+        "token": "verita",
+        "gloss": "truthfulness / factual truth",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "derma",
+    "neighbors": [
+      {
+        "token": "doma",
+        "gloss": "tomorrow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sera",
+        "gloss": "evening",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "serpa",
+        "gloss": "snake / serpent",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "herba",
+        "gloss": "grass / herb",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "despa",
+        "gloss": "desperate / in despair",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "vera",
+        "gloss": "true / real",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dura",
+        "gloss": "hard / tough",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "perda",
+        "gloss": "lose / misplace",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "torma",
+        "gloss": "storm",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "denta",
+        "gloss": "inside / within",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tera",
+        "gloss": "earth / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "verda",
+        "gloss": "green",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nera",
+        "gloss": "black",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dora",
+        "gloss": "golden",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "varma",
+        "gloss": "hot / warm",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sema",
+        "gloss": "seed",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "serka",
+        "gloss": "search / look for",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "forma",
+        "gloss": "form / shape",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "polisi",
+    "neighbors": [
+      {
+        "token": "plisa",
+        "gloss": "please",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "pompiero",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "aksidento",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "furti",
+    "neighbors": [
+      {
+        "token": "forta",
+        "gloss": "strong (emotionally)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fortia",
+        "gloss": "strength",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nuri",
+        "gloss": "baby / infant",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "forsi",
+        "gloss": "perhaps / maybe",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "parti",
+        "gloss": "leave / depart",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kurta",
+        "gloss": "short (length)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "turki",
+        "gloss": "turquoise / teal",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fura",
+        "gloss": "future / ahead",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kuri",
+        "gloss": "run",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "ataka",
+    "neighbors": [
+      {
+        "token": "amala",
+        "gloss": "unconditional love",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "amara",
+        "gloss": "romantic love",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "amana",
+        "gloss": "communal love",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tala",
+        "gloss": "such / so that",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "laka",
+        "gloss": "cry / weep",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "toka",
+        "gloss": "touch",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tana",
+        "gloss": "elder / ancestor",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tasa",
+        "gloss": "cup / small vessel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "apela",
+    "neighbors": [
+      {
+        "token": "miela",
+        "gloss": "honey",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "angla",
+        "gloss": "English (language)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "amala",
+        "gloss": "unconditional love",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peli",
+        "gloss": "hair / fur",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "spala",
+        "gloss": "shoulder",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peda",
+        "gloss": "foot",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pola",
+        "gloss": "town / small city",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "vela",
+        "gloss": "watch / see",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "stela",
+        "gloss": "star",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "yela",
+        "gloss": "yellow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "spera",
+        "gloss": "hope",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pesa",
+        "gloss": "fish",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apego",
+        "gloss": "attachment / clinging",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apuda",
+        "gloss": "beside / next to",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "abelo",
+        "gloss": "bee",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "prudenta",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "eskapa",
+    "neighbors": [
+      {
+        "token": "sapa",
+        "gloss": "who",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "skata",
+        "gloss": "shit / crap / filthy mess",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "salvara",
+    "neighbors": [
+      {
+        "token": "salama",
+        "gloss": "hello / peace",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "salada",
+        "gloss": "salad",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "sismo",
+    "neighbors": [
+      {
+        "token": "sisa",
+        "gloss": "six",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "-imo",
+        "gloss": "ordinal suffix, written with a hyphen after the number (un-imo = first, du-imo = second)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "riso",
+        "gloss": "laugh",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "skirmo",
+        "gloss": "screen",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "spisao",
+        "gloss": "spice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "signo",
+        "gloss": "sign / symbol",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "risao",
+        "gloss": "rice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sielo",
+        "gloss": "sky",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "limo",
+        "gloss": "limit / boundary",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "inundo",
+    "neighbors": [
+      {
+        "token": "hundo",
+        "gloss": "dog",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "refujio",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "sapone",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tualo",
+    "neighbors": [
+      {
+        "token": "tuli",
+        "gloss": "you all",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tali",
+        "gloss": "they (plural)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "salo",
+        "gloss": "salt",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tala",
+        "gloss": "such / so that",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tano",
+        "gloss": "land / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nulo",
+        "gloss": "null / empty value",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tablo",
+        "gloss": "table (furniture)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "vindelo",
+    "neighbors": [
+      {
+        "token": "video",
+        "gloss": "video",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "turna",
+    "neighbors": [
+      {
+        "token": "suna",
+        "gloss": "nine",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "yuna",
+        "gloss": "young",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tra",
+        "gloss": "through",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nuna",
+        "gloss": "I know by seeing",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kurta",
+        "gloss": "short (length)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dura",
+        "gloss": "hard / tough",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sura",
+        "gloss": "angry (sustained) / furious",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tupa",
+        "gloss": "hit / strike / knock",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "torma",
+        "gloss": "storm",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "turki",
+        "gloss": "turquoise / teal",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fura",
+        "gloss": "future / ahead",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tera",
+        "gloss": "earth / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "luna",
+        "gloss": "moon",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tana",
+        "gloss": "elder / ancestor",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kura",
+        "gloss": "care / caring",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nursa",
+        "gloss": "nurse (health professional)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "angulo",
+    "neighbors": [
+      {
+        "token": "angla",
+        "gloss": "English (language)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nulo",
+        "gloss": "null / empty value",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "regulo",
+        "gloss": "rule",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "avanti",
+    "neighbors": [
+      {
+        "token": "anti",
+        "gloss": "old (thing)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "apuda",
+    "neighbors": [
+      {
+        "token": "pude",
+        "gloss": "can / able to",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anua",
+        "gloss": "year",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rapida",
+        "gloss": "fast / quick",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "auma",
+        "gloss": "dawn / soul-together",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suda",
+        "gloss": "completed / already done",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peda",
+        "gloss": "foot",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kruda",
+        "gloss": "raw / unrefined / crude",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anda",
+        "gloss": "walk / go",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apruva",
+        "gloss": "approve / approval",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "aida",
+        "gloss": "help / aid",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apela",
+        "gloss": "call (by telephone or voice)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "intrada",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "lando",
+    "neighbors": [
+      {
+        "token": "pano",
+        "gloss": "bread",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kwando",
+        "gloss": "when (conjunction)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lani",
+        "gloss": "soar / ascend",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kanto",
+        "gloss": "song (noun)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "mango",
+        "gloss": "mango",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "bano",
+        "gloss": "bathroom",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tano",
+        "gloss": "land / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "hundo",
+        "gloss": "dog",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lako",
+        "gloss": "lake",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "longo",
+        "gloss": "long (duration)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sanda",
+        "gloss": "sand",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anda",
+        "gloss": "walk / go",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "mano",
+        "gloss": "hand",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lakto",
+        "gloss": "milk",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lanza",
+        "gloss": "throw",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "linio",
+        "gloss": "line (geometric)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "buso",
+    "neighbors": [
+      {
+        "token": "beno",
+        "gloss": "well (filler)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "riso",
+        "gloss": "laugh",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "besa",
+        "gloss": "kiss",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "keso",
+        "gloss": "cheese",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ekso",
+        "gloss": "ex-partner",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nusi",
+        "gloss": "nuts",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "buta",
+        "gloss": "butter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "naso",
+        "gloss": "nose",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "bano",
+        "gloss": "bathroom",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "basa",
+        "gloss": "low / short (height)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suro",
+        "gloss": "sure / certain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "paso",
+        "gloss": "step / pace",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "susa",
+        "gloss": "arid / dried-out",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "uno",
+        "gloss": "one (standalone)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "muro",
+        "gloss": "wall",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nulo",
+        "gloss": "null / empty value",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suko",
+        "gloss": "juice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "usa",
+        "gloss": "use",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lumo",
+        "gloss": "light / luminance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tuse",
+        "gloss": "cough",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sauso",
+        "gloss": "sauce",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "treno",
+    "neighbors": [
+      {
+        "token": "keno",
+        "gloss": "why",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tro",
+        "gloss": "too (much)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "beno",
+        "gloss": "well (filler)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "bweno",
+        "gloss": "alright / okay",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tano",
+        "gloss": "land / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teto",
+        "gloss": "roof / ceiling",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peno",
+        "gloss": "sorrow / grief",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teo",
+        "gloss": "tea",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teni",
+        "gloss": "hold",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kredo",
+        "gloss": "belief",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "transo",
+        "gloss": "trance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "navisa",
+    "neighbors": [
+      {
+        "token": "nasita",
+        "gloss": "birth",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "aviono",
+    "neighbors": [
+      {
+        "token": "avizo",
+        "gloss": "notice / alert / notification",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "oniono",
+        "gloss": "onion",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bisiklo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "konduka",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "arivada",
+    "neighbors": [
+      {
+        "token": "privata",
+        "gloss": "private",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "benzina",
+    "neighbors": [
+      {
+        "token": "bonina",
+        "gloss": "goodness",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "belina",
+        "gloss": "beauty",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bagajo",
+    "neighbors": [
+      {
+        "token": "pagado",
+        "gloss": "payment",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "klefa",
+    "neighbors": [
+      {
+        "token": "kreda",
+        "gloss": "believe",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "klika",
+        "gloss": "click",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "klara",
+        "gloss": "clear (emotionally)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "plena",
+        "gloss": "full / complete",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "klosa",
+        "gloss": "close / shut",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "klima",
+        "gloss": "climate / weather",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kresa",
+        "gloss": "grow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "seruro",
+    "neighbors": [
+      {
+        "token": "serio",
+        "gloss": "seriously",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suro",
+        "gloss": "sure / certain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sekura",
+        "gloss": "secure / safe",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "asekuro",
+        "gloss": "insurance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "spuro",
+        "gloss": "trace / audit trail",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ferumo",
+        "gloss": "iron (metal)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "lampada",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "blanketo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "sejo",
+    "neighbors": [
+      {
+        "token": "seti",
+        "gloss": "seven",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sento",
+        "gloss": "one hundred",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sera",
+        "gloss": "evening",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kemo",
+        "gloss": "when (question)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "keno",
+        "gloss": "why",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "beno",
+        "gloss": "well (filler)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "serio",
+        "gloss": "seriously",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "memo",
+        "gloss": "memory",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sen",
+        "gloss": "without",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "salo",
+        "gloss": "salt",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "keso",
+        "gloss": "cheese",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "solo",
+        "gloss": "only / just",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peto",
+        "gloss": "chest",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teto",
+        "gloss": "roof / ceiling",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lero",
+        "gloss": "learn / study",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "seda",
+        "gloss": "sit / be seated",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "seki",
+        "gloss": "cut / slice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suro",
+        "gloss": "sure / certain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peno",
+        "gloss": "sorrow / grief",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "weto",
+        "gloss": "together (pronoun)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pero",
+        "gloss": "but",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sielo",
+        "gloss": "sky",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teo",
+        "gloss": "tea",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suko",
+        "gloss": "juice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "seka",
+        "gloss": "dry / not wet",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sema",
+        "gloss": "seed",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gelo",
+        "gloss": "ice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tablo",
+    "neighbors": [
+      {
+        "token": "tali",
+        "gloss": "they (plural)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "salo",
+        "gloss": "salt",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tala",
+        "gloss": "such / so that",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tano",
+        "gloss": "land / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tualo",
+        "gloss": "towel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "abelo",
+        "gloss": "bee",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "elektro",
+    "neighbors": [
+      {
+        "token": "elekta",
+        "gloss": "choose",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kontanto",
+    "neighbors": [
+      {
+        "token": "kontrato",
+        "gloss": "contract",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kontenta",
+        "gloss": "content / satisfied",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "konsento",
+        "gloss": "consent",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "monero",
+    "neighbors": [
+      {
+        "token": "modelo",
+        "gloss": "AI model / model",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ofero",
+        "gloss": "offering",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "moneta",
+        "gloss": "money",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tondro",
+        "gloss": "thunder",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "labori",
+    "neighbors": [
+      {
+        "token": "sabora",
+        "gloss": "flavor / taste",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "laborina",
+        "gloss": "workday",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "aborti",
+        "gloss": "abort / cancel operation",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "abri",
+        "gloss": "open",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "gelo",
+    "neighbors": [
+      {
+        "token": "kemo",
+        "gloss": "when (question)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "keno",
+        "gloss": "why",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "beno",
+        "gloss": "well (filler)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "memo",
+        "gloss": "memory",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "salo",
+        "gloss": "salt",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "keso",
+        "gloss": "cheese",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "solo",
+        "gloss": "only / just",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peli",
+        "gloss": "hair / fur",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kolo",
+        "gloss": "neck",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peto",
+        "gloss": "chest",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teto",
+        "gloss": "roof / ceiling",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lero",
+        "gloss": "learn / study",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "feli",
+        "gloss": "cat",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "belao",
+        "gloss": "beautiful (quality)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peno",
+        "gloss": "sorrow / grief",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dele",
+        "gloss": "erase / destroy",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "weto",
+        "gloss": "together (pronoun)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nulo",
+        "gloss": "null / empty value",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "vela",
+        "gloss": "watch / see",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pero",
+        "gloss": "but",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sielo",
+        "gloss": "sky",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dolo",
+        "gloss": "pain / ache",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teo",
+        "gloss": "tea",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "yela",
+        "gloss": "yellow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sejo",
+        "gloss": "chair / seat",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "abelo",
+        "gloss": "bee",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gemelo",
+        "gloss": "twin",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "goldo",
+        "gloss": "gold (metal)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "fulmo",
+    "neighbors": [
+      {
+        "token": "nulao",
+        "gloss": "nothing / nil",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "filma",
+        "gloss": "film / record video",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nulo",
+        "gloss": "null / empty value",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "vulno",
+        "gloss": "wound / emotional wound",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lumo",
+        "gloss": "light / luminance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tondro",
+    "neighbors": [
+      {
+        "token": "monero",
+        "gloss": "coin",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "polvera",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "alkolo",
+    "neighbors": [
+      {
+        "token": "kolo",
+        "gloss": "neck",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bulira",
+    "neighbors": [
+      {
+        "token": "belina",
+        "gloss": "beauty",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "pikanta",
+    "neighbors": [
+      {
+        "token": "pinta",
+        "gloss": "paint",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kanta",
+        "gloss": "sing",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bitera",
+    "neighbors": [
+      {
+        "token": "bateria",
+        "gloss": "battery",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tera",
+        "gloss": "earth / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "letera",
+        "gloss": "letter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "altera",
+        "gloss": "other",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "asido",
+    "neighbors": [
+      {
+        "token": "adio",
+        "gloss": "goodbye",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nido",
+        "gloss": "nest",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "aida",
+        "gloss": "help / aid",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "avizo",
+        "gloss": "notice / alert / notification",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "poseda",
+    "neighbors": [
+      {
+        "token": "poema",
+        "gloss": "poem",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pesada",
+        "gloss": "heavy",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "peda",
+        "gloss": "foot",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "seda",
+        "gloss": "sit / be seated",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "posmedi",
+        "gloss": "afternoon",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "renkonta",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "habita",
+    "neighbors": [
+      {
+        "token": "sanita",
+        "gloss": "health / wellness",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sabina",
+        "gloss": "wisdom",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "nasita",
+        "gloss": "birth",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "adita",
+        "gloss": "add / addition",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "empura",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "lanza",
+    "neighbors": [
+      {
+        "token": "lasa",
+        "gloss": "tired",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lani",
+        "gloss": "soar / ascend",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anua",
+        "gloss": "year",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lenta",
+        "gloss": "slow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lonta",
+        "gloss": "far from",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "manja",
+        "gloss": "food / nourishment",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "linga",
+        "gloss": "tongue",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gana",
+        "gloss": "win / earn",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "laka",
+        "gloss": "cry / weep",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "linka",
+        "gloss": "link / URL",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rana",
+        "gloss": "frog",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "larga",
+        "gloss": "wide / broad",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "longa",
+        "gloss": "long",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "santa",
+        "gloss": "sacred / holy",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "hana",
+        "gloss": "do / make / act",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sanda",
+        "gloss": "sand",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sanga",
+        "gloss": "blood",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anda",
+        "gloss": "walk / go",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lava",
+        "gloss": "wash",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "luna",
+        "gloss": "moon",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sana",
+        "gloss": "heal",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "blanka",
+        "gloss": "white",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tana",
+        "gloss": "elder / ancestor",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dansa",
+        "gloss": "dance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kanta",
+        "gloss": "sing",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "manka",
+        "gloss": "missing / absent",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "manea",
+        "gloss": "stay / remain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lando",
+        "gloss": "country (territory)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "flua",
+    "neighbors": [
+      {
+        "token": "plu",
+        "gloss": "more / -er",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "anua",
+        "gloss": "year",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "foka",
+        "gloss": "focused",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "falsa",
+        "gloss": "false / fake",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "luma",
+        "gloss": "partner / companion",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fasa",
+        "gloss": "face",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "filma",
+        "gloss": "film / record video",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fota",
+        "gloss": "photograph",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fola",
+        "gloss": "leaf",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "alta",
+        "gloss": "tall / high",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fina",
+        "gloss": "final / last",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fira",
+        "gloss": "fire",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fura",
+        "gloss": "future / ahead",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "feka",
+        "gloss": "fuck / fucking / intense expletive",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fena",
+        "gloss": "window",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "luna",
+        "gloss": "moon",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fruta",
+        "gloss": "fruit",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "blu",
+        "gloss": "blue",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pluva",
+        "gloss": "rain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "flugi",
+        "gloss": "fly",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "flora",
+        "gloss": "flower",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "alma",
+        "gloss": "soul",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fida",
+        "gloss": "faith / trust",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "frosta",
+    "neighbors": [
+      {
+        "token": "forta",
+        "gloss": "strong (emotionally)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fota",
+        "gloss": "photograph",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kosta",
+        "gloss": "coast / shore",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "resta",
+        "gloss": "restaurant",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "prosa",
+        "gloss": "process",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "fruta",
+        "gloss": "fruit",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "frustra",
+        "gloss": "frustrated",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "pronta",
+        "gloss": "ready",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "frasa",
+        "gloss": "phrase / sentence",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "festa",
+        "gloss": "festival / celebration",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "akurata",
+    "neighbors": [
+      {
+        "token": "kurita",
+        "gloss": "cure / healing",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kurta",
+        "gloss": "short (length)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "posibla",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "rotunda",
+    "neighbors": [
+      {
+        "token": "profunda",
+        "gloss": "deep / profound",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kelka",
+    "neighbors": [
+      {
+        "token": "kalma",
+        "gloss": "calm",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "klika",
+        "gloss": "click",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "veka",
+        "gloss": "ancient / elderly",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "feka",
+        "gloss": "fuck / fucking / intense expletive",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "koka",
+        "gloss": "cook",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "vela",
+        "gloss": "watch / see",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "yela",
+        "gloss": "yellow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "seka",
+        "gloss": "dry / not wet",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "serka",
+        "gloss": "search / look for",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kulpa",
+        "gloss": "guilt / guilty",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "altera",
+    "neighbors": [
+      {
+        "token": "alta",
+        "gloss": "tall / high",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "aleria",
+        "gloss": "allergy / reaction",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tera",
+        "gloss": "earth / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "letera",
+        "gloss": "letter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "altaro",
+        "gloss": "altar",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "almena",
+        "gloss": "at least / minimally",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "bitera",
+        "gloss": "bitter (taste)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "horlojo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kavalo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bovino",
+    "neighbors": [
+      {
+        "token": "bonina",
+        "gloss": "goodness",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "novio",
+        "gloss": "boyfriend / girlfriend / partner",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "galino",
+    "neighbors": [
+      {
+        "token": "makino",
+        "gloss": "machine",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "moskito",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "governo",
+    "neighbors": [
+      {
+        "token": "hiverno",
+        "gloss": "winter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kaverno",
+        "gloss": "cave",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kanuni",
+    "neighbors": [
+      {
+        "token": "kani",
+        "gloss": "eat",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "karni",
+        "gloss": "meat",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kanon",
+        "gloss": "canon / official source of the language",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "numero",
+    "neighbors": [
+      {
+        "token": "kamero",
+        "gloss": "camera",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "ripeta",
+    "neighbors": [
+      {
+        "token": "respeta",
+        "gloss": "respect",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "reta",
+        "gloss": "network / internet",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "pasajero",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "laboristo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "imposto",
+    "neighbors": [
+      {
+        "token": "importa",
+        "gloss": "important",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kvitanso",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "dezerto",
+    "neighbors": [
+      {
+        "token": "defekto",
+        "gloss": "software defect / bug",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rezervo",
+        "gloss": "reservation / reserve",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "patato",
+    "neighbors": [
+      {
+        "token": "pagado",
+        "gloss": "payment",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "paketo",
+        "gloss": "package / parcel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "fazolo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "maizo",
+    "neighbors": [
+      {
+        "token": "mango",
+        "gloss": "mango",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "mano",
+        "gloss": "hand",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "marito",
+        "gloss": "husband",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "avizo",
+        "gloss": "notice / alert / notification",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "makino",
+        "gloss": "machine",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kauzo",
+        "gloss": "reason / cause",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "oleo",
+    "neighbors": [
+      {
+        "token": "solo",
+        "gloss": "only / just",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kolo",
+        "gloss": "neck",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lero",
+        "gloss": "learn / study",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "solao",
+        "gloss": "alone / solo (quality)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dolo",
+        "gloss": "pain / ache",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "teo",
+        "gloss": "tea",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ovo",
+        "gloss": "egg",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ofero",
+        "gloss": "offering",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kolego",
+        "gloss": "colleague",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "goldo",
+        "gloss": "gold (metal)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "faruno",
+    "neighbors": [
+      {
+        "token": "ferumo",
+        "gloss": "iron (metal)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "sauso",
+    "neighbors": [
+      {
+        "token": "salo",
+        "gloss": "salt",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sposo",
+        "gloss": "spouse",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "naso",
+        "gloss": "nose",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suro",
+        "gloss": "sure / certain",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "paso",
+        "gloss": "step / pace",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "susa",
+        "gloss": "arid / dried-out",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "suko",
+        "gloss": "juice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sulo",
+        "gloss": "soil / ground",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "spuro",
+        "gloss": "trace / audit trail",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "buso",
+        "gloss": "bus",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kauzo",
+        "gloss": "reason / cause",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kolego",
+    "neighbors": [
+      {
+        "token": "kolo",
+        "gloss": "neck",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "korigo",
+        "gloss": "correction / corrected form",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "oleo",
+        "gloss": "oil",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "rekorda",
+    "neighbors": [
+      {
+        "token": "retorna",
+        "gloss": "return / go back",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "akorda",
+        "gloss": "agree",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "olvida",
+    "neighbors": [
+      {
+        "token": "divida",
+        "gloss": "divide / division",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "elekta",
+    "neighbors": [
+      {
+        "token": "lenta",
+        "gloss": "slow",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rejekta",
+        "gloss": "reject / rejection",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "elektro",
+        "gloss": "electricity",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "prefera",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "akorda",
+    "neighbors": [
+      {
+        "token": "ankora",
+        "gloss": "still / yet / again",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kora",
+        "gloss": "heart",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "amora",
+        "gloss": "love (feeling)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "agordo",
+        "gloss": "setting / configuration",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "rekorda",
+        "gloss": "remember",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "abelo",
+    "neighbors": [
+      {
+        "token": "beno",
+        "gloss": "well (filler)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "belao",
+        "gloss": "beautiful (quality)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sielo",
+        "gloss": "sky",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apego",
+        "gloss": "attachment / clinging",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apela",
+        "gloss": "call (by telephone or voice)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "tablo",
+        "gloss": "table (furniture)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gelo",
+        "gloss": "ice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "araneo",
+    "neighbors": [
+      {
+        "token": "transo",
+        "gloss": "trance",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "armeo",
+        "gloss": "army",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "formiko",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "elefanto",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "bastono",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "gidisto",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "ekipo",
+    "neighbors": [
+      {
+        "token": "tipo",
+        "gloss": "like / sort of",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sekino",
+        "gloss": "dry season",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "ekso",
+        "gloss": "ex-partner",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kapo",
+        "gloss": "head",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "efiko",
+        "gloss": "effect / impact",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "eniro",
+        "gloss": "entry / record",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "skopo",
+        "gloss": "scope / search extent",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "projekto",
+    "neighbors": [
+      {
+        "token": "prosento",
+        "gloss": "percent",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "protekta",
+        "gloss": "protect",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "projeta",
+        "gloss": "projection",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "makino",
+    "neighbors": [
+      {
+        "token": "matina",
+        "gloss": "morning",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sekino",
+        "gloss": "dry season",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "mano",
+        "gloss": "hand",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "marito",
+        "gloss": "husband",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "galino",
+        "gloss": "chicken / hen",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "maizo",
+        "gloss": "corn / maize",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "problemo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kauzo",
+    "neighbors": [
+      {
+        "token": "kanto",
+        "gloss": "song (noun)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kampo",
+        "gloss": "field / countryside",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kapo",
+        "gloss": "head",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "maizo",
+        "gloss": "corn / maize",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sauso",
+        "gloss": "sauce",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kamero",
+    "neighbors": [
+      {
+        "token": "kampo",
+        "gloss": "field / countryside",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kambio",
+        "gloss": "change / transformation",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kateno",
+        "gloss": "chain / linked sequence",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "numero",
+        "gloss": "number (label, e.g. phone or room number)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kaverno",
+        "gloss": "cave",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "papero",
+        "gloss": "paper",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "televido",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "gazeto",
+    "neighbors": [
+      {
+        "token": "paketo",
+        "gloss": "package / parcel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kvadrato",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "triangulo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "linio",
+    "neighbors": [
+      {
+        "token": "lani",
+        "gloss": "soar / ascend",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "minim",
+        "gloss": "least",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "litro",
+        "gloss": "liter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "linga",
+        "gloss": "tongue",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "linka",
+        "gloss": "link / URL",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "longo",
+        "gloss": "long (duration)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "timio",
+        "gloss": "fear / timidity",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "libro",
+        "gloss": "book",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kliniko",
+        "gloss": "clinic",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "logio",
+        "gloss": "log / append-only log",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "limo",
+        "gloss": "limit / boundary",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "lando",
+        "gloss": "country (territory)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "dimensio",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kaverno",
+    "neighbors": [
+      {
+        "token": "hiverno",
+        "gloss": "winter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kateno",
+        "gloss": "chain / linked sequence",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "governo",
+        "gloss": "government",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kamero",
+        "gloss": "camera",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "oniono",
+    "neighbors": [
+      {
+        "token": "konsono",
+        "gloss": "consonant",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "aviono",
+        "gloss": "airplane",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tomato",
+    "neighbors": [
+      {
+        "token": "tomo",
+        "gloss": "house / building",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kompato",
+        "gloss": "compassion",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "limono",
+    "neighbors": [
+      {
+        "token": "lesono",
+        "gloss": "lesson / learning unit",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "limina",
+        "gloss": "boundary / limit",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "limo",
+        "gloss": "limit / boundary",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "gemelo",
+    "neighbors": [
+      {
+        "token": "templo",
+        "gloss": "temple",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gelo",
+        "gloss": "ice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "kuniklo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "armeo",
+    "neighbors": [
+      {
+        "token": "arto",
+        "gloss": "art",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "arbo",
+        "gloss": "tree",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "araneo",
+        "gloss": "spider",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "tribunalo",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "signalo",
+    "neighbors": [
+      {
+        "token": "signo",
+        "gloss": "sign / symbol",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sinali",
+        "gloss": "children / child group (regular plural of sina + -li)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "sigilo",
+        "gloss": "seal / signature marker",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "goldo",
+    "neighbors": [
+      {
+        "token": "solo",
+        "gloss": "only / just",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kolo",
+        "gloss": "neck",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "solao",
+        "gloss": "alone / solo (quality)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "dolo",
+        "gloss": "pain / ache",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "agordo",
+        "gloss": "setting / configuration",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "gelo",
+        "gloss": "ice",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "oleo",
+        "gloss": "oil",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "metalo",
+    "neighbors": [
+      {
+        "token": "metro",
+        "gloss": "meter",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "ferumo",
+    "neighbors": [
+      {
+        "token": "seruro",
+        "gloss": "lock (physical fastening device)",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "faruno",
+        "gloss": "flour",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "plastiko",
+    "neighbors": [],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  },
+  {
+    "token": "papero",
+    "neighbors": [
+      {
+        "token": "pero",
+        "gloss": "but",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "apego",
+        "gloss": "attachment / clinging",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "maparo",
+        "gloss": "map / map set",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "paketo",
+        "gloss": "package / parcel",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      },
+      {
+        "token": "kamero",
+        "gloss": "camera",
+        "distance": 2,
+        "relatedRegisteredPair": false
+      }
+    ],
+    "phoneticFoldMatches": [],
+    "phoneticLimit": "Broad consonant fold; not acoustic validation or proof of homophony.",
+    "multilingual": "Actual model knowledge screens only; all 15 requested language/language-group checks remain native-unvalidated."
+  }
+]

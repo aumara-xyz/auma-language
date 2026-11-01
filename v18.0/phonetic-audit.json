@@ -1,0 +1,2068 @@
+[
+  {
+    "token": "objeto",
+    "respelling": "ohb-jeh-toh",
+    "independentlyDecodedLetters": "objeto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/obdʒeto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "doktoro",
+    "respelling": "dohk-toh-roh",
+    "independentlyDecodedLetters": "doktoro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/doktoɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "nursa",
+    "respelling": "noor-sah",
+    "independentlyDecodedLetters": "nursa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/nuɾsa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "nula",
+        "dulsa",
+        "nuna",
+        "luna"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "hospitalo",
+    "respelling": "hohs-pee-tah-loh",
+    "independentlyDecodedLetters": "hospitalo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/hospitalo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "enferma",
+    "respelling": "ehn-fehr-mah",
+    "independentlyDecodedLetters": "enferma",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/enfeɾma/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "enverda"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "enverda"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "vulnera",
+    "respelling": "vool-neh-rah",
+    "independentlyDecodedLetters": "vulnera",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/vulneɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "lesiona",
+    "respelling": "leh-see-oh-nah",
+    "independentlyDecodedLetters": "lesiona",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/lesiona/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "febro",
+    "respelling": "feh-broh",
+    "independentlyDecodedLetters": "febro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/febɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "pero"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tuse",
+    "respelling": "too-seh",
+    "independentlyDecodedLetters": "tuse",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tuse/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "vomita",
+    "respelling": "voh-mee-tah",
+    "independentlyDecodedLetters": "vomita",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/vomita/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "pilula",
+    "respelling": "pee-loo-lah",
+    "independentlyDecodedLetters": "pilula",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pilula/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "farmasia",
+    "respelling": "fahr-mah-see-ah",
+    "independentlyDecodedLetters": "farmasia",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/faɾmasia/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "emerjensa",
+    "respelling": "eh-mehr-jehn-sah",
+    "independentlyDecodedLetters": "emerjensa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/emeɾdʒensa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "ambulansa",
+    "respelling": "ahm-boo-lahn-sah",
+    "independentlyDecodedLetters": "ambulansa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ambulansa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "gravida",
+    "respelling": "grah-vee-dah",
+    "independentlyDecodedLetters": "gravida",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/gɾavida/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "rapida"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "diarea",
+    "respelling": "dee-ah-reh-ah",
+    "independentlyDecodedLetters": "diarea",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/diaɾea/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bruluro",
+    "respelling": "broo-loo-roh",
+    "independentlyDecodedLetters": "bruluro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/bɾuluɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "vertiga",
+    "respelling": "vehr-tee-gah",
+    "independentlyDecodedLetters": "vertiga",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/veɾtiga/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "derma",
+    "respelling": "dehr-mah",
+    "independentlyDecodedLetters": "derma",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/deɾma/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "torma",
+        "tera"
+      ],
+      "r_l_n_merger": [
+        "denta"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "polisi",
+    "respelling": "poh-lee-see",
+    "independentlyDecodedLetters": "polisi",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/polisi/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "pompiero",
+    "respelling": "pohm-pee-eh-roh",
+    "independentlyDecodedLetters": "pompiero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pompieɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "aksidento",
+    "respelling": "ahk-see-dehn-toh",
+    "independentlyDecodedLetters": "aksidento",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/aksidento/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "furti",
+    "respelling": "foor-tee",
+    "independentlyDecodedLetters": "furti",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/fuɾti/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "parti"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "ataka",
+    "respelling": "ah-tah-kah",
+    "independentlyDecodedLetters": "ataka",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ataka/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "apela",
+    "respelling": "ah-peh-lah",
+    "independentlyDecodedLetters": "apela",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/apela/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "abelo"
+      ],
+      "r_l_n_merger": [
+        "spera"
+      ],
+      "b_v_p_f_w_merger": [
+        "vela",
+        "abelo"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "prudenta",
+    "respelling": "proo-dehn-tah",
+    "independentlyDecodedLetters": "prudenta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pɾudenta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "eskapa",
+    "respelling": "ehs-kah-pah",
+    "independentlyDecodedLetters": "eskapa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/eskapa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "salvara",
+    "respelling": "sahl-vah-rah",
+    "independentlyDecodedLetters": "salvara",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/salvaɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "sismo",
+    "respelling": "see-smoh",
+    "independentlyDecodedLetters": "sismo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/sismo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "inundo",
+    "respelling": "ee-noon-doh",
+    "independentlyDecodedLetters": "inundo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/inundo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "refujio",
+    "respelling": "reh-foo-jee-oh",
+    "independentlyDecodedLetters": "refujio",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ɾefudʒio/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "sapone",
+    "respelling": "sah-poh-neh",
+    "independentlyDecodedLetters": "sapone",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/sapone/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tualo",
+    "respelling": "too-ah-loh",
+    "independentlyDecodedLetters": "tualo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tualo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "tano"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "vindelo",
+    "respelling": "veen-deh-loh",
+    "independentlyDecodedLetters": "vindelo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/vindelo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "turna",
+    "respelling": "toor-nah",
+    "independentlyDecodedLetters": "turna",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tuɾna/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "dura"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "angulo",
+    "respelling": "ahn-goo-loh",
+    "independentlyDecodedLetters": "angulo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/angulo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "avanti",
+    "respelling": "ah-vahn-tee",
+    "independentlyDecodedLetters": "avanti",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/avanti/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "apuda",
+    "respelling": "ah-poo-dah",
+    "independentlyDecodedLetters": "apuda",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/apuda/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "buta"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "intrada",
+    "respelling": "een-trah-dah",
+    "independentlyDecodedLetters": "intrada",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/intɾada/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "lando",
+    "respelling": "lahn-doh",
+    "independentlyDecodedLetters": "lando",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/lando/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "kanto",
+        "lakto"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "buso",
+    "respelling": "boo-soh",
+    "independentlyDecodedLetters": "buso",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/buso/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "paso"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "paso"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "treno",
+    "respelling": "treh-noh",
+    "independentlyDecodedLetters": "treno",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tɾeno/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "lero"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "navisa",
+    "respelling": "nah-vee-sah",
+    "independentlyDecodedLetters": "navisa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/navisa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "aviono",
+    "respelling": "ah-vee-oh-noh",
+    "independentlyDecodedLetters": "aviono",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/aviono/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bisiklo",
+    "respelling": "bee-see-kloh",
+    "independentlyDecodedLetters": "bisiklo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/bisiklo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "konduka",
+    "respelling": "kohn-doo-kah",
+    "independentlyDecodedLetters": "konduka",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/konduka/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "arivada",
+    "respelling": "ah-ree-vah-dah",
+    "independentlyDecodedLetters": "arivada",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/aɾivada/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "privata"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "benzina",
+    "respelling": "behn-zee-nah",
+    "independentlyDecodedLetters": "benzina",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/benzina/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "belina"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bagajo",
+    "respelling": "bah-gah-joh",
+    "independentlyDecodedLetters": "bagajo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/bagadʒo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "pagado"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "pagado"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "klefa",
+    "respelling": "kleh-fah",
+    "independentlyDecodedLetters": "klefa",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/klefa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "kreda",
+        "kresa"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "seruro",
+    "respelling": "seh-roo-roh",
+    "independentlyDecodedLetters": "seruro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/seɾuɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "lampada",
+    "respelling": "lahm-pah-dah",
+    "independentlyDecodedLetters": "lampada",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/lampada/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "blanketo",
+    "respelling": "blahn-keh-toh",
+    "independentlyDecodedLetters": "blanketo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/blanketo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "sejo",
+    "respelling": "seh-joh",
+    "independentlyDecodedLetters": "sejo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/sedʒo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tablo",
+    "respelling": "tah-bloh",
+    "independentlyDecodedLetters": "tablo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tablo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "tano"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "elektro",
+    "respelling": "eh-lehk-troh",
+    "independentlyDecodedLetters": "elektro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/elektɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kontanto",
+    "respelling": "kohn-tahn-toh",
+    "independentlyDecodedLetters": "kontanto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kontanto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "monero",
+    "respelling": "moh-neh-roh",
+    "independentlyDecodedLetters": "monero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/moneɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "modelo"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "labori",
+    "respelling": "lah-boh-ree",
+    "independentlyDecodedLetters": "labori",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/laboɾi/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "gelo",
+    "respelling": "gheh-loh",
+    "independentlyDecodedLetters": "gelo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/gelo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "kemo",
+        "keno",
+        "keso",
+        "kolo"
+      ],
+      "r_l_n_merger": [
+        "keno",
+        "beno",
+        "lero",
+        "peno",
+        "pero"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "fulmo",
+    "respelling": "fool-moh",
+    "independentlyDecodedLetters": "fulmo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/fulmo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "vulno"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "vulno"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tondro",
+    "respelling": "tohn-droh",
+    "independentlyDecodedLetters": "tondro",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tondɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "polvera",
+    "respelling": "pohl-veh-rah",
+    "independentlyDecodedLetters": "polvera",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/polveɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "alkolo",
+    "respelling": "ahl-koh-loh",
+    "independentlyDecodedLetters": "alkolo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/alkolo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "ankora",
+        "ankro"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bulira",
+    "respelling": "boo-lee-rah",
+    "independentlyDecodedLetters": "bulira",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/buliɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "bonina",
+        "belina"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "pikanta",
+    "respelling": "pee-kahn-tah",
+    "independentlyDecodedLetters": "pikanta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pikanta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bitera",
+    "respelling": "bee-teh-rah",
+    "independentlyDecodedLetters": "bitera",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/biteɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "asido",
+    "respelling": "ah-see-doh",
+    "independentlyDecodedLetters": "asido",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/asido/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "poseda",
+    "respelling": "poh-seh-dah",
+    "independentlyDecodedLetters": "poseda",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/poseda/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "renkonta",
+    "respelling": "rehn-kohn-tah",
+    "independentlyDecodedLetters": "renkonta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ɾenkonta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "habita",
+    "respelling": "hah-bee-tah",
+    "independentlyDecodedLetters": "habita",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/habita/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "rapida"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "empura",
+    "respelling": "ehm-poo-rah",
+    "independentlyDecodedLetters": "empura",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/empuɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "lanza",
+    "respelling": "lahn-zah",
+    "independentlyDecodedLetters": "lanza",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/lanza/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "lasa",
+        "dansa"
+      ],
+      "r_l_n_merger": [
+        "rana",
+        "larga",
+        "rara"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "flua",
+    "respelling": "floo-ah",
+    "independentlyDecodedLetters": "flua",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/flua/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "anua",
+        "fruta"
+      ],
+      "b_v_p_f_w_merger": [
+        "plu",
+        "blu",
+        "pluva"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "frosta",
+    "respelling": "froh-stah",
+    "independentlyDecodedLetters": "frosta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/fɾosta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": [
+        "prosa",
+        "pronta"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "akurata",
+    "respelling": "ah-koo-rah-tah",
+    "independentlyDecodedLetters": "akurata",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/akuɾata/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "posibla",
+    "respelling": "poh-see-blah",
+    "independentlyDecodedLetters": "posibla",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/posibla/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "rotunda",
+    "respelling": "roh-toon-dah",
+    "independentlyDecodedLetters": "rotunda",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ɾotunda/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kelka",
+    "respelling": "kehl-kah",
+    "independentlyDecodedLetters": "kelka",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kelka/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "serka"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "altera",
+    "respelling": "ahl-teh-rah",
+    "independentlyDecodedLetters": "altera",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/alteɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "almena"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "horlojo",
+    "respelling": "hohr-loh-joh",
+    "independentlyDecodedLetters": "horlojo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/hoɾlodʒo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kavalo",
+    "respelling": "kah-vah-loh",
+    "independentlyDecodedLetters": "kavalo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kavalo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bovino",
+    "respelling": "boh-vee-noh",
+    "independentlyDecodedLetters": "bovino",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/bovino/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "galino",
+    "respelling": "gah-lee-noh",
+    "independentlyDecodedLetters": "galino",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/galino/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "moskito",
+    "respelling": "moh-skee-toh",
+    "independentlyDecodedLetters": "moskito",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/moskito/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "governo",
+    "respelling": "goh-vehr-noh",
+    "independentlyDecodedLetters": "governo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/goveɾno/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "kaverno"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kanuni",
+    "respelling": "kah-noo-nee",
+    "independentlyDecodedLetters": "kanuni",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kanuni/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "karni"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "numero",
+    "respelling": "noo-meh-roh",
+    "independentlyDecodedLetters": "numero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/numeɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "ripeta",
+    "respelling": "ree-peh-tah",
+    "independentlyDecodedLetters": "ripeta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ɾipeta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "pasajero",
+    "respelling": "pah-sah-jeh-roh",
+    "independentlyDecodedLetters": "pasajero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pasadʒeɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "laboristo",
+    "respelling": "lah-boh-rees-toh",
+    "independentlyDecodedLetters": "laboristo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/laboɾisto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "imposto",
+    "respelling": "eem-poh-stoh",
+    "independentlyDecodedLetters": "imposto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/imposto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kvitanso",
+    "respelling": "kvee-tahn-soh",
+    "independentlyDecodedLetters": "kvitanso",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kvitanso/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "dezerto",
+    "respelling": "deh-zehr-toh",
+    "independentlyDecodedLetters": "dezerto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/dezeɾto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "patato",
+    "respelling": "pah-tah-toh",
+    "independentlyDecodedLetters": "patato",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/patato/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "pagado"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "fazolo",
+    "respelling": "fah-zoh-loh",
+    "independentlyDecodedLetters": "fazolo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/fazolo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "maizo",
+    "respelling": "mah-ee-zoh",
+    "independentlyDecodedLetters": "maizo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/maizo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "oleo",
+    "respelling": "oh-leh-oh",
+    "independentlyDecodedLetters": "oleo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/oleo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "faruno",
+    "respelling": "fah-roo-noh",
+    "independentlyDecodedLetters": "faruno",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/faɾuno/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "sauso",
+    "respelling": "sah-oo-soh",
+    "independentlyDecodedLetters": "sauso",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/sauso/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "kauzo"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kolego",
+    "respelling": "koh-leh-goh",
+    "independentlyDecodedLetters": "kolego",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kolego/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "korigo"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "rekorda",
+    "respelling": "reh-kohr-dah",
+    "independentlyDecodedLetters": "rekorda",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ɾekoɾda/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "olvida",
+    "respelling": "ohl-vee-dah",
+    "independentlyDecodedLetters": "olvida",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/olvida/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "elekta",
+    "respelling": "eh-lehk-tah",
+    "independentlyDecodedLetters": "elekta",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/elekta/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "prefera",
+    "respelling": "preh-feh-rah",
+    "independentlyDecodedLetters": "prefera",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pɾefeɾa/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "akorda",
+    "respelling": "ah-kohr-dah",
+    "independentlyDecodedLetters": "akorda",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/akoɾda/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "agordo"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "abelo",
+    "respelling": "ah-beh-loh",
+    "independentlyDecodedLetters": "abelo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/abelo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "apego",
+        "apela"
+      ],
+      "r_l_n_merger": [
+        "beno"
+      ],
+      "b_v_p_f_w_merger": [
+        "apego",
+        "apela"
+      ]
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "araneo",
+    "respelling": "ah-rah-neh-oh",
+    "independentlyDecodedLetters": "araneo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/aɾaneo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "formiko",
+    "respelling": "fohr-mee-koh",
+    "independentlyDecodedLetters": "formiko",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/foɾmiko/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "elefanto",
+    "respelling": "eh-leh-fahn-toh",
+    "independentlyDecodedLetters": "elefanto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/elefanto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "bastono",
+    "respelling": "bah-stoh-noh",
+    "independentlyDecodedLetters": "bastono",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/bastono/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "gidisto",
+    "respelling": "ghee-dees-toh",
+    "independentlyDecodedLetters": "gidisto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/gidisto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "ekipo",
+    "respelling": "eh-kee-poh",
+    "independentlyDecodedLetters": "ekipo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/ekipo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "projekto",
+    "respelling": "proh-jehk-toh",
+    "independentlyDecodedLetters": "projekto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pɾodʒekto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "makino",
+    "respelling": "mah-kee-noh",
+    "independentlyDecodedLetters": "makino",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/makino/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "problemo",
+    "respelling": "proh-bleh-moh",
+    "independentlyDecodedLetters": "problemo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/pɾoblemo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kauzo",
+    "respelling": "kah-oo-zoh",
+    "independentlyDecodedLetters": "kauzo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kauzo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "sauso"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kamero",
+    "respelling": "kah-meh-roh",
+    "independentlyDecodedLetters": "kamero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kameɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "kateno"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "televido",
+    "respelling": "teh-leh-vee-doh",
+    "independentlyDecodedLetters": "televido",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/televido/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "gazeto",
+    "respelling": "gah-zeh-toh",
+    "independentlyDecodedLetters": "gazeto",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/gazeto/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kvadrato",
+    "respelling": "kvah-drah-toh",
+    "independentlyDecodedLetters": "kvadrato",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kvadɾato/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "triangulo",
+    "respelling": "tree-ahn-goo-loh",
+    "independentlyDecodedLetters": "triangulo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tɾiangulo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "linio",
+    "respelling": "lee-nee-oh",
+    "independentlyDecodedLetters": "linio",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/linio/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "dimensio",
+    "respelling": "dee-mehn-see-oh",
+    "independentlyDecodedLetters": "dimensio",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/dimensio/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kaverno",
+    "respelling": "kah-vehr-noh",
+    "independentlyDecodedLetters": "kaverno",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kaveɾno/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "governo"
+      ],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "oniono",
+    "respelling": "oh-nee-oh-noh",
+    "independentlyDecodedLetters": "oniono",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/oniono/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tomato",
+    "respelling": "toh-mah-toh",
+    "independentlyDecodedLetters": "tomato",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tomato/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "limono",
+    "respelling": "lee-moh-noh",
+    "independentlyDecodedLetters": "limono",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/limono/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "gemelo",
+    "respelling": "gheh-meh-loh",
+    "independentlyDecodedLetters": "gemelo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/gemelo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "kuniklo",
+    "respelling": "koo-nee-kloh",
+    "independentlyDecodedLetters": "kuniklo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/kuniklo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "armeo",
+    "respelling": "ahr-meh-oh",
+    "independentlyDecodedLetters": "armeo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/aɾmeo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "tribunalo",
+    "respelling": "tree-boo-nah-loh",
+    "independentlyDecodedLetters": "tribunalo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/tɾibunalo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "signalo",
+    "respelling": "seeg-nah-loh",
+    "independentlyDecodedLetters": "signalo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/signalo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "goldo",
+    "respelling": "gohl-doh",
+    "independentlyDecodedLetters": "goldo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/goldo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [
+        "konto",
+        "kolo"
+      ],
+      "r_l_n_merger": [
+        "agordo"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "metalo",
+    "respelling": "meh-tah-loh",
+    "independentlyDecodedLetters": "metalo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/metalo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [
+        "metro"
+      ],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "ferumo",
+    "respelling": "feh-roo-moh",
+    "independentlyDecodedLetters": "ferumo",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/feɾumo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "plastiko",
+    "respelling": "plah-stee-koh",
+    "independentlyDecodedLetters": "plastiko",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/plastiko/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  },
+  {
+    "token": "papero",
+    "respelling": "pah-peh-roh",
+    "independentlyDecodedLetters": "papero",
+    "transcriptionMatchesLetters": true,
+    "policyPhonemicSequence": "/papeɾo/",
+    "stress": "unspecified by frozen policy; no stress rule invented",
+    "learnerMergerCandidates": {
+      "voicing": [],
+      "r_l_n_merger": [],
+      "b_v_p_f_w_merger": []
+    },
+    "limit": "Letter-policy sequence and deliberately overinclusive edit/fold screens, not measured acoustic similarity, TTS or native-speaker acceptance."
+  }
+]

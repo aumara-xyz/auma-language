@@ -1,0 +1,31 @@
+{
+  "existingEntries": 948,
+  "candidateAdditions": 138,
+  "candidateTotal": 1086,
+  "heldSelected": 0,
+  "byPriority": {
+    "P1": 89,
+    "P2": 35,
+    "P3": 14
+  },
+  "maxAddedPerDay": 6,
+  "grammarUnchanged": true,
+  "existingEntriesUnchanged": true,
+  "sha256": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
+  "repositoryTests": 20,
+  "expandedCandidateTests": 12,
+  "v18Lint": {
+    "errors": 0,
+    "warnings": 3
+  },
+  "historicalFilesPreserved": 33,
+  "reproducible": true,
+  "publicationStatus": "pending root review; not published",
+  "reviewRounds": "3 full +1 delta, each through all3 actual clients",
+  "runtimeModels": {
+    "claude": "claude-opus-5-5",
+    "grok": "grok-4.7-build",
+    "kimi": "unknown"
+  },
+  "limits": "Not native/audio/universal-cultural/semantic-completeness validation. No runtime authority."
+}

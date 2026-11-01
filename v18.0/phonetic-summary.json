@@ -1,0 +1,17 @@
+{
+  "newEntries": 138,
+  "respellingMatchesPolicyLetterSequence": 138,
+  "mismatches": [],
+  "allNewWordsScreenedAgainstTotalEntries": 1086,
+  "foldPolicies": [
+    "voicing",
+    "r_l_n_merger",
+    "b_v_p_f_w_merger"
+  ],
+  "tokensWithFoldNeighbors": {
+    "voicing": 21,
+    "r_l_n_merger": 22,
+    "b_v_p_f_w_merger": 11
+  },
+  "actualAudioOrNativeValidation": false
+}

@@ -1,0 +1,3910 @@
+[
+  {
+    "sourceGroupId": "G001",
+    "senseId": "doctor",
+    "label": "doctor",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "doktoro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G002",
+    "senseId": "nurse",
+    "label": "nurse",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "nursa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G003",
+    "senseId": "hospital",
+    "label": "hospital",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "hospitalo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G004",
+    "senseId": "sick / ill",
+    "label": "sick / ill",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "enferma"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G005",
+    "senseId": "injure physically",
+    "label": "injure physically",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "vulnera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G006",
+    "senseId": "wound / injury",
+    "label": "wound / injury",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "lesiona"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G007",
+    "senseId": "fever",
+    "label": "fever",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "febro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G008",
+    "senseId": "cough",
+    "label": "cough",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tuse"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G009",
+    "senseId": "vomit",
+    "label": "vomit",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "vomita"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G010",
+    "senseId": "bleed",
+    "label": "bleed",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G011",
+    "senseId": "breathe-difficulty",
+    "label": "breathe-difficulty",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G012",
+    "senseId": "pill / tablet",
+    "label": "pill / tablet",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "pilula"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G013",
+    "senseId": "pharmacy",
+    "label": "pharmacy",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "farmasia"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G014",
+    "senseId": "emergency",
+    "label": "emergency",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "emerjensa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G015",
+    "senseId": "ambulance",
+    "label": "ambulance",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "ambulansa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G016",
+    "senseId": "pregnant",
+    "label": "pregnant",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "gravida"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G017",
+    "senseId": "diarrhea",
+    "label": "diarrhea",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "diarea"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G018",
+    "senseId": "burn",
+    "label": "burn",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bruluro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G019",
+    "senseId": "broken",
+    "label": "broken",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G020",
+    "senseId": "dizzy",
+    "label": "dizzy",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "vertiga"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G021",
+    "senseId": "skin",
+    "label": "skin",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "derma"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G022",
+    "senseId": "knee",
+    "label": "knee",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G023",
+    "senseId": "elbow",
+    "label": "elbow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G024",
+    "senseId": "liver",
+    "label": "liver",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G025",
+    "senseId": "lung",
+    "label": "lung",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G026",
+    "senseId": "kidney",
+    "label": "kidney",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G027",
+    "senseId": "throat",
+    "label": "throat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G028",
+    "senseId": "lip",
+    "label": "lip",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G029",
+    "senseId": "nail",
+    "label": "nail",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G030",
+    "senseId": "tooth",
+    "label": "tooth",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G031",
+    "senseId": "bandage",
+    "label": "bandage",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G032",
+    "senseId": "injection",
+    "label": "injection",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G033",
+    "senseId": "vaccine",
+    "label": "vaccine",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G034",
+    "senseId": "infection",
+    "label": "infection",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G035",
+    "senseId": "disease",
+    "label": "disease",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G036",
+    "senseId": "poison",
+    "label": "poison",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G037",
+    "senseId": "headache",
+    "label": "headache",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G038",
+    "senseId": "breast",
+    "label": "breast",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G039",
+    "senseId": "brain",
+    "label": "brain",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G040",
+    "senseId": "flesh",
+    "label": "flesh",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G041",
+    "senseId": "sweat",
+    "label": "sweat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G042",
+    "senseId": "urine / pee",
+    "label": "urine / pee",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G043",
+    "senseId": "feces / poop",
+    "label": "feces / poop",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G044",
+    "senseId": "dentist",
+    "label": "dentist",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G045",
+    "senseId": "glasses",
+    "label": "glasses",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G046",
+    "senseId": "wheelchair",
+    "label": "wheelchair",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G047",
+    "senseId": "disabled",
+    "label": "disabled",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G048",
+    "senseId": "deaf",
+    "label": "deaf",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G049",
+    "senseId": "blind",
+    "label": "blind",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G050",
+    "senseId": "germ",
+    "label": "germ",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G051",
+    "senseId": "virus",
+    "label": "virus",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G052",
+    "senseId": "surgery",
+    "label": "surgery",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G053",
+    "senseId": "blood pressure",
+    "label": "blood pressure",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G054",
+    "senseId": "diabetes",
+    "label": "diabetes",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G055",
+    "senseId": "asthma",
+    "label": "asthma",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G056",
+    "senseId": "heart attack",
+    "label": "heart attack",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G057",
+    "senseId": "period / menstruation",
+    "label": "period / menstruation",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G058",
+    "senseId": "condom",
+    "label": "condom",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G059",
+    "senseId": "contraception",
+    "label": "contraception",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G060",
+    "senseId": "police",
+    "label": "police",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "polisi"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G061",
+    "senseId": "firefighter",
+    "label": "firefighter",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "pompiero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G061",
+    "senseId": "fire brigade",
+    "label": "fire brigade",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G062",
+    "senseId": "accident",
+    "label": "accident",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "aksidento"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G063",
+    "senseId": "steal",
+    "label": "steal",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "furti"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G063",
+    "senseId": "thief",
+    "label": "thief",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G064",
+    "senseId": "attack",
+    "label": "attack",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "ataka"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G065",
+    "senseId": "call",
+    "label": "call",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "apela"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G066",
+    "senseId": "careful / watch out",
+    "label": "careful / watch out",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "prudenta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G067",
+    "senseId": "escape / run away",
+    "label": "escape / run away",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "eskapa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G068",
+    "senseId": "rescue / save",
+    "label": "rescue / save",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "salvara"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G069",
+    "senseId": "earthquake",
+    "label": "earthquake",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "sismo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G070",
+    "senseId": "flood",
+    "label": "flood",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "inundo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G071",
+    "senseId": "shelter / refuge",
+    "label": "shelter / refuge",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "refujio"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G072",
+    "senseId": "physical lock",
+    "label": "physical lock",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "seruro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G072",
+    "senseId": "physical key",
+    "label": "physical key",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "klefa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G073",
+    "senseId": "weapon",
+    "label": "weapon",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G074",
+    "senseId": "fight",
+    "label": "fight",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G075",
+    "senseId": "kill",
+    "label": "kill",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G076",
+    "senseId": "injure physically",
+    "label": "injure physically",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "vulnera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G077",
+    "senseId": "lie",
+    "label": "lie",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G078",
+    "senseId": "embassy",
+    "label": "embassy",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G079",
+    "senseId": "lost-and-found",
+    "label": "lost-and-found",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G080",
+    "senseId": "warning",
+    "label": "warning",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G081",
+    "senseId": "exit",
+    "label": "exit",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G082",
+    "senseId": "quick! / hurry",
+    "label": "quick! / hurry",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G083",
+    "senseId": "trapped",
+    "label": "trapped",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G084",
+    "senseId": "missing person",
+    "label": "missing person",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G085",
+    "senseId": "evacuate",
+    "label": "evacuate",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G086",
+    "senseId": "first aid",
+    "label": "first aid",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G087",
+    "senseId": "smoke",
+    "label": "smoke",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G088",
+    "senseId": "alarm",
+    "label": "alarm",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G089",
+    "senseId": "tsunami",
+    "label": "tsunami",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G090",
+    "senseId": "landslide",
+    "label": "landslide",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G091",
+    "senseId": "drown",
+    "label": "drown",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G093",
+    "senseId": "shower / bathe",
+    "label": "shower / bathe",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G094",
+    "senseId": "soap",
+    "label": "soap",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "sapone"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G095",
+    "senseId": "toilet paper",
+    "label": "toilet paper",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G096",
+    "senseId": "towel",
+    "label": "towel",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tualo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G097",
+    "senseId": "diaper",
+    "label": "diaper",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "vindelo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G098",
+    "senseId": "toothbrush",
+    "label": "toothbrush",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G099",
+    "senseId": "shampoo",
+    "label": "shampoo",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G100",
+    "senseId": "razor (tool)",
+    "label": "razor (tool)",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G100",
+    "senseId": "shave",
+    "label": "shave",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G101",
+    "senseId": "comb",
+    "label": "comb",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G102",
+    "senseId": "trash / garbage",
+    "label": "trash / garbage",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G103",
+    "senseId": "dirty",
+    "label": "dirty",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G104",
+    "senseId": "clean",
+    "label": "clean",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G105",
+    "senseId": "sink",
+    "label": "sink",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G106",
+    "senseId": "laundry",
+    "label": "laundry",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G107",
+    "senseId": "mop",
+    "label": "mop",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G108",
+    "senseId": "straight ahead",
+    "label": "straight ahead",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G109",
+    "senseId": "turn",
+    "label": "turn",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "turna"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G110",
+    "senseId": "corner",
+    "label": "corner",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "angulo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G111",
+    "senseId": "far",
+    "label": "far",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G112",
+    "senseId": "behind",
+    "label": "behind",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G113",
+    "senseId": "in front of",
+    "label": "in front of",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "avanti"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G114",
+    "senseId": "next to / beside",
+    "label": "next to / beside",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "apuda"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G115",
+    "senseId": "upward direction",
+    "label": "upward direction",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G115",
+    "senseId": "downward direction",
+    "label": "downward direction",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G116",
+    "senseId": "entrance",
+    "label": "entrance",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "intrada"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G117",
+    "senseId": "station",
+    "label": "station",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G118",
+    "senseId": "airport",
+    "label": "airport",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G119",
+    "senseId": "bus stop",
+    "label": "bus stop",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G120",
+    "senseId": "border",
+    "label": "border",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G121",
+    "senseId": "country territory",
+    "label": "country territory",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "lando"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G122",
+    "senseId": "police station",
+    "label": "police station",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G123",
+    "senseId": "post office",
+    "label": "post office",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G124",
+    "senseId": "toilet sign",
+    "label": "toilet sign",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G125",
+    "senseId": "stairs",
+    "label": "stairs",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G126",
+    "senseId": "elevator",
+    "label": "elevator",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G127",
+    "senseId": "room",
+    "label": "room",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G128",
+    "senseId": "place",
+    "label": "place",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G129",
+    "senseId": "world",
+    "label": "world",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G130",
+    "senseId": "neighbourhood",
+    "label": "neighbourhood",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G131",
+    "senseId": "tower",
+    "label": "tower",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G132",
+    "senseId": "harbour / port",
+    "label": "harbour / port",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G133",
+    "senseId": "car",
+    "label": "car",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G134",
+    "senseId": "bus",
+    "label": "bus",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "buso"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G135",
+    "senseId": "train",
+    "label": "train",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "treno"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G136",
+    "senseId": "boat / ship",
+    "label": "boat / ship",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "navisa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G137",
+    "senseId": "plane",
+    "label": "plane",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "aviono"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G138",
+    "senseId": "bicycle",
+    "label": "bicycle",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bisiklo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G139",
+    "senseId": "drive",
+    "label": "drive",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "konduka"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G140",
+    "senseId": "ride",
+    "label": "ride",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G141",
+    "senseId": "arrive",
+    "label": "arrive",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "arivada"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G142",
+    "senseId": "fuel / petrol",
+    "label": "fuel / petrol",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "benzina"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G143",
+    "senseId": "luggage",
+    "label": "luggage",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bagajo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G143",
+    "senseId": "individual bag",
+    "label": "individual bag",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G144",
+    "senseId": "passenger",
+    "label": "passenger",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "pasajero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G145",
+    "senseId": "driver",
+    "label": "driver",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G146",
+    "senseId": "road sign",
+    "label": "road sign",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G147",
+    "senseId": "traffic",
+    "label": "traffic",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G148",
+    "senseId": "late",
+    "label": "late",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G149",
+    "senseId": "early",
+    "label": "early",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G150",
+    "senseId": "on time",
+    "label": "on time",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G151",
+    "senseId": "seat",
+    "label": "seat",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "sejo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G152",
+    "senseId": "visa",
+    "label": "visa",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G153",
+    "senseId": "customs",
+    "label": "customs",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G154",
+    "senseId": "tourist",
+    "label": "tourist",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G155",
+    "senseId": "trip / journey",
+    "label": "trip / journey",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G156",
+    "senseId": "tent",
+    "label": "tent",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G157",
+    "senseId": "camp",
+    "label": "camp",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G158",
+    "senseId": "motorbike",
+    "label": "motorbike",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G159",
+    "senseId": "truck",
+    "label": "truck",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G160",
+    "senseId": "ferry",
+    "label": "ferry",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G161",
+    "senseId": "platform",
+    "label": "platform",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G162",
+    "senseId": "tunnel",
+    "label": "tunnel",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G163",
+    "senseId": "home",
+    "label": "home",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G164",
+    "senseId": "physical key",
+    "label": "physical key",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "klefa"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G165",
+    "senseId": "physical lock",
+    "label": "physical lock",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "seruro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G166",
+    "senseId": "light",
+    "label": "light",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "lampada"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G167",
+    "senseId": "blanket",
+    "label": "blanket",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "blanketo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G168",
+    "senseId": "seat",
+    "label": "seat",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "sejo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G169",
+    "senseId": "table",
+    "label": "table",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tablo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G170",
+    "senseId": "electricity / power",
+    "label": "electricity / power",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "elektro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G171",
+    "senseId": "heat / heating",
+    "label": "heat / heating",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G172",
+    "senseId": "rent",
+    "label": "rent",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G173",
+    "senseId": "neighbour",
+    "label": "neighbour",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G174",
+    "senseId": "clothes / clothing",
+    "label": "clothes / clothing",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G175",
+    "senseId": "shoe",
+    "label": "shoe",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G176",
+    "senseId": "coat",
+    "label": "coat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G177",
+    "senseId": "hat",
+    "label": "hat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G178",
+    "senseId": "pocket",
+    "label": "pocket",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G179",
+    "senseId": "individual bag",
+    "label": "individual bag",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G180",
+    "senseId": "box",
+    "label": "box",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G181",
+    "senseId": "bottle",
+    "label": "bottle",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G182",
+    "senseId": "knife",
+    "label": "knife",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G183",
+    "senseId": "spoon",
+    "label": "spoon",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G184",
+    "senseId": "fork",
+    "label": "fork",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G185",
+    "senseId": "plate",
+    "label": "plate",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G186",
+    "senseId": "cooking pot",
+    "label": "cooking pot",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G186",
+    "senseId": "cooking pan",
+    "label": "cooking pan",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G187",
+    "senseId": "furniture",
+    "label": "furniture",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G188",
+    "senseId": "mirror",
+    "label": "mirror",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G189",
+    "senseId": "pillow",
+    "label": "pillow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G190",
+    "senseId": "rope",
+    "label": "rope",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G191",
+    "senseId": "tool",
+    "label": "tool",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G192",
+    "senseId": "hammer",
+    "label": "hammer",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G193",
+    "senseId": "cash",
+    "label": "cash",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kontanto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G193",
+    "senseId": "coin",
+    "label": "coin",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "monero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G194",
+    "senseId": "change",
+    "label": "change",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G195",
+    "senseId": "work activity",
+    "label": "work activity",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "labori"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G195",
+    "senseId": "employment job",
+    "label": "employment job",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "labori"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G196",
+    "senseId": "worker",
+    "label": "worker",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "laboristo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G197",
+    "senseId": "borrow",
+    "label": "borrow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G198",
+    "senseId": "lend",
+    "label": "lend",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G199",
+    "senseId": "owe / debt",
+    "label": "owe / debt",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G200",
+    "senseId": "tax",
+    "label": "tax",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "imposto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G201",
+    "senseId": "receipt",
+    "label": "receipt",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kvitanso"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G202",
+    "senseId": "salary",
+    "label": "salary",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G203",
+    "senseId": "profit",
+    "label": "profit",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G204",
+    "senseId": "trade",
+    "label": "trade",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G205",
+    "senseId": "credit card",
+    "label": "credit card",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G206",
+    "senseId": "atm",
+    "label": "ATM",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G207",
+    "senseId": "ice",
+    "label": "ice",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "gelo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G208",
+    "senseId": "lightning",
+    "label": "lightning",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "fulmo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G209",
+    "senseId": "thunder",
+    "label": "thunder",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tondro"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G210",
+    "senseId": "dust",
+    "label": "dust",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "polvera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G211",
+    "senseId": "temperature",
+    "label": "temperature",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G212",
+    "senseId": "drought",
+    "label": "drought",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G213",
+    "senseId": "ash",
+    "label": "ash",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G214",
+    "senseId": "mud",
+    "label": "mud",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G215",
+    "senseId": "desert",
+    "label": "desert",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "dezerto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G216",
+    "senseId": "hole",
+    "label": "hole",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G217",
+    "senseId": "worm",
+    "label": "worm",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G218",
+    "senseId": "louse",
+    "label": "louse",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G219",
+    "senseId": "hail",
+    "label": "hail",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G220",
+    "senseId": "tornado",
+    "label": "tornado",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G221",
+    "senseId": "glacier",
+    "label": "glacier",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G222",
+    "senseId": "volcano",
+    "label": "volcano",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G223",
+    "senseId": "cave",
+    "label": "cave",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kaverno"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G224",
+    "senseId": "meal",
+    "label": "meal",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G225",
+    "senseId": "breakfast",
+    "label": "breakfast",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G226",
+    "senseId": "lunch",
+    "label": "lunch",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G227",
+    "senseId": "dinner",
+    "label": "dinner",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G228",
+    "senseId": "alcoholic drink",
+    "label": "alcoholic drink",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "alkolo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G228",
+    "senseId": "beer",
+    "label": "beer",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G228",
+    "senseId": "wine",
+    "label": "wine",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G229",
+    "senseId": "boil",
+    "label": "boil",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bulira"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G230",
+    "senseId": "hot",
+    "label": "hot",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "pikanta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G231",
+    "senseId": "bitter",
+    "label": "bitter",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bitera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G232",
+    "senseId": "sour",
+    "label": "sour",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "asido"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G233",
+    "senseId": "potato",
+    "label": "potato",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "patato"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G234",
+    "senseId": "bean",
+    "label": "bean",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "fazolo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G235",
+    "senseId": "corn / maize",
+    "label": "corn / maize",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "maizo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G236",
+    "senseId": "oil",
+    "label": "oil",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "oleo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G237",
+    "senseId": "flour",
+    "label": "flour",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "faruno"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G238",
+    "senseId": "sauce",
+    "label": "sauce",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "sauso"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G239",
+    "senseId": "chicken",
+    "label": "chicken",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G240",
+    "senseId": "pork",
+    "label": "pork",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G241",
+    "senseId": "beef",
+    "label": "beef",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G242",
+    "senseId": "vegetarian",
+    "label": "vegetarian",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G243",
+    "senseId": "vegan",
+    "label": "vegan",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G244",
+    "senseId": "halal",
+    "label": "halal",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G245",
+    "senseId": "onion",
+    "label": "onion",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "oniono"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G246",
+    "senseId": "garlic",
+    "label": "garlic",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G247",
+    "senseId": "tomato",
+    "label": "tomato",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tomato"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G248",
+    "senseId": "apple",
+    "label": "apple",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G249",
+    "senseId": "lemon",
+    "label": "lemon",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "limono"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G250",
+    "senseId": "grape",
+    "label": "grape",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G251",
+    "senseId": "boy",
+    "label": "boy",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G252",
+    "senseId": "girl",
+    "label": "girl",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G253",
+    "senseId": "grandparent",
+    "label": "grandparent",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G254",
+    "senseId": "grandchild",
+    "label": "grandchild",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G255",
+    "senseId": "aunt",
+    "label": "aunt",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G256",
+    "senseId": "uncle",
+    "label": "uncle",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G257",
+    "senseId": "cousin",
+    "label": "cousin",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G258",
+    "senseId": "stranger",
+    "label": "stranger",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G259",
+    "senseId": "guest",
+    "label": "guest",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G260",
+    "senseId": "host",
+    "label": "host",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G261",
+    "senseId": "adult",
+    "label": "adult",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G262",
+    "senseId": "people (plural persons)",
+    "label": "people (plural persons)",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G262",
+    "senseId": "crowd",
+    "label": "crowd",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G263",
+    "senseId": "boss",
+    "label": "boss",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G264",
+    "senseId": "colleague",
+    "label": "colleague",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kolego"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G265",
+    "senseId": "enemy",
+    "label": "enemy",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G266",
+    "senseId": "foreigner",
+    "label": "foreigner",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G267",
+    "senseId": "in-law",
+    "label": "in-law",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G268",
+    "senseId": "twin",
+    "label": "twin",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "gemelo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G269",
+    "senseId": "orphan",
+    "label": "orphan",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G270",
+    "senseId": "godparent",
+    "label": "godparent",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G271",
+    "senseId": "own or possess",
+    "label": "own or possess",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "poseda"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G271",
+    "senseId": "have (non-ownership senses)",
+    "label": "have (non-ownership senses)",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G272",
+    "senseId": "bring",
+    "label": "bring",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G273",
+    "senseId": "work activity",
+    "label": "work activity",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "labori"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G274",
+    "senseId": "meet",
+    "label": "meet",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "renkonta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G275",
+    "senseId": "live",
+    "label": "live",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "habita"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G276",
+    "senseId": "lie down",
+    "label": "lie down",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G277",
+    "senseId": "fall",
+    "label": "fall",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G278",
+    "senseId": "push",
+    "label": "push",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "empura"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G279",
+    "senseId": "pull",
+    "label": "pull",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G280",
+    "senseId": "throw",
+    "label": "throw",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "lanza"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G281",
+    "senseId": "tie",
+    "label": "tie",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G282",
+    "senseId": "bite",
+    "label": "bite",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G283",
+    "senseId": "blow",
+    "label": "blow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G284",
+    "senseId": "spit",
+    "label": "spit",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G285",
+    "senseId": "squeeze",
+    "label": "squeeze",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G286",
+    "senseId": "rub",
+    "label": "rub",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G287",
+    "senseId": "scratch",
+    "label": "scratch",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G288",
+    "senseId": "sew",
+    "label": "sew",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G289",
+    "senseId": "dig",
+    "label": "dig",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G290",
+    "senseId": "split",
+    "label": "split",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G291",
+    "senseId": "hunt",
+    "label": "hunt",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G292",
+    "senseId": "swell",
+    "label": "swell",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G293",
+    "senseId": "float",
+    "label": "float",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G294",
+    "senseId": "flow",
+    "label": "flow",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "flua"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G295",
+    "senseId": "freeze",
+    "label": "freeze",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "frosta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G296",
+    "senseId": "wipe",
+    "label": "wipe",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G297",
+    "senseId": "remember",
+    "label": "remember",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "rekorda"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G298",
+    "senseId": "forget",
+    "label": "forget",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "olvida"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G299",
+    "senseId": "choose",
+    "label": "choose",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "elekta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G300",
+    "senseId": "smell",
+    "label": "smell",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G301",
+    "senseId": "taste",
+    "label": "taste",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G302",
+    "senseId": "like / enjoy",
+    "label": "like / enjoy",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G303",
+    "senseId": "prefer",
+    "label": "prefer",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "prefera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G304",
+    "senseId": "agree",
+    "label": "agree",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "akorda"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G305",
+    "senseId": "allow",
+    "label": "allow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G306",
+    "senseId": "keep",
+    "label": "keep",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G307",
+    "senseId": "follow",
+    "label": "follow",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G308",
+    "senseId": "cover",
+    "label": "cover",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G309",
+    "senseId": "fill",
+    "label": "fill",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G310",
+    "senseId": "empty",
+    "label": "empty",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G311",
+    "senseId": "weave",
+    "label": "weave",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G312",
+    "senseId": "right / correct",
+    "label": "right / correct",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "akurata"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G313",
+    "senseId": "wrong / incorrect",
+    "label": "wrong / incorrect",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G314",
+    "senseId": "possible",
+    "label": "possible",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "posibla"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G315",
+    "senseId": "thick",
+    "label": "thick",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G316",
+    "senseId": "thin",
+    "label": "thin",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G317",
+    "senseId": "fat",
+    "label": "fat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G318",
+    "senseId": "round",
+    "label": "round",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "rotunda"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G319",
+    "senseId": "dull",
+    "label": "dull",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G320",
+    "senseId": "smooth",
+    "label": "smooth",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G321",
+    "senseId": "straight",
+    "label": "straight",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G322",
+    "senseId": "near",
+    "label": "near",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G322",
+    "senseId": "far",
+    "label": "far",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G323",
+    "senseId": "some",
+    "label": "some",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kelka"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G324",
+    "senseId": "other",
+    "label": "other",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "altera"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G325",
+    "senseId": "another",
+    "label": "another",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G326",
+    "senseId": "quiet",
+    "label": "quiet",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G327",
+    "senseId": "loud",
+    "label": "loud",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G328",
+    "senseId": "busy",
+    "label": "busy",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G329",
+    "senseId": "early",
+    "label": "early",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G329",
+    "senseId": "late",
+    "label": "late",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G330",
+    "senseId": "rotten",
+    "label": "rotten",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G331",
+    "senseId": "stale",
+    "label": "stale",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G332",
+    "senseId": "ripe",
+    "label": "ripe",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G333",
+    "senseId": "there is / there are",
+    "label": "there is / there are",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G334",
+    "senseId": "someone",
+    "label": "someone",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G334",
+    "senseId": "something",
+    "label": "something",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G334",
+    "senseId": "somewhere",
+    "label": "somewhere",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G335",
+    "senseId": "everyone",
+    "label": "everyone",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G335",
+    "senseId": "everything",
+    "label": "everything",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G336",
+    "senseId": "which",
+    "label": "which",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G337",
+    "senseId": "whose",
+    "label": "whose",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G338",
+    "senseId": "either",
+    "label": "either",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G338",
+    "senseId": "neither",
+    "label": "neither",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G339",
+    "senseId": "as … as",
+    "label": "as … as",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G340",
+    "senseId": "although",
+    "label": "although",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G341",
+    "senseId": "about / concerning",
+    "label": "about / concerning",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G342",
+    "senseId": "per",
+    "label": "per",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G343",
+    "senseId": "via",
+    "label": "via",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G344",
+    "senseId": "across",
+    "label": "across",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G345",
+    "senseId": "along",
+    "label": "along",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G346",
+    "senseId": "toward",
+    "label": "toward",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G347",
+    "senseId": "whether",
+    "label": "whether",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G348",
+    "senseId": "whereas",
+    "label": "whereas",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G349",
+    "senseId": "hence",
+    "label": "hence",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G350",
+    "senseId": "clock",
+    "label": "clock",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "horlojo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G350",
+    "senseId": "watch (timepiece)",
+    "label": "watch (timepiece)",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "horlojo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G351",
+    "senseId": "date",
+    "label": "date",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G352",
+    "senseId": "birthday",
+    "label": "birthday",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G353",
+    "senseId": "holiday",
+    "label": "holiday",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G354",
+    "senseId": "tonight",
+    "label": "tonight",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G355",
+    "senseId": "age",
+    "label": "age",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G356",
+    "senseId": "old",
+    "label": "old",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G357",
+    "senseId": "century",
+    "label": "century",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G358",
+    "senseId": "decade",
+    "label": "decade",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G359",
+    "senseId": "leap year",
+    "label": "leap year",
+    "groupDecision": "deferred_grammar_or_reference_decision",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G360",
+    "senseId": "dawn",
+    "label": "dawn",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G361",
+    "senseId": "dusk",
+    "label": "dusk",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G362",
+    "senseId": "horse",
+    "label": "horse",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kavalo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G363",
+    "senseId": "cow",
+    "label": "cow",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bovino"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G364",
+    "senseId": "pig",
+    "label": "pig",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G365",
+    "senseId": "chicken / hen",
+    "label": "chicken / hen",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "galino"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G366",
+    "senseId": "goat",
+    "label": "goat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G367",
+    "senseId": "sheep",
+    "label": "sheep",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G368",
+    "senseId": "mosquito",
+    "label": "mosquito",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "moskito"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G369",
+    "senseId": "mouse",
+    "label": "mouse",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [
+      "muselo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G369",
+    "senseId": "rat",
+    "label": "rat",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G370",
+    "senseId": "bee",
+    "label": "bee",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "abelo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G371",
+    "senseId": "spider",
+    "label": "spider",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "araneo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G372",
+    "senseId": "ant",
+    "label": "ant",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "formiko"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G373",
+    "senseId": "fly",
+    "label": "fly",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G374",
+    "senseId": "lion",
+    "label": "lion",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G375",
+    "senseId": "monkey",
+    "label": "monkey",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G376",
+    "senseId": "elephant",
+    "label": "elephant",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "elefanto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G377",
+    "senseId": "bear",
+    "label": "bear",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G378",
+    "senseId": "wolf",
+    "label": "wolf",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G379",
+    "senseId": "feather",
+    "label": "feather",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G380",
+    "senseId": "horn",
+    "label": "horn",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G381",
+    "senseId": "tail",
+    "label": "tail",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G382",
+    "senseId": "wing",
+    "label": "wing",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G383",
+    "senseId": "claw",
+    "label": "claw",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G384",
+    "senseId": "bark",
+    "label": "bark",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G385",
+    "senseId": "stick",
+    "label": "stick",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "bastono"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G386",
+    "senseId": "deer",
+    "label": "deer",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G387",
+    "senseId": "duck",
+    "label": "duck",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G388",
+    "senseId": "rabbit",
+    "label": "rabbit",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kuniklo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G389",
+    "senseId": "whale",
+    "label": "whale",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G390",
+    "senseId": "shark",
+    "label": "shark",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G391",
+    "senseId": "government",
+    "label": "government",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "governo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G392",
+    "senseId": "law",
+    "label": "law",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kanuni"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G393",
+    "senseId": "country territory",
+    "label": "country territory",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [
+      "lando"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G393",
+    "senseId": "cultural nation",
+    "label": "cultural nation",
+    "groupDecision": "duplicate_or_cross_reference",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G394",
+    "senseId": "vote",
+    "label": "vote",
+    "groupDecision": "existing_or_candidate_expression_partial",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G395",
+    "senseId": "leader",
+    "label": "leader",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "gidisto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G396",
+    "senseId": "meeting",
+    "label": "meeting",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G397",
+    "senseId": "team",
+    "label": "team",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "ekipo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G398",
+    "senseId": "project",
+    "label": "project",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "projekto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G399",
+    "senseId": "machine",
+    "label": "machine",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "makino"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G400",
+    "senseId": "problem",
+    "label": "problem",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "problemo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G401",
+    "senseId": "solution",
+    "label": "solution",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G402",
+    "senseId": "reason",
+    "label": "reason",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kauzo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G403",
+    "senseId": "plan",
+    "label": "plan",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G404",
+    "senseId": "army",
+    "label": "army",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "armeo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G405",
+    "senseId": "election",
+    "label": "election",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G406",
+    "senseId": "court",
+    "label": "court",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "tribunalo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G407",
+    "senseId": "judge",
+    "label": "judge",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G408",
+    "senseId": "prison",
+    "label": "prison",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G409",
+    "senseId": "number",
+    "label": "number",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "numero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G410",
+    "senseId": "repeat",
+    "label": "repeat",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "ripeta"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G411",
+    "senseId": "spell",
+    "label": "spell",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G412",
+    "senseId": "email",
+    "label": "email",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G413",
+    "senseId": "camera",
+    "label": "camera",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kamero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G414",
+    "senseId": "radio",
+    "label": "radio",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G415",
+    "senseId": "television",
+    "label": "television",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "televido"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G416",
+    "senseId": "news",
+    "label": "news",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G417",
+    "senseId": "newspaper",
+    "label": "newspaper",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "gazeto"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G418",
+    "senseId": "printer",
+    "label": "printer",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G419",
+    "senseId": "signal",
+    "label": "signal",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "signalo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G420",
+    "senseId": "square",
+    "label": "square",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "kvadrato"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G421",
+    "senseId": "triangle",
+    "label": "triangle",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "triangulo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G422",
+    "senseId": "line",
+    "label": "line",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "linio"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G423",
+    "senseId": "size",
+    "label": "size",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "dimensio"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G424",
+    "senseId": "gold",
+    "label": "gold",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "goldo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G425",
+    "senseId": "metal",
+    "label": "metal",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "metalo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G426",
+    "senseId": "iron",
+    "label": "iron",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "ferumo"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G427",
+    "senseId": "wood",
+    "label": "wood",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G428",
+    "senseId": "glass",
+    "label": "glass",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G429",
+    "senseId": "plastic",
+    "label": "plastic",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "plastiko"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G430",
+    "senseId": "paper",
+    "label": "paper",
+    "groupDecision": "candidate_lexeme",
+    "candidateTokens": [
+      "papero"
+    ],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  },
+  {
+    "sourceGroupId": "G431",
+    "senseId": "cloth",
+    "label": "cloth",
+    "groupDecision": "deferred_lexical_or_sense_review",
+    "candidateTokens": [],
+    "qualification": "Restricted candidate gloss must match this sense; absence means unresolved or expression/grammar review, not a new root."
+  }
+]

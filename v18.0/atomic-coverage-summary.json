@@ -1,0 +1,104 @@
+{
+  "literalSourceGroups": 431,
+  "malformedExcluded": 1,
+  "nonFragmentSourceGroups": 430,
+  "curatedAtomicSenseOccurrences": 452,
+  "uniqueCuratedSenseIdentities": 442,
+  "duplicateSenseOccurrences": 10,
+  "candidateLexicalEntries": 138,
+  "unitsNote": "Source groups, curated sense occurrences, distinct sense identities and lexical entries are different units. No arithmetic combines them as a count of missing roots. This explicit atomization is an interpretive ledger, not proof that every semantic boundary is universally agreed.",
+  "crossListedSenseIdentities": [
+    {
+      "senseId": "injure physically",
+      "sourceOccurrences": [
+        "G005",
+        "G076"
+      ],
+      "candidateTokens": [
+        "vulnera"
+      ]
+    },
+    {
+      "senseId": "physical lock",
+      "sourceOccurrences": [
+        "G072",
+        "G165"
+      ],
+      "candidateTokens": [
+        "seruro"
+      ]
+    },
+    {
+      "senseId": "physical key",
+      "sourceOccurrences": [
+        "G072",
+        "G164"
+      ],
+      "candidateTokens": [
+        "klefa"
+      ]
+    },
+    {
+      "senseId": "far",
+      "sourceOccurrences": [
+        "G111",
+        "G322"
+      ],
+      "candidateTokens": []
+    },
+    {
+      "senseId": "country territory",
+      "sourceOccurrences": [
+        "G121",
+        "G393"
+      ],
+      "candidateTokens": [
+        "lando"
+      ]
+    },
+    {
+      "senseId": "individual bag",
+      "sourceOccurrences": [
+        "G143",
+        "G179"
+      ],
+      "candidateTokens": []
+    },
+    {
+      "senseId": "late",
+      "sourceOccurrences": [
+        "G148",
+        "G329"
+      ],
+      "candidateTokens": []
+    },
+    {
+      "senseId": "early",
+      "sourceOccurrences": [
+        "G149",
+        "G329"
+      ],
+      "candidateTokens": []
+    },
+    {
+      "senseId": "seat",
+      "sourceOccurrences": [
+        "G151",
+        "G168"
+      ],
+      "candidateTokens": [
+        "sejo"
+      ]
+    },
+    {
+      "senseId": "work activity",
+      "sourceOccurrences": [
+        "G195",
+        "G273"
+      ],
+      "candidateTokens": [
+        "labori"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "held": [
+    "G133\tmobila\tcar\tnoun\tClaude/Grok consensus; mobile-phone/furniture false friends retained as explicit risk."
+  ],
+  "reason": "Owner direction: hold contested car/mobile-phone/furniture false friend, no replacement coined.",
+  "gelo": "Retained with Japanese gero r/l listening concern explicitly unresolved; all three round3 reviewers accepted root-review readiness. No native/audio safety claim.",
+  "fixes": [
+    "strict derived-after-base order",
+    "driver example buso",
+    "salvara example ta salvara mi",
+    "Italian young-goose papero note",
+    "key/lock mapping",
+    "spatial extensions deferred",
+    "empura/goldo rationale narrowed"
+  ],
+  "laboriExamples": [
+    "mi labori = I work",
+    "iti esi labori = this is work/a job"
+  ],
+  "partialSenseLimits": [
+    "furti steal verb only; thief noun open",
+    "pompiero firefighter only; brigade institution open",
+    "bagajo luggage only; individual bag open",
+    "benzina petrol only; general fuel open",
+    "electricity does not cover every power sense",
+    "alkolo alcoholic drink only; beer/wine open",
+    "poseda own/possess only; nonownership have open",
+    "lando territory only; cultural nation open"
+  ]
+}

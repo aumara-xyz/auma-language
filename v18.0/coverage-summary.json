@@ -1,0 +1,19 @@
+{
+  "sourceGroups": 431,
+  "nonFragmentSourceGroups": 430,
+  "statuses": {
+    "candidate_lexeme": 136,
+    "deferred_lexical_or_sense_review": 244,
+    "existing_or_candidate_expression_partial": 25,
+    "deferred_grammar_or_reference_decision": 18,
+    "duplicate_or_cross_reference": 7,
+    "malformed_not_a_concept": 1
+  },
+  "newCandidateEntries": 138,
+  "extraConcepts": [
+    "objeto"
+  ],
+  "rootCountNotClaimedAsGapCount": true,
+  "claimed434NotReplicated": true,
+  "atomicExpansionNote": "Narrower grouped senses such as beer/wine, rat, coin/cash and cultural nation are explicitly partial unless named. Slash groups were not silently treated as synonyms."
+}

@@ -1,0 +1,2768 @@
+[
+  {
+    "sourceIds": [
+      "G001"
+    ],
+    "token": "doktoro",
+    "translation": "doctor (medical practitioner)",
+    "partOfSpeech": "noun",
+    "rationale": "Independent international loan avoids unresolved agent-stem ambiguity; licensing is external.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "dohk-toh-roh",
+    "exampleAuma": "iti esi doktoro",
+    "exampleEnglish": "this is doctor (medical practitioner)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G002"
+    ],
+    "token": "nursa",
+    "translation": "nurse (health professional)",
+    "partOfSpeech": "noun",
+    "rationale": "Claude and Grok independently favor the short clinical nurse loan; not generic caregiver.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "noor-sah",
+    "exampleAuma": "iti esi nursa",
+    "exampleEnglish": "this is nurse (health professional)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G003"
+    ],
+    "token": "hospitalo",
+    "translation": "hospital",
+    "partOfSpeech": "noun",
+    "rationale": "All three reviewers support it; existing sanatano is shrine and must not be reused.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "hohs-pee-tah-loh",
+    "exampleAuma": "iti esi hospitalo",
+    "exampleEnglish": "this is hospital",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G004"
+    ],
+    "token": "enferma",
+    "translation": "sick / ill",
+    "partOfSpeech": "adjective",
+    "rationale": "All three reviewers support a distinct illness word without changing malu/sanita.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "ehn-fehr-mah",
+    "exampleAuma": "mi esi enferma",
+    "exampleEnglish": "I am sick",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G005",
+      "G076"
+    ],
+    "token": "vulnera",
+    "translation": "injure physically",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi proposal; restrict to physical injury, preserve emotional vulno.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "vool-neh-rah",
+    "exampleAuma": "ta vulnera mi",
+    "exampleEnglish": "they injure me",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G006"
+    ],
+    "token": "lesiona",
+    "translation": "physical wound / injury",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi/Grok proposal, noun restricted explicitly; no general noun/verb conversion rule. Provider-flagged Romance verb-shaped reading is retained as a POS false-friend uncertainty; this entry is noun-only.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "leh-see-oh-nah",
+    "exampleAuma": "iti esi lesiona",
+    "exampleEnglish": "this is physical wound",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G007"
+    ],
+    "token": "febro",
+    "translation": "fever",
+    "partOfSpeech": "noun",
+    "rationale": "International febrile family; compare near expletive feka in listening review.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 15,
+    "pronunciation": "feh-broh",
+    "exampleAuma": "iti esi febro",
+    "exampleEnglish": "this is fever",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G008"
+    ],
+    "token": "tuse",
+    "translation": "cough",
+    "partOfSpeech": "verb",
+    "rationale": "Claude candidate from tussive family; no one-edit canon collision under computed check.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "too-seh",
+    "exampleAuma": "mi tuse",
+    "exampleEnglish": "I cough",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G009"
+    ],
+    "token": "vomita",
+    "translation": "vomit",
+    "partOfSpeech": "verb",
+    "rationale": "Independent international consensus; this lexical -ita is not a passive rule.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "voh-mee-tah",
+    "exampleAuma": "mi vomita",
+    "exampleEnglish": "I vomit",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G012"
+    ],
+    "token": "pilula",
+    "translation": "pill / medicinal tablet",
+    "partOfSpeech": "noun",
+    "rationale": "All three reviewers favor this recognizable medical loan.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "pee-loo-lah",
+    "exampleAuma": "iti esi pilula",
+    "exampleEnglish": "this is pill",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G013"
+    ],
+    "token": "farmasia",
+    "translation": "pharmacy",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; avoids shrine/clinic ambiguity and unregistered medical-place analogy.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 15,
+    "pronunciation": "fahr-mah-see-ah",
+    "exampleAuma": "iti esi farmasia",
+    "exampleEnglish": "this is pharmacy",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G014"
+    ],
+    "token": "emerjensa",
+    "translation": "emergency",
+    "partOfSpeech": "noun",
+    "rationale": "Claude/Kimi proposal; noun, not a redefinition of urjenta urgent.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "eh-mehr-jehn-sah",
+    "exampleAuma": "iti esi emerjensa",
+    "exampleEnglish": "this is emergency",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G015"
+    ],
+    "token": "ambulansa",
+    "translation": "ambulance",
+    "partOfSpeech": "noun",
+    "rationale": "Three-reviewer consensus; longer loan justified by recognition.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "ahm-boo-lahn-sah",
+    "exampleAuma": "iti esi ambulansa",
+    "exampleEnglish": "this is ambulance",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G016"
+    ],
+    "token": "gravida",
+    "translation": "pregnant",
+    "partOfSpeech": "adjective",
+    "rationale": "International consensus; state, not gender assignment or diagnosis. Existing granda is a distance-two listening risk; no diagnosis or audio validation.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "grah-vee-dah",
+    "exampleAuma": "mi esi gravida",
+    "exampleEnglish": "I am pregnant",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G017"
+    ],
+    "token": "diarea",
+    "translation": "diarrhea",
+    "partOfSpeech": "noun",
+    "rationale": "International consensus; separate all adjacent vowels.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "dee-ah-reh-ah",
+    "exampleAuma": "iti esi diarea",
+    "exampleEnglish": "this is diarrhea",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G018"
+    ],
+    "token": "bruluro",
+    "translation": "burn injury",
+    "partOfSpeech": "noun",
+    "rationale": "International burn-injury family, no expletive reassignment.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 15,
+    "pronunciation": "broo-loo-roh",
+    "exampleAuma": "iti esi bruluro",
+    "exampleEnglish": "this is burn injury",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G020"
+    ],
+    "token": "vertiga",
+    "translation": "dizzy",
+    "partOfSpeech": "adjective",
+    "rationale": "Explicit symptom adjective, not a diagnosis.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 16,
+    "pronunciation": "vehr-tee-gah",
+    "exampleAuma": "mi esi vertiga",
+    "exampleEnglish": "I am dizzy",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G021"
+    ],
+    "token": "derma",
+    "translation": "skin",
+    "partOfSpeech": "noun",
+    "rationale": "International dermal loan; peli remains hair/fur.",
+    "priority": "P1",
+    "category": "Medical & body",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "dehr-mah",
+    "exampleAuma": "iti esi derma",
+    "exampleEnglish": "this is skin",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G060"
+    ],
+    "token": "polisi",
+    "translation": "police (institution)",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; neutral civic vocabulary, not permission or legitimacy. Protected plisa (please) is a distance-two emergency listening risk; no audio validation claimed.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "poh-lee-see",
+    "exampleAuma": "iti esi polisi",
+    "exampleEnglish": "this is police (institution)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G061"
+    ],
+    "token": "pompiero",
+    "translation": "firefighter",
+    "partOfSpeech": "noun",
+    "rationale": "Independent international loan avoids arsonist ambiguity of firisto; brigade institution not claimed covered.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "pohm-pee-eh-roh",
+    "exampleAuma": "iti esi pompiero",
+    "exampleEnglish": "this is firefighter",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G062"
+    ],
+    "token": "aksidento",
+    "translation": "accident",
+    "partOfSpeech": "noun",
+    "rationale": "International candidate supported by Grok; ks instead of x.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 19,
+    "pronunciation": "ahk-see-dehn-toh",
+    "exampleAuma": "iti esi aksidento",
+    "exampleEnglish": "this is accident",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G063"
+    ],
+    "token": "furti",
+    "translation": "steal",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi proposal, actual collision-screened; legal assessment needs context. Existing fura future is a distance-two listening risk.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "foor-tee",
+    "exampleAuma": "ta furti bagajo di mi",
+    "exampleEnglish": "they steal my luggage",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G064"
+    ],
+    "token": "ataka",
+    "translation": "attack physically",
+    "partOfSpeech": "verb",
+    "rationale": "International consensus; not a tech authority metaphor.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 19,
+    "pronunciation": "ah-tah-kah",
+    "exampleAuma": "ta ataka mi",
+    "exampleEnglish": "they attack me",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G065"
+    ],
+    "token": "apela",
+    "translation": "call (by telephone or voice)",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; explicit lexical use, not silently converting telefona phone into a verb.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "ah-peh-lah",
+    "exampleAuma": "mi apela ambulansa",
+    "exampleEnglish": "I call an ambulance",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G066"
+    ],
+    "token": "prudenta",
+    "translation": "careful / cautious",
+    "partOfSpeech": "adjective",
+    "rationale": "International prudent root; opa is not redefined as a warning.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 19,
+    "pronunciation": "proo-dehn-tah",
+    "exampleAuma": "mi esi prudenta",
+    "exampleEnglish": "I am careful",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G067"
+    ],
+    "token": "eskapa",
+    "translation": "escape / flee",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi/Grok consensus; avoids fuja/fura collision.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "ehs-kah-pah",
+    "exampleAuma": "mi eskapa",
+    "exampleEnglish": "I escape",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G068"
+    ],
+    "token": "salvara",
+    "translation": "rescue / save from physical danger",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi R1 proposed salvara. Replace the candidate containing existing expletive skata; no financial-saving sense.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 17,
+    "pronunciation": "sahl-vah-rah",
+    "exampleAuma": "ta salvara mi",
+    "exampleEnglish": "they rescue me",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G069"
+    ],
+    "token": "sismo",
+    "translation": "earthquake",
+    "partOfSpeech": "noun",
+    "rationale": "Grok queue; recognizable seism- family avoids late-base compound assumptions.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "see-smoh",
+    "exampleAuma": "iti esi sismo",
+    "exampleEnglish": "this is earthquake",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G070"
+    ],
+    "token": "inundo",
+    "translation": "flood",
+    "partOfSpeech": "noun",
+    "rationale": "Restricted noun in the international inundation family.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 19,
+    "pronunciation": "ee-noon-doh",
+    "exampleAuma": "iti esi inundo",
+    "exampleEnglish": "this is flood",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G071"
+    ],
+    "token": "refujio",
+    "translation": "shelter / refuge",
+    "partOfSpeech": "noun",
+    "rationale": "Grok queue; physical refuge, not a verified-safety guarantee.",
+    "priority": "P1",
+    "category": "Emergency & safety",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "reh-foo-jee-oh",
+    "exampleAuma": "iti esi refujio",
+    "exampleEnglish": "this is shelter",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G094"
+    ],
+    "token": "sapone",
+    "translation": "soap",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; international soap loan.",
+    "priority": "P1",
+    "category": "Bathroom & hygiene",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "sah-poh-neh",
+    "exampleAuma": "iti esi sapone",
+    "exampleEnglish": "this is soap",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G096"
+    ],
+    "token": "tualo",
+    "translation": "towel",
+    "partOfSpeech": "noun",
+    "rationale": "Grok proposal; individual vowel sounds retained.",
+    "priority": "P1",
+    "category": "Bathroom & hygiene",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "too-ah-loh",
+    "exampleAuma": "iti esi tualo",
+    "exampleEnglish": "this is towel",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G097"
+    ],
+    "token": "vindelo",
+    "translation": "diaper / nappy",
+    "partOfSpeech": "noun",
+    "rationale": "International diaper loan, no new affix.",
+    "priority": "P1",
+    "category": "Bathroom & hygiene",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "veen-deh-loh",
+    "exampleAuma": "iti esi vindelo",
+    "exampleEnglish": "this is diaper",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G109"
+    ],
+    "token": "turna",
+    "translation": "turn (change direction)",
+    "partOfSpeech": "verb",
+    "rationale": "All three reviewers support a direction-change verb.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "toor-nah",
+    "exampleAuma": "mi turna",
+    "exampleEnglish": "I turn / change direction",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G110"
+    ],
+    "token": "angulo",
+    "translation": "corner / angle",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; physical corner sense must be specified by context.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 23,
+    "pronunciation": "ahn-goo-loh",
+    "exampleAuma": "iti esi angulo",
+    "exampleEnglish": "this is corner",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G113"
+    ],
+    "token": "avanti",
+    "translation": "in front of (spatially)",
+    "partOfSpeech": "preposition",
+    "rationale": "Grok proposal; not the temporal marker ante.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "ah-vahn-tee",
+    "exampleAuma": "mi esi avanti tu",
+    "exampleEnglish": "I am in front of you",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G114"
+    ],
+    "token": "apuda",
+    "translation": "beside / next to",
+    "partOfSpeech": "preposition",
+    "rationale": "Kimi proposal with existing preposition slot; no new clause-order rule.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 23,
+    "pronunciation": "ah-poo-dah",
+    "exampleAuma": "mi esi apuda tu",
+    "exampleEnglish": "I am beside / next to you",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G116"
+    ],
+    "token": "intrada",
+    "translation": "entrance / way in",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal; eniro record remains unchanged.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "een-trah-dah",
+    "exampleAuma": "iti esi intrada",
+    "exampleEnglish": "this is entrance",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G134"
+    ],
+    "token": "buso",
+    "translation": "bus",
+    "partOfSpeech": "noun",
+    "rationale": "All three reviewers support it; shower duso is withheld to prevent a new-new one-edit collision.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "boo-soh",
+    "exampleAuma": "iti esi buso",
+    "exampleEnglish": "this is bus",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G135"
+    ],
+    "token": "treno",
+    "translation": "train",
+    "partOfSpeech": "noun",
+    "rationale": "All three reviewers support international train loan.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "treh-noh",
+    "exampleAuma": "iti esi treno",
+    "exampleEnglish": "this is train",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G136"
+    ],
+    "token": "navisa",
+    "translation": "boat / ship",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal avoids navio/novio collision.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "nah-vee-sah",
+    "exampleAuma": "iti esi navisa",
+    "exampleEnglish": "this is boat",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G137"
+    ],
+    "token": "aviono",
+    "translation": "airplane",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi/Grok proposal; avi remains bird, no new suffix rule.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 9,
+    "pronunciation": "ah-vee-oh-noh",
+    "exampleAuma": "iti esi aviono",
+    "exampleEnglish": "this is airplane",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G138"
+    ],
+    "token": "bisiklo",
+    "translation": "bicycle",
+    "partOfSpeech": "noun",
+    "rationale": "International candidate independently supported by Kimi/Grok.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "bee-see-kloh",
+    "exampleAuma": "iti esi bisiklo",
+    "exampleEnglish": "this is bicycle",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G139"
+    ],
+    "token": "konduka",
+    "translation": "drive a vehicle",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; distinguish passenger travel and broad guidance gida.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "kohn-doo-kah",
+    "exampleAuma": "mi konduka buso",
+    "exampleEnglish": "I drive a bus",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G141"
+    ],
+    "token": "arivada",
+    "translation": "arrive",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi proposal; ariva was rejected against arkiva.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 8,
+    "pronunciation": "ah-ree-vah-dah",
+    "exampleAuma": "mi arivada",
+    "exampleEnglish": "I arrive",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G142"
+    ],
+    "token": "benzina",
+    "translation": "petrol / gasoline",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; explicitly not every fuel, broader fuel remains partial.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 8,
+    "pronunciation": "behn-zee-nah",
+    "exampleAuma": "iti esi benzina",
+    "exampleEnglish": "this is petrol",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G143"
+    ],
+    "token": "bagajo",
+    "translation": "luggage / baggage",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal; collective travel belongings, not every bag.",
+    "priority": "P1",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 10,
+    "pronunciation": "bah-gah-joh",
+    "exampleAuma": "iti esi bagajo",
+    "exampleEnglish": "this is luggage",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G164",
+      "G072"
+    ],
+    "token": "klefa",
+    "translation": "key (for a physical lock)",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal avoids klavo/klaro; no cryptographic authority sense assumed.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "kleh-fah",
+    "exampleAuma": "iti esi klefa",
+    "exampleEnglish": "this is key (for a physical lock)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G165",
+      "G072"
+    ],
+    "token": "seruro",
+    "translation": "lock (physical fastening device)",
+    "partOfSpeech": "noun",
+    "rationale": "Grok proposal; not the locking verb or a security guarantee.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 12,
+    "pronunciation": "seh-roo-roh",
+    "exampleAuma": "iti esi seruro",
+    "exampleEnglish": "this is lock (physical fastening device)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G166"
+    ],
+    "token": "lampada",
+    "translation": "lamp",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal avoids lampo/kampo and luma/lumo crowding.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "lahm-pah-dah",
+    "exampleAuma": "iti esi lampada",
+    "exampleEnglish": "this is lamp",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G167"
+    ],
+    "token": "blanketo",
+    "translation": "blanket",
+    "partOfSpeech": "noun",
+    "rationale": "International blanket loan.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "blahn-keh-toh",
+    "exampleAuma": "iti esi blanketo",
+    "exampleEnglish": "this is blanket",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G168",
+      "G151"
+    ],
+    "token": "sejo",
+    "translation": "chair / seat",
+    "partOfSpeech": "noun",
+    "rationale": "Individual loan modeled on seat vocabulary; no productive -ejo place suffix.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 13,
+    "pronunciation": "seh-joh",
+    "exampleAuma": "iti esi sejo",
+    "exampleEnglish": "this is chair",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G169"
+    ],
+    "token": "tablo",
+    "translation": "table (furniture)",
+    "partOfSpeech": "noun",
+    "rationale": "Grok proposal; no data-table sense imposed.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 15,
+    "pronunciation": "tah-bloh",
+    "exampleAuma": "iti esi tablo",
+    "exampleEnglish": "this is table (furniture)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G170"
+    ],
+    "token": "elektro",
+    "translation": "electricity",
+    "partOfSpeech": "noun",
+    "rationale": "Claude/Kimi proposal; not generic energy, power or authority.",
+    "priority": "P1",
+    "category": "Shelter & home",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 16,
+    "pronunciation": "eh-lehk-troh",
+    "exampleAuma": "iti esi elektro",
+    "exampleEnglish": "this is electricity",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G193"
+    ],
+    "token": "kontanto",
+    "translation": "cash",
+    "partOfSpeech": "noun",
+    "rationale": "International cash-payment root; no extension of kambio transformation.",
+    "priority": "P1",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 38,
+    "pronunciation": "kohn-tahn-toh",
+    "exampleAuma": "iti esi kontanto",
+    "exampleEnglish": "this is cash",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G195",
+      "G273"
+    ],
+    "token": "labori",
+    "translation": "work (activity) / job",
+    "partOfSpeech": "noun_verb",
+    "rationale": "Reviewers suggested labora, but its sabora collision requires labori; explicitly one lexical entry, no free POS-conversion rule. Two listed lexical senses only: mi labori = I work; iti esi labori = this is work/a job. No free POS conversion.",
+    "priority": "P1",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 38,
+    "pronunciation": "lah-boh-ree",
+    "exampleAuma": "iti esi labori",
+    "exampleEnglish": "this is work / a job",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G196"
+    ],
+    "token": "laboristo",
+    "translation": "worker",
+    "partOfSpeech": "noun",
+    "rationale": "Individually registered labori + -isto agent exemplar; no universal stem algorithm.",
+    "priority": "P2",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 65,
+    "pronunciation": "lah-boh-rees-toh",
+    "exampleAuma": "iti esi laboristo",
+    "exampleEnglish": "this is worker",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G200"
+    ],
+    "token": "imposto",
+    "translation": "tax",
+    "partOfSpeech": "noun",
+    "rationale": "Neutral international civic noun.",
+    "priority": "P2",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 62,
+    "pronunciation": "eem-poh-stoh",
+    "exampleAuma": "iti esi imposto",
+    "exampleEnglish": "this is tax",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G201"
+    ],
+    "token": "kvitanso",
+    "translation": "receipt (proof of payment)",
+    "partOfSpeech": "noun",
+    "rationale": "Different from fakturo invoice; the word does not authenticate a receipt.",
+    "priority": "P2",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 65,
+    "pronunciation": "kvee-tahn-soh",
+    "exampleAuma": "iti esi kvitanso",
+    "exampleEnglish": "this is receipt (proof of payment)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G207"
+    ],
+    "token": "gelo",
+    "translation": "ice",
+    "partOfSpeech": "noun",
+    "rationale": "Claude R1 proposal with Priberam ice meaning spot-checked. Retain Auma hard g; English gel/Jell-O listening risk remains explicit.",
+    "priority": "P1",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 17,
+    "pronunciation": "gheh-loh",
+    "exampleAuma": "iti esi gelo",
+    "exampleEnglish": "this is ice",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G208"
+    ],
+    "token": "fulmo",
+    "translation": "lightning",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; smoke fumo and lung pulmo withheld as confusable competing candidates.",
+    "priority": "P1",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 18,
+    "pronunciation": "fool-moh",
+    "exampleAuma": "iti esi fulmo",
+    "exampleEnglish": "this is lightning",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G209"
+    ],
+    "token": "tondro",
+    "translation": "thunder",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; acoustic hazard term.",
+    "priority": "P1",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 16,
+    "pronunciation": "tohn-droh",
+    "exampleAuma": "iti esi tondro",
+    "exampleEnglish": "this is thunder",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G210"
+    ],
+    "token": "polvera",
+    "translation": "dust",
+    "partOfSpeech": "noun",
+    "rationale": "Kimi proposal from polvere family; avoids known awkward polvo readings.",
+    "priority": "P1",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 17,
+    "pronunciation": "pohl-veh-rah",
+    "exampleAuma": "iti esi polvera",
+    "exampleEnglish": "this is dust",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G215"
+    ],
+    "token": "dezerto",
+    "translation": "desert",
+    "partOfSpeech": "noun",
+    "rationale": "International desert root; not dessert.",
+    "priority": "P2",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 43,
+    "pronunciation": "deh-zehr-toh",
+    "exampleAuma": "iti esi dezerto",
+    "exampleEnglish": "this is desert",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G223"
+    ],
+    "token": "kaverno",
+    "translation": "cave",
+    "partOfSpeech": "noun",
+    "rationale": "International cavern root.",
+    "priority": "P3",
+    "category": "Weather & nature",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 71,
+    "pronunciation": "kah-vehr-noh",
+    "exampleAuma": "iti esi kaverno",
+    "exampleEnglish": "this is cave",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G228"
+    ],
+    "token": "alkolo",
+    "translation": "alcoholic drink",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; beer/wine remain narrower unresolved concepts.",
+    "priority": "P1",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "ahl-koh-loh",
+    "exampleAuma": "iti esi alkolo",
+    "exampleEnglish": "this is alcoholic drink",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G229"
+    ],
+    "token": "bulira",
+    "translation": "boil (a liquid, intransitive)",
+    "partOfSpeech": "verb_intransitive",
+    "rationale": "International bollire/bouillir resemblance; boli was rejected against voli/koli, no causative conversion.",
+    "priority": "P1",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "boo-lee-rah",
+    "exampleAuma": "akwa bulira",
+    "exampleEnglish": "the water boils",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G230"
+    ],
+    "token": "pikanta",
+    "translation": "spicy / hot-tasting",
+    "partOfSpeech": "adjective",
+    "rationale": "Grok queue; not thermal varma.",
+    "priority": "P1",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "pee-kahn-tah",
+    "exampleAuma": "iti esi pikanta",
+    "exampleEnglish": "this is spicy",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G231"
+    ],
+    "token": "bitera",
+    "translation": "bitter (taste)",
+    "partOfSpeech": "adjective",
+    "rationale": "Germanic bitter resemblance; avoids protected love-family crowding.",
+    "priority": "P1",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "bee-teh-rah",
+    "exampleAuma": "iti esi bitera",
+    "exampleEnglish": "this is bitter (taste)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G232"
+    ],
+    "token": "asido",
+    "translation": "sour / acidic (taste)",
+    "partOfSpeech": "adjective",
+    "rationale": "Claude proposal avoids asida/aida collision; not a chemical safety claim.",
+    "priority": "P1",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 20,
+    "pronunciation": "ah-see-doh",
+    "exampleAuma": "iti esi asido",
+    "exampleEnglish": "this is sour",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G233"
+    ],
+    "token": "patato",
+    "translation": "potato",
+    "partOfSpeech": "noun",
+    "rationale": "International potato root.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 45,
+    "pronunciation": "pah-tah-toh",
+    "exampleAuma": "iti esi patato",
+    "exampleEnglish": "this is potato",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G234"
+    ],
+    "token": "fazolo",
+    "translation": "bean",
+    "partOfSpeech": "noun",
+    "rationale": "International bean root; fabulo was rejected for fable confusion.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 45,
+    "pronunciation": "fah-zoh-loh",
+    "exampleAuma": "iti esi fazolo",
+    "exampleEnglish": "this is bean",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G235"
+    ],
+    "token": "maizo",
+    "translation": "corn / maize",
+    "partOfSpeech": "noun",
+    "rationale": "International maize root; separate vowels.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 44,
+    "pronunciation": "mah-ee-zoh",
+    "exampleAuma": "iti esi maizo",
+    "exampleEnglish": "this is corn",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G236"
+    ],
+    "token": "oleo",
+    "translation": "oil",
+    "partOfSpeech": "noun",
+    "rationale": "International oil root; separate vowels.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 45,
+    "pronunciation": "oh-leh-oh",
+    "exampleAuma": "iti esi oleo",
+    "exampleEnglish": "this is oil",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G237"
+    ],
+    "token": "faruno",
+    "translation": "flour",
+    "partOfSpeech": "noun",
+    "rationale": "International flour root.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 46,
+    "pronunciation": "fah-roo-noh",
+    "exampleAuma": "iti esi faruno",
+    "exampleEnglish": "this is flour",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G238"
+    ],
+    "token": "sauso",
+    "translation": "sauce",
+    "partOfSpeech": "noun",
+    "rationale": "International sauce root; separate vowels.",
+    "priority": "P2",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 44,
+    "pronunciation": "sah-oo-soh",
+    "exampleAuma": "iti esi sauso",
+    "exampleEnglish": "this is sauce",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G245"
+    ],
+    "token": "oniono",
+    "translation": "onion",
+    "partOfSpeech": "noun",
+    "rationale": "International onion root; not a new productive food suffix.",
+    "priority": "P3",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "oh-nee-oh-noh",
+    "exampleAuma": "iti esi oniono",
+    "exampleEnglish": "this is onion",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G247"
+    ],
+    "token": "tomato",
+    "translation": "tomato",
+    "partOfSpeech": "noun",
+    "rationale": "International tomato root.",
+    "priority": "P3",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 71,
+    "pronunciation": "toh-mah-toh",
+    "exampleAuma": "iti esi tomato",
+    "exampleEnglish": "this is tomato",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G249"
+    ],
+    "token": "limono",
+    "translation": "lemon",
+    "partOfSpeech": "noun",
+    "rationale": "International lemon root.",
+    "priority": "P3",
+    "category": "Food & drink",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "lee-moh-noh",
+    "exampleAuma": "iti esi limono",
+    "exampleEnglish": "this is lemon",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G264"
+    ],
+    "token": "kolego",
+    "translation": "colleague",
+    "partOfSpeech": "noun",
+    "rationale": "International colleague root.",
+    "priority": "P2",
+    "category": "People & family",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 40,
+    "pronunciation": "koh-leh-goh",
+    "exampleAuma": "iti esi kolego",
+    "exampleEnglish": "this is colleague",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G268"
+    ],
+    "token": "gemelo",
+    "translation": "twin",
+    "partOfSpeech": "noun",
+    "rationale": "International twin root; not a new kinship suffix.",
+    "priority": "P3",
+    "category": "People & family",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 71,
+    "pronunciation": "gheh-meh-loh",
+    "exampleAuma": "iti esi gemelo",
+    "exampleEnglish": "this is twin",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G274"
+    ],
+    "token": "renkonta",
+    "translation": "meet",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; no universal conversion from encounter noun.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "rehn-kohn-tah",
+    "exampleAuma": "mi renkonta ami",
+    "exampleEnglish": "I meet a friend",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G275"
+    ],
+    "token": "habita",
+    "translation": "live / dwell",
+    "partOfSpeech": "verb",
+    "rationale": "Claude/Grok proposal; residence, not biological life.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 24,
+    "pronunciation": "hah-bee-tah",
+    "exampleAuma": "mi habita en sita",
+    "exampleEnglish": "I live in the city",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G278"
+    ],
+    "token": "empura",
+    "translation": "push",
+    "partOfSpeech": "verb",
+    "rationale": "International empurrar resemblance; avoids the pusa/pasa spelling conflict; multilingual safety remains unverified.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 26,
+    "pronunciation": "ehm-poo-rah",
+    "exampleAuma": "mi empura iti",
+    "exampleEnglish": "I push this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G280"
+    ],
+    "token": "lanza",
+    "translation": "throw",
+    "partOfSpeech": "verb",
+    "rationale": "Claude round-two queue; no new causative grammar. Provider-flagged spear/lance noun readings in Romance remain a false-friend uncertainty; this entry is action-only.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "lahn-zah",
+    "exampleAuma": "mi lanza iti",
+    "exampleEnglish": "I throw this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G294"
+    ],
+    "token": "flua",
+    "translation": "flow",
+    "partOfSpeech": "verb_intransitive",
+    "rationale": "International fluid root; adjacent vowels separate.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 24,
+    "pronunciation": "floo-ah",
+    "exampleAuma": "akwa flua",
+    "exampleEnglish": "the water flows",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G295"
+    ],
+    "token": "frosta",
+    "translation": "freeze",
+    "partOfSpeech": "verb_intransitive",
+    "rationale": "International frost root; no automatic causative variant.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 26,
+    "pronunciation": "froh-stah",
+    "exampleAuma": "akwa frosta",
+    "exampleEnglish": "the water freezes",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G297"
+    ],
+    "token": "rekorda",
+    "translation": "remember",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; explicit recall verb, not redefinition of memo noun.",
+    "priority": "P2",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "reh-kohr-dah",
+    "exampleAuma": "mi rekorda iti",
+    "exampleEnglish": "I remember this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G298"
+    ],
+    "token": "olvida",
+    "translation": "forget",
+    "partOfSpeech": "verb",
+    "rationale": "Claude/Grok proposal; semantic opposite of remember, no new productive prefix.",
+    "priority": "P2",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 50,
+    "pronunciation": "ohl-vee-dah",
+    "exampleAuma": "mi olvida iti",
+    "exampleEnglish": "I forget this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G299"
+    ],
+    "token": "elekta",
+    "translation": "choose",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; election noun elekto withheld beside elektro.",
+    "priority": "P2",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "eh-lehk-tah",
+    "exampleAuma": "mi elekta iti",
+    "exampleEnglish": "I choose this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G303"
+    ],
+    "token": "prefera",
+    "translation": "prefer",
+    "partOfSpeech": "verb",
+    "rationale": "Individual international preference verb; no new comparative syntax.",
+    "priority": "P2",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 50,
+    "pronunciation": "preh-feh-rah",
+    "exampleAuma": "mi prefera iti",
+    "exampleEnglish": "I prefer this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G304"
+    ],
+    "token": "akorda",
+    "translation": "agree",
+    "partOfSpeech": "verb",
+    "rationale": "Claude proposal; agreement is not truth, consent or authorization.",
+    "priority": "P2",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 47,
+    "pronunciation": "ah-kohr-dah",
+    "exampleAuma": "mi akorda kon tu",
+    "exampleEnglish": "I agree with you",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G312"
+    ],
+    "token": "akurata",
+    "translation": "correct / accurate",
+    "partOfSpeech": "adjective",
+    "rationale": "Distinct international accuracy root; justa is deprecated and cannot be revived despite reviewer suggestions.",
+    "priority": "P1",
+    "category": "Basic adjectives & quantity",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "ah-koo-rah-tah",
+    "exampleAuma": "iti esi akurata",
+    "exampleEnglish": "this is correct",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G314"
+    ],
+    "token": "posibla",
+    "translation": "possible",
+    "partOfSpeech": "adjective",
+    "rationale": "Consensus possibility adjective; never a permission grant.",
+    "priority": "P1",
+    "category": "Basic adjectives & quantity",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 26,
+    "pronunciation": "poh-see-blah",
+    "exampleAuma": "iti esi posibla",
+    "exampleEnglish": "this is possible",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G318"
+    ],
+    "token": "rotunda",
+    "translation": "round (shape)",
+    "partOfSpeech": "adjective",
+    "rationale": "International rotund root; not body-value judgment.",
+    "priority": "P1",
+    "category": "Basic adjectives & quantity",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "roh-toon-dah",
+    "exampleAuma": "iti esi rotunda",
+    "exampleEnglish": "this is round (shape)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G323"
+    ],
+    "token": "kelka",
+    "translation": "some (unspecified quantity)",
+    "partOfSpeech": "quantifier",
+    "rationale": "Claude/Grok proposal; no indefinite pronoun or existential paradigm is adopted.",
+    "priority": "P1",
+    "category": "Basic adjectives & quantity",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 26,
+    "pronunciation": "kehl-kah",
+    "exampleAuma": "mi vela kelka arbo",
+    "exampleEnglish": "I watch some trees",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G324"
+    ],
+    "token": "altera",
+    "translation": "other",
+    "partOfSpeech": "adjective",
+    "rationale": "International alter root; no new article system.",
+    "priority": "P1",
+    "category": "Basic adjectives & quantity",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "ahl-teh-rah",
+    "exampleAuma": "mi voli altera libro",
+    "exampleEnglish": "I want the other book (context-dependent)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G350"
+    ],
+    "token": "horlojo",
+    "translation": "clock / watch",
+    "partOfSpeech": "noun",
+    "rationale": "International horology loan; j always /dʒ/.",
+    "priority": "P1",
+    "category": "Time",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 32,
+    "pronunciation": "hohr-loh-joh",
+    "exampleAuma": "iti esi horlojo",
+    "exampleEnglish": "this is clock",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G362"
+    ],
+    "token": "kavalo",
+    "translation": "horse",
+    "partOfSpeech": "noun",
+    "rationale": "International equine root; distinct animal noun.",
+    "priority": "P1",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "kah-vah-loh",
+    "exampleAuma": "iti esi kavalo",
+    "exampleEnglish": "this is horse",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G363"
+    ],
+    "token": "bovino",
+    "translation": "cow",
+    "partOfSpeech": "noun",
+    "rationale": "International bovine root; animal, not beef. Retained as individual whole-word international lexical loans, not an animal -ino suffix. The resemblance to seasonal -ino remains a learner-testing uncertainty.",
+    "priority": "P1",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 22,
+    "pronunciation": "boh-vee-noh",
+    "exampleAuma": "iti esi bovino",
+    "exampleEnglish": "this is cow",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G365"
+    ],
+    "token": "galino",
+    "translation": "chicken / hen",
+    "partOfSpeech": "noun",
+    "rationale": "Animal only; meat expressed analytically, no free sense conversion. Retained as individual whole-word international lexical loans, not an animal -ino suffix. The resemblance to seasonal -ino remains a learner-testing uncertainty.",
+    "priority": "P1",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 23,
+    "pronunciation": "gah-lee-noh",
+    "exampleAuma": "iti esi galino",
+    "exampleEnglish": "this is chicken",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G368"
+    ],
+    "token": "moskito",
+    "translation": "mosquito",
+    "partOfSpeech": "noun",
+    "rationale": "International disease-vector name.",
+    "priority": "P1",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 23,
+    "pronunciation": "moh-skee-toh",
+    "exampleAuma": "iti esi moskito",
+    "exampleEnglish": "this is mosquito",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G370"
+    ],
+    "token": "abelo",
+    "translation": "bee",
+    "partOfSpeech": "noun",
+    "rationale": "International bee root; no native-speaker approval claimed.",
+    "priority": "P2",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 47,
+    "pronunciation": "ah-beh-loh",
+    "exampleAuma": "iti esi abelo",
+    "exampleEnglish": "this is bee",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G371"
+    ],
+    "token": "araneo",
+    "translation": "spider",
+    "partOfSpeech": "noun",
+    "rationale": "International arachnid root; separate vowels.",
+    "priority": "P2",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 47,
+    "pronunciation": "ah-rah-neh-oh",
+    "exampleAuma": "iti esi araneo",
+    "exampleEnglish": "this is spider",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G372"
+    ],
+    "token": "formiko",
+    "translation": "ant",
+    "partOfSpeech": "noun",
+    "rationale": "International formic root.",
+    "priority": "P2",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 46,
+    "pronunciation": "fohr-mee-koh",
+    "exampleAuma": "iti esi formiko",
+    "exampleEnglish": "this is ant",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G376"
+    ],
+    "token": "elefanto",
+    "translation": "elephant",
+    "partOfSpeech": "noun",
+    "rationale": "International elephant root.",
+    "priority": "P2",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 47,
+    "pronunciation": "eh-leh-fahn-toh",
+    "exampleAuma": "iti esi elefanto",
+    "exampleEnglish": "this is elephant",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G385"
+    ],
+    "token": "bastono",
+    "translation": "stick / rod",
+    "partOfSpeech": "noun",
+    "rationale": "International baton root; object not adhesive action.",
+    "priority": "P2",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 46,
+    "pronunciation": "bah-stoh-noh",
+    "exampleAuma": "iti esi bastono",
+    "exampleEnglish": "this is stick",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G388"
+    ],
+    "token": "kuniklo",
+    "translation": "rabbit",
+    "partOfSpeech": "noun",
+    "rationale": "International rabbit root.",
+    "priority": "P3",
+    "category": "Animals & plants",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "koo-nee-kloh",
+    "exampleAuma": "iti esi kuniklo",
+    "exampleEnglish": "this is rabbit",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G391"
+    ],
+    "token": "governo",
+    "translation": "government",
+    "partOfSpeech": "noun",
+    "rationale": "Claude/Kimi proposal; neutral institution, no legitimacy claim.",
+    "priority": "P1",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 29,
+    "pronunciation": "goh-vehr-noh",
+    "exampleAuma": "iti esi governo",
+    "exampleEnglish": "this is government",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G392"
+    ],
+    "token": "kanuni",
+    "translation": "law / legal rule",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal via international qanun/kanun resemblance with k; neutral noun, no authority from spelling.",
+    "priority": "P1",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 27,
+    "pronunciation": "kah-noo-nee",
+    "exampleAuma": "iti esi kanuni",
+    "exampleEnglish": "this is law",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G395"
+    ],
+    "token": "gidisto",
+    "translation": "leader / guide",
+    "partOfSpeech": "noun",
+    "rationale": "Explicit registered gida + -isto exemplar; no automatic authorization or universal stem algorithm.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 65,
+    "pronunciation": "ghee-dees-toh",
+    "exampleAuma": "iti esi gidisto",
+    "exampleEnglish": "this is leader",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G397"
+    ],
+    "token": "ekipo",
+    "translation": "team",
+    "partOfSpeech": "noun",
+    "rationale": "Spanish equipo group-for-task inspiration independently spot-checked in RAE; keep only team, not equipment.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 52,
+    "pronunciation": "eh-kee-poh",
+    "exampleAuma": "iti esi ekipo",
+    "exampleEnglish": "this is team",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G398"
+    ],
+    "token": "projekto",
+    "translation": "project",
+    "partOfSpeech": "noun",
+    "rationale": "Distinct from existing psychological projeta; no silent widening of that root.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 52,
+    "pronunciation": "proh-jehk-toh",
+    "exampleAuma": "iti esi projekto",
+    "exampleEnglish": "this is project",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G399"
+    ],
+    "token": "makino",
+    "translation": "machine",
+    "partOfSpeech": "noun",
+    "rationale": "International machine root adapted to allowed consonants.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 54,
+    "pronunciation": "mah-kee-noh",
+    "exampleAuma": "iti esi makino",
+    "exampleEnglish": "this is machine",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G400"
+    ],
+    "token": "problemo",
+    "translation": "problem",
+    "partOfSpeech": "noun",
+    "rationale": "International problem root.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 52,
+    "pronunciation": "proh-bleh-moh",
+    "exampleAuma": "iti esi problemo",
+    "exampleEnglish": "this is problem",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G402"
+    ],
+    "token": "kauzo",
+    "translation": "reason / cause",
+    "partOfSpeech": "noun",
+    "rationale": "International causal root; a claim about cause is not proof.",
+    "priority": "P2",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 54,
+    "pronunciation": "kah-oo-zoh",
+    "exampleAuma": "iti esi kauzo",
+    "exampleEnglish": "this is reason",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G404"
+    ],
+    "token": "armeo",
+    "translation": "army",
+    "partOfSpeech": "noun",
+    "rationale": "Neutral military institution noun; no legitimacy or authority claim.",
+    "priority": "P3",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 76,
+    "pronunciation": "ahr-meh-oh",
+    "exampleAuma": "iti esi armeo",
+    "exampleEnglish": "this is army",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G406"
+    ],
+    "token": "tribunalo",
+    "translation": "court (legal institution)",
+    "partOfSpeech": "noun",
+    "rationale": "Neutral international tribunal root; no legal authority from language.",
+    "priority": "P3",
+    "category": "Society, school & work",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 76,
+    "pronunciation": "tree-boo-nah-loh",
+    "exampleAuma": "iti esi tribunalo",
+    "exampleEnglish": "this is court (legal institution)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G409"
+    ],
+    "token": "numero",
+    "translation": "number (label, e.g. phone or room number)",
+    "partOfSpeech": "noun",
+    "rationale": "Consensus; phone-number expression, not a new numeral grammar.",
+    "priority": "P1",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 26,
+    "pronunciation": "noo-meh-roh",
+    "exampleAuma": "iti esi numero",
+    "exampleEnglish": "this is number (label, e.g. phone or room number)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G410"
+    ],
+    "token": "ripeta",
+    "translation": "repeat",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi proposal avoids repeta/respeta collision.",
+    "priority": "P1",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 29,
+    "pronunciation": "ree-peh-tah",
+    "exampleAuma": "mi ripeta",
+    "exampleEnglish": "I repeat",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G413"
+    ],
+    "token": "kamero",
+    "translation": "camera",
+    "partOfSpeech": "noun",
+    "rationale": "International camera root; not a room noun.",
+    "priority": "P2",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 51,
+    "pronunciation": "kah-meh-roh",
+    "exampleAuma": "iti esi kamero",
+    "exampleEnglish": "this is camera",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G415"
+    ],
+    "token": "televido",
+    "translation": "television",
+    "partOfSpeech": "noun",
+    "rationale": "International television medium/device noun.",
+    "priority": "P2",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 51,
+    "pronunciation": "teh-leh-vee-doh",
+    "exampleAuma": "iti esi televido",
+    "exampleEnglish": "this is television",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G417"
+    ],
+    "token": "gazeto",
+    "translation": "newspaper",
+    "partOfSpeech": "noun",
+    "rationale": "International gazette root.",
+    "priority": "P2",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 51,
+    "pronunciation": "gah-zeh-toh",
+    "exampleAuma": "iti esi gazeto",
+    "exampleEnglish": "this is newspaper",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G419"
+    ],
+    "token": "signalo",
+    "translation": "signal",
+    "partOfSpeech": "noun",
+    "rationale": "International signal root; signal spelling is not authentication.",
+    "priority": "P3",
+    "category": "Communication & tech",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 76,
+    "pronunciation": "seeg-nah-loh",
+    "exampleAuma": "iti esi signalo",
+    "exampleEnglish": "this is signal",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G420"
+    ],
+    "token": "kvadrato",
+    "translation": "square (shape)",
+    "partOfSpeech": "noun",
+    "rationale": "International quadrate root with k; plasa remains plaza.",
+    "priority": "P2",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "kvah-drah-toh",
+    "exampleAuma": "iti esi kvadrato",
+    "exampleEnglish": "this is square (shape)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G421"
+    ],
+    "token": "triangulo",
+    "translation": "triangle",
+    "partOfSpeech": "noun",
+    "rationale": "International geometric root.",
+    "priority": "P2",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "tree-ahn-goo-loh",
+    "exampleAuma": "iti esi triangulo",
+    "exampleEnglish": "this is triangle",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G422"
+    ],
+    "token": "linio",
+    "translation": "line (geometric)",
+    "partOfSpeech": "noun",
+    "rationale": "Not automatically queue or sentence.",
+    "priority": "P2",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "lee-nee-oh",
+    "exampleAuma": "iti esi linio",
+    "exampleEnglish": "this is line (geometric)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G423"
+    ],
+    "token": "dimensio",
+    "translation": "size / dimensions",
+    "partOfSpeech": "noun",
+    "rationale": "International dimension root; not a value judgment about bodies.",
+    "priority": "P2",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 48,
+    "pronunciation": "dee-mehn-see-oh",
+    "exampleAuma": "iti esi dimensio",
+    "exampleEnglish": "this is size",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G424"
+    ],
+    "token": "goldo",
+    "translation": "gold (metal)",
+    "partOfSpeech": "noun",
+    "rationale": "Germanic gold-inspired form; dora remains golden color.",
+    "priority": "P3",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "gohl-doh",
+    "exampleAuma": "iti esi goldo",
+    "exampleEnglish": "this is gold (metal)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G425"
+    ],
+    "token": "metalo",
+    "translation": "metal",
+    "partOfSpeech": "noun",
+    "rationale": "International metal root.",
+    "priority": "P3",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "meh-tah-loh",
+    "exampleAuma": "iti esi metalo",
+    "exampleEnglish": "this is metal",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G426"
+    ],
+    "token": "ferumo",
+    "translation": "iron (metal)",
+    "partOfSpeech": "noun",
+    "rationale": "International ferrum root; fero was rejected against pero.",
+    "priority": "P3",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 74,
+    "pronunciation": "feh-roo-moh",
+    "exampleAuma": "iti esi ferumo",
+    "exampleEnglish": "this is iron (metal)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G429"
+    ],
+    "token": "plastiko",
+    "translation": "plastic (material)",
+    "partOfSpeech": "noun",
+    "rationale": "International plastic root.",
+    "priority": "P3",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 73,
+    "pronunciation": "plah-stee-koh",
+    "exampleAuma": "iti esi plastiko",
+    "exampleEnglish": "this is plastic (material)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G430"
+    ],
+    "token": "papero",
+    "translation": "paper",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; Italian papero denotes a young goose (sometimes an adult male goose); false friend retained for review.",
+    "priority": "P3",
+    "category": "Colours & shapes",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 73,
+    "pronunciation": "pah-peh-roh",
+    "exampleAuma": "iti esi papero",
+    "exampleEnglish": "this is paper",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "E001"
+    ],
+    "token": "objeto",
+    "translation": "thing / object",
+    "partOfSpeech": "noun",
+    "rationale": "Claude identifies the general thing-noun omission; does not define an indefinite-pronoun paradigm.",
+    "priority": "P1",
+    "category": "Everyday concepts omitted by source",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 11,
+    "pronunciation": "ohb-jeh-toh",
+    "exampleAuma": "iti esi objeto",
+    "exampleEnglish": "this is thing",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G121",
+      "G393"
+    ],
+    "token": "lando",
+    "translation": "country (territory)",
+    "partOfSpeech": "noun",
+    "rationale": "Claude proposal; distinguish territorial country from every cultural nation sense. Existing tano land/ground is a distance-two listening risk; cultural nation remains unresolved.",
+    "priority": "P1",
+    "category": "Directions & places",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 23,
+    "pronunciation": "lahn-doh",
+    "exampleAuma": "iti esi lando",
+    "exampleEnglish": "this is country (territory)",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G193"
+    ],
+    "token": "monero",
+    "translation": "coin",
+    "partOfSpeech": "noun",
+    "rationale": "Individual international monetary root; cash and coin are explicitly separate entries.",
+    "priority": "P1",
+    "category": "Money & commerce",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 37,
+    "pronunciation": "moh-neh-roh",
+    "exampleAuma": "iti esi monero",
+    "exampleEnglish": "this is coin",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G271"
+    ],
+    "token": "poseda",
+    "translation": "own / possess",
+    "partOfSpeech": "verb",
+    "rationale": "Kimi/Grok proposal; no auxiliary have or existential rule is introduced, teni remains hold.",
+    "priority": "P1",
+    "category": "Basic verbs (Swadesh / Leipzig-Jakarta core)",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 24,
+    "pronunciation": "poh-seh-dah",
+    "exampleAuma": "mi poseda iti",
+    "exampleEnglish": "I own this",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  },
+  {
+    "sourceIds": [
+      "G144"
+    ],
+    "token": "pasajero",
+    "translation": "passenger",
+    "partOfSpeech": "noun",
+    "rationale": "International passenger root; j is /dʒ/, no authority or travel entitlement implied.",
+    "priority": "P2",
+    "category": "Transport & travel",
+    "status": "candidate_for_round2",
+    "screenFlags": [],
+    "multilingualStatus": "actual CLI knowledge screening only; native-speaker validation absent; uncertainties retained",
+    "introducedDay": 34,
+    "pronunciation": "pah-sah-jeh-roh",
+    "exampleAuma": "iti esi pasajero",
+    "exampleEnglish": "this is passenger",
+    "phoneticFoldNeighbors": [],
+    "relatedExistingEdit1": []
+  }
+]
