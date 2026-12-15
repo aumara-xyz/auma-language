@@ -15,12 +15,6 @@ function media(){
       <button class="textbtn" data-go="vision">Read the Vision ${ico('arrow')}</button></div>
     <p class="muted">External media opens outside this app and requires an internet connection.</p></section>`
 }
-function arcade(){
-  return `<section class="page narrow">${back('journey')}<p class="eyebrow">Juga · Play</p><h1>The arcade of light</h1>
-    <p class="lead">The original three games use the earlier edition on auma.one. Scores stay there.</p>
-    <div class="panel article"><h3>Stroop of Light</h3><p>Read the color word. Ignore the ink.</p><h3>Nume Rush</h3><p>Turn number words into digits against the clock.</p><h3>Stela Match</h3><p>Turn over a pair of stars to match a word and its meaning.</p>
-    ${external(site+'/juga','Open all three games on auma.one')}</div></section>`
-}
 function about(){
  return `<section class="page narrow">${back('journey')}<p class="eyebrow">Lingwa di lumo</p><h1>Auma Lingwa</h1>
   <div class="panel article"><h3>Version 19 · 15 December 2026</h3><p>84 lessons, 1,086 dictionary entries and a conversation for every day. You can study offline. This edition keeps its own progress on this device.</p>

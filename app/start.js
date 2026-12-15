@@ -1,7 +1,7 @@
-const destinations=['journey','practice','phrases','stories','conversations','dictionary','codex','vision','media','tutor','progress','about','play','weeks',...D.book.codex.map(x=>x.id),...D.book.vision.map(x=>x.id)]
+const destinations=['journey','practice','phrases','stories','conversations','dictionary','codex','vision','media','tutor','progress','about','play',...gameIds,'weeks',...D.book.codex.map(x=>x.id),...D.book.vision.map(x=>x.id)]
 // Only auma.one serves real course paths. Downloaded copies use fragments,
 // and the Spatial adapter owns its own history.
-const webPaths={journey:'/',practice:'/practice',dictionary:'/lexicon',codex:'/codex',vision:'/vision',phrases:'/parla'}
+const webPaths={journey:'/',practice:'/practice',dictionary:'/lexicon',codex:'/codex',vision:'/vision',phrases:'/parla',play:'/juga',stroop:'/juga/stroop',nume:'/juga/nume',stela:'/juga/stela'}
 const nativePaths=/^(www\.)?auma\.one$/.test(location.hostname)
 if(nativePaths&&!window.LingwaSpatial?.embedded){
   const manifest=document.createElement('link')
@@ -34,6 +34,7 @@ function go(id,updateAddress=true){
   const d=/^day-\d{2}$/.test(id)?Number(id.slice(4)):0
   if(!destinations.includes(id)&&!dayOK(d))return false
   if(modal.open)modal.close()
+  if(page==='play'||gameIds.includes(page))juga.suspend()
   if(id==='weeks'){if(page!=='journey')go('journey',updateAddress);showWeeks();return true}
   if(d)startDay(d)
   if(['practice','conversations','stories','phrases'].includes(id))drill.reset()
@@ -50,12 +51,12 @@ function go(id,updateAddress=true){
 function repaint(keep=false){
   const y=window.scrollY
   const tab=page.startsWith('day-')||['progress','about'].includes(page)?'journey':
-    ['phrases','conversations','stories','play'].includes(page)?'practice':
+    gameIds.includes(page)?'play':['phrases','conversations','stories'].includes(page)?'practice':
     page.startsWith('codex')?'codex':page==='media'||page.startsWith('vision')?'vision':page
   $('nav').innerHTML=nav.map(([id,name,icon])=>`<button data-go="${id}" ${tab===id?'aria-current="page"':''}>${ico(icon)}${name}</button>`).join('')
   $('#ask').classList.toggle('on',page==='tutor')
-  const pages={journey,progress,dictionary,tutor,media,play:arcade,about}
-  view.innerHTML=page.startsWith('day-')?lesson():pages[page]?pages[page]():['codex','vision'].includes(page)?shelf(page):/^(codex|vision)-/.test(page)?chapter(page):drill.render(page)
+  const pages={journey,progress,dictionary,tutor,media,about}
+  view.innerHTML=page==='play'||gameIds.includes(page)?juga.render(page):page.startsWith('day-')?lesson():pages[page]?pages[page]():['codex','vision'].includes(page)?shelf(page):/^(codex|vision)-/.test(page)?chapter(page):drill.render(page)
   if(page==='dictionary')paintWords()
   if(page==='tutor'&&tutorQuery)askLocal(tutorQuery)
   document.title='Auma Lingwa · '+(page.startsWith('day-')?'Day '+lessonDay+' · '+D.journey[lessonDay-1].title:page==='journey'?'V19':view.querySelector('h1')?.textContent||page)
@@ -94,6 +95,7 @@ document.addEventListener('click',e=>{
   if(!b||b.disabled||!active)return
   if(b.dataset.go)go(b.dataset.go)
   else if(b.dataset.do)act(b.dataset.do,b)
+  else if(b.dataset.game)juga.click(b.dataset.game)
   else if(b.dataset.drill)drill.click(b.dataset.drill)
 })
 document.addEventListener('input',e=>{
@@ -108,7 +110,8 @@ document.addEventListener('submit',e=>{
   }
 })
 document.addEventListener('keydown',e=>{
-  if(!active||modal.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||e.target.matches('input,textarea'))return
+  if(!active||modal.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||e.target.matches?.('input,textarea'))return
+  if(gameIds.includes(page))return juga.keys(e)
   if(!page.startsWith('day-'))return
   if(e.key==='Escape')go('journey')
   else if(e.key==='ArrowRight')view.querySelector('[data-do="continue"]')?.click()
@@ -122,6 +125,6 @@ fromAddress()
 window.addEventListener('popstate',fromAddress)
 window.Lingwa=Object.freeze({
   openRecord:id=>go(id),
-  setActive(value){active=!!value;if(!active){clearTimeout(noticeTimer);$('#notice').textContent=''}},
+  setActive(value){active=!!value;if(!active){juga.suspend();clearTimeout(noticeTimer);$('#notice').textContent=''}},
   edition:'canon-v19'
 })

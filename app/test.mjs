@@ -295,3 +295,108 @@ test('all 1,630 steps reach their own partner exercise, including the opt-in mat
   assert.equal(ui.state().done.length,84)
   assert.equal(Object.keys(ui.state().seen).length,984)
 })
+
+test('the web and offline arcade open the three setups without granting points or losing study data',t=>{
+  const ui=open(t,{url:'https://auma.one/juga'})
+  const game=key=>ui.click('[data-game="'+key+'"]')
+  for(const [id,total] of [['nume',12],['stroop',7],['stela',48]]){
+    ui.click('main [data-go="'+id+'"]')
+    assert.equal(ui.w.location.pathname,'/juga/'+id)
+    game('level:2')
+    assert.equal(ui.all('.jg-study dt').length,total)
+    assert.equal(ui.one('[data-game="start"]').disabled,false)
+    assert.equal(ui.raw(),null)
+    ui.go('play')
+  }
+  const study={day:21,done:[10],steps:{21:1},stars:['auma']}
+  ui.w.localStorage.setItem(key,JSON.stringify(study))
+  game('sound')
+  for(const [k,v] of Object.entries(study)) assert.deepEqual(ui.state()[k],v)
+  assert.equal(ui.state().arcade.sound,true)
+  assert.equal(ui.state().arcade.lumo,0)
+  const copy=open(t,{hash:'#stela',saved:ui.raw()})
+  assert.equal(copy.text('h1'),'Stela Match')
+  copy.click('[data-game="start"]')
+  assert.equal(copy.all('.jg-cards button').length,8)
+  assert.equal(copy.w.document.activeElement,copy.one('[data-game="flip:0"]'))
+  copy.w.document.activeElement.dispatchEvent(new copy.w.KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true}))
+  assert.equal(copy.w.document.activeElement,copy.one('[data-game="flip:4"]'))
+  copy.click('[data-game="flip:4"]')
+  copy.go('day-12')
+  copy.act('continue')
+  assert.equal(copy.state().arcade.sound,true)
+  copy.go('stela')
+  assert.ok(copy.one('[data-game="resume"]'))
+  copy.click('[data-game="resume"]')
+  assert.equal(copy.all('.jg-exposed').length,1)
+  copy.click('[data-game="pause"]')
+  copy.click('[data-game="setup"]')
+  assert.equal(copy.state().arcade.lumo,0)
+})
+
+test('number mistakes are explained in both directions and retries never award a second score',t=>{
+  const ui=open(t,{url:'https://auma.one/juga/nume'})
+  const game=key=>ui.click('[data-game="'+key+'"]')
+  const words='nula un du tri fo han sisa seti soka suna des'.split(' ')
+  const solve=(miss=false)=>{
+    const prompt=ui.text('.jg-question strong')
+    const answer=words.includes(prompt)?String(words.indexOf(prompt)):words[+prompt]
+    const options=ui.all('.jg-options b').map(b=>b.textContent)
+    assert.ok(options.includes(answer))
+    game('choose:'+options.findIndex(x=>miss?x!==answer:x===answer))
+  }
+  game('start')
+  for(let i=0;i<10;i++){
+    solve(i===0||i===9)
+    if(i===9)break
+    assert.ok(ui.text('.jg-note').includes('means'))
+    assert.equal(ui.all('.jg-options button:disabled').length,4)
+    game('next')
+  }
+  assert.equal(ui.all('.jg-problem').length,2)
+  const original=ui.state().arcade
+  assert.equal(original.lumo,110)
+  game('retry')
+  solve()
+  game('next')
+  solve()
+  assert.equal(ui.text('.jg-summary h2'),'Perfect round')
+  assert.deepEqual(ui.state().arcade,original)
+  game('again')
+  assert.match(ui.text('.jg-meter'),/Question 1 of 10/)
+  ui.go('play')
+  const next=open(t,{saved:ui.raw(),hash:'#play'})
+  assert.match(next.text('.jg-ledger'),/110 lumo/)
+  assert.match(next.text('.jg-ledger'),/1 round played/)
+})
+
+test('clock expiration, visibility and audio cleanup survive navigation with storage blocked',t=>{
+  const ui=open(t,{hash:'#stela',blocked:true})
+  let clock=0,closed=0
+  ui.w.performance.now=()=>clock
+  ui.w.AudioContext=class{
+    close(){closed++;return Promise.resolve()}
+    createOscillator(){throw Error('muted device')}
+  }
+  const game=key=>ui.click('[data-game="'+key+'"]')
+  game('pace:1')
+  game('sound')
+  game('start')
+  game('flip:0')
+  clock=15000
+  ui.w.document.dispatchEvent(new ui.w.Event('visibilitychange'))
+  assert.equal(closed,1)
+  assert.ok(ui.one('[data-game="resume"]'))
+  clock=92000
+  game('resume')
+  assert.equal(ui.text('.jg-time span'),'45s')
+  clock+=45000
+  game('flip:1')
+  assert.equal(ui.text('.jg-summary h2'),'Time’s up')
+  assert.match(ui.text('#save-state'),/Session only/)
+  ui.go('play')
+  assert.equal(closed,2)
+  assert.match(ui.text('.jg-ledger'),/1 round played/)
+  ui.w.dispatchEvent(new ui.w.Event('pagehide'))
+  assert.equal(closed,2)
+})

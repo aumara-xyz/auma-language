@@ -13,7 +13,10 @@ All 84 days are open from the start. On a wide screen, select a day to see its l
 - **Lexicon** searches 1,086 entries in Auma or English. Bookmark a word to practice it later.
 - **Ask Auma** uses local reference material. Try `we` or `tu no debe anda`. It can explain entries and known contrasts. It cannot grade free speech or act on a conversation.
 - **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [locked edition](../v19.0/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
-- **Listen & watch** links to the [podcast](https://www.aumara.xyz/auma) and [Esperanto film by Disambi](https://www.youtube.com/watch?v=mcX1OF7fEas). The three earlier games and the original chat remain on auma.one. These external resources need internet access.
+- **Listen & watch** links to the [podcast](https://www.aumara.xyz/auma) and [Esperanto film by Disambi](https://www.youtube.com/watch?v=mcX1OF7fEas). The original chat remains on auma.one. These external resources need internet access.
+- **[Play](https://auma.one/juga)** works offline in the standalone file. Decode colors in [Stroop of Light](https://auma.one/juga/stroop), translate numbers in both directions in [Nume Rush](https://auma.one/juga/nume) and pair words with their meanings in [Stela Match](https://auma.one/juga/stela).
+
+Choose a level and pace. Open **Study first** to see that level’s vocabulary. Press 1–4 for multiple choice, use arrow keys and Enter on the matching board, or tap. Escape pauses and resumes. Sound is optional and starts off. A hidden tab or inactive Spatial pane pauses your round. Resume it while the document stays open. Reloading clears unfinished rounds. Completed V19 scores and bests persist separately from lesson credit and earlier editions. Each hit earns ten lumo plus five from the third consecutive hit onward. Retrying misses is unscored.
 
 Local progress uses `auma.lingwa.v19.study`. Moving between a downloaded file, a web origin and a host installation can give you separate progress. No browser history, conversations or earlier edition records are imported. Clearing site data can erase your progress.
 
@@ -31,9 +34,9 @@ The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the lan
 ```sh
 deps="$(mktemp -d)"
 npm install --prefix "$deps" --no-save jsdom@29.1.1
-NODE_PATH="$deps/node_modules" node --test app/test.mjs
+NODE_PATH="$deps/node_modules" node --test app/test.mjs app/*.test.mjs
 ```
 
-A host can open a public screen through `window.Lingwa.openRecord(id)`. Examples include `journey`, `day-12`, `practice`, `stories`, `dictionary`, `codex`, `vision`, `media` and `tutor`. An unknown ID returns false. To start the standalone page on a specific lesson, append a fragment such as `#day-12`. The app has no account or messaging permissions.
+A host can open a public screen through `window.Lingwa.openRecord(id)`. Examples include `journey`, `day-12`, `practice`, `stories`, `dictionary`, `codex`, `vision`, `media`, `tutor`, `play`, `stroop`, `nume` and `stela`. An unknown ID returns false. To start the standalone page on a specific lesson, append a fragment such as `#day-12`. The app has no account or messaging permissions.
 
-Based on AUMA Language by Aumara / Peter Viviani. This adaptation adds the interactive journey, reading material, study controls, locally saved review and three generated landscape illustrations. The trefoil comes from the project’s [original mark](../assets/trefoil.png). Distributed under [CC BY-SA 4.0](../LICENSE). External media remain with their publishers.
+Based on AUMA Language by Aumara / Peter Viviani. This adaptation adds the interactive journey, reading material, study controls, locally saved review and three generated landscape illustrations and an illustrated offline arcade. The trefoil comes from the project’s [original mark](../assets/trefoil.png). Distributed under [CC BY-SA 4.0](../LICENSE). External media remain with their publishers.

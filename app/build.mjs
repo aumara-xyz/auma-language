@@ -31,9 +31,10 @@ export function bundle(){
     sky:bytes('assets/sky.webp').toString('base64'),
     night:bytes('assets/night.webp').toString('base64'),
     mark:bytes('assets/trefoil.webp').toString('base64'),
-    css:read('style.css')+'\n'+read('practice.css'),
+    arcade:bytes('assets/arcade.webp').toString('base64'),
+    css:read('style.css')+'\n'+read('practice.css')+'\n'+read('arcade.css'),
     data:JSON.stringify(data).replaceAll('<','\\u003c'),
-    js:['icons.js','app.js','study.js','practice.js','reference.js','start.js'].map(name=>read(name)).join('\n')
+    js:['icons.js','deck.js','round.js','app.js','study.js','practice.js','reference.js','arcade.js','start.js'].map(name=>read(name)).join('\n')
   }
   const template=read('shell.html').replace('/* STYLE */',()=>files.css)
   return template.replace(/%%(\w+)%%/g,(_,key)=>{

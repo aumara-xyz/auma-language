@@ -7,7 +7,7 @@ const dayOK=n=>Number.isInteger(n)&&n>=1&&n<=84
 const weekNames=['First contact','Finding each other','Everyday choices','A shared place','A better question','Plans and exchange','Describing absence','How you know','Relationships','Making things','Living together','In your own words']
 const levels=['Foundation','Expansion','Mastery']
 const topics=['sun','grid','chat','waves','message','globe','flag']
-const nav=[['journey','Journey','journey'],['practice','Practice','practice'],['dictionary','Lexicon','book'],['codex','Codex','codex'],['vision','Vision','vision']]
+const nav=[['journey','Journey','journey'],['practice','Practice','practice'],['play','Play','play'],['dictionary','Lexicon','book'],['codex','Codex','codex'],['vision','Vision','vision']]
 const dayID=d=>'day-'+pad(d)
 const weekOf=d=>Math.floor((d-1)/7)
 const countDone=w=>state.done.filter(n=>weekOf(n)===w).length
@@ -23,6 +23,7 @@ function loadState(){
   const validList=(l,check)=>Array.isArray(l)?[...new Set(l.filter(check))]:[]
   const entries=(m,valid)=>Object.fromEntries(Object.entries(m||{}).filter(([k,v])=>valid(k,v)))
   return {
+    arcade:gameStats(raw.arcade),
     day: dayOK(raw.day)?raw.day:1,
     done:validList(raw.done,dayOK),stars:validList(raw.stars,k=>V.has(k)),
     steps:entries(raw.steps,(k,v)=>dayOK(+k)&&Number.isInteger(v)&&v>=0&&v<=D.lessons[k]?.length),
@@ -36,10 +37,25 @@ let selected=state.day
 function stamp(){
   $('#save-state').textContent=localOK?'Progress saved on this device':'Session only · storage unavailable'
 }
-function save(){
-  try{localStorage.setItem(storageKey,JSON.stringify(state));localOK=true}catch{localOK=false}
+// A second tab can be studying while this tab is playing. Preserve the
+// other section's latest snapshot on every write. No legacy keys are touched.
+function persist(value){
+  try{localStorage.setItem(storageKey,JSON.stringify(value));localOK=true}catch{localOK=false}
   stamp()
 }
+function save(){
+  if(localOK)state.arcade=loadState().arcade
+  persist(state)
+}
+function updateArcade(change){
+  const latest=localOK?loadState():state
+  change(latest.arcade)
+  state.arcade=latest.arcade
+  persist(latest)
+}
+window.addEventListener('storage',event=>{
+  if(event.key===storageKey&&localOK)Object.assign(state,loadState())
+})
 function notify(text){
   clearTimeout(noticeTimer)
   $('#notice').textContent=text
@@ -109,7 +125,7 @@ function journey(){
     ${portal('codex','codex','The Codex','How Auma works','teal')}
     ${portal('media','listen','Listen & watch','Podcast and film','rose')}
   </section>
-  <div class="under"><button data-go="play">${ico('play')} Visit the arcade ${ico('external')}</button><button data-go="vision">${ico('vision')} The vision behind Auma ${ico('arrow')}</button></div>`
+  <div class="under"><button data-go="play">${ico('play')} Play the arcade ${ico('arrow')}</button><button data-go="vision">${ico('vision')} The vision behind Auma ${ico('arrow')}</button></div>`
 }
 function progress(){
  const n=state.done.length

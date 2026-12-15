@@ -19,6 +19,8 @@ jobs:
         run: sh v19.0/verify.sh
       - name: Check the standalone app against the locked edition
         run: node app/build.mjs --check
+      - name: Check arcade vocabulary, scoring and timing
+        run: node --test app/deck.test.mjs app/round.test.mjs
       - name: Reproduce the archived v17 documentation
         run: |
           bun tools/renderDocs.ts v17.0/auma-canon-v17.json
