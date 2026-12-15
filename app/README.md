@@ -1,0 +1,39 @@
+# Auma Lingwa · V19
+
+**[Download the standalone app](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** and open the saved HTML file in your browser. No account, installer or model endpoint is needed. The course, guides and three landscapes are in the file. Keep it at the same location and use the same browser to resume. Browsers differ in how they retain local-file storage.
+
+## Your first exchange
+
+Select **Day 1** on the mountain map. Read the first examples, then try a change of speaker. Try `mi no komprende` and `ripeta, plisa` with a friend. The last step of each day offers a new situation, a reply to compare with yours, and an invitation to switch roles.
+
+**All weeks** leads to any of the 84 days. The landscape changes with each four-week stage. There is no penalty for moving back and forth. A visit never counts as finishing a lesson. On Day 82 arithmetic works independently of the optional strong-language section.
+
+- **Practice** brings back words after one, seven and 21 days from first study. A word that needed a cue returns the next day. You can preview a short round without affecting the schedule.
+- **Phrasebook**, **Conversations** and **Stories** let you try 14 expressions, 16 scenes and eight bilingual readings. Reveal an English line when you need it.
+- **Lexicon** searches 1,086 entries in Auma or English. Bookmark a word to practice it later.
+- **Ask Auma** uses local reference material. Try `we` or `tu no debe anda`. It can explain entries and known contrasts. It cannot grade free speech or act on a conversation.
+- **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [locked edition](../v19.0/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
+- **Listen & watch** links to the [podcast](https://www.aumara.xyz/auma) and [Esperanto film by Disambi](https://www.youtube.com/watch?v=mcX1OF7fEas). The three earlier games and the original chat remain on auma.one. These external resources need internet access.
+
+Local progress uses `auma.lingwa.v19.study`. Moving between a downloaded file, a web origin and a host installation can give you separate progress. No browser history, conversations or earlier edition records are imported. Clearing site data can erase your progress.
+
+## Rebuild
+
+From the repository root with Node 24, run
+
+```sh
+node app/build.mjs
+node app/build.mjs --check
+```
+
+The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the language data and readers. The [edition lock](../v19.0/LOCK.json) remains unchanged. The [reading text](content.json) is an explanatory companion. If the two differ, the edition takes precedence. For the optional DOM tests install jsdom 29 in a scratch directory.
+
+```sh
+deps="$(mktemp -d)"
+npm install --prefix "$deps" --no-save jsdom@29.1.1
+NODE_PATH="$deps/node_modules" node --test app/test.mjs
+```
+
+A host can open a public screen through `window.Lingwa.openRecord(id)`. Examples include `journey`, `day-12`, `practice`, `stories`, `dictionary`, `codex`, `vision`, `media` and `tutor`. An unknown ID returns false. To start the standalone page on a specific lesson, append a fragment such as `#day-12`. The app has no account or messaging permissions.
+
+Based on AUMA Language by Aumara / Peter Viviani. This adaptation adds the interactive journey, reading material, study controls, locally saved review and three generated landscape illustrations. The trefoil comes from the project’s [original mark](../assets/trefoil.png). Distributed under [CC BY-SA 4.0](../LICENSE). External media remain with their publishers.

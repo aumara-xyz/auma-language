@@ -1,0 +1,42 @@
+/* Self-checks, conversation models and bilingual readings */
+.drill .eyebrow { display:flex; gap:8px; align-items:center }
+.drill .eyebrow svg { width:17px; height:17px }
+.drill .review-hub { background:linear-gradient(140deg,#81d4b416,transparent 85%),var(--panel) }
+.drill .exchange { background:linear-gradient(140deg,#96b4ff15,transparent 85%),var(--panel) }
+.drill .review-hub .eyebrow,.drill .face { color:var(--mint) }
+.drill .review-hub .actions,.drill .panel > .fold:last-child { margin-top:auto }
+.drill .fold { border-top:1px solid var(--line); font-size:15px }
+.drill .fold > summary { font-size:14px; font-weight:550; color:var(--mint); padding:14px 0 0 }
+.drill summary { cursor:pointer }
+.drill .fold > * + * { margin-top:15px }
+.drill .fold p { line-height:1.65 }
+.drill .stack { align-content:start; min-width:0 }
+.drill .short { margin-inline:auto; width:min(100%,730px) }
+.drill .panel,.drill .example { overflow-wrap:anywhere }
+.drill .face { font-size:clamp(28px,4.8vw,48px); letter-spacing:-.035em; font-weight:580; line-height:1.2; margin:12px 0 }
+.drill .example > b { display:block; color:var(--mint) }
+.drill .example > p { margin-top:5px; color:var(--muted) }
+.drill .day-picks { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr)); gap:22px 30px }
+.drill .day-picks section > div { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; margin-top:10px }
+.drill .day-picks button { width:100%; padding:0; min-width:0; min-height:40px; font-variant-numeric:tabular-nums }
+.drill .day-picks button[aria-pressed=true] { color:var(--mint); border-color:currentColor; background:#81d4b416 }
+.drill dl > div { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; padding:6px 0; font-size:14px }
+.drill dt { color:var(--mint); font-weight:600 }
+.drill dt span { margin-left:6px; font-weight:400 }
+.drill dd { margin:0 }
+.drill .reader { padding-block:6px }
+.drill .reader details + details { border-top:1px solid var(--line) }
+.drill .reader summary { display:flex; align-items:center; gap:10px; list-style:none; padding-block:16px; line-height:1.55; font-size:17px }
+.drill .reader summary::-webkit-details-marker { display:none }
+.drill .reader summary b { font-size:14px; color:var(--blue); width:18px; flex-shrink:0 }
+.drill .reader summary svg { flex-shrink:0; width:16px; height:16px; color:var(--muted); margin-left:auto }
+.drill .reader details[open] svg { transform:rotate(90deg) }
+.drill .reader details p { margin:-4px 0 17px }
+.drill .reader summary:has(b) + p { margin-left:28px }
+.drill .back { align-self:flex-start; justify-self:start }
+.drill .center .actions,.drill .center .eyebrow { justify-content:center }
+@media(max-width:570px){
+ .drill .heading { flex-wrap:wrap; gap:10px }
+ .drill .day-picks button { font-size:13px }
+ .drill .actions { flex-wrap:wrap }
+}

@@ -16,6 +16,10 @@
 
 </div>
 
+**[Download Auma Lingwa v19](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** · [App guide and source](app/)
+
+Open the downloaded file in your browser. Choose a week, try a lesson and swap roles in the conversation at the end. The course, lexicon, Codex and Vision work offline.
+
 ## Speak it today
 
 Imagine someone says “we’ll go tomorrow.” Are you invited?

@@ -1,0 +1,720 @@
+{
+  "codex": [
+    {
+      "id": "codex-sounds",
+      "title": "The sound of Auma",
+      "subtitle": "Hear three beats in a single name.",
+      "sections": [
+        {
+          "title": "Tap the vowels",
+          "body": "Say ah, oo, mah. Tap once for each vowel. Now say Auma again, just as slowly, without a break. The two opening vowels each get their own moment. The same five sounds travel through the language. Read a, e, i, o, u as ah, eh, ee, oh, oo.",
+          "examples": [
+            {
+              "auma": "auma",
+              "english": "Dawn · ah-oo-mah"
+            },
+            {
+              "auma": "nau",
+              "english": "Now · nah-oo"
+            },
+            {
+              "auma": "audio",
+              "english": "Audio · ah-oo-dee-oh"
+            }
+          ]
+        },
+        {
+          "title": "A breath can change the message",
+          "body": "Let air out for the h in hodi. Take that breath away and a statement about today becomes something you heard. If you miss the beginning, ask for the whole line again.",
+          "examples": [
+            {
+              "auma": "hodi, sielo esi blu.",
+              "english": "Today the sky is blue."
+            },
+            {
+              "auma": "odi, sielo esi blu.",
+              "english": "I heard that the sky is blue."
+            }
+          ]
+        },
+        {
+          "title": "Room for an accent",
+          "body": "Keep g hard, even in legi. Give j the opening sound of “judge” and y the opening sound of “yes”. A tapped or clearly spoken r works. Stress is still open in v19. Choose a rhythm that lets your listener hear each vowel.",
+          "examples": [
+            {
+              "auma": "legi",
+              "english": "Read · leh-ghee"
+            },
+            {
+              "auma": "roja",
+              "english": "Red · roh-jah"
+            },
+            {
+              "auma": "ya",
+              "english": "Yes · yah"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-sentences",
+      "title": "A sentence you can use",
+      "subtitle": "Start with a glass of water.",
+      "sections": [
+        {
+          "title": "Who does what?",
+          "body": "Name the person first, then the action. Add the thing the action concerns if there is one. You can stop after mi domi. With mi legi, you can go on to say what you read. The action word keeps its shape when the speaker changes.",
+          "examples": [
+            {
+              "auma": "mi domi.",
+              "english": "I sleep."
+            },
+            {
+              "auma": "mi legi libro.",
+              "english": "I read a book."
+            },
+            {
+              "auma": "mi voli akwa.",
+              "english": "I want water."
+            }
+          ]
+        },
+        {
+          "title": "Listen for no",
+          "body": "A small word before the verb changes what you should do next. Ask the question. Let the other person answer. Would you pour the water?",
+          "examples": [
+            {
+              "auma": "ka tu voli akwa?",
+              "english": "Do you want water?"
+            },
+            {
+              "auma": "mi no voli akwa.",
+              "english": "I don’t want water."
+            },
+            {
+              "auma": "mi voli teo, plisa.",
+              "english": "I want tea, please."
+            }
+          ]
+        },
+        {
+          "title": "Start again",
+          "body": "You can learn these lines on Day 1. Repeat a question when someone asks. If you hear kesi, stop and let the other person decide what happens next.",
+          "examples": [
+            {
+              "auma": "mi no komprende.",
+              "english": "I don’t understand."
+            },
+            {
+              "auma": "ripeta, plisa.",
+              "english": "Repeat, please."
+            },
+            {
+              "auma": "kesi!",
+              "english": "Stop!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-people",
+      "title": "Who is in “we”?",
+      "subtitle": "A single word tells your listener who you mean.",
+      "sections": [
+        {
+          "title": "Two friends meet a visitor",
+          "body": "You tell the visitor, “We’re going tomorrow.” Do you mean they are coming too? In Auma you choose the group when you speak. They still get to decide whether to come.",
+          "examples": [
+            {
+              "auma": "doma we anda.",
+              "english": "We’re going tomorrow, including you."
+            },
+            {
+              "auma": "doma mili anda.",
+              "english": "We’re going tomorrow, without you."
+            }
+          ]
+        },
+        {
+          "title": "Face the group",
+          "body": "Say the first line to a group of friends. Turn to someone else and report how those friends are doing. The vowel in the first word marks the change.",
+          "examples": [
+            {
+              "auma": "tuli esi bona.",
+              "english": "You are all well."
+            },
+            {
+              "auma": "tali esi bona.",
+              "english": "They are well."
+            }
+          ]
+        },
+        {
+          "title": "Who can say “our”?",
+          "body": "Use di to connect a person or thing with the one it belongs to. Say the first line to a fellow parent and the second to a visitor. Try it again with a different listener.",
+          "examples": [
+            {
+              "auma": "sinali di we esi hapi.",
+              "english": "Our children are happy. You’re included in “our”."
+            },
+            {
+              "auma": "sinali di mili esi hapi.",
+              "english": "Our children are happy. You’re outside “our”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-questions",
+      "title": "The missing piece",
+      "subtitle": "Ask about the cook, the dish or the time.",
+      "sections": [
+        {
+          "title": "In the kitchen",
+          "body": "Start with tu koka sopa, “You cook soup.” For a yes or no answer, keep that sentence and put ka in front. For a missing detail, lead with the question word instead. Notice what disappears when the cook or the dish is unknown.",
+          "examples": [
+            {
+              "auma": "ka tu koka sopa?",
+              "english": "Do you cook soup?"
+            },
+            {
+              "auma": "sapa koka sopa?",
+              "english": "Who cooks soup?"
+            },
+            {
+              "auma": "kosa tu koka?",
+              "english": "What do you cook?"
+            },
+            {
+              "auma": "kemo tu koka sopa?",
+              "english": "When do you cook soup?"
+            }
+          ]
+        },
+        {
+          "title": "A time or a reason?",
+          "body": "Kemo asks when. Keno asks why. Listen for m or n. Answer a “why” with porke, “because”. Use kwando to join two events in time.",
+          "examples": [
+            {
+              "auma": "keno tu esi trisa?",
+              "english": "Why are you sad?"
+            },
+            {
+              "auma": "mi esi trisa porke mi esi lasa.",
+              "english": "I’m sad because I’m tired."
+            },
+            {
+              "auma": "mi esi hapi kwando mi kanta.",
+              "english": "I’m happy when I sing."
+            }
+          ]
+        },
+        {
+          "title": "Two good answers",
+          "body": "Looking for the market? Ketu asks where. Here esi can go before or after the named subject. Both versions work. Keep this flexibility for location questions until you learn another pattern.",
+          "examples": [
+            {
+              "auma": "ketu esi merkato?",
+              "english": "Where is the market?"
+            },
+            {
+              "auma": "ketu merkato esi?",
+              "english": "Where is the market?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-time",
+      "title": "A meal in time",
+      "subtitle": "One verb can tell a story about yesterday or tomorrow.",
+      "sections": [
+        {
+          "title": "A place in time",
+          "body": "Kani means “eat”. Often the setting tells you when. If the timing matters, put pasa or fura before the verb. To say the meal did not happen, place no between the time marker and the action.",
+          "examples": [
+            {
+              "auma": "mi pasa kani.",
+              "english": "I ate."
+            },
+            {
+              "auma": "mi pasa no kani.",
+              "english": "I didn’t eat."
+            },
+            {
+              "auma": "mi fura kani.",
+              "english": "I will eat."
+            }
+          ]
+        },
+        {
+          "title": "How far along?",
+          "body": "Te puts the meal just behind you. Ven puts it just ahead. Suda places a completed meal before another point in the story. Say the time marker first when combining it with suda.",
+          "examples": [
+            {
+              "auma": "mi te kani.",
+              "english": "I just ate."
+            },
+            {
+              "auma": "mi ven kani.",
+              "english": "I’m about to eat."
+            },
+            {
+              "auma": "mi pasa suda kani.",
+              "english": "I had already eaten."
+            },
+            {
+              "auma": "mi fura suda kani.",
+              "english": "I will have eaten by then."
+            }
+          ]
+        },
+        {
+          "title": "A span or a starting point?",
+          "body": "Durante measures how long something lasts. En can locate a future event. Abi can describe a habit or an activity continuing over time. Ask which the speaker means if both would fit.",
+          "examples": [
+            {
+              "auma": "mi kuri durante un hori.",
+              "english": "I run for an hour."
+            },
+            {
+              "auma": "mi debe anda en du hori.",
+              "english": "I must go in two hours."
+            },
+            {
+              "auma": "mi abi lero auma durante tri semana.",
+              "english": "I’ve been learning Auma for three weeks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-intent",
+      "title": "What did you agree to?",
+      "subtitle": "Ability, desire and permission have different words.",
+      "sections": [
+        {
+          "title": "A walk together",
+          "body": "A friend invites you out. You may want to go and be unable to. You may be able to go and prefer to stay. Listen for the verb after no. Both answers deserve respect.",
+          "examples": [
+            {
+              "auma": "ka tu voli anda?",
+              "english": "Do you want to go?"
+            },
+            {
+              "auma": "mi no pude anda.",
+              "english": "I can’t go."
+            },
+            {
+              "auma": "mi no voli anda.",
+              "english": "I don’t want to go."
+            }
+          ]
+        },
+        {
+          "title": "When the answer is unclear",
+          "body": "Suppose someone says tu no debe anda. Do they mean you can stay home if you like, or that you are forbidden to go? Both readings are possible. Ask the speaker to choose before making plans. Version 19 leaves this construction open."
+        },
+        {
+          "title": "A group and a person",
+          "body": "Konsensa describes shared agreement. Konsento names consent. Permisa means permission. A group can settle on a plan while one person still has a choice to make. Ask them directly.",
+          "examples": [
+            {
+              "auma": "iti esi konsensa.",
+              "english": "This is a consensus."
+            },
+            {
+              "auma": "mi respeta konsento di tu.",
+              "english": "I respect your consent."
+            },
+            {
+              "auma": "ka mi teni permisa?",
+              "english": "Do I have permission?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-numbers",
+      "title": "Count a week",
+      "subtitle": "The same words tell you a number and name a day.",
+      "sections": [
+        {
+          "title": "Build a number",
+          "body": "Start with nula for zero and des for ten. Count from one to nine with un, du, tri, fo, han, sisa, seti, soka, suna. A digit before des counts tens. A digit after des counts ones. Stop at sento for one hundred.",
+          "examples": [
+            {
+              "auma": "des-du",
+              "english": "Twelve"
+            },
+            {
+              "auma": "du-des",
+              "english": "Twenty"
+            },
+            {
+              "auma": "tri-des-sisa",
+              "english": "Thirty-six"
+            },
+            {
+              "auma": "sisa-des-tri",
+              "english": "Sixty-three"
+            }
+          ]
+        },
+        {
+          "title": "Make a date",
+          "body": "Add the number to dina for the day of the week. Monday starts at one and Sunday ends at seven. Reverse the order to count days. Can you tell a friend how you feel on Friday?",
+          "examples": [
+            {
+              "auma": "un dina",
+              "english": "One day"
+            },
+            {
+              "auma": "dina-un",
+              "english": "Monday"
+            },
+            {
+              "auma": "mi esi lasa dina-han.",
+              "english": "I’m tired on Friday."
+            }
+          ]
+        },
+        {
+          "title": "How much more?",
+          "body": "Put the degree before the quality. Plu means more, min less, maks most and minim least. To name the standard in a comparison, introduce it with ke.",
+          "examples": [
+            {
+              "auma": "plu varma",
+              "english": "Hotter"
+            },
+            {
+              "auma": "min lasa",
+              "english": "Less tired"
+            },
+            {
+              "auma": "maks frida",
+              "english": "Coldest"
+            },
+            {
+              "auma": "plu forta ke penso",
+              "english": "Stronger than thought"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-direction",
+      "title": "Follow the book",
+      "subtitle": "Track a gift from one pair of hands to another.",
+      "sections": [
+        {
+          "title": "The gift changes hands",
+          "body": "Picture your friend giving you a book. Say it once starting with your friend, then again starting with the book. In the second line esi and the ending -iva put the gift first. The root dona stays whole. The passive leaves the time unspecified.",
+          "examples": [
+            {
+              "auma": "ami di mi dona libro a mi.",
+              "english": "My friend gives me a book."
+            },
+            {
+              "auma": "libro esi dona-iva a mi par ami di mi.",
+              "english": "A book is given to me by my friend."
+            }
+          ]
+        },
+        {
+          "title": "Turn it around",
+          "body": "Look for the little word a before the recipient. Par identifies the person acting. Watch what happens when the people switch places. You can also leave the person unnamed.",
+          "examples": [
+            {
+              "auma": "libro esi dona-iva a ami di mi par mi.",
+              "english": "A book is given to my friend by me."
+            },
+            {
+              "auma": "sopa esi koka-iva.",
+              "english": "Soup is cooked."
+            }
+          ]
+        },
+        {
+          "title": "Now follow a photo",
+          "body": "Mi subi foto says a photo is being transferred. It leaves a practical question open. Which way did it go? De gives the source and a gives the destination.",
+          "examples": [
+            {
+              "auma": "mi subi foto de reta.",
+              "english": "I download a photo from the network."
+            },
+            {
+              "auma": "mi subi foto a reta.",
+              "english": "I upload a photo to the network."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-families",
+      "title": "Look up the whole word",
+      "subtitle": "How a friend becomes a family and laughter turns into rice.",
+      "sections": [
+        {
+          "title": "A familiar family",
+          "body": "An ending can help you recognize a word. In this family, -isto points to a person and -tano to a place. Notice how much of lero survives in each one.",
+          "examples": [
+            {
+              "auma": "lero",
+              "english": "Learn or study"
+            },
+            {
+              "auma": "leristo",
+              "english": "Learner or student"
+            },
+            {
+              "auma": "lerotano",
+              "english": "School or learning place"
+            }
+          ]
+        },
+        {
+          "title": "Two friends at home",
+          "body": "Sina and sinali give you a child and children. It is tempting to do the same with ami, “friend”. But amili already means family. To name a pair, use a number with the bare noun.",
+          "examples": [
+            {
+              "auma": "du ami esi en tomo.",
+              "english": "Two friends are at home."
+            },
+            {
+              "auma": "amili di mi esi bona.",
+              "english": "My family is well."
+            }
+          ]
+        },
+        {
+          "title": "A surprise at dinner",
+          "body": "Forta means strong and fortao names strength. Try that pattern on risa, “laughter”, and you may end up at the dinner table. Look up the complete form before inventing a meaning. The community can explore new forms in the Garden.",
+          "examples": [
+            {
+              "auma": "risa",
+              "english": "Laughter"
+            },
+            {
+              "auma": "risao",
+              "english": "Rice"
+            },
+            {
+              "auma": "sora",
+              "english": "Sound"
+            },
+            {
+              "auma": "sorao",
+              "english": "Hope"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-sources",
+      "title": "How do you know?",
+      "subtitle": "Four people, one sky, four ways of knowing.",
+      "sections": [
+        {
+          "title": "Change only the first word",
+          "body": "On Day 54 you meet four optional source markers. Choose one and put it before the claim. In writing, follow it with a comma. Keep the sky the same and change the speaker’s access to it.",
+          "examples": [
+            {
+              "auma": "nuna, sielo esi blu.",
+              "english": "I see that the sky is blue."
+            },
+            {
+              "auma": "odi, sielo esi blu.",
+              "english": "I hear that the sky is blue."
+            },
+            {
+              "auma": "padi, sielo esi blu.",
+              "english": "I infer that the sky is blue."
+            },
+            {
+              "auma": "intu, sielo esi blu.",
+              "english": "I have a hunch that the sky is blue."
+            }
+          ]
+        },
+        {
+          "title": "What can you see?",
+          "body": "Imagine a room with no windows. Which line could you honestly say from inside? The first denies a color. The second says the sky is out of view.",
+          "examples": [
+            {
+              "auma": "nuna, sielo no esi blu.",
+              "english": "I see that the sky isn’t blue."
+            },
+            {
+              "auma": "mi no vela sielo.",
+              "english": "I don’t see the sky."
+            }
+          ]
+        },
+        {
+          "title": "When a story travels",
+          "body": "You can see the sky. A friend has told you where another person is. Give each claim its own sentence so the listener can follow the change of source. They can still ask when you looked and who told you.",
+          "examples": [
+            {
+              "auma": "nuna, sielo esi blu. odi, ta esi en tomo.",
+              "english": "I see that the sky is blue. I hear that they’re at home."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vision": [
+    {
+      "id": "vision-origins",
+      "title": "A language between us",
+      "subtitle": "What if two strangers could both be beginners?",
+      "sections": [
+        {
+          "title": "The first minute",
+          "body": "Imagine meeting someone who speaks none of your languages. One of you points to a cup. The other offers water. A pause, a shake of the head, a second try. By the time the tea arrives, you have learned something precise about each other. Auma begins with exchanges that small.",
+          "examples": [
+            {
+              "auma": "salama!",
+              "english": "Hello!"
+            },
+            {
+              "auma": "mi voli teo, plisa.",
+              "english": "I want tea, please."
+            }
+          ]
+        },
+        {
+          "title": "The gift of Esperanto",
+          "body": "In 1887, L. L. Zamenhof published the first book of Esperanto. His invitation still has power. Two people can learn a language together and keep speaking the languages they grew up with. Auma carries that hope into a world where the third voice in a conversation might belong to a machine."
+        },
+        {
+          "title": "What we notice",
+          "body": "Auma asks a question about habit. If your language makes you choose whether “we” includes the person in front of you, will you remember to make room for them? The answer lives in the next invitation you give."
+        }
+      ]
+    },
+    {
+      "id": "vision-name",
+      "title": "The first light",
+      "subtitle": "Six words the community has chosen to protect.",
+      "sections": [
+        {
+          "title": "Say the name slowly",
+          "body": "Auma holds two meanings in the dictionary, “dawn” and “soul-together”. Listen for au, spirit or breath, and ma, the principle of joining. Imagine two people awake before sunrise, watching the same sky. That image is one way into the name.",
+          "examples": [
+            {
+              "auma": "au esi en mi.",
+              "english": "Spirit or breath is in me."
+            },
+            {
+              "auma": "mi senti ma.",
+              "english": "I feel the joining principle."
+            }
+          ]
+        },
+        {
+          "title": "A greeting and a question",
+          "body": "Salama offers hello and carries a wish for peace. Kira names consciousness or living knowledge. When a learner says the line below, ask what being conscious means to them. Two people may share a sentence and give very different answers.",
+          "examples": [
+            {
+              "auma": "auma esi lingwa di kira.",
+              "english": "Auma is the language of consciousness."
+            }
+          ]
+        },
+        {
+          "title": "What we owe each other",
+          "body": "Ubuntu completes the six sacred entries. Auma teaches a short gloss, “I am because we are”. It is an invitation to learn from people who live with this word in their own languages. A single English line can only offer a starting point."
+        }
+      ]
+    },
+    {
+      "id": "vision-trust",
+      "title": "When Auma speaks",
+      "subtitle": "A teacher should be able to tell you where an answer came from.",
+      "sections": [
+        {
+          "title": "A photograph of yesterday",
+          "body": "A friend sends a picture of a blue sky. Today the shutters are closed. You know what the photograph shows. What can you say about the weather now? A useful teacher gives you room to leave that question unanswered.",
+          "examples": [
+            {
+              "auma": "mi no sabe.",
+              "english": "I don’t know."
+            },
+            {
+              "auma": "mi no komprende.",
+              "english": "I don’t understand."
+            }
+          ]
+        },
+        {
+          "title": "Keep the speaker in the story",
+          "body": "The name Auma belongs to both the language and its AI teacher. If a learner says they saw someone in the park, the teacher can quote them. Reading that sentence gives the teacher no view of the park. A source marker tells us what a speaker claims. We still need evidence to check it.",
+          "examples": [
+            {
+              "auma": "nuna, ta esi en parko.",
+              "english": "I see that they are in the park."
+            },
+            {
+              "auma": "odi, ta esi en parko.",
+              "english": "I hear that they are in the park."
+            }
+          ]
+        },
+        {
+          "title": "The shape of a good correction",
+          "body": "If you ask Auma how to say “we”, a question can be the best reply. Does that include your listener? A teacher can show two possibilities, explain the difference and let you choose the one you meant. That is the kind of intelligence we want beside us."
+        }
+      ]
+    },
+    {
+      "id": "vision-commons",
+      "title": "A language that can grow",
+      "subtitle": "From a word two people need to a change everyone can read.",
+      "sections": [
+        {
+          "title": "Three places for a word",
+          "body": "The seed core protects the forms and meanings people rely on, including pronouns, numbers and sacred roots. The living canon holds the accepted language for each edition. The Community Garden gives new expressions a place to be tried, questioned and revised."
+        },
+        {
+          "title": "Try it at a market",
+          "body": "You want one bag. You know the words for luggage and parcel. Can you describe what you want well enough for the seller to pick it out? Try it twice, changing roles. If the same misunderstanding survives, bring a made-up example to the Garden. A group can compare a phrase, a new meaning and a new word.",
+          "examples": [
+            {
+              "auma": "bagajo",
+              "english": "Luggage or baggage"
+            },
+            {
+              "auma": "paketo",
+              "english": "Package or parcel"
+            }
+          ]
+        },
+        {
+          "title": "Keep an earlier speaker welcome",
+          "body": "A returning learner may remember kira as “want”. Today that meaning belongs to voli. Explain the change and give the learner another turn. Each accepted change needs a reason, a record of the old wording and a path for people who learned it. People decide what enters the next edition."
+        },
+        {
+          "title": "Pass it on",
+          "body": "Version 19 holds 1,086 entries and 84 days of practice. The language materials are shared under CC BY-SA 4.0. You can adapt and share them with credit, a note of your changes and the same license. To start today, teach one line to someone you care about. Wait for their answer.",
+          "examples": [
+            {
+              "auma": "auma esi dona-iva a tuli.",
+              "english": "Auma is given to you all."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+// Run with Node 24 and jsdom 29. Test the distributable as a user would open it.
+// jsdom lacks scrolling and modal methods. Simulate only their effects on focus-free UI state.
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {createRequire} from 'node:module'
+import {bundle} from './build.mjs'
+
+const {JSDOM, VirtualConsole}=createRequire(import.meta.url)('jsdom')
+const html=readFileSync(new URL('Auma-Lingwa.html',import.meta.url),'utf8')
+const canon=JSON.parse(readFileSync(new URL('../v19.0/auma-canon-v19.json',import.meta.url),'utf8'))
+const key='auma.lingwa.v19.study'
+const dayID=d=>'day-'+String(d).padStart(2,'0')
+
+function open(t, {saved,day=21000,blocked=false,hash=''}={}){
+  const errors=[], requests=[], virtualConsole=new VirtualConsole()
+  virtualConsole.on('jsdomError',error=>errors.push(error.message))
+  const dom=new JSDOM(html,{
+    url:'https://lingwa.invalid/'+hash,runScripts:'dangerously',virtualConsole,
+    beforeParse(w){
+      w.scrollTo=()=>{}
+      w.HTMLDialogElement.prototype.showModal ??= function(){this.open=true}
+      w.HTMLDialogElement.prototype.close ??= function(){this.open=false}
+      w.Date.now=()=>day*86400000
+      w.fetch=w.navigator.sendBeacon=w.XMLHttpRequest.prototype.open=(url)=>requests.push(String(url))
+      if(blocked) Object.defineProperty(w,'localStorage',{get(){throw Error('storage unavailable')}})
+      else {
+        w.localStorage.setItem('older-edition','unchanged')
+        if(saved) w.localStorage.setItem(key,saved)
+      }
+    }
+  })
+  const w=dom.window, one=s=>w.document.querySelector(s), all=s=>[...w.document.querySelectorAll(s)]
+  const text=s=>one(s)?.textContent.trim()
+  const raw=()=>w.localStorage.getItem(key)
+  const state=()=>JSON.parse(raw())
+  const click=s=>{
+    const button=one(s)
+    assert.ok(button,'Missing control '+s)
+    assert.ok(!button.disabled,'Inactive control '+s)
+    button.click()
+    assert.deepEqual(errors,[])
+  }
+  const act=id=>click('[data-do="'+id+'"]')
+  const drill=id=>click('[data-drill="'+id+'"]')
+  const input=(s,q)=>{
+    one(s).value=q
+    one(s).dispatchEvent(new w.Event('input',{bubbles:true}))
+  }
+  const go=id=>assert.equal(w.Lingwa.openRecord(id),true,id)
+  t.after(()=>{
+    try{
+      assert.deepEqual(errors,[])
+      assert.deepEqual(requests,[])
+      if(!blocked) assert.equal(w.localStorage.getItem('older-edition'),'unchanged')
+    }finally{w.close()}
+  })
+  assert.deepEqual(errors,[])
+  assert.equal(w.Lingwa.edition,'canon-v19')
+  return {w,one,all,text,click,go,act,drill,input,raw,state}
+}
+
+test('the shipped file reproduces the locked edition and navigation has no study side effects',t=>{
+  assert.ok(html===bundle(),'Rebuild app/Auma-Lingwa.html')
+  const {w,all,text,act,go,raw}=open(t)
+  assert.equal(all('script[src], iframe, link[rel="stylesheet"], img:not([src^="data:"])').length,0)
+  assert.equal(all('.node').length,7)
+  act('weeks')
+  assert.equal(all('.weeks button').length,12)
+  act('week:11')
+  act('select:84')
+  assert.equal(text('.peek h2'),canon.journey[83].title)
+  for(const item of canon.journey){
+    go(dayID(item.dayNumber))
+    assert.ok(text('#view').includes(item.title),item.title)
+  }
+  for(const id of ['day-00','day-85','day-2','nonexistent',null]){
+    assert.equal(w.Lingwa.openRecord(id),false)
+  }
+  assert.ok(text('#view').includes(canon.journey[83].title))
+  go('first-lesson')
+  w.Lingwa.setActive(false)
+  act('continue')
+  w.Lingwa.setActive(true)
+  assert.equal(raw(),null)
+})
+
+test('Day 1 resumes on reload, gives feedback and completes only through the finish button',t=>{
+  const first=open(t)
+  first.click('.peek .primary')
+  first.act('continue')
+  first.act('continue')
+  const ui=open(t,{saved:first.raw()})
+  ui.click('.peek .primary')
+  let retried=false
+  for(const step of canon.lessons[1].slice(2)){
+    if(step.type==='word')assert.equal(ui.text('.bigword'),step.word)
+    if(step.type==='explain')assert.equal(ui.text('.lessoncard h2'),step.title)
+    if(step.type==='quiz'){
+      assert.equal(ui.one('[data-do="continue"]').disabled,true)
+      if(!retried){
+        ui.act('pick:'+((step.correctIndex+1)%step.options.length))
+        assert.equal(ui.all('.incorrect').length,1)
+        ui.act('retry')
+        retried=true
+      }
+      ui.act('pick:'+step.correctIndex)
+      assert.ok(ui.text('.feedback').includes(step.explanation))
+    }
+    ui.act('continue')
+  }
+  assert.ok(retried)
+  assert.equal(Object.keys(ui.state().seen).length,13)
+  assert.deepEqual(ui.state().done,[])
+  ui.act('reveal')
+  assert.ok(ui.text('.lessoncard').includes(canon.practice_v19.partnerDays[0].model))
+  ui.act('complete')
+  assert.deepEqual(ui.state().done,[1])
+  const again=open(t,{saved:ui.raw()})
+  assert.equal(again.text('.peek h2'),canon.journey[1].title)
+  assert.equal(again.all('.node.done').length,1)
+})
+
+test('optional Day 82, saved words and a scheduled review stay separate from previews',t=>{
+  const ui=open(t,{hash:'#day-82'})
+  assert.equal(ui.text('.lessoncard h2'),'Mathematics')
+  ui.act('optional')
+  assert.equal(ui.text('.lessoncard h2'),canon.lessons[82][0].title)
+  ui.act('optional')
+  assert.equal(ui.text('.lessoncard h2'),'Mathematics')
+  ui.go('day-01')
+  for(let i=0;i<3;i++)ui.act('continue')
+  const token=canon.lessons[1][2].word
+  ui.go('practice')
+  assert.equal(ui.one('[data-drill="due"]'),null)
+  const before=ui.raw()
+  ui.drill('preview')
+  ui.drill('reveal')
+  ui.drill('got')
+  assert.equal(ui.raw(),before)
+  const next=open(t,{saved:before,day:21001})
+  next.go('practice')
+  next.drill('due')
+  assert.equal(next.text('.face'),token)
+  next.drill('reveal')
+  next.drill('got')
+  assert.deepEqual(next.state().reviews[token],{day:21001,stage:1})
+  assert.deepEqual(next.state().done,[])
+})
+
+test('English and Auma lookup, saved word persistence, tutor clarification and private queries',t=>{
+  const ui=open(t)
+  ui.go('lexicon')
+  ui.input('#query','dawn')
+  ui.act('word:auma')
+  assert.equal(ui.text('#modal-title'),'auma')
+  ui.click('#modal [data-do="star:auma"]')
+  assert.equal(ui.one('#modal .saveword').getAttribute('aria-pressed'),'true')
+  assert.equal(ui.one('.wordrow .saveword').getAttribute('aria-pressed'),'true')
+  assert.match(ui.text('[data-do="filterStars"]'),/Saved · 1/)
+  ui.act('close')
+  assert.deepEqual(ui.state().stars,['auma'])
+  const next=open(t,{saved:ui.raw()})
+  next.go('dictionary')
+  next.input('#query','auma')
+  next.act('filterStars')
+  assert.equal(next.all('.wordrow').length,1)
+  assert.equal(next.one('.wordrow .saveword').getAttribute('aria-pressed'),'true')
+  next.act('word:auma')
+  next.click('#modal [data-do="star:auma"]')
+  assert.equal(next.one('#modal .saveword').getAttribute('aria-pressed'),'false')
+  assert.match(next.text('[data-do="filterStars"]'),/Saved · 0/)
+  next.act('close')
+  assert.equal(next.all('.wordrow').length,0)
+  const before=next.raw()
+  next.click('#ask')
+  next.act('ask:we')
+  assert.match(next.text('#reply'),/listener/)
+  assert.match(next.text('#reply'),/mili/)
+  next.input('#question','private sample')
+  next.click('#tutor-form button')
+  assert.ok(next.text('#reply'))
+  assert.equal(next.raw(),before)
+})
+
+test('reading, conversations, Codex, Vision and external media are available on demand',t=>{
+  const ui=open(t)
+  for(const [page,n] of [['stories',8],['conversations',16]]){
+    ui.go(page)
+    assert.equal(ui.all('[data-drill^="open-"]').length,n)
+    for(let i=0;i<n;i++){
+      ui.drill('open-'+i)
+      assert.ok(ui.all('.reader details').length)
+      ui.drill('english')
+      assert.equal(ui.all('.reader details:not([open])').length,0)
+      ui.drill('hub')
+    }
+  }
+  ui.go('phrases')
+  assert.equal(ui.all('.drill article').length,14)
+  for(const [page,n] of [['codex',10],['vision',4]]){
+    ui.go(page)
+    const chapters=ui.all('.chapters button').map(b=>b.dataset.go)
+    assert.equal(chapters.length,n)
+    for(const id of chapters){
+      ui.go(id)
+      assert.ok(ui.text('.article'))
+    }
+  }
+  ui.go('media')
+  const links=ui.all('main a').map(a=>a.href)
+  assert.ok(links.includes('https://www.aumara.xyz/assets/auma/grammar-prevents-lying.m4a'))
+  assert.ok(links.includes('https://www.youtube.com/watch?v=mcX1OF7fEas'))
+  assert.equal(ui.raw(),null)
+})
+
+test('session-only lessons work when browser storage is unavailable',t=>{
+  const ui=open(t,{blocked:true})
+  ui.go('day-03')
+  ui.act('continue')
+  ui.go('journey')
+  assert.match(ui.text('#save-state'),/session/i)
+  assert.match(ui.text('.peek .primary'),/resume/i)
+})
+
+test('all 1,630 steps reach their own partner exercise, including the opt-in material',t=>{
+  const ui=open(t)
+  let cards=0, quizzes=0, steps=0
+  for (let d=1;d<=84;d++){
+    ui.go(dayID(d))
+    if(d===82)ui.act('optional')
+    for(const step of canon.lessons[d]){
+      if(step.type==='quiz'){
+        ui.act('pick:'+step.correctIndex)
+        assert.equal(ui.all('.correct').length,1)
+        quizzes++
+      }
+      if(step.type==='word'){
+        assert.equal(ui.text('.bigword'),step.word)
+        cards++
+      }
+      ui.act('continue')
+      steps++
+    }
+    ui.act('reveal')
+    assert.ok(ui.text('main').includes(canon.practice_v19.partnerDays[d-1].model))
+    ui.act('complete')
+  }
+  assert.deepEqual({steps,cards,quizzes},{steps:1630,cards:985,quizzes:375})
+  assert.equal(ui.state().done.length,84)
+  assert.equal(Object.keys(ui.state().seen).length,984)
+})

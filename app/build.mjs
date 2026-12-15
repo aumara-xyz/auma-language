@@ -1,0 +1,51 @@
+// No third-party build tools, analytics, font CDN or runtime API.
+import {readFileSync,writeFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {fileURLToPath} from 'node:url'
+import {strict as assert} from 'node:assert'
+import {resolve} from 'node:path'
+const bytes = name=>readFileSync(new URL(name,import.meta.url))
+const read = name=>bytes(name).toString('utf8')
+const sha = buffer=>createHash('sha256').update(buffer).digest('hex')
+export function bundle(){
+  const manifest=JSON.parse(read('../CURRENT.json'))
+  assert.equal(manifest.canonVersion,'canon-v19')
+  assert.equal(manifest.status,'locked')
+  const load=(path,digest)=>{
+    const b=bytes('../'+path)
+    assert.equal(sha(b),digest,'Edition changed: '+path)
+    return JSON.parse(b)
+  }
+  const canon=load(manifest.canon,manifest.canonSha256)
+  const {readers}=load(manifest.readers,manifest.readersSha256)
+  const book=JSON.parse(read('content.json'))
+  const {journey,lessons,vocab,practice_v19:practice,grammarReference_v19:{cases}}=canon
+  assert.equal(journey.length,84)
+  assert.equal(practice.partnerDays.length,84)
+  assert.equal(vocab.length,1086)
+  assert.equal(readers.length,8)
+  const data={journey,lessons,vocab,practice,cases,readers,book}
+  const files={
+    digest:manifest.canonSha256,
+    ocean:bytes('assets/ocean.webp').toString('base64'),
+    sky:bytes('assets/sky.webp').toString('base64'),
+    night:bytes('assets/night.webp').toString('base64'),
+    mark:bytes('assets/trefoil.webp').toString('base64'),
+    css:read('style.css')+'\n'+read('practice.css'),
+    data:JSON.stringify(data).replaceAll('<','\\u003c'),
+    js:['icons.js','app.js','study.js','practice.js','reference.js','start.js'].map(name=>read(name)).join('\n')
+  }
+  const template=read('shell.html').replace('/* STYLE */',()=>files.css)
+  return template.replace(/%%(\w+)%%/g,(_,key)=>{
+    assert.ok(files[key],key)
+    return files[key]
+  })
+}
+if(process.argv[1] && fileURLToPath(import.meta.url)===resolve(process.argv[1])){
+  const file=new URL('Auma-Lingwa.html',import.meta.url)
+  const html=bundle()
+  if(process.argv.includes('--check')){
+    assert.equal(sha(html),sha(readFileSync(file)),'Run node app/build.mjs to regenerate the standalone app.')
+  } else writeFileSync(file,html)
+  console.log('Auma-Lingwa.html', Buffer.byteLength(html),'bytes',sha(html))
+}
