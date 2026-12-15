@@ -1,0 +1,2706 @@
+{
+  "version": "19.0-candidate",
+  "base": "canon-v18-candidate",
+  "scope": "Teaching guidance only. Check the vocabulary first. All evidence pointers address frozen historical files.",
+  "groups": [
+    {
+      "id": "sense.reply",
+      "title": "A question and a complete answer",
+      "tokens": [
+        "ka",
+        "ya",
+        "no"
+      ],
+      "guide": "Ka fronts a yes/no question. Ya affirms. No negates a predicate. For a negative question, say the complete answer so the listener can hear exactly which claim you mean.",
+      "examples": [
+        {
+          "auma": "ka tu no esi bona?",
+          "english": "Are you not well?"
+        },
+        {
+          "auma": "mi esi bona",
+          "english": "I am well."
+        },
+        {
+          "auma": "mi no esi bona",
+          "english": "I am not well."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/10",
+        "v18.0/auma-canon-v18.json#/lessons/1/12",
+        "v18.0/auma-canon-v18.json#/lessons/1/13",
+        "v18.0/auma-canon-v18.json#/lessons/1/15",
+        "v18.0/auma-canon-v18.json#/lessons/1/20"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which word in mi … esi bona makes the answer negative?",
+        "answers": [
+          "no"
+        ],
+        "feedback": "Put no before esi. If the listener is unsure, repeat the complete answer."
+      },
+      "reviewAfterDay": 1
+    },
+    {
+      "id": "sense.tens",
+      "title": "Twelve or twenty?",
+      "tokens": [
+        "du",
+        "des",
+        "du-des"
+      ],
+      "guide": "The order of the same two components distinguishes adding two to ten from counting two tens. Keep the hyphen visible on a number card.",
+      "examples": [
+        {
+          "auma": "des",
+          "english": "Ten."
+        },
+        {
+          "auma": "du",
+          "english": "Two."
+        },
+        {
+          "auma": "du-des",
+          "english": "Twenty."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/2/3",
+        "v18.0/auma-canon-v18.json#/lessons/2/12",
+        "v18.0/auma-canon-v18.json#/lessons/2/17",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/numberReference"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Choose the form for exactly two tens.",
+        "answers": [
+          "du-des"
+        ],
+        "feedback": "Say du before des for two tens. In the opposite order, des-du gives twelve."
+      },
+      "reviewAfterDay": 2
+    },
+    {
+      "id": "sense.person",
+      "title": "One person or several?",
+      "tokens": [
+        "ta",
+        "tali",
+        "tuli",
+        "tu"
+      ],
+      "guide": "English “they” may refer to one person or a group. Addressing a group and describing a group are different acts. Do not infer gender.",
+      "examples": [
+        {
+          "auma": "ta esi bona",
+          "english": "That person is well."
+        },
+        {
+          "auma": "tali esi bona",
+          "english": "They are well, as a group."
+        },
+        {
+          "auma": "ka tuli esi bona?",
+          "english": "Are all of you well?"
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/4",
+        "v18.0/auma-canon-v18.json#/lessons/3/3",
+        "v18.0/auma-canon-v18.json#/lessons/3/4",
+        "v18.0/auma-canon-v18.json#/lessons/4/19"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "You are speaking directly to two friends. Which pronoun addresses both?",
+        "answers": [
+          "tuli"
+        ],
+        "feedback": "Use tuli when they are listening to you. Use tali when talking about them."
+      },
+      "reviewAfterDay": 3
+    },
+    {
+      "id": "sense.feel",
+      "title": "Being and feeling",
+      "tokens": [
+        "esi",
+        "senti"
+      ],
+      "guide": "The speaker may report how something feels or describe a state. Both can express a real experience. Ask for the intended perspective instead of grading an English adjective in isolation.",
+      "examples": [
+        {
+          "auma": "mi esi hapi",
+          "english": "I am happy."
+        },
+        {
+          "auma": "mi senti hapi",
+          "english": "I feel happy."
+        },
+        {
+          "auma": "ka tu senti bona?",
+          "english": "Do you feel well?"
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/8",
+        "v18.0/auma-canon-v18.json#/lessons/4/1",
+        "v18.0/auma-canon-v18.json#/lessons/4/11"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which verb explicitly reports a feeling?",
+        "answers": [
+          "senti"
+        ],
+        "feedback": "An exercise can test senti by asking for “I feel”. The word “happy” alone does not select a verb."
+      },
+      "reviewAfterDay": 4
+    },
+    {
+      "id": "sense.drink",
+      "title": "Wanting, drinking, giving",
+      "tokens": [
+        "voli",
+        "beva",
+        "dona"
+      ],
+      "guide": "A request for water says nothing about whether the speaker has drunk it or received it. Use the same object while switching the action.",
+      "examples": [
+        {
+          "auma": "mi voli akwa",
+          "english": "I want water."
+        },
+        {
+          "auma": "mi beva akwa",
+          "english": "I drink water."
+        },
+        {
+          "auma": "tu dona akwa",
+          "english": "You give water."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/5/4",
+        "v18.0/auma-canon-v18.json#/lessons/5/8",
+        "v18.0/auma-canon-v18.json#/lessons/5/10"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A guest describes a desire for water. Which verb conveys the desire?",
+        "answers": [
+          "voli"
+        ],
+        "feedback": "Listen for who is acting. The person who wants water may be different from the one who gives it."
+      },
+      "reviewAfterDay": 5
+    },
+    {
+      "id": "sense.choice",
+      "title": "An invitation leaves room for refusal",
+      "tokens": [
+        "invita",
+        "voli",
+        "rifuza",
+        "ya",
+        "no"
+      ],
+      "guide": "A desire, an invitation and the listener’s response each belong to a particular speaker. In response to a negative or compound question, repeating a complete clause makes the intended polarity audible.",
+      "examples": [
+        {
+          "auma": "mi invita tu",
+          "english": "I invite you."
+        },
+        {
+          "auma": "mi rifuza iti",
+          "english": "I refuse this."
+        },
+        {
+          "auma": "mi no voli iti",
+          "english": "I do not want this."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/13",
+        "v18.0/auma-canon-v18.json#/lessons/1/15",
+        "v18.0/auma-canon-v18.json#/lessons/5/1",
+        "v18.0/auma-canon-v18.json#/lessons/7/15",
+        "v18.0/auma-canon-v18.json#/lessons/7/16"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A speaker declines the invitation with an explicit verb. Which word does that work?",
+        "answers": [
+          "rifuza"
+        ],
+        "feedback": "No explanation of the refusal is needed. A bare yes to a different question gives no answer here."
+      },
+      "reviewAfterDay": 7
+    },
+    {
+      "id": "sense.location",
+      "title": "At the market or going there?",
+      "tokens": [
+        "en",
+        "a"
+      ],
+      "guide": "En locates a person or activity. A names a direction or destination. The market can be a destination without being the speaker’s present location.",
+      "examples": [
+        {
+          "auma": "mi esi en merkato",
+          "english": "I am at the market."
+        },
+        {
+          "auma": "mi anda a merkato",
+          "english": "I am going to the market."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/8/2",
+        "v18.0/auma-canon-v18.json#/lessons/8/3",
+        "v18.0/auma-canon-v18.json#/lessons/8/4",
+        "v18.0/auma-canon-v18.json#/lessons/8/16"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "You are already at the market. Complete mi esi … merkato.",
+        "answers": [
+          "en"
+        ],
+        "feedback": "Use a for the destination in mi anda a merkato. The phrase en merkato locates you at the market."
+      },
+      "reviewAfterDay": 8
+    },
+    {
+      "id": "sense.calendar",
+      "title": "Tomorrow changes with the day",
+      "tokens": [
+        "hodi",
+        "doma",
+        "yesta",
+        "nau"
+      ],
+      "guide": "Hodi, doma and yesta depend on the day of speaking. Nau picks out the current moment. A copied message can lose that point of reference.",
+      "examples": [
+        {
+          "auma": "hodi mi esi en tomo",
+          "english": "Today I am at home."
+        },
+        {
+          "auma": "doma mi anda a merkato",
+          "english": "Tomorrow I am going to the market."
+        },
+        {
+          "auma": "yesta mi esi en parko",
+          "english": "Yesterday I was in the park."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/6/4",
+        "v18.0/auma-canon-v18.json#/lessons/6/5",
+        "v18.0/auma-canon-v18.json#/lessons/9/1",
+        "v18.0/auma-canon-v18.json#/lessons/9/5",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/unmarkedTense"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "An undated note promises a visit doma. Does that mean the day after you found it?",
+        "answers": [],
+        "feedback": "Ask when the writer spoke or wrote. Tomorrow is relative to that day."
+      },
+      "reviewAfterDay": 9
+    },
+    {
+      "id": "sense.connect",
+      "title": "Two, either, or a condition?",
+      "tokens": [
+        "e",
+        "o",
+        "si"
+      ],
+      "guide": "E joins items or actions. O presents alternatives. Si introduces a condition. The word for “or” alone does not establish whether both choices are available.",
+      "examples": [
+        {
+          "auma": "mi voli akwa e pano",
+          "english": "I want water and bread."
+        },
+        {
+          "auma": "mi voli akwa o pano",
+          "english": "I want water or bread."
+        },
+        {
+          "auma": "si tu esi lasa, tu domi",
+          "english": "If you are tired, you sleep."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/11/1",
+        "v18.0/auma-canon-v18.json#/lessons/11/2",
+        "v18.0/auma-canon-v18.json#/lessons/11/5",
+        "v18.0/auma-canon-v18.json#/lessons/11/8"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Both items are wanted. Complete mi voli akwa … pano.",
+        "answers": [
+          "e"
+        ],
+        "feedback": "If you only hear o, ask whether both may be chosen when it matters."
+      },
+      "reviewAfterDay": 11
+    },
+    {
+      "id": "sense.withdraw",
+      "title": "Step back or return?",
+      "tokens": [
+        "retiro",
+        "retorna",
+        "subtena"
+      ],
+      "guide": "Withdrawing, returning to a place and expressing support are distinct actions. A step back does not promise a later return or cancel all past support.",
+      "examples": [
+        {
+          "auma": "mi retiro nau",
+          "english": "I step back now."
+        },
+        {
+          "auma": "mi retorna a tomo",
+          "english": "I return home."
+        },
+        {
+          "auma": "mi subtena tu",
+          "english": "I support you."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/19/15",
+        "v18.0/auma-canon-v18.json#/lessons/19/16",
+        "v18.0/auma-canon-v18.json#/lessons/19/17"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which verb explicitly describes going back home?",
+        "answers": [
+          "retorna"
+        ],
+        "feedback": "The stated destination helps distinguish returning home from stepping back."
+      },
+      "reviewAfterDay": 19
+    },
+    {
+      "id": "sense.find",
+      "title": "Searching and finding",
+      "tokens": [
+        "serka",
+        "trova",
+        "repari"
+      ],
+      "guide": "Describe an effort and its outcome separately. A search can end without success. Finding a problem also leaves the work of repair open.",
+      "examples": [
+        {
+          "auma": "mi serka libro",
+          "english": "I look for a book."
+        },
+        {
+          "auma": "mi trova libro",
+          "english": "I find a book."
+        },
+        {
+          "auma": "mi repari tomo",
+          "english": "I repair a house."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/24/5",
+        "v18.0/auma-canon-v18.json#/lessons/24/6",
+        "v18.0/auma-canon-v18.json#/lessons/24/7",
+        "v18.0/auma-canon-v18.json#/lessons/24/13",
+        "v18.0/auma-canon-v18.json#/lessons/26/5"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which verb reports a successful find?",
+        "answers": [
+          "trova"
+        ],
+        "feedback": "Serka reports looking. It says nothing about success."
+      },
+      "reviewAfterDay": 26
+    },
+    {
+      "id": "sense.ask",
+      "title": "A time, a reason, or a connector?",
+      "tokens": [
+        "kemo",
+        "keno",
+        "kwando",
+        "porke"
+      ],
+      "guide": "Kemo asks for a time. Keno asks for a reason. Kwando connects an event to another event in time. Porke introduces a reason. Retire the temporary question use of porke so a beginner need not unlearn it.",
+      "examples": [
+        {
+          "auma": "kemo tu beni?",
+          "english": "When are you coming?"
+        },
+        {
+          "auma": "keno tu beni?",
+          "english": "Why are you coming?"
+        },
+        {
+          "auma": "mi esi hapi kwando mi kanta",
+          "english": "I am happy when I sing."
+        },
+        {
+          "auma": "mi esi hapi porke tu esi en tomo",
+          "english": "I am happy because you are in the house."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/11/6",
+        "v18.0/auma-canon-v18.json#/lessons/11/7",
+        "v18.0/auma-canon-v18.json#/lessons/11/15",
+        "v18.0/auma-canon-v18.json#/lessons/29/5",
+        "v18.0/auma-canon-v18.json#/lessons/29/6",
+        "v18.0/auma-canon-v18.json#/lessons/29/10",
+        "v18.0/auma-canon-v18.json#/lessons/72/14",
+        "v17.0/auma-readers-v2.json#/readers/2/lines/4",
+        "v17.0/auma-readers-v2.json#/readers/2/lines/5"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "The speaker is asking for a reason, not a date. Which question word belongs first?",
+        "answers": [
+          "keno"
+        ],
+        "feedback": "The difference between kemo and keno changes what kind of answer the speaker needs."
+      },
+      "reviewAfterDay": 29
+    },
+    {
+      "id": "sense.help",
+      "title": "Help, rescue, and peace",
+      "tokens": [
+        "aida",
+        "salvara",
+        "salama"
+      ],
+      "guide": "Aida covers help broadly. Salvara is the candidate verb for physical rescue. Salama is a sacred greeting or peace. Avoid treating an uncertain word as a harmless greeting just because it looks familiar.",
+      "examples": [
+        {
+          "auma": "salama, ami",
+          "english": "Hello, friend."
+        },
+        {
+          "auma": "mi neda aida",
+          "english": "I need help."
+        },
+        {
+          "auma": "ta salvara mi",
+          "english": "That person rescues me."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/14",
+        "v18.0/auma-canon-v18.json#/lessons/13/17",
+        "v18.0/auma-canon-v18.json#/lessons/17/17",
+        "v18.0/auma-canon-v18.json#/lessons/30/6"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which word was proposed specifically for rescue from physical danger?",
+        "answers": [
+          "salvara"
+        ],
+        "feedback": "Keep the physical scope. No digital save command follows from it. This contrast has no emergency listening validation."
+      },
+      "reviewAfterDay": 30
+    },
+    {
+      "id": "sense.rough",
+      "title": "Near, at least, almost",
+      "tokens": [
+        "aproksime",
+        "almena",
+        "kasi"
+      ],
+      "guide": "A rough estimate can fall on either side of the stated value. A lower bound includes the named amount. Almost describes approaching the target without reaching it.",
+      "examples": [
+        {
+          "auma": "aproksime des",
+          "english": "About ten."
+        },
+        {
+          "auma": "almena des",
+          "english": "At least ten."
+        },
+        {
+          "auma": "kasi des",
+          "english": "Almost ten."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/31/10",
+        "v18.0/auma-canon-v18.json#/lessons/31/19",
+        "v18.0/auma-canon-v18.json#/lessons/31/20"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which modifier expresses a minimum allowing a larger amount?",
+        "answers": [
+          "almena"
+        ],
+        "feedback": "Ask for an exact count when an estimate or a lower bound is insufficient."
+      },
+      "reviewAfterDay": 31
+    },
+    {
+      "id": "sense.span",
+      "title": "For two hours or in two hours?",
+      "tokens": [
+        "durante",
+        "en",
+        "ante",
+        "pos"
+      ],
+      "guide": "Durante measures the span of an activity. In a scheduling context en can locate it after a delay. Ante and pos order events. Say what marks the beginning of a delay if the starting point matters.",
+      "examples": [
+        {
+          "auma": "mi anda durante du hori",
+          "english": "I walk for two hours."
+        },
+        {
+          "auma": "mi debe anda en du hori",
+          "english": "I must walk in two hours."
+        },
+        {
+          "auma": "pos pluva, mi anda",
+          "english": "After the rain, I walk."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/9/2",
+        "v18.0/auma-canon-v18.json#/lessons/9/3",
+        "v18.0/auma-canon-v18.json#/lessons/32/9",
+        "v18.0/auma-canon-v18.json#/lessons/32/11",
+        "v18.0/auma-canon-v18.json#/lessons/32/15",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/duration"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "You want the duration of a walk, not a delay before departure. Which marker makes that explicit?",
+        "answers": [
+          "durante"
+        ],
+        "feedback": "En has place and time readings. Durante makes the span explicit."
+      },
+      "reviewAfterDay": 32
+    },
+    {
+      "id": "sense.repair",
+      "title": "Repair a conversation without pretending",
+      "tokens": [
+        "komprende",
+        "sabe",
+        "ripeta",
+        "responda",
+        "demanda"
+      ],
+      "guide": "Not understanding the utterance differs from understanding it but lacking the answer. Identify the gap before repeating the same material.",
+      "examples": [
+        {
+          "auma": "mi no komprende",
+          "english": "I do not understand."
+        },
+        {
+          "auma": "mi no sabe",
+          "english": "I do not know."
+        },
+        {
+          "auma": "ka tu pude ripeta?",
+          "english": "Can you repeat?"
+        },
+        {
+          "auma": "mi demanda e tu responda",
+          "english": "I ask and you answer."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/11/12",
+        "v18.0/auma-canon-v18.json#/lessons/26/9",
+        "v18.0/auma-canon-v18.json#/lessons/26/10",
+        "v18.0/auma-canon-v18.json#/lessons/29/17",
+        "v18.0/auma-canon-v18.json#/lessons/30/1",
+        "v18.0/auma-canon-v18.json#/lessons/62/8",
+        "v18.0/auma-canon-v18.json#/lessons/84/12"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A student understands a question perfectly but lacks the answer. Complete mi no …",
+        "answers": [
+          "sabe"
+        ],
+        "feedback": "If the wording was unclear, try mi no komprende and ask for a repeat instead."
+      },
+      "reviewAfterDay": 34
+    },
+    {
+      "id": "sense.relation",
+      "title": "Whose message? From whom?",
+      "tokens": [
+        "di",
+        "de",
+        "a"
+      ],
+      "guide": "A relationship to something, its origin and its destination answer different questions. A message from a friend might be someone else’s message.",
+      "examples": [
+        {
+          "auma": "mesaja di ami",
+          "english": "A friend’s message."
+        },
+        {
+          "auma": "mesaja de ami",
+          "english": "A message from a friend."
+        },
+        {
+          "auma": "mi senda mesaja a ami",
+          "english": "I send a message to a friend."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/3/6",
+        "v18.0/auma-canon-v18.json#/lessons/38/8",
+        "v18.0/auma-canon-v18.json#/lessons/38/9",
+        "v18.0/auma-canon-v18.json#/lessons/38/10"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which word points to the recipient?",
+        "answers": [
+          "a"
+        ],
+        "feedback": "Name a destination with a. Use de for the source."
+      },
+      "reviewAfterDay": 38
+    },
+    {
+      "id": "sense.hold",
+      "title": "Hold, own, or have?",
+      "tokens": [
+        "teni",
+        "poseda",
+        "di"
+      ],
+      "guide": "Teni appears with a hand, money, ideas and time periods. Poseda explicitly claims ownership. Di marks many relationships, including friendship. Preserve contextual uses of teni without inventing a single unlimited verb for English “have”.",
+      "examples": [
+        {
+          "auma": "mi teni mano di sina di mi",
+          "english": "I hold my child’s hand."
+        },
+        {
+          "auma": "mi teni moneta",
+          "english": "I hold money."
+        },
+        {
+          "auma": "mi poseda iti",
+          "english": "I own this."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/19/9",
+        "v18.0/auma-canon-v18.json#/lessons/24/17",
+        "v18.0/auma-canon-v18.json#/lessons/32/2",
+        "v18.0/auma-canon-v18.json#/lessons/36/1",
+        "v18.0/auma-canon-v18.json#/lessons/39/23"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Someone is carrying a borrowed object. Which word can describe physically holding it without asserting ownership?",
+        "answers": [
+          "teni"
+        ],
+        "feedback": "The holder need not be the owner. Ask separately about ownership."
+      },
+      "reviewAfterDay": 39
+    },
+    {
+      "id": "sense.negative",
+      "title": "How much is being denied?",
+      "tokens": [
+        "no",
+        "neva",
+        "nokemo",
+        "nosapa",
+        "nulao"
+      ],
+      "guide": "No negates a predicate. Neva and nokemo both cover never. Nosapa names nobody and nulao names nothing. Each already contributes its own negation.",
+      "examples": [
+        {
+          "auma": "mi no kani",
+          "english": "I do not eat."
+        },
+        {
+          "auma": "mi neva kani",
+          "english": "I never eat."
+        },
+        {
+          "auma": "mi nokemo kani sen salo",
+          "english": "I never eat without salt."
+        },
+        {
+          "auma": "nosapa sabe",
+          "english": "Nobody knows."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/1/13",
+        "v18.0/auma-canon-v18.json#/lessons/9/9",
+        "v18.0/auma-canon-v18.json#/lessons/47/1",
+        "v18.0/auma-canon-v18.json#/lessons/47/4",
+        "v18.0/auma-canon-v18.json#/lessons/47/5",
+        "v18.0/auma-canon-v18.json#/lessons/47/6",
+        "v18.0/auma-canon-v18.json#/lessons/47/7",
+        "v18.0/auma-canon-v18.json#/lessons/47/12"
+      ],
+      "check": {
+        "mode": "accept-any",
+        "prompt": "Supply a registered word for “never”.",
+        "answers": [
+          "neva",
+          "nokemo"
+        ],
+        "feedback": "Both are registered. One observed gap in time would only support a narrower negative statement."
+      },
+      "reviewAfterDay": 47
+    },
+    {
+      "id": "sense.attempt",
+      "title": "One letter turns trying into proving",
+      "tokens": [
+        "proba",
+        "prova",
+        "verifi",
+        "konfirma"
+      ],
+      "guide": "Proba means to try. Prova means to prove. Verifi means to verify. Konfirma means to confirm. The activity of checking does not tell you which result the check returned.",
+      "examples": [
+        {
+          "auma": "mi proba",
+          "english": "I try."
+        },
+        {
+          "auma": "tu prova ke tu esi forta",
+          "english": "You prove that you are strong."
+        },
+        {
+          "auma": "tu debe verifi fakta",
+          "english": "You must verify facts."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/24/10",
+        "v18.0/auma-canon-v18.json#/lessons/34/3",
+        "v18.0/auma-canon-v18.json#/lessons/51/2",
+        "v18.0/auma-canon-v18.json#/lessons/51/3"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A learner made an attempt. Which word avoids overstating the result?",
+        "answers": [
+          "proba"
+        ],
+        "feedback": "Listen for b versus v. Repeat the word in context if that distinction was unclear."
+      },
+      "reviewAfterDay": 51
+    },
+    {
+      "id": "sense.booking",
+      "title": "Book a place, keep a booking",
+      "tokens": [
+        "rezerva",
+        "rezervo",
+        "kansela",
+        "konfirma"
+      ],
+      "guide": "Keep the action of booking separate from the reservation it creates. Several old examples put the action word where the booking itself was meant.",
+      "examples": [
+        {
+          "auma": "mi rezerva tomo",
+          "english": "I book a house."
+        },
+        {
+          "auma": "mi neda rezervo",
+          "english": "I need a reservation."
+        },
+        {
+          "auma": "mi kansela rezervo",
+          "english": "I cancel the reservation."
+        },
+        {
+          "auma": "mi konfirma rezervo",
+          "english": "I confirm the reservation."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/39/2",
+        "v18.0/auma-canon-v18.json#/lessons/39/11",
+        "v18.0/auma-canon-v18.json#/lessons/39/21",
+        "v18.0/auma-canon-v18.json#/lessons/42/4",
+        "v18.0/auma-canon-v18.json#/lessons/51/2"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "What is the thing being cancelled in mi kansela …?",
+        "answers": [
+          "rezervo"
+        ],
+        "feedback": "Use the registered noun rezervo. A final vowel can matter without being a productive conversion rule."
+      },
+      "reviewAfterDay": 51
+    },
+    {
+      "id": "sense.source",
+      "title": "Tell me how you know",
+      "tokens": [
+        "nuna",
+        "odi",
+        "padi",
+        "intu"
+      ],
+      "guide": "Keep the event fixed and change only the source claim. A speaker who read or heard someone’s report cannot inherit the witness’s own vantage point. Auma should describe the evidence actually available to her.",
+      "examples": [
+        {
+          "auma": "nuna, sielo esi blu",
+          "english": "I see that the sky is blue."
+        },
+        {
+          "auma": "odi, sielo esi blu",
+          "english": "I hear that the sky is blue."
+        },
+        {
+          "auma": "padi, sielo esi blu",
+          "english": "I infer that the sky is blue."
+        },
+        {
+          "auma": "intu, sielo esi blu",
+          "english": "I sense that the sky is blue."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/54/1",
+        "v18.0/auma-canon-v18.json#/lessons/54/2",
+        "v18.0/auma-canon-v18.json#/lessons/54/3",
+        "v18.0/auma-canon-v18.json#/lessons/54/4",
+        "v18.0/auma-canon-v18.json#/lessons/54/6",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/evidentials"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A friend tells you what she saw. Which marker describes your source as the person who heard her?",
+        "answers": [
+          "odi"
+        ],
+        "feedback": "The friend may claim direct sight in her own speech. Your source is her report. None of these words certifies truth."
+      },
+      "reviewAfterDay": 54
+    },
+    {
+      "id": "sense.sacred",
+      "title": "The name and its roots",
+      "tokens": [
+        "au",
+        "ma",
+        "auma",
+        "alma",
+        "spirito"
+      ],
+      "guide": "The registered name auma includes dawn and soul-together. Its two sacred roots are au, spirit or breath, and ma, unite or joining principle. Keep the ordinary noun alma available for soul. A poetic paraphrase of a name need not redefine its roots.",
+      "examples": [
+        {
+          "auma": "auma esi lingwa di kira",
+          "english": "Auma is the language of consciousness."
+        },
+        {
+          "auma": "alma di mi esi kalma",
+          "english": "My soul is calm."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/25/3",
+        "v18.0/auma-canon-v18.json#/lessons/50/8",
+        "v18.0/auma-canon-v18.json#/lessons/56/1",
+        "v18.0/auma-canon-v18.json#/lessons/56/2",
+        "v17.0/auma-readers-v2.json#/readers/5/lines/3"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "When citing the root gloss “spirit / breath” from the name, which token do you cite?",
+        "answers": [
+          "au"
+        ],
+        "feedback": "Keep the whole name’s poetic meaning alongside its registered parts. Do not teach unrestricted compound formation from one name."
+      },
+      "reviewAfterDay": 56
+    },
+    {
+      "id": "sense.cash",
+      "title": "Cash, money and consent",
+      "tokens": [
+        "monero",
+        "kontanto",
+        "moneta",
+        "konsento"
+      ],
+      "guide": "A coin is countable. Cash names a form of payment. Money is broader. A sound-alike for cash in an uncertain recording must never be silently changed into consent.",
+      "examples": [
+        {
+          "auma": "iti esi kontanto",
+          "english": "This is cash."
+        },
+        {
+          "auma": "mi teni moneta",
+          "english": "I hold money."
+        },
+        {
+          "auma": "mi respeta konsento di tu",
+          "english": "I respect your consent."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/38/14",
+        "v18.0/auma-canon-v18.json#/lessons/39/23",
+        "v18.0/auma-canon-v18.json#/lessons/57/18"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "A recording could say cash or consent. What should the listener assume?",
+        "answers": [],
+        "feedback": "Please repeat the whole phrase. Was the topic kontanto, cash, or konsento, consent? The spelling contrast is clear. Its reliability by ear is untested."
+      },
+      "reviewAfterDay": 57
+    },
+    {
+      "id": "sense.kin",
+      "title": "A family can include friends",
+      "tokens": [
+        "ami",
+        "amili",
+        "sina",
+        "sinali"
+      ],
+      "guide": "The spelling of amili invites a tempting analysis as ami plus li. The dictionary gives amili its own meaning, family. The registered pair sina and sinali does express a number contrast.",
+      "examples": [
+        {
+          "auma": "tu esi ami di mi",
+          "english": "You are my friend."
+        },
+        {
+          "auma": "mi esi kon amili di mi",
+          "english": "I am with my family."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/7/2",
+        "v18.0/auma-canon-v18.json#/lessons/17/1",
+        "v18.0/auma-canon-v18.json#/lessons/42/5",
+        "v18.0/auma-canon-v18.json#/lessons/57/7",
+        "v17.0/auma-readers-v2.json#/readers/1/lines/3"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A reader sees amili. Which entry should they look up to name a family?",
+        "answers": [
+          "amili"
+        ],
+        "feedback": "Use the whole entry amili, family. To name more than one friend, try du ami for two friends."
+      },
+      "reviewAfterDay": 57
+    },
+    {
+      "id": "sense.love",
+      "title": "Three named forms of love",
+      "tokens": [
+        "ama",
+        "amora",
+        "amala",
+        "amara",
+        "amana"
+      ],
+      "guide": "Ama can name love or the act of loving. Amora names the feeling. The course separately names unconditional, romantic and communal love. The three longer forms share a family resemblance without creating a general suffix system.",
+      "examples": [
+        {
+          "auma": "mi senti amora",
+          "english": "I feel love."
+        },
+        {
+          "auma": "amala",
+          "english": "Unconditional love."
+        },
+        {
+          "auma": "amara",
+          "english": "Romantic love."
+        },
+        {
+          "auma": "amana",
+          "english": "Communal love."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/7/3",
+        "v18.0/auma-canon-v18.json#/lessons/20/0",
+        "v18.0/auma-canon-v18.json#/lessons/57/10",
+        "v18.0/auma-canon-v18.json#/lessons/57/11",
+        "v18.0/auma-canon-v18.json#/lessons/57/12",
+        "v18.0/auma-canon-v18.json#/lessons/57/13",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/derivationReference"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which word specifically names love for a community?",
+        "answers": [
+          "amana"
+        ],
+        "feedback": "Ask about the intended relationship if all you hear is “love”. Never assume a romantic reading."
+      },
+      "reviewAfterDay": 57
+    },
+    {
+      "id": "sense.readiness",
+      "title": "Ready to leave, willing to help",
+      "tokens": [
+        "pronta",
+        "yari",
+        "voli",
+        "konsento"
+      ],
+      "guide": "Pronta covers readiness. Yari can also carry willingness. Both are attested for being ready. Neither specifies consent to an unnamed action.",
+      "examples": [
+        {
+          "auma": "mi esi pronta",
+          "english": "I am ready."
+        },
+        {
+          "auma": "mi esi yari a anda",
+          "english": "I am ready to go."
+        },
+        {
+          "auma": "mi respeta konsento di tu",
+          "english": "I respect your consent."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/20/10",
+        "v18.0/auma-canon-v18.json#/lessons/54/7",
+        "v18.0/auma-canon-v18.json#/lessons/56/5",
+        "v18.0/auma-canon-v18.json#/lessons/57/18"
+      ],
+      "check": {
+        "mode": "accept-any",
+        "prompt": "Choose a possible word for “ready” without having to express the extra idea of willingness.",
+        "answers": [
+          "pronta",
+          "yari"
+        ],
+        "feedback": "Both cover readiness. Do not score a special hierarchy between them."
+      },
+      "reviewAfterDay": 57
+    },
+    {
+      "id": "sense.we",
+      "title": "Who is in the circle?",
+      "tokens": [
+        "we",
+        "mili"
+      ],
+      "guide": "The listener belongs to we. With mili the speaker belongs, the listener does not. English “our” leaves that distinction open.",
+      "examples": [
+        {
+          "auma": "sinali di we esi hapi",
+          "english": "Our children are happy. You are included."
+        },
+        {
+          "auma": "sinali di mili esi hapi",
+          "english": "Our children are happy. You are outside this group."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/3/1",
+        "v18.0/auma-canon-v18.json#/lessons/3/2",
+        "v18.0/auma-canon-v18.json#/lessons/57/17",
+        "v18.0/auma-canon-v18.json#/lessons/64/13"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "Translate “our” in “our children” with no other information.",
+        "answers": [],
+        "feedback": "Are you speaking to someone who is included in this group? Either choice is defensible until the speaker says."
+      },
+      "reviewAfterDay": 57
+    },
+    {
+      "id": "sense.aspect",
+      "title": "Still doing it or doing it again?",
+      "tokens": [
+        "ankora",
+        "anke",
+        "abi",
+        "sta",
+        "ripeta"
+      ],
+      "guide": "Ankora can carry continuation or repetition. Anke means also. Abi supports habitual or continuing action. Sta places activity at the current moment. When the difference between repetition and continuation matters, ask whether the action stopped.",
+      "examples": [
+        {
+          "auma": "mi ankora legi libro",
+          "english": "I am still reading the book, or I am reading it again."
+        },
+        {
+          "auma": "mi sta pratika",
+          "english": "I am practicing right now."
+        },
+        {
+          "auma": "mi ripeta",
+          "english": "I repeat."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/11/11",
+        "v18.0/auma-canon-v18.json#/lessons/29/17",
+        "v18.0/auma-canon-v18.json#/lessons/54/8",
+        "v18.0/auma-canon-v18.json#/lessons/58/3",
+        "v18.0/auma-canon-v18.json#/lessons/58/6",
+        "v18.0/auma-canon-v18.json#/lessons/74/14"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "Someone says mi ankora legi libro. Did they finish the book earlier?",
+        "answers": [],
+        "feedback": "Was this one continuous reading or a return to the book? The sentence alone leaves that open."
+      },
+      "reviewAfterDay": 58
+    },
+    {
+      "id": "sense.knowing",
+      "title": "A fact, an experience, a field of awareness",
+      "tokens": [
+        "sabe",
+        "kona",
+        "konosia",
+        "kira",
+        "sabina",
+        "voli"
+      ],
+      "guide": "Sabe is the verb in “I know that…”. Kona describes knowing through experience. Konosia names factual or stored knowledge. Sabina names wisdom. Kira is protected for consciousness or living knowledge. Voli expresses desire.",
+      "examples": [
+        {
+          "auma": "mi sabe ke tu pude koka",
+          "english": "I know that you can cook."
+        },
+        {
+          "auma": "mi kona dolo",
+          "english": "I know pain through experience."
+        },
+        {
+          "auma": "sabina beni de konosia e tempo",
+          "english": "Wisdom comes from knowledge and time."
+        },
+        {
+          "auma": "mi voli akwa",
+          "english": "I want water."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/34/5",
+        "v18.0/auma-canon-v18.json#/lessons/36/7",
+        "v18.0/auma-canon-v18.json#/lessons/36/13",
+        "v18.0/auma-canon-v18.json#/lessons/48/10",
+        "v18.0/auma-canon-v18.json#/lessons/50/11",
+        "v18.0/auma-canon-v18.json#/lessons/64/8",
+        "v18.0/auma-canon-v18.json#/lessons/84/18",
+        "v18.0/auma-canon-v18.json#/deprecatedForms/0"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which noun names knowledge in the lesson about wisdom growing from knowledge and time?",
+        "answers": [
+          "konosia"
+        ],
+        "feedback": "The lesson contrasts knowledge with the wisdom that may grow from it. Preserve both nouns."
+      },
+      "reviewAfterDay": 64
+    },
+    {
+      "id": "sense.care",
+      "title": "A nurse, a baby, or a source claim?",
+      "tokens": [
+        "nursa",
+        "nuri",
+        "nuna"
+      ],
+      "guide": "Nursa names a nurse and nuri an infant. Nuna marks what a speaker claims to see. The three deserve separate listening prompts. The difference between a person and a source marker is clearer in a whole utterance.",
+      "examples": [
+        {
+          "auma": "iti esi nursa",
+          "english": "This is a nurse."
+        },
+        {
+          "auma": "nuri laka",
+          "english": "The baby cries."
+        },
+        {
+          "auma": "nuna, nuri laka",
+          "english": "I see that the baby is crying."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/13/18",
+        "v18.0/auma-canon-v18.json#/lessons/54/4",
+        "v18.0/auma-canon-v18.json#/lessons/57/2",
+        "v18.0/auma-canon-v18.json#/lessons/65/1"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Name the health professional introduced in the vocabulary candidate.",
+        "answers": [
+          "nursa"
+        ],
+        "feedback": "Keep all three spellings intact. Do not infer the identity of a person from a clipped or uncertain recording."
+      },
+      "reviewAfterDay": 65
+    },
+    {
+      "id": "sense.transfer",
+      "title": "Which way did the photo go?",
+      "tokens": [
+        "subi",
+        "senda",
+        "resiva",
+        "a",
+        "de"
+      ],
+      "guide": "Subi names transfer in either direction. Senda and resiva put the speaker on opposite sides of the exchange. Ask for the source and destination when the direction matters.",
+      "examples": [
+        {
+          "auma": "mi subi foto a reta",
+          "english": "I upload a photo to the network."
+        },
+        {
+          "auma": "mi senda mesaja a ami",
+          "english": "I send a message to a friend."
+        },
+        {
+          "auma": "mi resiva mesaja de ami",
+          "english": "I receive a message from a friend."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/38/8",
+        "v18.0/auma-canon-v18.json#/lessons/38/9",
+        "v18.0/auma-canon-v18.json#/lessons/38/10",
+        "v18.0/auma-canon-v18.json#/lessons/67/1",
+        "v18.0/auma-canon-v18.json#/lessons/67/13",
+        "v18.0/auma-canon-v18.json#/lessons/67/17"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "A note says mi subi foto. Can you infer whether a private image left the device?",
+        "answers": [],
+        "feedback": "From where to where? Both directions fit subi in isolation. Do not infer that anyone asked for a transfer."
+      },
+      "reviewAfterDay": 67
+    },
+    {
+      "id": "sense.water",
+      "title": "Water to drink and water in nature",
+      "tokens": [
+        "akwa",
+        "wata"
+      ],
+      "guide": "Use akwa as the broad everyday default, including drinking, flowing, freezing and natural bodies of water. Wata explicitly names water as an element. The lake example overlaps with the broad sense. Do not impose an artificial drinkable versus wild division.",
+      "examples": [
+        {
+          "auma": "mi beva akwa",
+          "english": "I drink water."
+        },
+        {
+          "auma": "akwa flua",
+          "english": "Water flows."
+        },
+        {
+          "auma": "akwa sirka isla esi blu",
+          "english": "The water around the island is blue."
+        },
+        {
+          "auma": "wata di lako",
+          "english": "The water of the lake."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/5/8",
+        "v18.0/auma-canon-v18.json#/lessons/24/19",
+        "v18.0/auma-canon-v18.json#/lessons/26/19",
+        "v18.0/auma-canon-v18.json#/lessons/68/15",
+        "v17.0/auma-readers-v2.json#/readers/3/lines/2",
+        "v17.0/auma-readers-v2.json#/readers/4/lines/7",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/openIssues/4"
+      ],
+      "check": {
+        "mode": "accept-any",
+        "prompt": "In a description of water in nature, which water term can be defended from the examples?",
+        "answers": [
+          "akwa",
+          "wata"
+        ],
+        "feedback": "Both have natural settings in the course. A choice of noun tells you nothing about whether water is safe to drink."
+      },
+      "reviewAfterDay": 68
+    },
+    {
+      "id": "sense.digits",
+      "title": "Echo a number before relying on it",
+      "tokens": [
+        "soka",
+        "sona",
+        "suna",
+        "luna"
+      ],
+      "guide": "Soka is eight, sona is sleep. Suna is nine, luna is the moon. The letter differences are observable. Their real listening cost still needs testing. Keep number labels visible and let listeners ask for a repeat.",
+      "examples": [
+        {
+          "auma": "soka",
+          "english": "Eight."
+        },
+        {
+          "auma": "sona",
+          "english": "Sleep."
+        },
+        {
+          "auma": "suna",
+          "english": "Nine."
+        },
+        {
+          "auma": "luna",
+          "english": "Moon."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/2/10",
+        "v18.0/auma-canon-v18.json#/lessons/2/11",
+        "v18.0/auma-canon-v18.json#/lessons/12/3",
+        "v18.0/auma-canon-v18.json#/lessons/74/11",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/openIssues/4"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "What should a speaker say to read the digit 9?",
+        "answers": [
+          "suna"
+        ],
+        "feedback": "Check the initial consonant against luna. Compare both sounds in context before teaching any shortcut."
+      },
+      "reviewAfterDay": 74
+    },
+    {
+      "id": "sense.short",
+      "title": "Short in which dimension?",
+      "tokens": [
+        "basa",
+        "kurta",
+        "breva",
+        "longa",
+        "longo"
+      ],
+      "guide": "Basa refers to height, kurta to length and breva to duration. Longa and longo distinguish length from duration. Name the dimension before translating bare English “short”.",
+      "examples": [
+        {
+          "auma": "via esi kurta",
+          "english": "The road is short."
+        },
+        {
+          "auma": "tempo esi breva",
+          "english": "Time is brief."
+        },
+        {
+          "auma": "via esi longa",
+          "english": "The road is long."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/69/6",
+        "v18.0/auma-canon-v18.json#/lessons/69/2",
+        "v18.0/auma-canon-v18.json#/lessons/74/1",
+        "v18.0/auma-canon-v18.json#/lessons/74/2",
+        "v18.0/auma-canon-v18.json#/lessons/69/5"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which descriptor makes a meeting short in time?",
+        "answers": [
+          "breva"
+        ],
+        "feedback": "Ask for the dimension if all you hear is “short”."
+      },
+      "reviewAfterDay": 74
+    },
+    {
+      "id": "sense.truth",
+      "title": "True, a fact, or lived truth?",
+      "tokens": [
+        "vera",
+        "verita",
+        "verao",
+        "fakta",
+        "opina"
+      ],
+      "guide": "Vera describes something as true or real. Verita names factual truth or truthfulness. Verao names spiritual or lived truth. Fakta names a fact. Opina names an opinion.",
+      "examples": [
+        {
+          "auma": "vorto di tu esi vera",
+          "english": "Your words are true."
+        },
+        {
+          "auma": "verao esi en natura",
+          "english": "Lived truth is in nature."
+        },
+        {
+          "auma": "tu debe verifi fakta",
+          "english": "You must verify facts."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/25/10",
+        "v18.0/auma-canon-v18.json#/lessons/25/11",
+        "v18.0/auma-canon-v18.json#/lessons/48/10",
+        "v18.0/auma-canon-v18.json#/lessons/51/3",
+        "v18.0/auma-canon-v18.json#/lessons/73/6",
+        "v18.0/auma-canon-v18.json#/lessons/75/1"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A journal asks for the writer’s lived or spiritual truth. Which noun fits that precise request?",
+        "answers": [
+          "verao"
+        ],
+        "feedback": "Keep the writer’s experience intact without treating it as independent verification. Bare English “truth” might also call for verita."
+      },
+      "reviewAfterDay": 75
+    },
+    {
+      "id": "sense.agreement",
+      "title": "Who agreed, and to what?",
+      "tokens": [
+        "akorda",
+        "konsensa",
+        "konsento",
+        "permisa",
+        "limina"
+      ],
+      "guide": "Akorda expresses agreement. Konsensa is shared agreement. Konsento is consent. Permisa names permission. Limina can mark a personal boundary. A group decision leaves an individual’s answer open.",
+      "examples": [
+        {
+          "auma": "mi akorda kon tu",
+          "english": "I agree with you."
+        },
+        {
+          "auma": "konsensa esi bona en komunita",
+          "english": "Consensus is good in a community."
+        },
+        {
+          "auma": "mi respeta limina di tu",
+          "english": "I respect your boundary."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/47/14",
+        "v18.0/auma-canon-v18.json#/lessons/50/6",
+        "v18.0/auma-canon-v18.json#/lessons/57/18",
+        "v18.0/auma-canon-v18.json#/lessons/57/19",
+        "v18.0/auma-canon-v18.json#/lessons/76/16"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A meeting has reached consensus. What word names that shared outcome?",
+        "answers": [
+          "konsensa"
+        ],
+        "feedback": "Keep each person’s consent separate. Naming permission in speech cannot authorize an action by itself."
+      },
+      "reviewAfterDay": 76
+    },
+    {
+      "id": "sense.modal",
+      "title": "Ability, possibility and need",
+      "tokens": [
+        "pude",
+        "moga",
+        "neda",
+        "debe",
+        "devri",
+        "permisa"
+      ],
+      "guide": "Pude reports ability. Moga reports possibility. Neda expresses a need, debe an obligation and devri advice. English “may” or “can” alone can hide a request for permission.",
+      "examples": [
+        {
+          "auma": "mi pude nada",
+          "english": "I can swim."
+        },
+        {
+          "auma": "ta moga beni doma",
+          "english": "That person might come tomorrow."
+        },
+        {
+          "auma": "mi neda akwa",
+          "english": "I need water."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/30/1",
+        "v18.0/auma-canon-v18.json#/lessons/30/4",
+        "v18.0/auma-canon-v18.json#/lessons/30/5",
+        "v18.0/auma-canon-v18.json#/lessons/30/6",
+        "v18.0/auma-canon-v18.json#/lessons/76/16",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/predicatePatterns/2"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "An English speaker asks “Can I do that?” Which meaning should a translator choose without context?",
+        "answers": [],
+        "feedback": "Do you mean “Am I able to?” or “Do I have permission?” Preserve that distinction before translating."
+      },
+      "reviewAfterDay": 76
+    },
+    {
+      "id": "sense.status",
+      "title": "An objection or an error?",
+      "tokens": [
+        "duba",
+        "dubio",
+        "dubi",
+        "erovalida"
+      ],
+      "guide": "Duba is the act of doubting. Dubio names doubt. Dubi describes uncertainty. Erovalida reports invalidity. Doubting an answer does not establish an error.",
+      "examples": [
+        {
+          "auma": "mi duba",
+          "english": "I doubt."
+        },
+        {
+          "auma": "mi esi dubi",
+          "english": "I am uncertain."
+        },
+        {
+          "auma": "dubio",
+          "english": "Doubt."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/34/7",
+        "v18.0/auma-canon-v18.json#/lessons/72/7",
+        "v18.0/auma-canon-v18.json#/lessons/76/4"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Choose the descriptor in mi esi … when the speaker is uncertain.",
+        "answers": [
+          "dubi"
+        ],
+        "feedback": "An uncertain speaker can ask for another check before reporting a result."
+      },
+      "reviewAfterDay": 76
+    },
+    {
+      "id": "sense.witness",
+      "title": "Unseen, untried, false",
+      "tokens": [
+        "nevidi",
+        "nontenta",
+        "falsa",
+        "nuna"
+      ],
+      "guide": "Nevidi and nontenta describe a status. Neither creates another source marker. Failure to witness or attempt something leaves its truth open.",
+      "examples": [
+        {
+          "auma": "iti esi nevidi",
+          "english": "This is unwitnessed."
+        },
+        {
+          "auma": "iti esi nontenta",
+          "english": "This is untried."
+        },
+        {
+          "auma": "iti esi falsa",
+          "english": "This is false."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/76/9",
+        "v18.0/auma-canon-v18.json#/lessons/76/10",
+        "v18.0/auma-canon-v18.json#/lessons/76/11",
+        "v18.0/auma-canon-v18.json#/lessons/84/0",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/evidentials"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "The team has never tried a method. Which status reports only that gap?",
+        "answers": [
+          "nontenta"
+        ],
+        "feedback": "The method could still work. Do not fill an information gap with a verdict."
+      },
+      "reviewAfterDay": 76
+    },
+    {
+      "id": "sense.open",
+      "title": "Two ways to open a book",
+      "tokens": [
+        "beta",
+        "abri",
+        "klosa"
+      ],
+      "guide": "The course uses beta and abri with exactly the same book. Reserve a single-answer exercise for an actual distinction, such as opening versus closing. Only beta explicitly lists revealing.",
+      "examples": [
+        {
+          "auma": "beta libro e legi",
+          "english": "Open the book and read."
+        },
+        {
+          "auma": "abri libro e legi",
+          "english": "Open the book and read."
+        },
+        {
+          "auma": "klosa libro",
+          "english": "Close the book."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/78/1",
+        "v18.0/auma-canon-v18.json#/lessons/78/2",
+        "v18.0/auma-canon-v18.json#/lessons/78/18",
+        "v18.0/auma-canon-v18.json#/lessons/78/19"
+      ],
+      "check": {
+        "mode": "accept-any",
+        "prompt": "Supply an attested verb for opening a book.",
+        "answers": [
+          "beta",
+          "abri"
+        ],
+        "feedback": "Both appear in the source lesson. Do not extend that equivalence to disclosing private material."
+      },
+      "reviewAfterDay": 78
+    },
+    {
+      "id": "sense.price",
+      "title": "What does “free” mean?",
+      "tokens": [
+        "libre",
+        "brata",
+        "preka",
+        "nula"
+      ],
+      "guide": "Libre can describe freedom. Brata can describe a low price or no charge. If the difference changes a decision, name the price and the unit.",
+      "examples": [
+        {
+          "auma": "mi senti libre",
+          "english": "I feel free."
+        },
+        {
+          "auma": "akwa esi brata",
+          "english": "Water is inexpensive or free of charge."
+        },
+        {
+          "auma": "ka preka esi nula?",
+          "english": "Is the price zero?"
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/20/11",
+        "v18.0/auma-canon-v18.json#/lessons/39/1",
+        "v18.0/auma-canon-v18.json#/lessons/78/13",
+        "v18.0/auma-canon-v18.json#/lessons/2/1"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "The vendor says brata. Is there a charge?",
+        "answers": [],
+        "feedback": "Ask whether the price is zero. Do not assume that “cheap” means “free”."
+      },
+      "reviewAfterDay": 78
+    },
+    {
+      "id": "sense.body",
+      "title": "A thought or a chin?",
+      "tokens": [
+        "mente",
+        "menta",
+        "penso"
+      ],
+      "guide": "Mente is the mind. Menta names a body part. Penso is a thought. The retired association between menta and mind does not retire the body word.",
+      "examples": [
+        {
+          "auma": "mente",
+          "english": "Mind or intellect."
+        },
+        {
+          "auma": "menta",
+          "english": "Chin."
+        },
+        {
+          "auma": "penso",
+          "english": "Thought."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/36/8",
+        "v18.0/auma-canon-v18.json#/lessons/80/8",
+        "v18.0/auma-canon-v18.json#/deprecatedForms/3"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A learner uses menta while pointing to the lower part of their face. Which word should the teacher retain?",
+        "answers": [
+          "menta"
+        ],
+        "feedback": "Correct a retired meaning only when it is actually intended. Never apply a blind spelling replacement."
+      },
+      "reviewAfterDay": 80
+    },
+    {
+      "id": "sense.timing",
+      "title": "Just happened, already done, or about to?",
+      "tokens": [
+        "te",
+        "suda",
+        "ven",
+        "pasa",
+        "fura"
+      ],
+      "guide": "Te marks a recent event. Suda expresses completion. Ven points to an imminent event. Pasa and fura express the wider past and future. An event can be complete without being recent.",
+      "examples": [
+        {
+          "auma": "mi te kani",
+          "english": "I just ate."
+        },
+        {
+          "auma": "mi suda kani",
+          "english": "I have already eaten."
+        },
+        {
+          "auma": "mi ven kani",
+          "english": "I am about to eat."
+        },
+        {
+          "auma": "mi fura kani",
+          "english": "I will eat."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/9/10",
+        "v18.0/auma-canon-v18.json#/lessons/54/9",
+        "v18.0/auma-canon-v18.json#/lessons/58/4",
+        "v18.0/auma-canon-v18.json#/lessons/58/7",
+        "v18.0/auma-canon-v18.json#/lessons/81/6",
+        "v18.0/auma-canon-v18.json#/lessons/84/6",
+        "v18.0/auma-canon-v18.json#/lessons/84/7"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A task was finished long ago. Which marker emphasizes that it is already complete?",
+        "answers": [
+          "suda"
+        ],
+        "feedback": "Te would introduce recency. Completion alone gives no date."
+      },
+      "reviewAfterDay": 81
+    },
+    {
+      "id": "sense.register",
+      "title": "Pressure release or attack?",
+      "tokens": [
+        "malu",
+        "mala",
+        "falsa",
+        "feka"
+      ],
+      "guide": "Malu describes something bad and has a later person-directed insult use. Mala means evil or wicked. Falsa describes falsehood. Feka is a strong expletive. A dictionary can explain these uses without directing insults at somebody.",
+      "examples": [
+        {
+          "auma": "iti esi falsa",
+          "english": "This is false."
+        },
+        {
+          "auma": "mi separi bona de malu",
+          "english": "I separate good from bad."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/47/8",
+        "v18.0/auma-canon-v18.json#/lessons/47/10",
+        "v18.0/auma-canon-v18.json#/lessons/66/10",
+        "v18.0/auma-canon-v18.json#/lessons/75/11",
+        "v18.0/auma-canon-v18.json#/lessons/82/3",
+        "v18.0/auma-canon-v18.json#/lessons/82/7",
+        "v18.0/auma-canon-v18.json#/lessons/82/20",
+        "v18.0/auma-canon-v18.json#/deprecatedForms/6"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A speaker disputes whether a claim is true. Which expression evaluates that claim as false?",
+        "answers": [
+          "falsa"
+        ],
+        "feedback": "Discuss the claim. Never substitute a personal insult or the deprecated reading of the expletive."
+      },
+      "reviewAfterDay": 82
+    },
+    {
+      "id": "sense.empty",
+      "title": "An empty house, an empty field, a count of zero",
+      "tokens": [
+        "nula",
+        "nulao",
+        "nulo",
+        "vakua",
+        "vako"
+      ],
+      "guide": "Nula is a number. Nulao means nothing. Nulo names a null or empty value. Vakua can describe an empty place. Vako describes emotional emptiness. Keep an absent measurement apart from a recorded zero.",
+      "examples": [
+        {
+          "auma": "nula",
+          "english": "Zero."
+        },
+        {
+          "auma": "mi teni nulao",
+          "english": "I have nothing."
+        },
+        {
+          "auma": "tomo esi vakua",
+          "english": "The house is empty."
+        },
+        {
+          "auma": "mi senti vako",
+          "english": "I feel empty."
+        },
+        {
+          "auma": "nulo",
+          "english": "Null or empty value."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/2/1",
+        "v18.0/auma-canon-v18.json#/lessons/47/7",
+        "v18.0/auma-canon-v18.json#/lessons/47/9",
+        "v18.0/auma-canon-v18.json#/lessons/72/9",
+        "v18.0/auma-canon-v18.json#/lessons/83/38"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "A counter displays 0. Which word reads the recorded number?",
+        "answers": [
+          "nula"
+        ],
+        "feedback": "An empty data field could be nulo. A measured zero has a value."
+      },
+      "reviewAfterDay": 83
+    },
+    {
+      "id": "sense.motion",
+      "title": "Under a wave",
+      "tokens": [
+        "sub",
+        "suba",
+        "infra"
+      ],
+      "guide": "Sub and infra describe locations below something. Suba is explicitly glossed for motion. A moving subject can still occupy a stable position relative to a landmark. Preserve the intended viewpoint.",
+      "examples": [
+        {
+          "auma": "pesa esi sub onda",
+          "english": "The fish is under the wave."
+        },
+        {
+          "auma": "pesa nada suba onda",
+          "english": "The fish swims under the wave."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/23/6",
+        "v18.0/auma-canon-v18.json#/lessons/45/9",
+        "v18.0/auma-canon-v18.json#/lessons/83/32"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which form is explicitly marked for movement in the swimming example?",
+        "answers": [
+          "suba"
+        ],
+        "feedback": "This selects the form taught for motion. It does not ban sub for a location just because someone is moving."
+      },
+      "reviewAfterDay": 83
+    },
+    {
+      "id": "sense.quantity",
+      "title": "Amount, position, or label?",
+      "tokens": [
+        "un",
+        "uno",
+        "un-imo",
+        "numero"
+      ],
+      "guide": "Use un before a counted noun. Uno has a registered standalone use. Un-imo names rank. Numero names a label, such as a room number, whose digits need not describe quantity.",
+      "examples": [
+        {
+          "auma": "un dina",
+          "english": "One day."
+        },
+        {
+          "auma": "uno",
+          "english": "One."
+        },
+        {
+          "auma": "un-imo",
+          "english": "First."
+        },
+        {
+          "auma": "numero di telefona",
+          "english": "Phone number."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/2/2",
+        "v18.0/auma-canon-v18.json#/lessons/26/22",
+        "v18.0/auma-canon-v18.json#/lessons/83/11",
+        "v18.0/auma-canon-v18.json#/lessons/83/17",
+        "v17.0/auma-readers-v2.json#/readers/2/lines/1",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/numberReference"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "You are counting days. Which form completes … dina for one day?",
+        "answers": [
+          "un"
+        ],
+        "feedback": "Use the form in the reader. Do not build a general rule from the old uno dina card."
+      },
+      "reviewAfterDay": 83
+    },
+    {
+      "id": "sense.scale",
+      "title": "Large quantities require a check",
+      "tokens": [
+        "mila",
+        "milona",
+        "bilona",
+        "trilona",
+        "punta"
+      ],
+      "guide": "A thousand and a million have fixed references in the inherited grammar. Larger scale names and decimal reading lack a settled general convention. Keep the written value visible with its unit and ask the speaker to confirm it.",
+      "examples": [
+        {
+          "auma": "mila",
+          "english": "One thousand."
+        },
+        {
+          "auma": "milona",
+          "english": "One million."
+        },
+        {
+          "auma": "punta",
+          "english": "Point or dot."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/52/14",
+        "v18.0/auma-canon-v18.json#/lessons/83/10",
+        "v18.0/auma-canon-v18.json#/lessons/83/13",
+        "v18.0/auma-canon-v18.json#/lessons/83/16",
+        "v18.0/auma-canon-v18.json#/grammarReference_v17/numberReference"
+      ],
+      "check": {
+        "mode": "clarify",
+        "prompt": "A speaker used bilona and the exact magnitude matters. Which scale is guaranteed by the inherited grammar?",
+        "answers": [],
+        "feedback": "Ask for the written number with all zeros and its unit. An English gloss alone does not settle a magnitude convention."
+      },
+      "reviewAfterDay": 83
+    },
+    {
+      "id": "sense.answer",
+      "title": "An act and its result",
+      "tokens": [
+        "responda",
+        "respondo",
+        "demanda"
+      ],
+      "guide": "Teach responda first with a recipient or message. The late recognition entry respondo names a response or feedback. Earlier examples gloss responda as an answer noun. Do not infer a general word-class rule from that inconsistency.",
+      "examples": [
+        {
+          "auma": "mi responda a mesaja di tu",
+          "english": "I answer your message."
+        },
+        {
+          "auma": "mi demanda e tu responda",
+          "english": "I ask and you answer."
+        }
+      ],
+      "evidence": [
+        "v18.0/auma-canon-v18.json#/lessons/26/9",
+        "v18.0/auma-canon-v18.json#/lessons/26/10",
+        "v18.0/auma-canon-v18.json#/lessons/54/11",
+        "v18.0/auma-canon-v18.json#/lessons/62/13"
+      ],
+      "check": {
+        "mode": "select",
+        "prompt": "Which form is directly attested as the verb for replying to someone’s message?",
+        "answers": [
+          "responda"
+        ],
+        "feedback": "Before the recognition word appears, a reply can be taught with a verb. Leave the wider noun reading open for review."
+      },
+      "reviewAfterDay": 84
+    }
+  ],
+  "reverseLookupMethod": "Teacher review only. Split translation on spaced slash, lowercase each piece and retain everything before the first space plus open parenthesis. Collect all distinct vocabulary tokens under each resulting key and keep keys shared by at least two. These lossy search keys are never translations.",
+  "reverseLookup": [
+    {
+      "key": "alone",
+      "tokens": [
+        "sola",
+        "solao"
+      ],
+      "disposition": "overlap",
+      "prompt": "Does the speaker feel lonely (sola) or describe being solo (solao)? Being alone can fit both."
+    },
+    {
+      "key": "angry",
+      "tokens": [
+        "ira",
+        "sura"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is ordinary anger enough (ira) or is fury or sustained anger important (sura)?"
+    },
+    {
+      "key": "below",
+      "tokens": [
+        "infra",
+        "sub"
+      ],
+      "disposition": "hold",
+      "prompt": "Both sub and infra can mean below. Is there a repeated contrast in actual descriptions of the same place?"
+    },
+    {
+      "key": "block",
+      "tokens": [
+        "bloka",
+        "bloko"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is someone blocking something (bloka) or referring to a block (bloko)?"
+    },
+    {
+      "key": "book",
+      "tokens": [
+        "libro",
+        "rezerva"
+      ],
+      "disposition": "contrast",
+      "prompt": "Do you want to read a book (libro) or book a place (rezerva)?"
+    },
+    {
+      "key": "boundary",
+      "tokens": [
+        "limina",
+        "limo"
+      ],
+      "disposition": "profile",
+      "prompt": "Is this an everyday limit (limina) or an explicitly selected technical field (limo)?"
+    },
+    {
+      "key": "bug",
+      "tokens": [
+        "defekto",
+        "insekto"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is it an insect (insekto) or a software defect (defekto)?"
+    },
+    {
+      "key": "careful",
+      "tokens": [
+        "opa",
+        "prudenta"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is someone calling out a warning (opa) or describing a cautious person (prudenta)?"
+    },
+    {
+      "key": "ceiling",
+      "tokens": [
+        "plafono",
+        "teto"
+      ],
+      "disposition": "profile",
+      "prompt": "Is the ceiling in a building (teto) or a maximum in a technical profile (plafono)?"
+    },
+    {
+      "key": "chain",
+      "tokens": [
+        "katena",
+        "kateno"
+      ],
+      "disposition": "profile",
+      "prompt": "In the separate profile, are you linking entries (katena) or naming the resulting sequence (kateno)?"
+    },
+    {
+      "key": "clearly",
+      "tokens": [
+        "klare",
+        "klaro"
+      ],
+      "disposition": "overlap",
+      "prompt": "Does the speaker mean plainly (klare) or signal “of course” (klaro)? A plain English adverb may fit both."
+    },
+    {
+      "key": "courageous",
+      "tokens": [
+        "brani",
+        "kori"
+      ],
+      "disposition": "hold",
+      "prompt": "Brani and kori both cover courage. Which situations actually change a speaker’s choice?"
+    },
+    {
+      "key": "destiny",
+      "tokens": [
+        "destina",
+        "sorta"
+      ],
+      "disposition": "hold",
+      "prompt": "Destina and sorta both name destiny. Ask for a contrasting pair before teaching a difference."
+    },
+    {
+      "key": "divide",
+      "tokens": [
+        "divida",
+        "separi"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this arithmetic division (divida) or separating things (separi)?"
+    },
+    {
+      "key": "doubt",
+      "tokens": [
+        "duba",
+        "dubio"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does a person doubt something (duba) or name a doubt (dubio)?"
+    },
+    {
+      "key": "dream",
+      "tokens": [
+        "ruma",
+        "sonia"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is someone dreaming (ruma) or referring to a dream (sonia)?"
+    },
+    {
+      "key": "during",
+      "tokens": [
+        "dum",
+        "durante"
+      ],
+      "disposition": "overlap",
+      "prompt": "Are two events unfolding at the same time (dum) or are you marking a span (durante)? Allow overlap around named events."
+    },
+    {
+      "key": "empty",
+      "tokens": [
+        "vako",
+        "vakua"
+      ],
+      "disposition": "contrast",
+      "prompt": "Are you feeling empty (vako) or describing a void or an empty place (vakua)?"
+    },
+    {
+      "key": "energy",
+      "tokens": [
+        "eneria",
+        "eneriao"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is abstraction being emphasized (eneriao)? Eneria already covers energy in general."
+    },
+    {
+      "key": "evil",
+      "tokens": [
+        "mala",
+        "malu"
+      ],
+      "disposition": "overlap",
+      "prompt": "Both mala and malu can describe evil. Check the intended register and avoid turning descriptions into attacks."
+    },
+    {
+      "key": "face",
+      "tokens": [
+        "fasa",
+        "mianzi"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the topic the front of the head (fasa) or dignity and social standing (mianzi)?"
+    },
+    {
+      "key": "first",
+      "tokens": [
+        "prima",
+        "un-imo"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the lesson testing the numbered ordinal (un-imo)? Prima is also registered for first."
+    },
+    {
+      "key": "fish",
+      "tokens": [
+        "pesa",
+        "pesao"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the speaker naming food (pesao) or a fish, for instance one swimming (pesa)? Learners may need the meal context."
+    },
+    {
+      "key": "for",
+      "tokens": [
+        "durante",
+        "por"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this a measured duration (durante) or a purpose, beneficiary or reason (por)?"
+    },
+    {
+      "key": "fruit",
+      "tokens": [
+        "fruta",
+        "frutao"
+      ],
+      "disposition": "hold",
+      "prompt": "Fruta and frutao overlap. Can speakers provide a pair where the choice changes the outcome?"
+    },
+    {
+      "key": "ground",
+      "tokens": [
+        "sulo",
+        "tano",
+        "tera"
+      ],
+      "disposition": "overlap",
+      "prompt": "Ask whether soil (sulo), land (tano) or earth (tera) is in focus. Ground alone leaves several plausible choices."
+    },
+    {
+      "key": "guide",
+      "tokens": [
+        "gida",
+        "gidisto"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is someone guiding (gida) or is a guide the person involved (gidisto)?"
+    },
+    {
+      "key": "hold",
+      "tokens": [
+        "atenda",
+        "teni"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the speaker asking for a pause (atenda) or describing holding something (teni)?"
+    },
+    {
+      "key": "hope",
+      "tokens": [
+        "sorao",
+        "spera"
+      ],
+      "disposition": "overlap",
+      "prompt": "Does the writer want a named abstraction (sorao)? Spera also appears as a feeling. Avoid a rigid noun versus verb split."
+    },
+    {
+      "key": "just",
+      "tokens": [
+        "solo",
+        "te"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does the speaker mean only (solo) or just a moment ago (te)?"
+    },
+    {
+      "key": "light",
+      "tokens": [
+        "levi",
+        "lumo"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the object easy to lift (levi) or does it shine with light (lumo)?"
+    },
+    {
+      "key": "like",
+      "tokens": [
+        "koma",
+        "tipo"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this a comparison (koma) or a hesitant “sort of” (tipo)? Neither gloss alone establishes a verb for liking."
+    },
+    {
+      "key": "limit",
+      "tokens": [
+        "limina",
+        "limo"
+      ],
+      "disposition": "profile",
+      "prompt": "Is this an everyday boundary (limina) or a field of a selected machine profile (limo)?"
+    },
+    {
+      "key": "little",
+      "tokens": [
+        "pika",
+        "poka"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this about small size (pika) or a small amount (poka)?"
+    },
+    {
+      "key": "long",
+      "tokens": [
+        "longa",
+        "longo"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the speaker measuring length (longa) or duration (longo)?"
+    },
+    {
+      "key": "love",
+      "tokens": [
+        "ama",
+        "amora"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is this the act or concept of loving (ama), or is attention on the feeling (amora)? Both can be nouns."
+    },
+    {
+      "key": "may",
+      "tokens": [
+        "mensa-han",
+        "moga"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does the speaker mean the month (mensa-han), possibility (moga), or a request for permission requiring a fuller translation?"
+    },
+    {
+      "key": "memory",
+      "tokens": [
+        "memo",
+        "memoria"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is stored memory specifically intended (memoria)? Memo also means memory. Ask before imposing a person versus machine split."
+    },
+    {
+      "key": "move",
+      "tokens": [
+        "kina",
+        "mota"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the speaker stirring something (kina)? Movement alone leaves both kina and mota available."
+    },
+    {
+      "key": "never",
+      "tokens": [
+        "neva",
+        "nokemo"
+      ],
+      "disposition": "overlap",
+      "prompt": "Neva and nokemo can both mean never. Which one did the speaker actually use?"
+    },
+    {
+      "key": "of",
+      "tokens": [
+        "de",
+        "di"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the expression about origin (de) or a relationship such as possession (di)?"
+    },
+    {
+      "key": "one",
+      "tokens": [
+        "un",
+        "uno"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is one counting a noun (un) or is the standalone entry (uno) the focus? Un also occurs by itself in the number lesson."
+    },
+    {
+      "key": "open",
+      "tokens": [
+        "abri",
+        "beta"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is revealing information intended (beta)? Both abri and beta appear with books."
+    },
+    {
+      "key": "pain",
+      "tokens": [
+        "aya",
+        "dolo"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the speaker crying out (aya) or naming an ache (dolo)?"
+    },
+    {
+      "key": "partner",
+      "tokens": [
+        "luma",
+        "novio"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the romantic relationship explicit (novio) or is a companion meant (luma)? Never infer romance from partner alone."
+    },
+    {
+      "key": "ready",
+      "tokens": [
+        "pronta",
+        "yari"
+      ],
+      "disposition": "overlap",
+      "prompt": "Both pronta and yari cover readiness. Yari can express willingness. Ask separately about consent."
+    },
+    {
+      "key": "reserve",
+      "tokens": [
+        "rezerva",
+        "rezervo"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does someone make a booking (rezerva) or name a reservation or reserve (rezervo)?"
+    },
+    {
+      "key": "rich",
+      "tokens": [
+        "rika",
+        "riko"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is abundance (rika) or financial wealth (riko) being emphasized? Figurative uses can overlap."
+    },
+    {
+      "key": "search",
+      "tokens": [
+        "serka",
+        "serkado"
+      ],
+      "disposition": "profile",
+      "prompt": "Is someone looking for something (serka), or is an explicitly technical record naming a search activity (serkado)?"
+    },
+    {
+      "key": "second",
+      "tokens": [
+        "du-imo",
+        "sekunda"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this an ordinal position (du-imo) or a time unit (sekunda)?"
+    },
+    {
+      "key": "see",
+      "tokens": [
+        "mira",
+        "vela"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the speaker calling attention (mira) or describing watching or seeing (vela)?"
+    },
+    {
+      "key": "short",
+      "tokens": [
+        "basa",
+        "breva",
+        "kurta"
+      ],
+      "disposition": "contrast",
+      "prompt": "Are you measuring height (basa), physical length (kurta), or duration (breva)?"
+    },
+    {
+      "key": "sleep",
+      "tokens": [
+        "domi",
+        "sona"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is a person sleeping (domi), or is sleep the topic (sona)?"
+    },
+    {
+      "key": "so",
+      "tokens": [
+        "dono",
+        "enton"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is a conclusion being drawn (dono) or the conversation moving along (enton)? A transition alone may allow either."
+    },
+    {
+      "key": "spice",
+      "tokens": [
+        "spisa",
+        "spisao"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the plant itself the topic (spisa)? The broad term spisao covers spice."
+    },
+    {
+      "key": "spirit",
+      "tokens": [
+        "au",
+        "spirito"
+      ],
+      "disposition": "overlap",
+      "prompt": "Are you citing the sacred root au or using the ordinary word spirito? Do not rewrite a quotation to make them uniform."
+    },
+    {
+      "key": "square",
+      "tokens": [
+        "kvadrato",
+        "plasa"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this a shape (kvadrato) or a town square (plasa)?"
+    },
+    {
+      "key": "strength",
+      "tokens": [
+        "fortao",
+        "fortia"
+      ],
+      "disposition": "hold",
+      "prompt": "Fortao and fortia both name strength. Which evidence would show that one excludes the other?"
+    },
+    {
+      "key": "tell",
+      "tokens": [
+        "konta",
+        "pali"
+      ],
+      "disposition": "overlap",
+      "prompt": "Are you reporting words (pali) or counting (konta)? The broader tell reading of konta still needs examples."
+    },
+    {
+      "key": "that",
+      "tokens": [
+        "ita",
+        "ke"
+      ],
+      "disposition": "contrast",
+      "prompt": "Are you pointing to something (ita) or joining clauses (ke)?"
+    },
+    {
+      "key": "they",
+      "tokens": [
+        "ta",
+        "tali"
+      ],
+      "disposition": "contrast",
+      "prompt": "Do you mean one person (ta) or several (tali)?"
+    },
+    {
+      "key": "time",
+      "tokens": [
+        "tempo",
+        "timi"
+      ],
+      "disposition": "contrast",
+      "prompt": "Are we discussing time (tempo) or measuring how long an event takes (timi)?"
+    },
+    {
+      "key": "too",
+      "tokens": [
+        "anke",
+        "tro"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does the speaker mean also (anke) or an excessive amount (tro)?"
+    },
+    {
+      "key": "trust",
+      "tokens": [
+        "fida",
+        "konfida"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the focus faith or trust as a feeling (fida) or confiding in someone (konfida)? Ask for the sentence."
+    },
+    {
+      "key": "under",
+      "tokens": [
+        "sub",
+        "suba"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is motion beneath a landmark in focus (suba)? Sub also gives a location below it."
+    },
+    {
+      "key": "unite",
+      "tokens": [
+        "ma",
+        "uni"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is the sacred joining principle in the name under discussion (ma), or are people coming together (uni)?"
+    },
+    {
+      "key": "watch",
+      "tokens": [
+        "horlojo",
+        "vela"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is it a timepiece (horlojo) or looking at something (vela)?"
+    },
+    {
+      "key": "water",
+      "tokens": [
+        "akwa",
+        "wata"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is the elemental quality emphasized (wata)? Akwa covers both a drink and water in nature."
+    },
+    {
+      "key": "we",
+      "tokens": [
+        "mili",
+        "we"
+      ],
+      "disposition": "contrast",
+      "prompt": "Does the speaker include the listener (we) or exclude the listener (mili)?"
+    },
+    {
+      "key": "weak",
+      "tokens": [
+        "debi",
+        "debio"
+      ],
+      "disposition": "overlap",
+      "prompt": "Is emotional weakness specifically intended (debi)? Debio has the wider gloss."
+    },
+    {
+      "key": "when",
+      "tokens": [
+        "kemo",
+        "kwando"
+      ],
+      "disposition": "contrast",
+      "prompt": "Is this a direct question (kemo) or a link between events (kwando)?"
+    }
+  ]
+}

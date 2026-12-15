@@ -1,0 +1,1309 @@
+{
+  "version": "AUMA_GRAMMAR_CANDIDATE_v19",
+  "status": "candidate-not-locked",
+  "base": "v18.0/auma-canon-v18.json",
+  "scope": "Proposed teaching choices for particular readings. Preservation of the inherited grammar and the status of the v18 entries is mandatory.",
+  "references": {
+    "vocab": "Token in the v18 vocabulary",
+    "lessons": "v18 day and zero-based step before v19 changes",
+    "rN": "v17.0/auma-readers-v2.json, reader ID and one-based line",
+    "grammarReference_v17": "Named field or open issue ID inside the v18 snapshot"
+  },
+  "interpretation": {
+    "day": "Earliest suggested day after the day’s introductions. Examples outside the lesson sequence require a preview label if their words or patterns are new.",
+    "english": "Translation or, for repair and hold, the intended interpretation under review.",
+    "basis": "A candidate label flags a trial example. Absence of a label never certifies quotation or active canon status.",
+    "use": "Model examples for recasting or clarifying. Some require the speaker to choose a reading first.",
+    "ruleStatus": "clarification explains a prior distinction. candidate proposes a limited v19 convention. Both are subject to review.",
+    "verdict": {
+      "model": "Preferred example for this particular meaning",
+      "also-valid": "Accept this reading in context, including identified historical forms",
+      "repair": "Recast the stated target meaning and give the reason",
+      "ask": "Keep possible readings separate and ask the speaker",
+      "hold": "The profile has no settled construction or reading here. Do not grade it as either valid or invalid."
+    }
+  },
+  "openIssueCoverage": {
+    "G17-01": {
+      "rules": [
+        "G19-05",
+        "G19-06",
+        "G19-07",
+        "G19-08",
+        "G19-09"
+      ],
+      "remaining": "Total order, modal interactions, aspect under negation, general focus placement and stacked sources"
+    },
+    "G17-02": {
+      "rules": [
+        "G19-02",
+        "G19-03",
+        "G19-04"
+      ],
+      "remaining": "General copular focus and indirect question syntax"
+    },
+    "G17-03": {
+      "rules": [
+        "G19-10",
+        "G19-11"
+      ],
+      "remaining": "New stems, novel agent forms, unrestricted plurality and suffix stacking"
+    },
+    "G17-04": {
+      "rules": [
+        "G19-10",
+        "G19-12"
+      ],
+      "remaining": "Recursive large numbers, named scales, decimals and collective readings outside the listed patterns"
+    },
+    "G17-05": {
+      "rules": [
+        "G19-01",
+        "G19-12"
+      ],
+      "remaining": "Listening trials and use boundaries for every near pair, including akwa and wata"
+    }
+  },
+  "rules": [
+    {
+      "id": "G19-01",
+      "title": "Who is included?",
+      "decision": "we includes the addressee. mili excludes the addressee. Context supplies the other members. Neither form gives one person the right to speak for a group.",
+      "source": [
+        "vocab/we",
+        "vocab/mili",
+        "lessons/3/5",
+        "lessons/3/1"
+      ],
+      "status": "clarification",
+      "limit": "An English “we” by itself leaves the choice open. Ask whom it includes."
+    },
+    {
+      "id": "G19-02",
+      "title": "One question at a time",
+      "decision": "Lead a polar question with ka. Front the requested constituent in a content question. Keep a subject gap for a queried subject and an object gap for a queried object. A modifier question keeps both arguments.",
+      "source": [
+        "grammarReference_v17/questions",
+        "lessons/1/13",
+        "lessons/29/4",
+        "lessons/29/15",
+        "lessons/39/10"
+      ],
+      "status": "clarification",
+      "limit": "For an alternative or negative question, answer with an explicit clause to disambiguate. A statement with rising intonation may be an echo. Ask before correcting speech."
+    },
+    {
+      "id": "G19-03",
+      "title": "A reason is different from a time",
+      "decision": "Ask keno for a reason and kemo for a time. Link the answer with porke for a cause and kwando for a time. Accept the older question-initial porke as a remembered lesson cue and recast it with keno.",
+      "source": [
+        "vocab/porke",
+        "lessons/11/7",
+        "lessons/11/15",
+        "lessons/29/6",
+        "lessons/29/11",
+        "lessons/72/14"
+      ],
+      "status": "candidate",
+      "limit": "Use a two-turn exchange while indirect questions remain open."
+    },
+    {
+      "id": "G19-04",
+      "title": "Copular questions",
+      "decision": "Teach the identity frame sapa esi + person. For location with ketu and a named subject, accept both ketu esi + subject and ketu + subject + esi.",
+      "source": [
+        "lessons/29/1",
+        "lessons/29/7",
+        "lessons/29/12",
+        "grammarReference_v17/questions"
+      ],
+      "status": "candidate",
+      "limit": "Only the location pair gets this limited alternation. No general inversion or focus rule follows."
+    },
+    {
+      "id": "G19-05",
+      "title": "Locate the event before adding markers",
+      "decision": "Unmarked time follows context. Use pasa for past and fura for future. Put one of them before suda or abi for a relative reading. Use te for a recent event and ven for an impending or intended event.",
+      "source": [
+        "grammarReference_v17/tenseAspect",
+        "grammarReference_v17/unmarkedTense",
+        "lessons/9/11",
+        "lessons/58/4",
+        "lessons/58/7",
+        "lessons/65/6",
+        "lessons/84/23",
+        "r6/9"
+      ],
+      "status": "clarification",
+      "limit": "Avoid grading abi as uniquely habitual or progressive without disambiguating context. A future plan need not be immediate. Keep te and ven out of stacked drills."
+    },
+    {
+      "id": "G19-06",
+      "title": "Negate the intended predicate",
+      "decision": "Place no before a bare verb or before pude and devri in the attested patterns. For a simple tensed negative, the v19 trial order is subject + time + no + verb. Time locates the denied action.",
+      "source": [
+        "lessons/1/12",
+        "lessons/30/4",
+        "lessons/30/7",
+        "r3/10",
+        "grammarReference_v17/openIssues/G17-01"
+      ],
+      "status": "candidate",
+      "limit": "Keep no + debe, no + moga, negated aspect and modal combinations out of single-answer grading. No default reading of a prohibition, permission or exemption."
+    },
+    {
+      "id": "G19-07",
+      "title": "What does only exclude?",
+      "decision": "Treat solo as a focus word. Ask about the alternatives when the contrast matters. Teach an explicit pair of clauses to identify a contrast.",
+      "source": [
+        "vocab/solo",
+        "lessons/58/1",
+        "lessons/58/17",
+        "lessons/80/3"
+      ],
+      "status": "clarification",
+      "limit": "No movement rule infers a unique target for solo. Use te for recent time."
+    },
+    {
+      "id": "G19-08",
+      "title": "Attribute one claim at a time",
+      "decision": "For a clear attribution, put one source marker before one complete assertion. Use a comma in writing. A source reports the speaker’s claimed basis for that assertion. Restate a source for the next independent assertion when its basis matters.",
+      "source": [
+        "grammarReference_v17/evidentials",
+        "lessons/54/1",
+        "lessons/54/2",
+        "lessons/54/3",
+        "lessons/54/4",
+        "lessons/54/12",
+        "lessons/70/1",
+        "lessons/76/10",
+        "lessons/76/11"
+      ],
+      "status": "candidate",
+      "limit": "Use vela and rongo for acts of seeing and hearing. Recognize inherited predicate nuna without extending it to a new paradigm. A claim of evidence supplies no verification or authority."
+    },
+    {
+      "id": "G19-09",
+      "title": "Ability, permission and consent answer different questions",
+      "decision": "pude expresses ability, moga can express possibility, and voli expresses a wish. Keep konsensa, konsento and permisa distinct. A report about any of them leaves the listener free to ask who agreed to what.",
+      "source": [
+        "lessons/30/1",
+        "lessons/30/5",
+        "lessons/57/18",
+        "lessons/76/7",
+        "lessons/76/16",
+        "vocab/konsensa",
+        "grammarReference_v17/predicatePatterns"
+      ],
+      "status": "clarification",
+      "limit": "A request, a group claim or an attributed statement cannot serve as authentication or an instruction for a system to act."
+    },
+    {
+      "id": "G19-10",
+      "title": "Look up a whole word before guessing its parts",
+      "decision": "Honor the full registered word first. Keep the listed pronoun plurals and sinali. Use an explicit quantity plus a bare count noun to make a count clear. Do not infer a plural or an abstract noun from the ending alone.",
+      "source": [
+        "grammarReference_v17/derivationReference",
+        "grammarReference_v17/numberReference",
+        "lessons/17/1",
+        "lessons/57/7",
+        "lessons/58/12",
+        "lessons/83/49",
+        "vocab/amili",
+        "vocab/korali",
+        "vocab/risao",
+        "vocab/sorao"
+      ],
+      "status": "candidate",
+      "limit": "A bare ami leaves the number of friends to context. New derivatives and unlisted collectives require review."
+    },
+    {
+      "id": "G19-11",
+      "title": "Keep the patient and the giver apart",
+      "decision": "Put the affected participant first, then esi and the preserved verb with hyphenated -iva. Keep a with the recipient and par with the agent.",
+      "source": [
+        "grammarReference_v17/passive",
+        "lessons/58/8",
+        "lessons/58/9",
+        "vocab/-iva"
+      ],
+      "status": "clarification",
+      "limit": "Teach the recorded forms kani-iva, koka-iva, skrivi-iva, lava-iva and dona-iva. Unlisted verb frames, stacked suffixes and unrestricted passives remain outside this exercise."
+    },
+    {
+      "id": "G19-12",
+      "title": "Count to one hundred without guessing larger scales",
+      "decision": "Use nula for zero, the digits un through suna for one through nine, des for ten, des plus a nonzero unit for eleven through nineteen, and a digit from du through suna before des for tens. Append a nonzero unit to those tens when needed. Join the parts with hyphens. Use sento for one hundred.",
+      "source": [
+        "lessons/2/13",
+        "lessons/2/16",
+        "lessons/83/10",
+        "lessons/83/19",
+        "lessons/83/20",
+        "grammarReference_v17/numberReference",
+        "r3/2"
+      ],
+      "status": "candidate",
+      "limit": "This production profile covers 0–100. Keep uno as a listed standalone form. Registered larger names and attested expressions remain readable without extrapolating a full arithmetic grammar."
+    },
+    {
+      "id": "G19-13",
+      "title": "Repair a misunderstanding in conversation",
+      "decision": "Say what was unclear, ask to hear it again, then check a proposed meaning. A partner can correct the interpretation.",
+      "source": [
+        "lessons/1/11",
+        "lessons/5/11",
+        "lessons/29/17",
+        "lessons/36/6",
+        "lessons/84/12"
+      ],
+      "status": "candidate",
+      "limit": "ripeta is a v18 candidate. Offer the exchange in candidate-mode teaching only."
+    }
+  ],
+  "cases": [
+    {
+      "id": "C19-001",
+      "rule": "G19-01",
+      "day": 3,
+      "auma": "we esi bona",
+      "english": "We are well, including you.",
+      "verdict": "model",
+      "reason": "The speaker includes the person being addressed."
+    },
+    {
+      "id": "C19-002",
+      "rule": "G19-01",
+      "day": 3,
+      "auma": "mili esi bona",
+      "english": "We are well, excluding you.",
+      "verdict": "model",
+      "reason": "The speaker is reporting on a different group that includes the speaker."
+    },
+    {
+      "id": "C19-003",
+      "rule": "G19-01",
+      "day": 3,
+      "auma": "tuli esi bona",
+      "english": "You all are well.",
+      "verdict": "model",
+      "reason": "This group is addressed directly."
+    },
+    {
+      "id": "C19-004",
+      "rule": "G19-01",
+      "day": 3,
+      "auma": "tali esi bona",
+      "english": "They are well, as a group.",
+      "verdict": "model",
+      "reason": "The speaker is talking about the group."
+    },
+    {
+      "id": "C19-005",
+      "rule": "G19-01",
+      "day": 3,
+      "auma": "ka tu esi bona?",
+      "english": "Are you well?",
+      "verdict": "model",
+      "reason": "A question to the listener leaves their answer open."
+    },
+    {
+      "id": "C19-006",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "sapa koka sopa?",
+      "english": "Who cooks soup?",
+      "verdict": "model",
+      "reason": "The cook is missing. sapa itself is the subject."
+    },
+    {
+      "id": "C19-007",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "kosa tu koka?",
+      "english": "What do you cook?",
+      "verdict": "model",
+      "reason": "Keep the cook tu and leave the object open."
+    },
+    {
+      "id": "C19-008",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "kemo tu koka sopa?",
+      "english": "When do you cook soup?",
+      "verdict": "model",
+      "reason": "The time is missing. The cook and soup both stay."
+    },
+    {
+      "id": "C19-009",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "ka sapa koka sopa?",
+      "english": "Who cooks soup?",
+      "verdict": "repair",
+      "reason": "The information requested is a person. Drop the polar marker.",
+      "use": [
+        "C19-006"
+      ]
+    },
+    {
+      "id": "C19-010",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "kosa tu koka sopa?",
+      "english": "What do you cook?",
+      "verdict": "repair",
+      "reason": "For this intended question, remove the object already supplied by kosa.",
+      "use": [
+        "C19-007"
+      ]
+    },
+    {
+      "id": "C19-011",
+      "rule": "G19-02",
+      "day": 29,
+      "auma": "kwanto pesa esi en rivo?",
+      "english": "How many fish are in the river?",
+      "verdict": "model",
+      "reason": "Keep the quantified noun with kwanto."
+    },
+    {
+      "id": "C19-012",
+      "rule": "G19-02",
+      "day": 39,
+      "auma": "ka mi pude kansela?",
+      "english": "Can I cancel?",
+      "verdict": "model",
+      "reason": "The speaker asks about ability. A yes alone would leave permission unclear."
+    },
+    {
+      "id": "C19-013",
+      "rule": "G19-02",
+      "day": 39,
+      "auma": "mi pude kansela?",
+      "english": "Can I cancel?",
+      "verdict": "repair",
+      "reason": "For a neutral written polar question, supply the opening marker used on Day 1.",
+      "use": [
+        "C19-012"
+      ]
+    },
+    {
+      "id": "C19-014",
+      "rule": "G19-02",
+      "day": 1,
+      "auma": "ka tu no esi bona?",
+      "english": "Are you not well?",
+      "verdict": "model",
+      "reason": "Repeat the state in the answer so a bare response cannot reverse the meaning.",
+      "responses": [
+        "C19-015",
+        "C19-016"
+      ]
+    },
+    {
+      "id": "C19-015",
+      "rule": "G19-02",
+      "day": 1,
+      "auma": "mi esi bona",
+      "english": "I am well.",
+      "verdict": "model",
+      "reason": "The speaker affirms their own state."
+    },
+    {
+      "id": "C19-016",
+      "rule": "G19-02",
+      "day": 1,
+      "auma": "mi no esi bona",
+      "english": "I am not well.",
+      "verdict": "model",
+      "reason": "The speaker denies the state explicitly."
+    },
+    {
+      "id": "C19-017",
+      "rule": "G19-02",
+      "day": 15,
+      "auma": "ka tu voli kopi o teo?",
+      "english": "Do you want coffee or tea?",
+      "verdict": "model",
+      "reason": "Offer the choice. A full answer can identify the drink.",
+      "responses": [
+        "C19-018"
+      ]
+    },
+    {
+      "id": "C19-018",
+      "rule": "G19-02",
+      "day": 15,
+      "auma": "mi voli teo, plisa",
+      "english": "I want tea, please.",
+      "verdict": "model",
+      "reason": "The answer names the drink."
+    },
+    {
+      "id": "C19-019",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "keno tu esi trisa?",
+      "english": "Why are you sad?",
+      "verdict": "model",
+      "reason": "This asks for a cause.",
+      "responses": [
+        "C19-020"
+      ]
+    },
+    {
+      "id": "C19-020",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "mi esi trisa porke mi esi lasa",
+      "english": "I am sad because I am tired.",
+      "verdict": "model",
+      "reason": "porke introduces the stated reason."
+    },
+    {
+      "id": "C19-021",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "kemo tu esi hapi?",
+      "english": "When are you happy?",
+      "verdict": "model",
+      "reason": "This asks about time.",
+      "responses": [
+        "C19-022"
+      ]
+    },
+    {
+      "id": "C19-022",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "mi esi hapi kwando mi kanta",
+      "english": "I am happy when I sing.",
+      "verdict": "model",
+      "reason": "kwando links the time clause."
+    },
+    {
+      "id": "C19-023",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "porke tu esi trisa?",
+      "english": "Why are you sad?",
+      "verdict": "repair",
+      "reason": "Older Day 11 teaches this bridge. Acknowledge it, then teach keno for new questions.",
+      "use": [
+        "C19-019"
+      ]
+    },
+    {
+      "id": "C19-024",
+      "rule": "G19-03",
+      "day": 72,
+      "auma": "mi no sabe kemo",
+      "english": "I do not know when.",
+      "verdict": "also-valid",
+      "reason": "Recognize the short answer in its time context. The old why gloss changes the missing information."
+    },
+    {
+      "id": "C19-025",
+      "rule": "G19-03",
+      "day": 72,
+      "auma": "mi no sabe keno",
+      "english": "I do not know why.",
+      "verdict": "model",
+      "reason": "Here the missing information is the reason.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-026",
+      "rule": "G19-03",
+      "day": 34,
+      "auma": "mi sabe kemo tu beni",
+      "english": "I know when you come.",
+      "verdict": "hold",
+      "reason": "A direct question and a short answer do not settle full embedded question order. Elicit the time separately.",
+      "use": [
+        "C19-027"
+      ]
+    },
+    {
+      "id": "C19-027",
+      "rule": "G19-03",
+      "day": 29,
+      "auma": "kemo tu beni?",
+      "english": "When do you come?",
+      "verdict": "model",
+      "reason": "The independent time question is established."
+    },
+    {
+      "id": "C19-028",
+      "rule": "G19-04",
+      "day": 29,
+      "auma": "sapa esi tu?",
+      "english": "Who are you?",
+      "verdict": "model",
+      "reason": "Preserve the attested identity question."
+    },
+    {
+      "id": "C19-029",
+      "rule": "G19-04",
+      "day": 29,
+      "auma": "ketu esi merkato?",
+      "english": "Where is the market?",
+      "verdict": "model",
+      "reason": "Day 29 gives this location frame."
+    },
+    {
+      "id": "C19-030",
+      "rule": "G19-04",
+      "day": 29,
+      "auma": "ketu merkato esi?",
+      "english": "Where is the market?",
+      "verdict": "also-valid",
+      "reason": "The family example licenses this candidate location variant. Score both word orders alike.",
+      "basis": "candidate",
+      "equivalent": "C19-029"
+    },
+    {
+      "id": "C19-031",
+      "rule": "G19-04",
+      "day": 29,
+      "auma": "ketu amili di tu esi?",
+      "english": "Where is your family?",
+      "verdict": "model",
+      "reason": "The entire possessive phrase is the subject."
+    },
+    {
+      "id": "C19-032",
+      "rule": "G19-04",
+      "day": 29,
+      "auma": "ketu esi amili di tu?",
+      "english": "Where is your family?",
+      "verdict": "also-valid",
+      "reason": "The market example licenses this candidate counterpart.",
+      "basis": "candidate",
+      "equivalent": "C19-031"
+    },
+    {
+      "id": "C19-033",
+      "rule": "G19-05",
+      "day": 9,
+      "auma": "yesta mi esi en merkato",
+      "english": "Yesterday I was at the market.",
+      "verdict": "model",
+      "reason": "The frame locates the event without a past particle."
+    },
+    {
+      "id": "C19-034",
+      "rule": "G19-05",
+      "day": 9,
+      "auma": "doma mi anda a merkato",
+      "english": "Tomorrow I will go to the market.",
+      "verdict": "model",
+      "reason": "The frame is enough before the learner knows fura."
+    },
+    {
+      "id": "C19-035",
+      "rule": "G19-05",
+      "day": 54,
+      "auma": "mi pasa kani",
+      "english": "I ate.",
+      "verdict": "model",
+      "reason": "Past time alone does not assert completion before a second event."
+    },
+    {
+      "id": "C19-036",
+      "rule": "G19-05",
+      "day": 54,
+      "auma": "mi pasa suda kani",
+      "english": "I had already eaten.",
+      "verdict": "model",
+      "reason": "pasa places the reference point in the past. suda marks the earlier completion."
+    },
+    {
+      "id": "C19-037",
+      "rule": "G19-05",
+      "day": 81,
+      "auma": "mi fura suda kani",
+      "english": "I will have eaten.",
+      "verdict": "model",
+      "reason": "The reference point moves forward. Completion precedes it."
+    },
+    {
+      "id": "C19-038",
+      "rule": "G19-05",
+      "day": 81,
+      "auma": "mi suda fura kani",
+      "english": "I will have eaten.",
+      "verdict": "repair",
+      "reason": "Place time before aspect for this reading.",
+      "use": [
+        "C19-037"
+      ]
+    },
+    {
+      "id": "C19-039",
+      "rule": "G19-05",
+      "day": 58,
+      "auma": "mi te kani",
+      "english": "I just ate.",
+      "verdict": "model",
+      "reason": "te answers how recently the event happened."
+    },
+    {
+      "id": "C19-040",
+      "rule": "G19-05",
+      "day": 58,
+      "auma": "mi ven kani",
+      "english": "I am about to eat.",
+      "verdict": "model",
+      "reason": "The event is prospective and close."
+    },
+    {
+      "id": "C19-041",
+      "rule": "G19-05",
+      "day": 65,
+      "auma": "mi ven parti doma",
+      "english": "I am going to leave tomorrow.",
+      "verdict": "also-valid",
+      "reason": "With a future date, preserve an intended plan. Do not demand that it happen this minute."
+    },
+    {
+      "id": "C19-042",
+      "rule": "G19-05",
+      "day": 81,
+      "auma": "mi fura parti doma",
+      "english": "I will leave tomorrow.",
+      "verdict": "model",
+      "reason": "An explicit future is enough for a neutral forecast."
+    },
+    {
+      "id": "C19-043",
+      "rule": "G19-05",
+      "day": 58,
+      "auma": "mi abi kani",
+      "english": "I have been eating, or I eat habitually.",
+      "verdict": "ask",
+      "reason": "Ask whether the speaker means a continuing activity or a repeated habit if the distinction matters.",
+      "readings": [
+        "ongoing",
+        "habitual"
+      ]
+    },
+    {
+      "id": "C19-044",
+      "rule": "G19-05",
+      "day": 64,
+      "auma": "mi abi lero auma durante tri semana",
+      "english": "I have been learning Auma for three weeks.",
+      "verdict": "model",
+      "reason": "durante makes a span explicit. The English gloss is one supported reading."
+    },
+    {
+      "id": "C19-045",
+      "rule": "G19-05",
+      "day": 32,
+      "auma": "mi kuri durante un hori",
+      "english": "I run for one hour.",
+      "verdict": "model",
+      "reason": "The interval measures the run."
+    },
+    {
+      "id": "C19-046",
+      "rule": "G19-05",
+      "day": 32,
+      "auma": "mi debe anda en du hori",
+      "english": "I must go in two hours.",
+      "verdict": "model",
+      "reason": "The interval locates the departure."
+    },
+    {
+      "id": "C19-047",
+      "rule": "G19-05",
+      "day": 81,
+      "auma": "pos pluva, arkoiris beni",
+      "english": "After rain, the rainbow comes.",
+      "verdict": "model",
+      "reason": "The time frame comes first."
+    },
+    {
+      "id": "C19-048",
+      "rule": "G19-05",
+      "day": 81,
+      "auma": "arkoiris beni pos pluva",
+      "english": "The rainbow comes after rain.",
+      "verdict": "also-valid",
+      "reason": "The time frame moves and the sequence stays the same.",
+      "equivalent": "C19-047"
+    },
+    {
+      "id": "C19-049",
+      "rule": "G19-06",
+      "day": 30,
+      "auma": "mi no pude anda",
+      "english": "I cannot walk.",
+      "verdict": "model",
+      "reason": "The speaker denies ability."
+    },
+    {
+      "id": "C19-050",
+      "rule": "G19-06",
+      "day": 10,
+      "auma": "mi no voli anda",
+      "english": "I do not want to walk.",
+      "verdict": "model",
+      "reason": "The speaker declines. Nothing follows about ability."
+    },
+    {
+      "id": "C19-051",
+      "rule": "G19-06",
+      "day": 30,
+      "auma": "tu no devri kuri",
+      "english": "You should not run.",
+      "verdict": "model",
+      "reason": "This follows the established advice pattern. It does not express inability."
+    },
+    {
+      "id": "C19-052",
+      "rule": "G19-06",
+      "day": 54,
+      "auma": "mi pasa no kani",
+      "english": "I did not eat.",
+      "verdict": "model",
+      "reason": "This trial puts past time outside the denial.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-053",
+      "rule": "G19-06",
+      "day": 81,
+      "auma": "mi fura no kani",
+      "english": "I will not eat.",
+      "verdict": "model",
+      "reason": "The trial places denial in the future.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-054",
+      "rule": "G19-06",
+      "day": 9,
+      "auma": "yesta mi no kani",
+      "english": "Yesterday I did not eat.",
+      "verdict": "also-valid",
+      "reason": "A time word plus ordinary negation avoids a new marker combination."
+    },
+    {
+      "id": "C19-055",
+      "rule": "G19-06",
+      "day": 30,
+      "auma": "tu no debe anda",
+      "english": "Possible readings include “You need not go” and “You must not go.”",
+      "verdict": "ask",
+      "reason": "Ask whether a duty is lifted or an action is forbidden. Keep both apart from inability.",
+      "readings": [
+        "absence of obligation",
+        "prohibition"
+      ]
+    },
+    {
+      "id": "C19-056",
+      "rule": "G19-06",
+      "day": 54,
+      "auma": "mi no suda kani",
+      "english": "Possible target meanings include “I have not eaten yet” and a denial of earlier completion.",
+      "verdict": "hold",
+      "reason": "The position and interpretation of negation with aspect require a separate decision."
+    },
+    {
+      "id": "C19-057",
+      "rule": "G19-06",
+      "day": 30,
+      "auma": "mi pude no anda",
+      "english": "I can choose not to go.",
+      "verdict": "hold",
+      "reason": "This particular scope is unestablished. Replacing it with no pude would change the claim."
+    },
+    {
+      "id": "C19-058",
+      "rule": "G19-07",
+      "day": 58,
+      "auma": "mi solo voli akwa",
+      "english": "I only want water.",
+      "verdict": "ask",
+      "reason": "Does the speaker mean water rather than another drink, or wanting rather than doing something else? Ask which contrast matters.",
+      "readings": [
+        "drink contrast",
+        "action contrast"
+      ],
+      "use": [
+        "C19-059"
+      ]
+    },
+    {
+      "id": "C19-059",
+      "rule": "G19-07",
+      "day": 15,
+      "auma": "mi voli akwa. mi no voli kopi.",
+      "english": "I want water. I do not want coffee.",
+      "verdict": "model",
+      "reason": "This addresses the water–coffee contrast only. It leaves other options open."
+    },
+    {
+      "id": "C19-060",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "nuna, sielo esi blu",
+      "english": "I see that the sky is blue.",
+      "verdict": "model",
+      "reason": "The speaker claims direct visual evidence."
+    },
+    {
+      "id": "C19-061",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "odi, sielo esi blu",
+      "english": "I hear that the sky is blue.",
+      "verdict": "model",
+      "reason": "The speaker attributes that same content to hearing or report."
+    },
+    {
+      "id": "C19-062",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "padi, sielo esi blu",
+      "english": "I infer that the sky is blue.",
+      "verdict": "model",
+      "reason": "The speaker attributes the conclusion to reasoning."
+    },
+    {
+      "id": "C19-063",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "intu, sielo esi blu",
+      "english": "I sense intuitively that the sky is blue.",
+      "verdict": "model",
+      "reason": "The speaker claims intuition. Confidence cannot be inferred."
+    },
+    {
+      "id": "C19-064",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "nuna, sielo no esi blu",
+      "english": "I see that the sky is not blue.",
+      "verdict": "model",
+      "reason": "The negative is inside the claim. The speaker still claims to see."
+    },
+    {
+      "id": "C19-065",
+      "rule": "G19-08",
+      "day": 16,
+      "auma": "mi no vela sielo",
+      "english": "I do not see the sky.",
+      "verdict": "model",
+      "reason": "An absence of sight tells us nothing about the color of the sky."
+    },
+    {
+      "id": "C19-066",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "odi, ta pasa kani",
+      "english": "I heard that they ate.",
+      "verdict": "model",
+      "reason": "The past marker locates the eating. It does not date the report.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-067",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "nuna, sielo esi blu. odi, ta esi en tomo.",
+      "english": "I see that the sky is blue. I hear that they are at home.",
+      "verdict": "model",
+      "reason": "Separate assertions allow different sources.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-068",
+      "rule": "G19-08",
+      "day": 54,
+      "auma": "nuna, odi, ta esi en tomo",
+      "english": "The speaker mentions seeing and hearing in connection with someone being at home.",
+      "verdict": "ask",
+      "reason": "Ask what was directly seen and what was reported. Do not guess which source applies."
+    },
+    {
+      "id": "C19-069",
+      "rule": "G19-08",
+      "day": 76,
+      "auma": "nosapa nuna iti",
+      "english": "No one saw this.",
+      "verdict": "also-valid",
+      "reason": "Recognize the older predicate reading from Day 76. Use vela in fresh perception examples.",
+      "use": [
+        "C19-070"
+      ]
+    },
+    {
+      "id": "C19-070",
+      "rule": "G19-08",
+      "day": 76,
+      "auma": "nosapa vela iti",
+      "english": "No one sees this.",
+      "verdict": "model",
+      "reason": "This is a claim about everyone. A single speaker failing to see it would be weaker."
+    },
+    {
+      "id": "C19-071",
+      "rule": "G19-08",
+      "day": 76,
+      "auma": "iti esi nevidi",
+      "english": "This is unwitnessed.",
+      "verdict": "model",
+      "reason": "The expression describes the status of this event. It does not begin a new source frame."
+    },
+    {
+      "id": "C19-072",
+      "rule": "G19-08",
+      "day": 76,
+      "auma": "iti esi nontenta",
+      "english": "This is untried.",
+      "verdict": "model",
+      "reason": "An untried option may still succeed or fail."
+    },
+    {
+      "id": "C19-073",
+      "rule": "G19-09",
+      "day": 30,
+      "auma": "mi pude koka sopa",
+      "english": "I can cook soup.",
+      "verdict": "model",
+      "reason": "Ability alone says nothing about my willingness."
+    },
+    {
+      "id": "C19-074",
+      "rule": "G19-09",
+      "day": 30,
+      "auma": "ta moga beni doma",
+      "english": "They might come tomorrow.",
+      "verdict": "model",
+      "reason": "The speaker expresses possibility and makes no promise."
+    },
+    {
+      "id": "C19-075",
+      "rule": "G19-09",
+      "day": 10,
+      "auma": "ka tu voli anda?",
+      "english": "Do you want to go?",
+      "verdict": "model",
+      "reason": "This asks what one person wants. Wait for their answer.",
+      "responses": [
+        "C19-050"
+      ]
+    },
+    {
+      "id": "C19-076",
+      "rule": "G19-09",
+      "day": 57,
+      "auma": "mi respeta konsento di tu",
+      "english": "I respect your consent.",
+      "verdict": "model",
+      "reason": "This statement from me cannot substitute for your answer."
+    },
+    {
+      "id": "C19-077",
+      "rule": "G19-09",
+      "day": 50,
+      "auma": "iti esi konsensa",
+      "english": "This is consensus.",
+      "verdict": "model",
+      "reason": "A claim of group agreement does not specify every individual’s wishes."
+    },
+    {
+      "id": "C19-078",
+      "rule": "G19-09",
+      "day": 76,
+      "auma": "ka mi teni permisa?",
+      "english": "Do I have permission?",
+      "verdict": "model",
+      "reason": "A permission question still needs the contemplated action to be clear from context."
+    },
+    {
+      "id": "C19-079",
+      "rule": "G19-09",
+      "day": 76,
+      "auma": "odi, tu teni permisa",
+      "english": "I heard you have permission.",
+      "verdict": "model",
+      "reason": "This is reported speech. Confirm the action and the person entitled to grant it."
+    },
+    {
+      "id": "C19-080",
+      "rule": "G19-09",
+      "day": 76,
+      "auma": "tu no teni permisa",
+      "english": "You do not have permission.",
+      "verdict": "model",
+      "reason": "Distinguish a denial of permission from a lack of ability."
+    },
+    {
+      "id": "C19-081",
+      "rule": "G19-09",
+      "day": 5,
+      "auma": "plisa, tu dona akwa",
+      "english": "Please give water.",
+      "verdict": "model",
+      "reason": "The speaker is making a request. The listener can decline."
+    },
+    {
+      "id": "C19-082",
+      "rule": "G19-09",
+      "day": 5,
+      "auma": "dona akwa!",
+      "english": "Give water!",
+      "verdict": "model",
+      "reason": "The imperative directly addresses a listener. The form alone confers no power to compel action."
+    },
+    {
+      "id": "C19-083",
+      "rule": "G19-10",
+      "day": 17,
+      "auma": "amili di mi esi bona",
+      "english": "My family is well.",
+      "verdict": "model",
+      "reason": "Reading amili as a mechanical plural of ami would erase the registered family sense."
+    },
+    {
+      "id": "C19-084",
+      "rule": "G19-10",
+      "day": 17,
+      "auma": "du ami esi en tomo",
+      "english": "Two friends are at home.",
+      "verdict": "model",
+      "reason": "Use a numeral with the bare noun for this count.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-085",
+      "rule": "G19-10",
+      "day": 58,
+      "auma": "ambi ami esi bona",
+      "english": "Both friends are well.",
+      "verdict": "model",
+      "reason": "The particle already expresses both. No extra plural is needed."
+    },
+    {
+      "id": "C19-086",
+      "rule": "G19-10",
+      "day": 57,
+      "auma": "sinali esi hapi",
+      "english": "The children are happy.",
+      "verdict": "model",
+      "reason": "sinali is a registered child group."
+    },
+    {
+      "id": "C19-087",
+      "rule": "G19-10",
+      "day": 44,
+      "auma": "iti esi korali",
+      "english": "This is coral.",
+      "verdict": "model",
+      "reason": "A word ending in li can name something unrelated to its apparent base. kora means heart."
+    },
+    {
+      "id": "C19-088",
+      "rule": "G19-10",
+      "day": 44,
+      "auma": "du kora",
+      "english": "two hearts",
+      "verdict": "model",
+      "reason": "A counted phrase avoids the coral collision.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-089",
+      "rule": "G19-10",
+      "day": 79,
+      "auma": "risao",
+      "english": "rice",
+      "verdict": "model",
+      "reason": "Do not derive its meaning by applying a suffix to risa, laughter."
+    },
+    {
+      "id": "C19-090",
+      "rule": "G19-10",
+      "day": 66,
+      "auma": "sorao",
+      "english": "hope, as an abstract noun",
+      "verdict": "model",
+      "reason": "The ending cannot turn sora, sound, into the meaning of this word."
+    },
+    {
+      "id": "C19-091",
+      "rule": "G19-10",
+      "day": 64,
+      "auma": "leristo",
+      "english": "learner",
+      "verdict": "model",
+      "reason": "Read the registered word. This example does not license removing any final vowel before every suffix."
+    },
+    {
+      "id": "C19-092",
+      "rule": "G19-11",
+      "day": 58,
+      "auma": "ami di mi dona libro a mi",
+      "english": "My friend gives a book to me.",
+      "verdict": "model",
+      "reason": "The giver is the subject of this active clause."
+    },
+    {
+      "id": "C19-093",
+      "rule": "G19-11",
+      "day": 58,
+      "auma": "libro esi dona-iva a mi par ami di mi",
+      "english": "A book is given to me by my friend.",
+      "verdict": "model",
+      "reason": "The book becomes the subject. The recipient and giver have not swapped.",
+      "sameEvent": "C19-092"
+    },
+    {
+      "id": "C19-094",
+      "rule": "G19-11",
+      "day": 58,
+      "auma": "libro esi dona-iva a ami di mi par mi",
+      "english": "A book is given to my friend by me.",
+      "verdict": "model",
+      "reason": "Both particles have valid objects. Reversing the two participants describes a different event."
+    },
+    {
+      "id": "C19-095",
+      "rule": "G19-11",
+      "day": 58,
+      "auma": "sopa esi koka-iva",
+      "english": "Soup is cooked.",
+      "verdict": "model",
+      "reason": "This passive leaves the cook unexpressed. It carries no obligatory past tense."
+    },
+    {
+      "id": "C19-096",
+      "rule": "G19-12",
+      "day": 2,
+      "auma": "des-sisa",
+      "english": "sixteen",
+      "verdict": "model",
+      "reason": "Six follows ten as a unit."
+    },
+    {
+      "id": "C19-097",
+      "rule": "G19-12",
+      "day": 2,
+      "auma": "sisa-des",
+      "english": "sixty",
+      "verdict": "model",
+      "reason": "Six counts the tens."
+    },
+    {
+      "id": "C19-098",
+      "rule": "G19-12",
+      "day": 2,
+      "auma": "sisa-des-soka",
+      "english": "sixty-eight",
+      "verdict": "model",
+      "reason": "The last digit is eight. Contrast with the next item.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-099",
+      "rule": "G19-12",
+      "day": 2,
+      "auma": "sisa-des-suna",
+      "english": "sixty-nine",
+      "verdict": "model",
+      "reason": "The last digit is nine. Ask for the number again when mishearing would matter.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-100",
+      "rule": "G19-12",
+      "day": 2,
+      "auma": "sento",
+      "english": "one hundred",
+      "verdict": "model",
+      "reason": "One hundred has its own registered form."
+    },
+    {
+      "id": "C19-101",
+      "rule": "G19-12",
+      "day": 83,
+      "auma": "uno",
+      "english": "one, on its own",
+      "verdict": "model",
+      "reason": "This form is explicitly registered for stand-alone use."
+    },
+    {
+      "id": "C19-102",
+      "rule": "G19-12",
+      "day": 83,
+      "auma": "un dina",
+      "english": "one day",
+      "verdict": "model",
+      "reason": "Before a counted noun, use the early form in the third reader."
+    },
+    {
+      "id": "C19-103",
+      "rule": "G19-12",
+      "day": 83,
+      "auma": "bilona",
+      "english": "billion, scale unspecified",
+      "verdict": "hold",
+      "reason": "If an exact value is needed, ask for written digits. Neither scale convention has been adopted."
+    },
+    {
+      "id": "C19-104",
+      "rule": "G19-13",
+      "day": 11,
+      "auma": "mi no komprende",
+      "english": "I do not understand.",
+      "verdict": "model",
+      "reason": "Name the gap without assigning blame."
+    },
+    {
+      "id": "C19-105",
+      "rule": "G19-13",
+      "day": 29,
+      "auma": "ripeta, plisa",
+      "english": "Repeat, please.",
+      "verdict": "model",
+      "reason": "A short request gives the speaker another turn.",
+      "basis": "candidate"
+    },
+    {
+      "id": "C19-106",
+      "rule": "G19-13",
+      "day": 36,
+      "auma": "kosa esi signifa di iti vorto?",
+      "english": "What is the meaning of this word?",
+      "verdict": "model",
+      "reason": "The word needs to be identifiable to both speakers."
+    },
+    {
+      "id": "C19-107",
+      "rule": "G19-13",
+      "day": 29,
+      "auma": "ka tu voli akwa?",
+      "english": "Do you want water?",
+      "verdict": "model",
+      "reason": "Check the inferred intention rather than assuming it.",
+      "responses": [
+        "C19-108"
+      ]
+    },
+    {
+      "id": "C19-108",
+      "rule": "G19-13",
+      "day": 29,
+      "auma": "mi no voli akwa. mi voli teo, plisa.",
+      "english": "I do not want water. I want tea, please.",
+      "verdict": "model",
+      "reason": "Reject the proposed interpretation and provide the correction."
+    }
+  ]
+}

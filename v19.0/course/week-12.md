@@ -1,0 +1,1197 @@
+# Auma • Week 12
+
+V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+
+° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+
+## Day 78 · The Action
+
+Open, close, count, destroy — the remaining verbs of power.
+
+### Set 1 of 2
+
+**The Action**
+
+What do you want to open, close, count or reduce? Practice choosing an action and naming exactly what it applies to.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **beta** | beh-tah | open / reveal | beta libro e legi<br>open the book and read |
+| **klosa** | kloh-sah | close / shut | klosa libro en noka<br>close the book at night |
+| **hana** | hah-nah | do / make / act | kosa tu hana hodi?<br>what do you do today? |
+| **konta** | kohn-tah | count / tell | mi konta stela en noka<br>I count stars at night |
+
+**Diminish and destroy**
+
+minu means to reduce or diminish. dele means to erase or destroy. tupa means to hit or strike. perda means to lose.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **minu** | mee-noo | reduce / diminish | mi minu dolo kon medita<br>I reduce pain with meditation |
+| **dele** | deh-leh | erase / destroy | no dele libro — lero de ita<br>do not destroy the book — learn from it |
+| **tupa** | too-pah | hit / strike / knock | tupa tomo e demanda<br>knock on the house and ask |
+| **perda** | pehr-dah | lose / misplace | mi perda telefona di mi<br>I lost my phone |
+
+**Ask what it costs**
+
+Pova means poor and riko means rich. Brata can mean cheap or free of cost. If the price matters, ask for it. Sama means same, solao means alone and susa means dried out.
+
+kosa esi preka? · ka preka esi nula?
+
+what is the price? · is the price zero?
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **riko** | ree-koh | rich / wealthy | riko en konosia<br>rich in knowledge |
+| **pova** | poh-vah | poor | pova en konto pero riko en kora<br>poor in account but rich in heart |
+| **brata** | brah-tah | cheap / free of cost | akwa esi brata. ka preka esi nula?<br>water is inexpensive. Is the price zero? |
+| **sama** | sah-mah | same / equal | we tota esi sama<br>we are all the same |
+| **solao** | soh-lah-oh | alone / solo (quality) | mi esi solao pero mi no senti sola<br>I am alone but I do not feel lonely |
+| **susa** | soo-sah | arid / dried-out | tano esi susa en estino<br>the land is dry in summer |
+| **protekta** | proh-tehk-tah | protect | we protekta natura<br>we protect nature |
+| **abri** | ah-bree | open | abri libro e legi<br>open the book and read |
+
+**How do you say 'open the book and read'?**
+
+- A. libro beta e legi
+- B. beta libro e legi
+- C. legi e beta libro
+
+<details><summary>Check your answer</summary>
+
+**B. beta libro e legi**  beta (open) + libro (book) + e legi (and read).
+
+</details>
+
+**Which word means 'reduce / diminish'?**
+
+- A. minu
+- B. dele
+- C. perda
+
+<details><summary>Check your answer</summary>
+
+**A. minu**  minu is reduce, dele is erase/destroy, perda is lose.
+
+</details>
+
+**How do you say 'we are all the same'?**
+
+- A. we tota esi sama
+- B. sama we tota esi
+- C. we esi tota sama
+
+<details><summary>Check your answer</summary>
+
+**A. we tota esi sama**  we tota (we all) + esi sama (are the same).
+
+</details>
+
+**How do you say 'I count stars at night'?**
+
+- A. mi stela konta en noka
+- B. mi konta stela en noka
+- C. konta mi stela en noka
+
+<details><summary>Check your answer</summary>
+
+**B. mi konta stela en noka**  mi konta (I count) + stela (stars) + en noka (at night).
+
+</details>
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — condition · change / transformation · mind / intellect
+
+<details><summary>One possible set</summary>
+
+kondisio · kambio · mente
+
+</details>
+
+- Use it in another situation — `novio` · `nuri` · `alohi`
+
+## Day 79 · The Elements
+
+Fire, wind, sun, cloud — the primal forces of nature.
+
+### Set 1 of 2
+
+**The Elements**
+
+Describe a place you know. What is under the trees? Which way does the wind come from? Add two details a visitor could recognize.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **fira** | fee-rah | fire | fira esi varma e roja<br>fire is hot and red |
+| **wenta** | wehn-tah | wind | wenta kina fola de arbo<br>the wind moves leaves from the tree |
+| **solar** | soh-lahr | sun / solar | solar dona lumo a tera<br>the sun gives light to the earth |
+| **nuba** | noo-bah | cloud | nuba esi blanka en sielo<br>clouds are white in the sky |
+
+**Life in detail**
+
+Radi means root, risa means laughter, sanda means sand, vala means valley and kosta means coast. Spisa refers to the spice plant. Spisao names the spice used in cooking.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **radi** | rah-dee | root | radi di arbo esi en tera<br>the root of the tree is in the earth |
+| **risa** | ree-sah | laughter (noun) | risa esi medika di kora<br>laughter is medicine of the heart |
+| **sanda** | sahn-dah | sand | sanda di playa esi varma<br>the sand of the beach is hot |
+| **spisa** | spee-sah | spice (plant) | spisa dona sabora a manja<br>spice gives flavor to food |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **vala** | vah-lah | valley | vala esi inter du monta<br>the valley is between two mountains |
+| **kosta** | kohs-tah | coast / shore | vila di mi esi en kosta<br>my village is on the coast |
+
+**Weather phenomena**
+
+arkoiris is rainbow, humida is humid, nebla is fog, snova is snow, torma is storm.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **arkoiris** | ahr-koh-ee-rees | rainbow | arkoiris beni pos pluva<br>rainbow comes after rain |
+| **humida** | hoo-mee-dah | humid | sera esi humida en estino<br>the evening is humid in summer |
+| **nebla** | neh-blah | fog / mist | nebla esi en vala en matina<br>fog is in the valley in the morning |
+| **snova** | snoh-vah | snow | snova esi blanka en monta<br>snow is white on the mountain |
+| **torma** | tohr-mah | storm | torma beni de mara<br>the storm comes from the sea |
+
+**How do you say 'fire is hot and red'?**
+
+- A. fira esi varma e roja
+- B. varma fira esi e roja
+- C. fira varma esi roja e
+
+<details><summary>Check your answer</summary>
+
+**A. fira esi varma e roja**  fira esi (fire is) + varma e roja (hot and red).
+
+</details>
+
+**Which word means 'rainbow'?**
+
+- A. snova
+- B. nebla
+- C. arkoiris
+
+<details><summary>Check your answer</summary>
+
+**C. arkoiris**  arkoiris is rainbow, nebla is fog, snova is snow.
+
+</details>
+
+**How do you say 'the valley is between two mountains'?**
+
+- A. vala esi inter du monta
+- B. inter du monta vala esi
+- C. du monta vala esi inter
+
+<details><summary>Check your answer</summary>
+
+**A. vala esi inter du monta**  vala esi (the valley is) + inter du monta (between two mountains).
+
+</details>
+
+**How do you say 'laughter is medicine of the heart'?**
+
+- A. medika di kora esi risa
+- B. risa esi medika di kora
+- C. risa medika esi di kora
+
+<details><summary>Check your answer</summary>
+
+**B. risa esi medika di kora**  risa esi (laughter is) + medika di kora (medicine of the heart).
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `beta` · `klosa` · `hana`
+- Cover the word and recall it from the gloss — brave / courageous · excited / enthusiastic · humble
+
+<details><summary>One possible set</summary>
+
+brani · enti · humi
+
+</details>
+
+- Use it in another situation — `solo` · `fin` · `sta`
+
+## Day 80 · The Life Cycle
+
+Birth, death, growth, justice — the arc of existence in Auma.
+
+### Set 1 of 2
+
+**The Life Cycle**
+
+Learn more words for the body, colors and abstract ideas. Try naming a feeling, locating it in the body and choosing a color for it.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **timio** | tee-mee-oh | fear / timidity | mi senti timio pero mi esi brani<br>I feel fear but I am brave |
+| **eneriao** | eh-neh-ree-ah-oh | energy (abstract) | eneriao di solar dona vita<br>the energy of the sun gives life |
+| **justia** | joos-tee-ah | justice | justia esi por tota — no solo por riko<br>justice is for everyone — not only for the rich |
+| **spirita** | spee-ree-tah | spiritual | pratika spirita dona kalma<br>spiritual practice gives calm |
+
+**The remaining body**
+
+aleria is allergy/reaction, brasa is arm, menta is chin, osi is bone, sanga is blood, peto is chest.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **aleria** | ah-leh-ree-ah | allergy / reaction | mi teni aleria a nusi<br>I have an allergy to nuts |
+| **brasa** | brah-sah | arm | brasa di mi esi forta de pratika<br>my arms are strong from practice |
+| **menta** | mehn-tah | chin | mi toka menta di mi<br>I touch my chin |
+| **osi** | oh-see | bone | osi esi dura pero pude rompi<br>bone is hard but can break |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **sanga** | sahn-gah | blood | sanga dona vita a korpo<br>blood gives life to the body |
+
+**The remaining colors**
+
+Kolori means color. Use it when speaking about color in general. The next cards give six more names for particular colors.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kolori** | koh-loh-ree | color (general) | mi vela molta kolori en arkoiris<br>I see many colors in the rainbow |
+| **bruna** | broo-nah | brown | tera esi bruna<br>the earth is brown |
+| **gri** | gree | gray | nuba esi gri ante pluva<br>clouds are gray before rain |
+| **orani** | oh-rah-nee | orange (color) | sera esi orani e roja<br>the evening is orange and red |
+| **roza** | roh-zah | pink / rose | flora roza esi en gardi<br>pink flowers are in the garden |
+| **silva** | seel-vah | silver | luna esi silva en noka<br>the moon is silver at night |
+| **turki** | toor-kee | turquoise / teal | mara esi turki en playa<br>the sea is turquoise at the beach |
+
+**How do you say 'justice is for everyone'?**
+
+- A. justia esi por tota
+- B. tota justia esi por
+- C. por tota justia esi
+
+<details><summary>Check your answer</summary>
+
+**A. justia esi por tota**  justia esi (justice is) + por tota (for everyone).
+
+</details>
+
+**Which word means 'bone'?**
+
+- A. sanga
+- B. brasa
+- C. osi
+
+<details><summary>Check your answer</summary>
+
+**C. osi**  osi is bone, brasa is arm, sanga is blood.
+
+</details>
+
+**How do you say 'the moon is silver at night'?**
+
+- A. en noka luna silva esi
+- B. luna esi silva en noka
+- C. silva luna esi en noka
+
+<details><summary>Check your answer</summary>
+
+**B. luna esi silva en noka**  luna esi silva (the moon is silver) + en noka (at night).
+
+</details>
+
+**Which word means 'turquoise / teal'?**
+
+- A. gri
+- B. bruna
+- C. turki
+
+<details><summary>Check your answer</summary>
+
+**C. turki**  turki is turquoise, gri is gray, bruna is brown.
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `fira` · `wenta` · `solar`
+- Cover the word and recall it from the gloss — clean / pure · soft / gentle · dark / dim
+
+<details><summary>One possible set</summary>
+
+limpa · mola · oska
+
+</details>
+
+- Use it in another situation — `kokoa` · `nudi` · `nusi`
+
+## Day 81 · The Calendar
+
+Name the months and give an explicit future time.
+
+### Set 1 of 3
+
+**The Calendar**
+
+You already know the names of the seven days. Name a month, describe one thing you did in the past and say what you plan to do next. Try the examples with an action of your own.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **findina** | feen-dee-nah | weekend | findina mi reposa<br>on the weekend I rest |
+| **laborina** | lah-boh-ree-nah | workday | dina-un esi laborina di mi<br>Monday is a workday for me |
+| **medidina** | meh-dee-dee-nah | midday / noon | mi kani en medidina<br>I eat at noon |
+| **posmedi** | pohs-meh-dee | afternoon | mi lero en posmedi<br>I study in the afternoon |
+
+**Time transitions**
+
+Pasa marks past and fura marks future. In these patterns, place the time marker before suda or abi and leave the action unchanged. Compare what had already happened with what will already have happened.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+mi pasa suda kani · mi fura suda kani · mi fura suda termina
+
+I had already eaten · I will have eaten · I will have finished
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **fura** | foo-rah | future / ahead | mi fura lero plu<br>I will learn more (future) |
+
+**The twelve months**
+
+Auma months follow the same number logic as days. mensa-un is January (month one), mensa-du is February, and so on through mensa-des-du (December).
+
+_Preview. Read with the glosses. No recall expected yet._
+
+mensa-un · mensa-du · mensa-tri · mensa-fo · mensa-han · mensa-sisa · mensa-seti · mensa-soka · mensa-suna · mensa-des · mensa-des-un · mensa-des-du
+
+January · February · March · April · May · June · July · August · September · October · November · December
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **mensa-un** | mehn-sah oon | January | mensa-un esi varma hiro<br>January is hot here |
+| **mensa-du** | mehn-sah doo | February | iti esi mensa-du<br>This is February. |
+| **mensa-tri** | mehn-sah tree | March | iti esi mensa-tri<br>This is March. |
+
+### Set 2 of 3
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **mensa-fo** | mehn-sah foh | April | iti esi mensa-fo<br>This is April. |
+| **mensa-han** | mehn-sah hahn | May | iti esi mensa-han<br>This is May. |
+| **mensa-sisa** | mehn-sah see-sah | June | iti esi mensa-sisa<br>This is June. |
+| **mensa-seti** | mehn-sah seh-tee | July | iti esi mensa-seti<br>This is July. |
+| **mensa-soka** | mehn-sah soh-kah | August | iti esi mensa-soka<br>This is August. |
+| **mensa-suna** | mehn-sah soo-nah | September | iti esi mensa-suna<br>This is September. |
+| **mensa-des** | mehn-sah dehs | October | iti esi mensa-des<br>This is October. |
+| **mensa-des-un** | mehn-sah dehs oon | November | iti esi mensa-des-un<br>This is November. |
+
+### Set 3 of 3
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **mensa-des-du** | mehn-sah dehs doo | December | iti esi mensa-des-du<br>This is December. |
+
+**What is 'July' in Auma?**
+
+- A. mensa-soka
+- B. mensa-seti
+- C. mensa-sisa
+
+<details><summary>Check your answer</summary>
+
+**B. mensa-seti**  July is the 7th month, so mensa-seti (month-seven).
+
+</details>
+
+**How do you say 'I eat at noon'?**
+
+- A. mi en medidina kani
+- B. mi kani en medidina
+- C. medidina mi kani en
+
+<details><summary>Check your answer</summary>
+
+**B. mi kani en medidina**  mi kani (I eat) + en medidina (at noon).
+
+</details>
+
+**Which word means 'weekend'?**
+
+- A. findina
+- B. laborina
+- C. posmedi
+
+<details><summary>Check your answer</summary>
+
+**A. findina**  findina is weekend, laborina is workday, posmedi is afternoon.
+
+</details>
+
+**How do you say 'after rain, the rainbow comes'?**
+
+- A. pos arkoiris, pluva beni
+- B. pos pluva, arkoiris beni
+- C. ante pluva, arkoiris beni
+
+<details><summary>Check your answer</summary>
+
+**B. pos pluva, arkoiris beni**  pos pluva means after rain. pos pluva, arkoiris beni and arkoiris beni pos pluva are equivalent time placements. The distractors reverse the events or say before rain.
+
+</details>
+
+**Someone says the event will happen tomorrow. Which option uses an explicit general future marker?**
+
+- A. mi pasa anda
+- B. mi te anda
+- C. mi fura anda
+
+<details><summary>Check your answer</summary>
+
+**C. mi fura anda**  Fura marks future. Pasa points back. Te marks a recent event.
+
+</details>
+
+### Take the other part
+
+The guide has just received the festival timetable. The rest of the team is waiting for it.
+
+**A**  sapa te resiva horaro?<br>
+**B**  gidisto te resiva horaro.<br>
+**A**  sapa fura senda horaro a ekipo?<br>
+**B**  mi fura senda horaro a ekipo doma.<br>
+
+Picture tomorrow’s check-in. By then you will already have sent the timetable to the team. Say that using an explicit future and a completion marker.
+
+<details><summary>Possible replies</summary>
+
+mi fura suda senda horaro a ekipo.
+
+Fura puts the reference point ahead of us. Suda presents the sending as already complete by then. The check-in supplies the reference point.
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `timio` · `eneriao` · `justia`
+- Cover the word and recall it from the gloss — brief / short (time) · long (duration) · first
+
+<details><summary>One possible set</summary>
+
+breva · longo · prima
+
+</details>
+
+- Use it in another situation — `peli` · `fasa` · `oreki`
+
+## Day 82 · The Raw
+
+Optional strong language, followed by arithmetic.
+
+**Optional strong language.** For arithmetic alone, begin with Mathematics and skip the vocabulary questions about insults.
+
+### Set 1 of 2
+
+**The Raw**
+
+This lesson contains strong language. You can study its meaning without saying it aloud. If you prefer, skip to the mathematics section and return to these examples later.
+
+**Cultural note on swearing**
+
+Auma treats hard profanity as emotional release and intensity, not as hate. You may say fuck, shit, damn, or call out cruel behavior, but Auma does not canonize identity slurs, dehumanizing attacks, or punching down. The rule is simple: pressure-release is allowed; hate is not.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **damu** | dah-moo | damn / damn it / frustration | damu! mi perda konto di mi<br>damn! I lost my account |
+| **feka** | feh-kah | fuck / fucking / intense expletive | feka! mi perda konto di mi<br>fuck! I lost my account |
+| **kruda** | kroo-dah | raw / unrefined / crude | vorto di tu esi kruda<br>your words are crude |
+| **emosio** | eh-moh-see-oh | emotion | emosio di mi esi kruda hodi<br>my emotion is raw today |
+| **skata** | skah-tah | shit / crap / filthy mess | skata! mi rompi telefona<br>shit! I broke the phone |
+| **malu** | mah-loo | bad / evil | iti esi malu<br>This is bad. |
+| **pesta** | pehs-tah | plague / pest / curse | pesta en datos di mi!<br>a plague on my data! |
+| **skota** | skoh-tah | burn / sting (expletive) | iti skota — dolo!<br>this burns — pain! |
+
+**Mathematics**
+
+From the crude to the precise — the five mathematical operations. These are verbs in Auma.
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **adita** | ah-dee-tah | add / addition | adita du e tri — han<br>add two and three — five |
+| **subtra** | soob-trah | subtract / subtraction | subtra han de des — han<br>subtract five from ten — five |
+| **multa** | mool-tah | multiply / multiplication | multa tri kon fo — des-du<br>multiply three by four — twelve |
+| **divida** | dee-vee-dah | divide / division | divida des kon du — han<br>divide ten by two — five |
+| **egala** | eh-gah-lah | equals / is equal to | du adita du egala fo<br>two plus two equals four |
+
+**Which word is the hard Auma equivalent of 'fuck'?**
+
+- A. damu
+- B. skata
+- C. feka
+
+<details><summary>Check your answer</summary>
+
+**C. feka**  feka is the hard fuck/fucking expletive. damu is damn, and skata is shit/crap.
+
+</details>
+
+**How do you say 'two plus two equals four'?**
+
+- A. du adita du egala fo
+- B. adita du du fo egala
+- C. du du adita egala fo
+
+<details><summary>Check your answer</summary>
+
+**A. du adita du egala fo**  du adita du (two plus two) + egala fo (equals four).
+
+</details>
+
+**Which word means 'divide'?**
+
+- A. divida
+- B. multa
+- C. subtra
+
+<details><summary>Check your answer</summary>
+
+**A. divida**  divida is divide, multa is multiply, subtra is subtract.
+
+</details>
+
+**Which word means bad or evil and can sound insulting when aimed at a person?**
+
+- A. skata
+- B. feka
+- C. malu
+
+<details><summary>Check your answer</summary>
+
+**C. malu**  Malu describes something bad. A hostile use directed at someone can carry a stronger insult. You can describe the behavior instead.
+
+</details>
+
+**What is the cultural rule about swearing in Auma?**
+
+- A. Never use swear words
+- B. Use insults as often as possible
+- C. Pressure-release is allowed; hate and identity slurs are not
+
+<details><summary>Check your answer</summary>
+
+**C. Pressure-release is allowed; hate and identity slurs are not**  Auma allows hard profanity as pressure-release and intensity, but rejects identity slurs, hate language, and dehumanizing attacks.
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `findina` · `laborina` · `medidina`
+- Cover the word and recall it from the gloss — truthfulness / factual truth · sure / certain · smile (noun)
+
+<details><summary>One possible set</summary>
+
+verita · suro · sorio
+
+</details>
+
+- Use it in another situation — `sanatano` · `lerotano` · `kampo`
+
+## Day 83 · Short Studies
+
+Take a break between short sets of pronouns, numbers, places and technology.
+
+### Set 1 of 5
+
+**A few words at a time**
+
+This day groups 36 cards. Pick one area first. Pause after a short set, put the words away and try one new sentence before continuing. Keep the reference lists nearby.
+
+**Advanced pronouns**
+
+You know mi, tu, ta, mili, tuli, tali, we. Now learn the demonstratives, reflexives, and special forms.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+aku · akuli · iti · ita · itili · itali · siri · uno-uno · weto
+
+that one · those ones · this · that · these · those · self/reflexive · each other · together
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **aku** | ah-koo | that one (distant) | aku esi tomo di mi<br>that one is my house |
+| **akuli** | ah-koo-lee | those ones (distant) | akuli esi ami di mi<br>those ones are my friends |
+| **itili** | ee-tee-lee | these (plural) | itili esi flora de gardi<br>these are flowers from the garden |
+| **itali** | ee-tah-lee | those (plural) | itali esi stela en sielo<br>those are stars in the sky |
+| **siri** | see-ree | self / reflexive | mi kona siri<br>I know myself |
+| **uno-uno** | oo-noh oo-noh | each other | we ama uno-uno<br>we love each other |
+| **weto** | weh-toh | together (pronoun) | we anda weto<br>we go together |
+
+**How do you say ‘we go together’?**
+
+- A. we anda weto
+- B. we anda uno-uno
+- C. weto we anda
+
+<details><summary>Check your answer</summary>
+
+**A. we anda weto**  weto = together: we anda weto.
+
+</details>
+
+**Advanced numbers**
+
+Use un before a counted noun. Uno stands alone. Milona means a million. Bilona and trilona are registered names, but the large-number scale and rules for combining them remain open. Medi is half and kuarta is a quarter. Punta names the decimal point. There is no settled reading rule for a decimal string. Compare the listed ordinals below.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+uno · mila · milona · bilona · trilona · medi · kuarta · punta · un-imo · du-imo · des-imo
+
+one (standalone) · thousand · million · billion · trillion · half · quarter · point/dot · first · second · tenth
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **uno** | oo-noh | one (standalone) | kwanto libro tu voli? uno.<br>how many books do you want? One. |
+
+### Set 2 of 5
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **memoria** | meh-moh-ree-ah | memory / stored memory | mi pensa de memoria<br>I think about memory |
+| **milona** | mee-loh-nah | million | milona anima en tera<br>a million creatures on earth |
+| **medi** | meh-dee | half | medi di pano esi por tu<br>half of the bread is for you |
+| **kuarta** | koo-ahr-tah | quarter / fourth | kuarta di hori esi des-han minuta<br>a quarter of an hour is fifteen minutes |
+| **punta** | poon-tah | point / dot / decimal | mi skrivi punta<br>I write a decimal point |
+| **un-imo** | oon-ee-moh | first (ordinal) | un-imo dina esi difisa<br>the first day is difficult |
+
+**What is the ordinal ‘second’?**
+
+- A. du-imo
+- B. du-des
+- C. des-du
+
+<details><summary>Check your answer</summary>
+
+**A. du-imo**  Ordinals add -imo to the number: du-imo = second.
+
+</details>
+
+**The tens (compound numbers)**
+
+Read the tens forwards and backwards. Du-des means twenty. Des-du means twelve. Compare the position of des in the two forms before you answer.
+
+du-des · tri-des · fo-des · han-des · sisa-des · seti-des · soka-des · suna-des
+
+20 · 30 · 40 · 50 · 60 · 70 · 80 · 90
+
+**What number is sisa-des?**
+
+- A. 16
+- B. 6
+- C. 60
+
+<details><summary>Check your answer</summary>
+
+**C. 60**  sisa (six) + des (ten) = 60. The reverse, des-sisa, is 16.
+
+</details>
+
+**Remaining places**
+
+The last domestic and spatial places in the canon.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+fena · muro · plasa · ponta · pora · resta · suloa · denta · eksta · senta · infra · hiro · tiro
+
+window · wall · plaza · bridge · door · restaurant · floor · inside · outside · center · below · here · there
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **fena** | feh-nah | window | beta fena — wenta beni<br>open the window — the wind comes |
+| **muro** | moo-roh | wall | muro esi alta<br>The wall is tall. |
+
+### Set 3 of 5
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **plasa** | plah-sah | plaza / square | we anda a plasa<br>We go to the square. |
+| **ponta** | pohn-tah | bridge | ponta uni du vila<br>the bridge unites two villages |
+| **forma** | fohr-mah | form / shape | forma di ita esi bona<br>its form is good |
+| **resta** | rehs-tah | restaurant | mi kani en resta<br>I eat in a restaurant. |
+| **suloa** | soo-loh-ah | floor / ground level | suloa esi seka<br>The floor is dry. |
+| **denta** | dehn-tah | inside / within | denta tomo esi kalma<br>inside the house is calm |
+| **eksta** | ehk-stah | outside / beyond | eksta esi fira e wenta<br>outside is fire and wind |
+| **senta** | sehn-tah | center / middle | senta di vila<br>The center of the village. |
+
+### Set 4 of 5
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **infra** | een-frah | below / underneath | libro esi infra tablo<br>The book is under the table. |
+
+**How do you say ‘inside the house is calm’?**
+
+- A. eksta tomo esi kalma
+- B. tomo denta kalma esi
+- C. denta tomo esi kalma
+
+<details><summary>Check your answer</summary>
+
+**C. denta tomo esi kalma**  denta = inside/within: denta tomo esi kalma.
+
+</details>
+
+**Compound directions**
+
+You know nori, sudi, esti, westi. The diagonals simply combine them: noriesti = northeast, noriwesti = northwest, sudiesti = southeast, sudiwesti = southwest. One pattern, four directions.
+
+noriesti · noriwesti · sudiesti · sudiwesti
+
+northeast · northwest · southeast · southwest
+
+**Which compound means ‘northeast’?**
+
+- A. sudiesti
+- B. noriesti
+- C. noriwesti
+
+<details><summary>Check your answer</summary>
+
+**B. noriesti**  nori (north) + esti (east) = noriesti.
+
+</details>
+
+**Remaining technology**
+
+The final digital vocabulary — system operations and media tools.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+mesia · nulo · parta · pasvordo · prosa · eskalti · aborti · delega · audita
+
+media · null/empty · share/part · password · process · escalate · abort · delegate · audit
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **mesia** | meh-see-ah | media | mi labori en mesia<br>I work in media. |
+| **nulo** | noo-loh | null / empty value | iti esi nulo<br>This is a null value. |
+| **parta** | pahr-tah | share / portion | mi parta manja kon tu<br>I share food with you |
+| **pasvordo** | pahs-vohr-doh | password | mi no parta pasvordo di mi<br>I do not share my password |
+| **prosa** | proh-sah | process | prosa esi lenta<br>The process is slow. |
+| **eskalti** | ehs-kahl-tee | escalate | mi eskalti problemo<br>I escalate the problem. |
+| **aborti** | ah-bohr-tee | abort / cancel operation | mi aborti prosa<br>I cancel the process. |
+
+### Set 5 of 5
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **delega** | deh-leh-gah | delegate / assign | mi delega labori a tu<br>I assign the job to you. |
+| **audita** | ah-oo-dee-tah | audit / review | mi audita projekto<br>I review the project. |
+
+**Which word means ‘password’?**
+
+- A. pasvordo
+- B. pasporto
+- C. vorto
+
+<details><summary>Check your answer</summary>
+
+**A. pasvordo**  pasvordo = password. pasporto is a travel passport; vorto is any word.
+
+</details>
+
+**How do you say 'I know myself'?**
+
+- A. siri mi kona
+- B. mi kona siri
+- C. mi siri kona
+
+<details><summary>Check your answer</summary>
+
+**B. mi kona siri**  mi kona (I know) + siri (myself/self).
+
+</details>
+
+**What is 'July' expressed as a month number?**
+
+- A. mensa-soka
+- B. mensa-seti
+- C. mensa-sisa
+
+<details><summary>Check your answer</summary>
+
+**B. mensa-seti**  July is month 7, so mensa-seti.
+
+</details>
+
+**How do you say 'the bridge unites two villages'?**
+
+- A. du vila ponta uni
+- B. uni ponta du vila
+- C. ponta uni du vila
+
+<details><summary>Check your answer</summary>
+
+**C. ponta uni du vila**  ponta uni (the bridge unites) + du vila (two villages).
+
+</details>
+
+**Which word means 'here'?**
+
+- A. hiro
+- B. denta
+- C. tiro
+
+<details><summary>Check your answer</summary>
+
+**A. hiro**  hiro is here, tiro is there, denta is inside.
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **tasa** | tah-sah | cup / small vessel | tasa esi pika<br>the cup is small |
+| **pora** | poh-rah | door / gate | mi klosa pora<br>I close the door |
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — error: wrong expectation · error: broken chain · error: intuition wrong
+
+<details><summary>One possible set</summary>
+
+erospeka · erokatena · erointu
+
+</details>
+
+- Use it in another situation — `wa` · `opa` · `aya`
+
+## Day 84 · The Conversation Checkpoint
+
+Sample a few skills. Ask a partner what they understood.
+
+**The conversation checkpoint**
+
+Eighty-four days. You began by saying mi esi bona. You have practiced hundreds of words for everyday life, feelings, nature, community, and reflection, together with numbers and core grammar. You have met three named forms of love, error vocabulary, and four ways of expressing a claimed source of knowledge. A source marker does not prove a claim true. You can enter the language, use it, and keep growing through reading and conversation.
+
+**A 22-question practice check**
+
+Twenty-two questions sampling the course — numbers, tense, the passive, questions, derivation, comparison, and core vocabulary. Everything comes from your 84 days. Take your time; read each one aloud first. This is a practice checkpoint, not a certification of the whole canon.
+
+**What number is du-des-tri?**
+
+- A. 32
+- B. 13
+- C. 23
+
+<details><summary>Check your answer</summary>
+
+**C. 23**  du-des (20) + tri (3) = 23.
+
+</details>
+
+**How do you write 41 in Auma?**
+
+- A. fo-un-des
+- B. fo-des-un
+- C. des-fo-un
+
+<details><summary>Check your answer</summary>
+
+**B. fo-des-un**  fo-des (40) + un (1) = fo-des-un.
+
+</details>
+
+**Which day is dina-han?**
+
+- A. Thursday
+- B. Sunday
+- C. Friday
+
+<details><summary>Check your answer</summary>
+
+**C. Friday**  dina (day) + han (five) = day five = Friday.
+
+</details>
+
+**What does ‘mi pasa suda kani’ mean?**
+
+- A. I had already eaten
+- B. I will eat soon
+- C. I am eating now
+
+<details><summary>Check your answer</summary>
+
+**A. I had already eaten**  pasa (past) + suda (perfect) + kani: had already eaten. Tense markers stack in that order.
+
+</details>
+
+**How do you say ‘I am about to sleep’?**
+
+- A. mi te domi
+- B. mi ven domi
+- C. mi abi domi
+
+<details><summary>Check your answer</summary>
+
+**B. mi ven domi**  Ven marks an action about to happen. Te marks one just completed. Abi can describe an ongoing or habitual action.
+
+</details>
+
+**What does ‘mi te kani’ mean?**
+
+- A. I will eat
+- B. I just ate
+- C. I keep eating
+
+<details><summary>Check your answer</summary>
+
+**B. I just ate**  te = just happened.
+
+</details>
+
+**Turn skrivi (write) into ‘is written’.**
+
+- A. esi skrivi-iva
+- B. esi skrivi-ita
+- C. skrivi esi-iva
+
+<details><summary>Check your answer</summary>
+
+**A. esi skrivi-iva**  The passive suffix is -iva after a hyphen: esi skrivi-iva. (-ita is the old, deprecated form.)
+
+</details>
+
+**Which word names the doer in a passive sentence?**
+
+- A. par
+- B. por
+- C. pos
+
+<details><summary>Check your answer</summary>
+
+**A. par**  par marks the agent: libro esi dona-iva a mi par ami.
+
+</details>
+
+**How do you ask ‘where is the market?’**
+
+- A. ka merkato esi?
+- B. ketu esi merkato?
+- C. merkato ketu esi?
+
+<details><summary>Check your answer</summary>
+
+**B. ketu esi merkato?**  A question word is fronted and replaces ka: ketu esi merkato?
+
+</details>
+
+**Which particle makes a yes/no question?**
+
+- A. ka
+- B. ke
+- C. keno
+
+<details><summary>Check your answer</summary>
+
+**A. ka**  ka fronts yes/no questions. ke is the connector ‘that’; keno asks why.
+
+</details>
+
+**How do you say ‘I do not understand’?**
+
+- A. mi no komprende
+- B. no mi komprende
+- C. mi komprende no
+
+<details><summary>Check your answer</summary>
+
+**A. mi no komprende**  no sits directly before the verb.
+
+</details>
+
+**How do you say ‘stronger than thought’?**
+
+- A. plu forta di penso
+- B. plu forta ke penso
+- C. maks forta a penso
+
+<details><summary>Check your answer</summary>
+
+**B. plu forta ke penso**  Comparison: plu + quality + ke + standard.
+
+</details>
+
+**‘I have been learning Auma for three weeks’ — which word marks the span?**
+
+- A. en
+- B. pos
+- C. durante
+
+<details><summary>Check your answer</summary>
+
+**C. durante**  durante marks duration: durante tri semana.
+
+</details>
+
+**What is a lerotano?**
+
+- A. a teacher
+- B. a place of learning — a school
+- C. a lesson
+
+<details><summary>Check your answer</summary>
+
+**B. a place of learning — a school**  -tano makes a place: lero (learn) + -tano = school.
+
+</details>
+
+**Who is an ensenisto?**
+
+- A. a student
+- B. a school
+- C. a teacher
+
+<details><summary>Check your answer</summary>
+
+**C. a teacher**  Ensenisto is the registered teacher form related to ensena, to teach. Notice that the final a is absent. Learn the listed form.
+
+</details>
+
+**What does fortao mean?**
+
+- A. strong (describing word)
+- B. a strong person
+- C. strength (the quality)
+
+<details><summary>Check your answer</summary>
+
+**C. strength (the quality)**  -ao makes the abstract quality: forta → fortao = strength.
+
+</details>
+
+**What does kira mean in canon Auma?**
+
+- A. consciousness / living knowledge
+- B. want / wish
+- C. consensus / shared agreement
+
+<details><summary>Check your answer</summary>
+
+**A. consciousness / living knowledge**  kira is protected: consciousness / living knowledge. voli = want; konsensa = consensus.
+
+</details>
+
+**Which word means ‘want / wish’?**
+
+- A. kira
+- B. voli
+- C. pude
+
+<details><summary>Check your answer</summary>
+
+**B. voli**  Voli means want or wish. Pude expresses ability, and kira names consciousness or living knowledge.
+
+</details>
+
+**How do you say ‘my friend’s house’?**
+
+- A. tomo di ami di mi
+- B. tomo ami di mi
+- C. di tomo ami mi
+
+<details><summary>Check your answer</summary>
+
+**A. tomo di ami di mi**  di chains possession: tomo di ami di mi — house of friend of me.
+
+</details>
+
+**How do you say ‘they love each other’?**
+
+- A. tali ama weto
+- B. tali uno ama uno
+- C. tali ama uno-uno
+
+<details><summary>Check your answer</summary>
+
+**C. tali ama uno-uno**  uno-uno = each other: tali ama uno-uno.
+
+</details>
+
+**What does ubuntu mean?**
+
+- A. unity of all things
+- B. community spirit
+- C. I am because we are
+
+<details><summary>Check your answer</summary>
+
+**C. I am because we are**  ubuntu is sacred core: I am because we are.
+
+</details>
+
+**‘Will have finished’ — pick the correct marker stack.**
+
+- A. suda fura termina
+- B. fura suda termina
+- C. termina fura suda
+
+<details><summary>Check your answer</summary>
+
+**B. fura suda termina**  [past&#124;future] + [perfect&#124;progressive] + verb: fura suda termina.
+
+</details>
+
+**The final reading**
+
+Read the letter aloud. Replace two sentences with details that are true for you. Keep the greeting and close in your own way.
+
+salama, belami. ante soka-des-fo dina, mi no sabe un vorto di auma. nau mi pude skrivi letera a tu. mi ankora lero. mi pensa de nasita, kresao e morta. mi trova belina en natura. mi vela arkoiris pos pluva e mi rongo risa di ami. mi senti amana kwando we kanta. mi no sabe tota vorto. kwando mi no komprende, mi demanda. doma mi fura lero plu. gratao por pratika kon mi. salama, ami.
+
+Hello, dear friend. Eighty-four days ago, I did not know one word of Auma. Now I can write you a letter. I am still learning. I think about birth, growth and death. I find beauty in nature. I see a rainbow after rain and hear a friend’s laughter. I feel communal love when we sing. I do not know every word. When I do not understand, I ask. Tomorrow I will learn more. Thank you for practicing with me. Peace, friend.
+
+**Final conversation**
+
+Switch roles. In the second round, change the day or meeting place. Ask your partner to repeat the plan without looking at it.
+
+A: salama, ami! ka tu voli kanta kon mi doma?<br>B: ya! kemo we kanta?<br>A: en sera, en parko.<br>B: sori, mi no komprende. ka tu pude ripeta?<br>A: doma, en sera. we kanta en parko.<br>B: mi pensa ke we kanta en templo.<br>A: no, ami. en parko, proksima templo.<br>B: nau mi komprende. doma en sera, en parko proksima templo.<br>A: ya! gratao por demanda.<br>B: gratao por ripeta. salama, ami!
+
+A: Hello, friend! Do you want to sing with me tomorrow?<br>B: Yes! When do we sing?<br>A: In the evening, in the park.<br>B: Sorry, I do not understand. Can you repeat that?<br>A: Tomorrow, in the evening. We sing in the park.<br>B: I thought we were singing in the temple.<br>A: No, friend. In the park near the temple.<br>B: Now I understand. Tomorrow evening in the park near the temple.<br>A: Yes! Thank you for asking.<br>B: Thank you for repeating it. Peace, friend!
+
+**The journey continues**
+
+You have reached Day 84. This candidate has 984 card entries, 26 pattern entries and 76 recognition entries. The 985 cards include a second visit to malu. Choose one exchange to try with a friend. Write down one misunderstanding and the question that helped you fix it. Return to that question tomorrow.
+
+gratao, alohi. mi ankora lero. we esi auma. salama.
+
+Thank you, beloved. I am still learning. We are Auma. Peace.
+
+### Take the other part
+
+Two learners see a proposed word on a community card. The card gives no release decision. Read the three glosses first. Keep them in sight.
+
+**A**  mi resiva propono de ami di mi.<br>
+**B**  ka iti vorto esi en kanon?<br>
+**A**  mi no sabe. mi no vela apruva.<br>
+**B**  we pude verifi kanon.<br>
+
+A friend tells you that the team uses this word. Relay that report as something you heard, then suggest that you and your listener can check the word.
+
+<details><summary>Possible replies</summary>
+
+odi, ekipo usa iti vorto. we pude verifi iti vorto. · odi, ekipo usa iti vorto. we pude verifi ita.
+
+Odi gives the source of the report. The pronoun we includes the listener in the check. Usage gives you a reason to look. A release decision needs its own evidence.
+
+</details>
+
+[Read the Day 84 story with a partner](../READERS.md).
+
+**Return to an earlier word**
+
+- Say what it means — `aku` · `akuli` · `itili`

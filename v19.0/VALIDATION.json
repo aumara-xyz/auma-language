@@ -1,0 +1,22 @@
+{
+ "status": "candidate-not-locked",
+ "v18": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
+ "v19": "7854bfa2cbfac7906264f383ec3858d9203898d271fa6950739641855534ab70",
+ "lessons": 84,
+ "steps": 1623,
+ "vocabulary": 1086,
+ "editedOldSteps": 402,
+ "reindexedSteps": 134,
+ "teachingSurfaces": 1601,
+ "cards": 985,
+ "distinctCards": 984,
+ "quizzes": 375,
+ "additionalQuizzes": 21,
+ "answerPositions": [
+  125,
+  125,
+  125
+ ],
+ "retrievalPrompts": 2952,
+ "limits": "Offline consistency checks. No field data, authorization, deployed compatibility, proficiency, security or cultural certification."
+}

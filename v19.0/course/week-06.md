@@ -1,0 +1,684 @@
+# Auma • Week 6
+
+V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+
+° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+
+## Day 36 · The Abstract
+
+Idea, purpose, destiny, meaning — the vocabulary of thought.
+
+### Set 1 of 2
+
+**The Abstract**
+
+Kira names consciousness or living knowledge. Konosia is knowledge such as stored facts. Sabe is the verb to know. Compare a thought, an idea and a feeling of awareness.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+mi pensa → mi teni idea · mi sabe → mi teni konosia · mi senti kira
+
+I think → I have an idea · I know → I have knowledge · I feel consciousness
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **idea** | ee-deh-ah | idea | mi teni idea nova<br>I have a new idea |
+| **purpusa** | poor-poo-sah | purpose | kosa esi purpusa di tu?<br>what is your purpose? |
+| **destina** | dehs-tee-nah | destiny | destina di we esi bona<br>our destiny is good |
+| **forsa** | fohr-sah | force / power | natura teni molta forsa<br>nature has great power |
+
+**How do you say 'my purpose is to find truth'?**
+
+- A. purpusa di mi esi trova verao
+- B. mi purpusa esi trova verao
+- C. trova verao esi purpusa di mi
+
+<details><summary>Check your answer</summary>
+
+**A. purpusa di mi esi trova verao**  purpusa di mi (my purpose) + esi (is) + trova verao (to find truth).
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **signifa** | seeg-nee-fah | meaning / significance | kosa esi signifa di iti vorto?<br>what is the meaning of this word? |
+| **kira** | kee-rah | consciousness / living knowledge / awareness-field | kira esi en mi<br>consciousness is in me |
+| **penso** | pehn-soh | thought | mi skrivi penso di mi<br>I write my thought |
+| **memo** | meh-moh | memory | memo di we esi forta<br>our memories are strong |
+
+**Abstract nouns in sentences**
+
+Abstract nouns work exactly like concrete nouns. They follow the same subject + verb + object pattern and can be possessed with di.
+
+idea di tu esi mui bona · mi sabe ke kira esi en mi · signifa di ama esi granda
+
+your idea is very good · I know that consciousness is in me · the meaning of love is great
+
+**How do you ask 'what is the meaning of this?'**
+
+- A. kosa signifa esi iti?
+- B. kosa esi signifa di iti?
+- C. signifa kosa esi di iti?
+
+<details><summary>Check your answer</summary>
+
+**B. kosa esi signifa di iti?**  kosa esi (what is) + signifa di iti (the meaning of this).
+
+</details>
+
+**How do you say 'memory is stronger than thought'?**
+
+- A. penso esi plu forta ke memo
+- B. memo esi plu forta ke penso
+- C. memo esi maks forta penso
+
+<details><summary>Check your answer</summary>
+
+**B. memo esi plu forta ke penso**  Memo is the thing described. Plu forta ke compares its strength with penso. Saying thought is less strong than memory would express the same idea.
+
+</details>
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **konosia** | koh-noh-see-ah | knowledge (facts / stored knowledge) | mi teni konosia<br>I have knowledge |
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — who · what · where
+
+<details><summary>One possible set</summary>
+
+sapa · kosa · ketu
+
+</details>
+
+- Use it in another situation — `kopi` · `teo` · `suko`
+
+## Day 37 · The Bond
+
+Joke, laugh, hug, kiss — the social gestures that connect us.
+
+### Set 1 of 2
+
+**The Bond**
+
+Foundation taught you festa, dansa, musika, kanta for celebration. Now you learn the intimate social words — joking, laughing, hugging, kissing, promising, secrets, trust, and face/dignity.
+
+_Preview. Read with the glosses. No recall expected yet._
+
+we dansa → we joka e riso
+
+we dance → we joke and laugh
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **joka** | joh-kah | joke / jest | mi joka kon ami di mi<br>I joke with my friend |
+| **riso** | ree-soh | laugh | we riso kwando we joka<br>we laugh when we joke |
+| **abraso** | ah-brah-soh | hug / embrace | mi dona abraso a mama<br>I give a hug to my mother |
+| **besa** | beh-sah | kiss | mama besa sina di ta<br>the mother kisses her child |
+
+**How do you say 'we laugh and hug at the festival'?**
+
+- A. we riso abraso en festa e
+- B. riso we e abraso en festa dona
+- C. we riso e dona abraso en festa
+
+<details><summary>Check your answer</summary>
+
+**C. we riso e dona abraso en festa**  we riso e dona abraso en festa.
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **promisa** | proh-mee-sah | promise | mi dona promisa a tu<br>I give a promise to you |
+| **sekreta** | seh-kreh-tah | secret | mi teni sekreta<br>I have a secret |
+| **konfida** | kohn-fee-dah | confide / trust | mi konfida en tu<br>I confide in you |
+| **mianzi** | mee-ahn-zee | face / dignity | mianzi esi mui importa en komunita<br>face is very important in community |
+
+**Social bonds in Auma**
+
+These words describe the gestures and trust that hold communities together. Notice how they combine naturally with Foundation words like dona (give), ami (friend), and komunita (community).
+
+mi konfida en ami di mi · we dona promisa a komunita di we · mi teni sekreta pero mi devri parla
+
+I trust in my friend · we give a promise to our community · I have a secret but I should speak
+
+**How do you say 'I promise that I will not reveal the secret'?**
+
+- A. mi dona promisa ke mi no parla sekreta
+- B. dona mi promisa ke sekreta mi no parla
+- C. mi promisa no parla sekreta dona
+
+<details><summary>Check your answer</summary>
+
+**A. mi dona promisa ke mi no parla sekreta**  mi dona promisa ke (I promise that) + mi no parla sekreta (I will not speak the secret).
+
+</details>
+
+**How do you ask 'who do you trust?'**
+
+- A. kosa tu konfida?
+- B. sapa tu konfida en?
+- C. sapa konfida tu en?
+
+<details><summary>Check your answer</summary>
+
+**B. sapa tu konfida en?**  sapa (who) + tu konfida en (do you trust in).
+
+</details>
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **monero**° | moh-neh-roh | coin | mi trova monero en via<br>I find a coin on the road |
+
+**Return to an earlier word**
+
+- Say what it means — `idea` · `purpusa` · `destina`
+- Cover the word and recall it from the gloss — can / able to · must / have to · should
+
+<details><summary>One possible set</summary>
+
+pude · debe · devri
+
+</details>
+
+- Use it in another situation — `roja` · `blu` · `verda`
+
+## Day 38 · The Digital
+
+Computer, phone, network, screen — technology in Auma.
+
+### Set 1 of 2
+
+**The Digital**
+
+Tell someone what arrived, who sent it and where it came from. On the message cards, listen for the difference between a and de.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **komputa** | kohm-poo-tah | computer | mi legi en komputa<br>I read on the computer |
+| **telefona** | teh-leh-foh-nah | phone | mi parla en telefona<br>I speak on the phone |
+| **reta** | reh-tah | network / internet | reta esi en tomo<br>the network is in the house |
+| **skirmo** | skeer-moh | screen | skirmo di komputa esi granda<br>the computer screen is big |
+
+**How do you say 'I read a book on the computer'?**
+
+- A. mi legi libro en komputa
+- B. mi legi en komputa libro
+- C. mi komputa legi libro en
+
+<details><summary>Check your answer</summary>
+
+**A. mi legi libro en komputa**  mi legi libro (I read a book) + en komputa (on the computer).
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **tekla** | tehk-lah | keyboard / type | mi tekla en komputa<br>I type on the computer |
+| **klika** | klee-kah | click | mi klika en skirmo<br>I click on the screen |
+| **senda** | sehn-dah | send | mi senda mesaja a ami<br>I send a message to a friend |
+| **de** | deh | from / of (origin) | mesaja de ami esi bona<br>the message from a friend is good |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **resiva** | reh-see-vah | receive | mi resiva mesaja de ami<br>I receive a message from a friend |
+
+**Digital communication**
+
+senda (send) and resiva (receive) pair naturally with mesaja (message), letera (letter), and the prepositions a (to) and de (from).
+
+mi senda mesaja a amili di mi · mi resiva letera de mama · mi tekla en telefona
+
+I send a message to my family · I receive a letter from my mother · I type on the phone
+
+**How do you ask 'when do you send the message?'**
+
+- A. kemo senda tu mesaja?
+- B. kwando tu senda mesaja?
+- C. kemo tu senda mesaja?
+
+<details><summary>Check your answer</summary>
+
+**C. kemo tu senda mesaja?**  kemo (when, question) + tu senda mesaja (do you send the message).
+
+</details>
+
+**How do you say 'the phone screen is too small'?**
+
+- A. telefona skirmo esi tro pika
+- B. skirmo di telefona esi tro pika
+- C. skirmo telefona di esi pika tro
+
+<details><summary>Check your answer</summary>
+
+**B. skirmo di telefona esi tro pika**  skirmo di telefona (the phone screen) + esi tro pika (is too small).
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kontanto**° | kohn-tahn-toh | cash | ka mi pude lipa kon kontanto?<br>can I pay with cash? |
+| **labori**° | lah-boh-ree | work (activity) / job | iti esi labori<br>this is work / a job |
+
+**The seller wants to know whether you have cash. Which word covers cash, including more than one coin?**
+
+- A. kontanto
+- B. monero
+- C. labori
+
+<details><summary>Check your answer</summary>
+
+**A. kontanto**  Kontanto names cash. Monero names a coin. Labori concerns work.
+
+</details>
+
+### Take the other part
+
+B is waiting for news from a friend. A has just read a message.
+
+**A**  mi resiva mesaja de ami di tu.<br>
+**B**  ka ta pude beni hodi?<br>
+**A**  ta no pude beni hodi. ta labori.<br>
+**B**  kemo ta pude beni?<br>
+**A**  ta pude beni doma.<br>
+
+You receive a letter from the listener’s mother. Tell the listener who it came from.
+
+<details><summary>Possible replies</summary>
+
+mi resiva letera de mama di tu. · mi suda resiva letera de mama di tu.
+
+The sender follows de. Within the sender’s name, di tu connects the mother to the listener. Suda adds that the letter has already arrived.
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `joka` · `riso` · `abraso`
+- Cover the word and recall it from the gloss — more / -er · most / -est · less
+
+<details><summary>One possible set</summary>
+
+plu · maks · min
+
+</details>
+
+- Use it in another situation — `amili` · `sina` · `mama`
+
+## Day 39 · The Exchange
+
+Price, reserve, contract, cancel — the language of business.
+
+### Set 1 of 3
+
+**The Exchange**
+
+A reservation has a name, a price and a person who makes it. Today you can ask about prices, book something or ask whether you can cancel it.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **preka** | preh-kah | price | kosa esi preka?<br>what is the price? |
+| **rezerva** | reh-zehr-vah | reserve / book | mi rezerva tomo en sita<br>I reserve a building in the city |
+| **kontrato** | kohn-trah-toh | contract | mi legi kontrato<br>I read the contract |
+| **diskonto** | dees-kohn-toh | discount | ka tu teni diskonto?<br>do you have a discount? |
+
+**How do you ask 'what is the price of coffee?'**
+
+- A. kosa preka di kopi esi?
+- B. kosa esi preka di kopi?
+- C. kosa esi preka di teo?
+
+<details><summary>Check your answer</summary>
+
+**B. kosa esi preka di kopi?**  kosa esi preka di kopi?
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kansela** | kahn-seh-lah | cancel | mi kansela kontrato<br>I cancel the contract |
+| **ofisa** | oh-fee-sah | office | mi anda a ofisa en matina<br>I go to the office in the morning |
+| **konto** | kohn-toh | account | mi teni konto en reta<br>I have an account on the internet |
+| **karga** | kahr-gah | charge / load | mi karga telefona<br>I charge the phone |
+
+**Business conversation**
+
+Rezerva means to book. A booking is a rezervo. Asking whether cancellation is possible does not cancel anything.
+
+mi voli rezerva, plisa · kosa esi preka? · ka mi pude kansela? · mi debe lipa nau
+
+I want to book, please · what is the price? · can I cancel? · I must pay now
+
+### Set 2 of 3
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **rezervo** | reh-zehr-voh | reservation / reserve | mi neda rezervo<br>I need a reservation. |
+
+**How do you say “I must cancel the reservation”?**
+
+- A. mi pude kansela rezervo
+- B. mi debe kansela kontrato
+- C. mi debe kansela rezervo
+
+<details><summary>Check your answer</summary>
+
+**C. mi debe kansela rezervo**  Debe means must. Rezervo is a booking, while kontrato is a contract.
+
+</details>
+
+**How do you say 'the office is in the city'?**
+
+- A. ofisa esi a sita
+- B. ofisa esi en sita
+- C. sita esi ofisa en
+
+<details><summary>Check your answer</summary>
+
+**B. ofisa esi en sita**  ofisa esi en sita (the office is in the city).
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **konfidenso** | kohn-fee-dehn-soh | confidentiality | mi respeta konfidenso di tu<br>I respect your confidentiality. |
+| **fakturo** | fahk-too-roh | bill / invoice | mi neda fakturo<br>I need a bill. |
+| **bankaro** | bahn-kah-roh | bank / financial institution | mi neda bankaro<br>I need a bank. |
+| **pagado** | pah-gah-doh | payment | mi neda pagado<br>I need a payment. |
+| **paketo** | pah-keh-toh | package / parcel | mi neda paketo<br>I need a package. |
+| **asekuro** | ah-seh-koo-roh | insurance | mi neda asekuro<br>I need insurance. |
+| **dokumento** | doh-koo-mehn-toh | document | mi neda dokumento<br>I need a document. |
+
+### Set 3 of 3
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **lisenso** | lee-sehn-soh | license / permit | mi neda lisenso<br>I need a license. |
+| **transporto** | trahn-spohr-toh | transport | mi neda transporto<br>I need transportation. |
+| **moneta** | moh-neh-tah | money | mi teni moneta<br>I hold money |
+| **kompra** | kohm-prah | buy | mi kompra pano kon moneta<br>I buy bread with money |
+| **venda** | vehn-dah | sell | ta venda fruta en merkato<br>they sell fruit at the market |
+
+**You want to cancel a reservation. Which word names the booking itself?**
+
+- A. rezerva
+- B. kansela
+- C. rezervo
+
+<details><summary>Check your answer</summary>
+
+**C. rezervo**  Rezervo is the booking. Rezerva means to reserve. Kansela means to cancel.
+
+</details>
+
+**Return to an earlier word**
+
+- Say what it means — `komputa` · `telefona` · `reta`
+- Cover the word and recall it from the gloss — time · week · month
+
+<details><summary>One possible set</summary>
+
+tempo · semana · mensa
+
+</details>
+
+- Use it in another situation — `ventosa` · `pluva` · `varma`
+
+## Day 40 · The Season
+
+Summer, winter, spring, autumn — the rhythm of the year.
+
+### Set 1 of 2
+
+**The Season**
+
+You learned sezoni (season) on Day 32. Now you name the seasons themselves — summer, winter, spring, autumn, dry season, and rainy season. Plus two time-quality words.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **verino** | veh-ree-noh | spring | verino esi bona e nova<br>spring is good and new |
+| **estino** | ehs-tee-noh | summer | estino esi mui varma<br>summer is very hot |
+| **otunio** | oh-too-nee-oh | autumn | arbo esi dora en otunio<br>the tree is golden in autumn |
+| **hiverno** | hee-vehr-noh | winter | hiverno esi mui frida<br>winter is very cold |
+
+**How do you ask 'which season do you like most?'**
+
+- A. kosa sezoni tu ama maks?
+- B. komo sezoni tu ama maks?
+- C. kwanto sezoni tu ama?
+
+<details><summary>Check your answer</summary>
+
+**A. kosa sezoni tu ama maks?**  kosa sezoni (which season) + tu ama maks (do you love most).
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **sekino** | seh-kee-noh | dry season | sekino esi varma e seka<br>dry season is hot and dry |
+| **pluvino** | ploo-vee-noh | rainy season | pluvino dona akwa<br>rainy season gives water |
+| **rapida** | rah-pee-dah | fast / quick | tempo esi rapida en estino<br>time is fast in summer |
+| **lenta** | lehn-tah | slow | tempo esi lenta en hiverno<br>time is slow in winter |
+
+**Seasons in conversation**
+
+Seasons are nouns that work like any other. Use them with prepositions, comparisons, and question words.
+
+mi ama verino plu ke hiverno · estino esi maks varma · en otunio mi senti kalma · pluvino dona akwa
+
+I love spring more than winter · summer is the hottest · in autumn I feel calm · rainy season gives water
+
+**How do you say 'winter is colder than autumn'?**
+
+- A. otunio esi plu frida ke hiverno
+- B. hiverno esi plu frida ke otunio
+- C. hiverno esi maks frida otunio
+
+<details><summary>Check your answer</summary>
+
+**B. hiverno esi plu frida ke otunio**  hiverno esi plu frida ke otunio (winter is colder than autumn).
+
+</details>
+
+**How do you say 'time moves slowly in winter'?**
+
+- A. lenta tempo mota en hiverno
+- B. tempo esi lenta mota en hiverno
+- C. tempo mota lenta en hiverno
+
+<details><summary>Check your answer</summary>
+
+**C. tempo mota lenta en hiverno**  tempo mota lenta (time moves slowly) + en hiverno (in winter).
+
+</details>
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kolego**° | koh-leh-goh | colleague | mi senda mesaja a kolego<br>I send a message to a colleague |
+
+**Return to an earlier word**
+
+- Say what it means — `preka` · `rezerva` · `kontrato`
+- Cover the word and recall it from the gloss — clearly / of course · well (filler) · so / then
+
+<details><summary>One possible set</summary>
+
+klaro · beno · enton
+
+</details>
+
+- Use it in another situation — `kuri` · `nada` · `salta`
+
+## Day 41 · The Depth
+
+Inspired, creative, focused, cozy — the nuanced emotions.
+
+### Set 1 of 2
+
+**The Depth**
+
+Foundation gave you basic emotions — hapi, trisa, ira, kalma. Now you explore the nuanced emotional landscape: inspired, courageous-hearted, creative, cozy, focused, distracted, tense, and patient.
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **inspira** | een-spee-rah | inspired | mi senti inspira kwando mi legi<br>I feel inspired when I read |
+| **kori** | koh-ree | courageous / brave-hearted | tu esi mui kori<br>you are very brave-hearted |
+| **kreati** | kreh-ah-tee | creative | sina di mi esi kreati<br>my child is creative |
+| **huga** | hoo-gah | cozy / warm togetherness | tomo esi huga en hiverno<br>the house is cozy in winter |
+
+**How do you say 'I feel inspired and creative'?**
+
+- A. mi senti inspira e kreati
+- B. mi esi inspira kreati e
+- C. inspira e kreati mi senti
+
+<details><summary>Check your answer</summary>
+
+**A. mi senti inspira e kreati**  mi senti inspira e kreati.
+
+</details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **foka** | foh-kah | focused | mi esi foka kwando mi skrivi<br>I am focused when I write |
+| **distra** | dees-trah | distracted | mi esi distra en ofisa<br>I am distracted in the office |
+| **tensa** | tehn-sah | tense / stressed | mi no devri esi tensa<br>I should not be tense |
+| **sabar** | sah-bahr | patient / patience | tu debe esi sabar<br>you must be patient |
+
+**Emotional nuance**
+
+These words let you describe subtle inner states. Combine them with modals, comparisons, and discourse markers for authentic expression.
+
+mi senti plu inspira en matina · mi esi tro tensa, mi neda esi plu kalma · aktua, mi senti huga en tomo
+
+I feel more inspired in the morning · I am too tense, I need to be calmer · actually, I feel cozy at home
+
+**How do you say 'you should be more focused and less distracted'?**
+
+- A. tu devri plu foka e min distra esi
+- B. plu foka tu devri esi e min distra
+- C. tu devri esi plu foka e min distra
+
+<details><summary>Check your answer</summary>
+
+**C. tu devri esi plu foka e min distra**  tu devri esi (you should be) + plu foka e min distra (more focused and less distracted).
+
+</details>
+
+**How do you say 'patience is very important'?**
+
+- A. sabar esi mui importa
+- B. mui sabar esi importa
+- C. sabar esi maks importa
+
+<details><summary>Check your answer</summary>
+
+**A. sabar esi mui importa**  sabar esi mui importa (patience is very important).
+
+</details>
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **trauma** | trah-oo-mah | trauma | mi senti trauma en kora<br>I feel trauma in the heart. |
+| **atenda** | ah-tehn-dah | wait / pause / hold | mi atenda ami di mi<br>I wait for my friend |
+| **reakta** | reh-ahk-tah | post-stressor activation state | mi senti reakta e mi voli atenda<br>I feel activated and I want to wait |
+| **evada** | eh-vah-dah | avoid / avoidance | mi evada merkato<br>I avoid the market |
+| **defensa** | deh-fehn-sah | defense / defensive pattern | mi senti defensa en kora<br>I feel defensive in the heart. |
+| **neado** | neh-ah-doh | denial / refusal-to-see (as inner-work state) | mi senti neado en kora<br>I feel denial in the heart. |
+
+**Return to an earlier word**
+
+- Say what it means — `verino` · `estino` · `otunio`
+- Cover the word and recall it from the gloss — decide · believe · prove
+
+<details><summary>One possible set</summary>
+
+deside · kreda · prova
+
+</details>
+
+- Use it in another situation — `amora` · `spera` · `kontenta`
+
+## Day 42 · The Checkpoint
+
+Week 6 review — culture, technology, business, and emotional depth.
+
+**Week 6 Checkpoint**
+
+This week you explored culture and expression: abstract concepts (idea, purpusa, destina, signifa, kira, penso, memo), social bonds (joka, riso, abraso, besa, promisa, sekreta, konfida), technology (komputa, telefona, reta, skirmo, tekla, klika, senda, resiva), business (preka, rezerva, kontrato, diskonto, kansela, ofisa, konto, karga), seasons (verino, estino, otunio, hiverno, sekino, pluvino), and nuanced emotions (inspira, kori, kreati, huga, foka, distra, tensa, sabar).
+
+**Extended reading**
+
+Read this passage aloud. It combines Foundation and Expansion vocabulary.
+
+salama, ami! komo tu senti hodi? mi esi inspira porke verino beni. mi senda mesaja a amili di mi en telefona. mi skrivi: salama! mira, flora kresa en parko! mi teni idea nova — we devri dona festa en komunita di we kwando estino beni. we pude koka sopa e kani fruta. mi debe lipa preka en merkato pero mi kreda ke diskonto esi bona. mi konfida en tu. tu esi kori e kreati. enton, kosa tu pensa? mi senti huga kwando we esi en tomo kon amili di we. adio!
+
+Hello, friend! How do you feel today? I am inspired because spring is coming. I send a message to my family on the phone. I write: Hello! Look, flowers grow in the park! I have a new idea — we should have a festival in our community when summer comes. We can cook soup and eat fruit. I must pay the price at the market but I believe that the discount is good. I trust in you. You are courageous and creative. So, what do you think? I feel cozy when we are at home with our family. Goodbye!
+
+**How do you say 'I send a promise to my community'?**
+
+- A. mi dona promisa senda a komunita
+- B. senda mi promisa a komunita di mi
+- C. mi senda promisa a komunita di mi
+
+<details><summary>Check your answer</summary>
+
+**C. mi senda promisa a komunita di mi**  mi senda promisa (I send a promise) + a komunita di mi (to my community).
+
+</details>
+
+**How do you say 'consciousness is the force of thought'?**
+
+- A. kira esi forsa di penso
+- B. forsa di penso esi kira
+- C. kira esi forsa penso di
+
+<details><summary>Check your answer</summary>
+
+**A. kira esi forsa di penso**  kira esi (consciousness is) + forsa di penso (the force of thought).
+
+</details>
+
+**How do you ask “can I cancel the reservation”?**
+
+- A. ka mi debe kansela rezervo?
+- B. ka mi pude kansela rezervo?
+- C. ka mi pude kansela kontrato?
+
+<details><summary>Check your answer</summary>
+
+**B. ka mi pude kansela rezervo?**  Ka introduces a yes/no question. Pude asks about possibility here. It does not grant permission or perform the cancellation.
+
+</details>
+
+**How do you say “I joke and laugh when I am with family”?**
+
+- A. kwando mi esi kon amili mi joka riso e
+- B. mi joka e riso kwando mi esi kon amili
+- C. mi joka riso kwando mi esi amili kon
+
+<details><summary>Check your answer</summary>
+
+**B. mi joka e riso kwando mi esi kon amili**  Amili means family. Ami means friend. Kwando joins the two parts of the sentence.
+
+</details>
+
+[Read the Day 42 story with a partner](../READERS.md).
+
+**Return to an earlier word**
+
+- Say what it means — `inspira` · `kori` · `kreati`
+
+[Continue to Week 7](week-07.md)

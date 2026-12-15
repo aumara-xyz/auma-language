@@ -1,0 +1,5110 @@
+{
+ "base": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
+ "oldToNew": {
+  "1": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "2": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "3": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "4": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "5": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "6": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "7": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "8": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ],
+  "9": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "10": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "11": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "12": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "13": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "14": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "15": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "16": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "17": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "18": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   3,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "19": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "20": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "21": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "22": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "23": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "24": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "25": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "26": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "27": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "28": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "29": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "30": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "31": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "32": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   6,
+   16
+  ],
+  "33": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "34": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "35": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "36": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "37": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "38": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "39": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   11,
+   22,
+   23,
+   24,
+   25
+  ],
+  "40": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "41": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "42": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "43": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   3,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "44": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "45": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "46": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "47": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "48": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "49": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "50": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "51": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "52": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   1,
+   6,
+   15,
+   16,
+   17
+  ],
+  "53": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   13,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "54": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "55": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "56": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "57": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "58": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "59": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   8,
+   10,
+   11,
+   12,
+   13,
+   7,
+   14,
+   15,
+   16,
+   17
+  ],
+  "60": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "61": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "62": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "63": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "64": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   6
+  ],
+  "65": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "66": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "67": [
+   0,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   11,
+   12,
+   1,
+   13,
+   14,
+   8,
+   2,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   10,
+   21
+  ],
+  "68": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   8,
+   16,
+   6,
+   17,
+   18,
+   19,
+   20
+  ],
+  "69": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "70": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "71": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "72": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "73": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "74": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "75": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   7,
+   24
+  ],
+  "76": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   7,
+   17,
+   18,
+   19
+  ],
+  "77": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "78": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "79": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "80": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "81": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "82": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "83": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52
+  ],
+  "84": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ]
+ },
+ "addedQuizDays": [
+  9,
+  11,
+  12,
+  13,
+  17,
+  20,
+  24,
+  29,
+  32,
+  38,
+  39,
+  47,
+  50,
+  52,
+  54,
+  57,
+  58,
+  65,
+  73,
+  76,
+  81
+ ],
+ "edits": [
+  {
+   "day": 1,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "One sentence, two speakers"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Give every vowel a sound"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Switch the speaker"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Finish the thought"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Invite a yes or no"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Say what is not true"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Take both turns"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Disambiguate singular they"
+   ]
+  },
+  {
+   "day": 1,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Keep person reference explicit"
+   ]
+  },
+  {
+   "day": 2,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Numbers you can say back"
+   ]
+  },
+  {
+   "day": 2,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Do not test an unseen distractor"
+   ]
+  },
+  {
+   "day": 2,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Ten, eleven, twenty"
+   ]
+  },
+  {
+   "day": 2,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Hear the last digit"
+   ]
+  },
+  {
+   "day": 2,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Stop at a hundred"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Who is included?"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Exclusion concerns membership, not a judgment of the listener"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Inclusive need not mean everyone present"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Is the listener part of “we”?"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Whose peace?"
+   ]
+  },
+  {
+   "day": 3,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Specify inclusive reading"
+   ]
+  },
+  {
+   "day": 4,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Distinguish yes/no from other questions"
+   ]
+  },
+  {
+   "day": 4,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Avoid asserting that the listener is not tired"
+   ]
+  },
+  {
+   "day": 4,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Use explicitly plural prompt"
+   ]
+  },
+  {
+   "day": 5,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "No ambiguous clusivity test"
+   ]
+  },
+  {
+   "day": 5,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "A request leaves room for an answer"
+   ]
+  },
+  {
+   "day": 5,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Ask, then wait"
+   ]
+  },
+  {
+   "day": 5,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Do not mark an alternate politeness placement wrong"
+   ]
+  },
+  {
+   "day": 5,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Plural prompt"
+   ]
+  },
+  {
+   "day": 6,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Same day, two positions"
+   ]
+  },
+  {
+   "day": 6,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Name the listener"
+   ]
+  },
+  {
+   "day": 6,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Allow both temporal positions outside this specific task"
+   ]
+  },
+  {
+   "day": 7,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Distinguish speaking from quoting particular words"
+   ]
+  },
+  {
+   "day": 7,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "From a name to a conversation"
+   ]
+  },
+  {
+   "day": 7,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Where did that come from?"
+   ]
+  },
+  {
+   "day": 8,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Remove a stale count and distinguish location from direction."
+   ]
+  },
+  {
+   "day": 8,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "The preposition en can also mark time. A recipient is another use of a."
+   ]
+  },
+  {
+   "day": 8,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 8,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Limit ka to yes/no questions."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Time adjuncts and frequency markers have different positions."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 9,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Both placements of yesta conveyed the requested meaning."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Make the listener role explicit"
+   ]
+  },
+  {
+   "day": 9,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 9,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 10,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "The original rule wrongly extended ka to every question."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Clarify listener inclusion"
+   ]
+  },
+  {
+   "day": 10,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Do not reject an unstandardized nested negation as a scope error."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 10,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Porke is the reason connector, never a temporary question word."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "The two patterns here are examples. Comparison also uses ke. No past context was given."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Avoid teaching a universal word order and an ambiguous reason for a negation."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "The answer used porke in place of the untaught interrogative keno."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 11,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 12,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 12,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 12,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 13,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Avoid a circular English gloss and ground a sensation in the body."
+   ]
+  },
+  {
+   "day": 13,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 13,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 13,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 13,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 14,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Anda is taught on Day 8. Ya is taught on Day 1. The map was inaccurate."
+   ]
+  },
+  {
+   "day": 14,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Avoid two answers differing only in the scope of the place phrase."
+   ]
+  },
+  {
+   "day": 14,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "A via names a destination. The gloss describes location on the road."
+   ]
+  },
+  {
+   "day": 14,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "A checkpoint cannot certify recall. Ka marks yes/no questions."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "A fixed food count was inherited from an earlier syllabus."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Use ka on direct yes/no questions with a disjunction."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Plisa can appear before a request. It cannot be the only contrast."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 15,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 17,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Di expresses a relationship as well as possession."
+   ]
+  },
+  {
+   "day": 17,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "A relationship is not ownership."
+   ]
+  },
+  {
+   "day": 17,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 18,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 18,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 18,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 18,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 19,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Motion can mark a destination with a or a location with en."
+   ]
+  },
+  {
+   "day": 19,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 19,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Correct the English destination phrase."
+   ]
+  },
+  {
+   "day": 19,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 19,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Ground the shadow metaphor in a first-person example."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Use natural English for mourning."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Distinguish the emotional wound from the physical injury."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 20,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 21,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Make review active rather than asserting mastery."
+   ]
+  },
+  {
+   "day": 22,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Avoid glossing good as beautiful."
+   ]
+  },
+  {
+   "day": 22,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 22,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 22,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 22,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 22,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 23,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 23,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 23,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 23,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 25,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 26,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "The distractor lingwa auma esi bona is also a plausible translation."
+   ]
+  },
+  {
+   "day": 26,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 27,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 27,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 27,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 28,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "A review is not graduation or proof of a vocabulary total."
+   ]
+  },
+  {
+   "day": 28,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Name the audience before switching inclusive and exclusive we"
+   ]
+  },
+  {
+   "day": 28,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "The universal SVO claim conflicted with fronted questions and phrases."
+   ]
+  },
+  {
+   "day": 29,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Do not imply a rule for unrestricted copular inversion. Use the attested market pattern."
+   ]
+  },
+  {
+   "day": 29,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 29,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 30,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Separate ability and obligation from permission. Do not assert every negation scope."
+   ]
+  },
+  {
+   "day": 30,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "The traditional advice reading is attested, but a general scope rule is open. Test simple inability instead."
+   ]
+  },
+  {
+   "day": 31,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Bona is good. Use an unambiguous intensifier example."
+   ]
+  },
+  {
+   "day": 31,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Avoid scoring an unresolved focus contrast with kasi."
+   ]
+  },
+  {
+   "day": 32,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Calendar months are not uniformly four weeks long."
+   ]
+  },
+  {
+   "day": 32,
+   "old": 6,
+   "new": 7,
+   "why": [
+    "Mark the duration with durante."
+   ]
+  },
+  {
+   "day": 32,
+   "old": 9,
+   "new": 10,
+   "why": [
+    "The answer omitted both the duration marker and the every quantifier."
+   ]
+  },
+  {
+   "day": 32,
+   "old": 11,
+   "new": 12,
+   "why": [
+    "Contrast dead time until an event with the duration of the event."
+   ]
+  },
+  {
+   "day": 32,
+   "old": 15,
+   "new": 6,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 32,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 33,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid leaving a bare modal to stand for a not-yet-taught do."
+   ]
+  },
+  {
+   "day": 33,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Supply the action after pude."
+   ]
+  },
+  {
+   "day": 33,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Keep the action after pude explicit."
+   ]
+  },
+  {
+   "day": 33,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Do not penalize a difference in discourse marker order alone."
+   ]
+  },
+  {
+   "day": 34,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Paying is not a mental activity."
+   ]
+  },
+  {
+   "day": 34,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Keep embedded questions for later review"
+   ]
+  },
+  {
+   "day": 34,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Time frames may come before the clause. Do not score that as wrong."
+   ]
+  },
+  {
+   "day": 34,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 35,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Practice instead of mastery"
+   ]
+  },
+  {
+   "day": 35,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Distinguish a personal prediction from claiming knowledge or prescribing a remedy"
+   ]
+  },
+  {
+   "day": 35,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Maks bona asks about quality rather than quantity."
+   ]
+  },
+  {
+   "day": 35,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Make the four-season example explicitly local."
+   ]
+  },
+  {
+   "day": 35,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "There is no past context for the original gloss."
+   ]
+  },
+  {
+   "day": 36,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Remove obsolete version reference and separate protected knowledge roots."
+   ]
+  },
+  {
+   "day": 36,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Use the quantity word for much rather than the intensifier very."
+   ]
+  },
+  {
+   "day": 36,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "Klaro means clearly or of course. It is not the general adjective clear."
+   ]
+  },
+  {
+   "day": 36,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "The inverse comparison using min stated the very same relationship."
+   ]
+  },
+  {
+   "day": 36,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 37,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 38,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Remove the unsupported full vocabulary claim."
+   ]
+  },
+  {
+   "day": 38,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "The set includes more than eight words."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Kwanto could equally request a price."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Restore ka in the direct yes/no question and distinguish the verb from the noun."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 11,
+   "new": 12,
+   "why": [
+    "The object is the reservation noun, not the booking verb."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 18,
+   "new": 19,
+   "why": [
+    "Correct the English article."
+   ]
+  },
+  {
+   "day": 39,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Correct the English article."
+   ]
+  },
+  {
+   "day": 40,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "The inverse comparison with min has the same meaning."
+   ]
+  },
+  {
+   "day": 40,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 41,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Keep the card descriptive without prescribing a response to distress."
+   ]
+  },
+  {
+   "day": 41,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Practice the listed verb sense without treating avoidance as a feeling."
+   ]
+  },
+  {
+   "day": 42,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Distinguish an inspired person from the arrival of spring"
+   ]
+  },
+  {
+   "day": 42,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Use the noun rezervo and keep ability separate from authority."
+   ]
+  },
+  {
+   "day": 42,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Amili means family. It is not the plural of ami."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Replace the claim of complete coverage with a practical distinction."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Practice a need without promising an outcome."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 5,
+   "new": 6,
+   "why": [
+    "The original correct answer omitted the standard of comparison entirely."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 8,
+   "new": 9,
+   "why": [
+    "Give the meaning without promising a cure."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Practice care without teaching a medical guarantee."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "A fronted reason may convey the same thing."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Correct the English article."
+   ]
+  },
+  {
+   "day": 43,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 44,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Bona does not encode beauty here.",
+    "Use a location and keep good distinct from beautiful"
+   ]
+  },
+  {
+   "day": 44,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Use visible traits for two comparisons"
+   ]
+  },
+  {
+   "day": 44,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "The keyed answer does not say plant. Frame the comparison as an observation in a particular garden."
+   ]
+  },
+  {
+   "day": 44,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 44,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 45,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "The original alternatives only reordered two adjuncts. Both could express the same meaning."
+   ]
+  },
+  {
+   "day": 45,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 45,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 45,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 46,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 46,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 46,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 46,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Avoid using a double negative to introduce nokeno."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "A word boundary alone cannot be reliably scored in a spoken quiz. Avoid double negatives."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 47,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Keep the descriptor after the noun. Do not translate a house as a room."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Test meaning without rejecting an alternative position for never"
+   ]
+  },
+  {
+   "day": 47,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 47,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 48,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Konosia is factual or stored knowledge. Sabina means wisdom."
+   ]
+  },
+  {
+   "day": 48,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 48,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 48,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 48,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 49,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid implying a closed or complete negation system."
+   ]
+  },
+  {
+   "day": 49,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Remove unsupported healing claims and practice asking before helping."
+   ]
+  },
+  {
+   "day": 50,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Teach registered senses without making broad claims about their source cultures."
+   ]
+  },
+  {
+   "day": 50,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 50,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Avoid a bare claim about knowing why expressed with the reason connector porke."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "A reservation is rezervo. Rezerva is the action."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Reversed coordinate actions without a time distinction can describe the same event."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "There is no word for deeply in the answer."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "The original English was I feel accept. Show a natural verbal use."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 51,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 51,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 52,
+   "old": 5,
+   "new": 7,
+   "why": [
+    "The original rejected the same spoken number on the basis of a hyphen and implied an unsettled thousands rule."
+   ]
+  },
+  {
+   "day": 52,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 52,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 52,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 53,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Match obligations and recommendations across both languages"
+   ]
+  },
+  {
+   "day": 53,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "A fronted time clause is a reasonable alternative."
+   ]
+  },
+  {
+   "day": 53,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "The old answer differed from another option only by a comma."
+   ]
+  },
+  {
+   "day": 54,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Evidentials signal a claim, not proof or authority. Remove unsupported claims of uniqueness."
+   ]
+  },
+  {
+   "day": 54,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Give a controlled four-way source contrast without certifying the claim."
+   ]
+  },
+  {
+   "day": 54,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 54,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Responda is the verb respond. The feedback noun respondo is a recognition entry on Day 84."
+   ]
+  },
+  {
+   "day": 54,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 54,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 56,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Replace the stale word count and assertions of attained proficiency."
+   ]
+  },
+  {
+   "day": 56,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Keep the joining principle distinct from the action of connecting."
+   ]
+  },
+  {
+   "day": 56,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Replace quantity and completion errors, including kwanto as many, en for duration and suda as complete. Keep the meanings of au and ma distinct.",
+    "Give each independent assertion its own source marker"
+   ]
+  },
+  {
+   "day": 56,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Use a repair exchange rather than an unregistered quantity idiom and suda as an adjective."
+   ]
+  },
+  {
+   "day": 56,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Replace an untested fluency claim and a misuse of klaro."
+   ]
+  },
+  {
+   "day": 57,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Relationships are not exhaustive categories."
+   ]
+  },
+  {
+   "day": 57,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Avoid implying a compulsory relationship sequence."
+   ]
+  },
+  {
+   "day": 57,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "The ama family licenses three registered forms, not an open suffix rule."
+   ]
+  },
+  {
+   "day": 57,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Both our pronouns were valid without speaker context."
+   ]
+  },
+  {
+   "day": 57,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "The original phrase my respect for your loyal assigned a noun sense to a descriptor."
+   ]
+  },
+  {
+   "day": 58,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "The original description omitted the optional agent."
+   ]
+  },
+  {
+   "day": 58,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Avoid teaching the future particle before its day. Avoid making unmarked time necessarily present."
+   ]
+  },
+  {
+   "day": 58,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Doma supplies future context without the near-future ven."
+   ]
+  },
+  {
+   "day": 58,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Separate the end point from an imminent start."
+   ]
+  },
+  {
+   "day": 58,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Do not teach ven as a generic future marker."
+   ]
+  },
+  {
+   "day": 59,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Avoid assuming a food is suitable for every learner."
+   ]
+  },
+  {
+   "day": 60,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "The vocabulary is a selection."
+   ]
+  },
+  {
+   "day": 61,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Allow for different types of homes."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Distinguish interjections and conversational stance from verified honesty."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Use domi as a verb, not an adjective after esi."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Do not treat conversational framing as evidence."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Use noun before descriptor."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Do not use the verb responda as a noun before the later recognition entry respondo.",
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 62,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Remove the unlicensed copula plus bare sleep verb."
+   ]
+  },
+  {
+   "day": 62,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 63,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Replace exhaustive coverage claims with a transfer task."
+   ]
+  },
+  {
+   "day": 63,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Ven indicates imminence and pratika means practice rather than work. Keep the inclusive listener in the family scene."
+   ]
+  },
+  {
+   "day": 64,
+   "old": 4,
+   "new": 4,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 64,
+   "old": 11,
+   "new": 12,
+   "why": [
+    "Telefona is a phone, not a cup. Pasa makes the past explicit."
+   ]
+  },
+  {
+   "day": 64,
+   "old": 13,
+   "new": 14,
+   "why": [
+    "English our leaves inclusion open."
+   ]
+  },
+  {
+   "day": 65,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Doma sets the future time. Ven is not required."
+   ]
+  },
+  {
+   "day": 65,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 65,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 65,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 66,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "There are further action words later in the course."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 1,
+   "new": 3,
+   "why": [
+    "Subi alone does not distinguish uploading from downloading. Name the source."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 2,
+   "new": 4,
+   "why": [
+    "Klaro is an adverb or conversational response, not a general adjective for sound."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 3,
+   "new": 5,
+   "why": [
+    "Battery size does not indicate remaining charge."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 5,
+   "new": 7,
+   "why": [
+    "Expose direction ambiguity instead of requiring a listener to guess."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 8,
+   "new": 12,
+   "why": [
+    "The English possessive needs to be explicit in this example."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 16,
+   "new": 17,
+   "why": [
+    "Do not infer low charge from physical size."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 17,
+   "new": 18,
+   "why": [
+    "The same verb serves both transfer directions."
+   ]
+  },
+  {
+   "day": 67,
+   "old": 20,
+   "new": 10,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 68,
+   "old": 6,
+   "new": 7,
+   "why": [
+    "Sabina names wisdom, not a general adjective for wise."
+   ]
+  },
+  {
+   "day": 68,
+   "old": 14,
+   "new": 8,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 68,
+   "old": 15,
+   "new": 16,
+   "why": [
+    "Avoid assigning the general adjective clear to the response word klaro."
+   ]
+  },
+  {
+   "day": 69,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Avoid defining short without its dimension."
+   ]
+  },
+  {
+   "day": 69,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Rapi is swift or agile and fortao is a noun."
+   ]
+  },
+  {
+   "day": 69,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Use the registered swift sense."
+   ]
+  },
+  {
+   "day": 70,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "The previous statement claimed completeness."
+   ]
+  },
+  {
+   "day": 70,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Use vela for seeing rather than a bare source marker. Distinguish context from permission to share."
+   ]
+  },
+  {
+   "day": 70,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Distinguish rapi from rapida."
+   ]
+  },
+  {
+   "day": 70,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Make the possessive identifiable rather than implicit."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid an unsupported count of untranslatable terms."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 71,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Klaro does not mean adjectival clear.",
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 71,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "Parti means leave. It is not the noun part."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Pasi means passion or suffering. Sabar names patience."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Avoid claiming a popular diagram or short gloss fully preserves another culture."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 71,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Kosa is interrogative. Do not use it as an unrestricted noun for thing."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "The reversed copula can still express the same proposition."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Remove a false friend. Parti is the verb to depart."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 71,
+   "old": 24,
+   "new": 24,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid claiming to complete every emotional concept."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Avoid using the interrogative kosa as a general noun."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 3,
+   "new": 3,
+   "why": [
+    "Keep sabina in its noun role."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Retain doubt without using deside as a noun."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Kemo means when, not why. Use a direct repair question, avoiding unresolved embedded syntax."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Use a question rather than assigning a psychological state."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Avoid prescribing a response to distress."
+   ]
+  },
+  {
+   "day": 72,
+   "old": 24,
+   "new": 24,
+   "why": [
+    "Use a natural question about the term."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Neda is the verb need. Avoid the adjective necessary."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Distinguish the registered descriptor belao from the noun belina."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Dora is golden. The metal goldo is taught later."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Do not turn the descriptor golden into a metal noun."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 73,
+   "old": 22,
+   "new": 22,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Frequency and duration are not the same."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Avoid exposing several obsolete forms as active alternatives."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Soon need not mean about to."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 20,
+   "new": 20,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 74,
+   "old": 21,
+   "new": 21,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Distinguish factual truth from the earlier lived or spiritual sense."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Do not turn a descriptor for false into an abstract noun."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Paso means step or pace. Salama carries the sense of peace."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Sempre belongs before the verb in the taught frequency pattern."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 11,
+   "new": 12,
+   "why": [
+    "Supply the missing subject in both clauses."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 13,
+   "new": 14,
+   "why": [
+    "Neda is verbal. Do not gloss it as necessary."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 14,
+   "new": 15,
+   "why": [
+    "Use noun before descriptive adjective."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 19,
+   "new": 20,
+   "why": [
+    "Test a real sense distinction without nominalizing falsa."
+   ]
+  },
+  {
+   "day": 75,
+   "old": 23,
+   "new": 7,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 76,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Do not imply that reports of missing evidence are two new source markers."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 9,
+   "new": 10,
+   "why": [
+    "Nevidi and nontenta describe states. Evidence markers remain the four attested forms."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 10,
+   "new": 11,
+   "why": [
+    "Avoid predicate nuna and avoid inferring a universal negative from one observer."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 11,
+   "new": 12,
+   "why": [
+    "An untried action creates no obligation to perform it."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 76,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable example or a grammatical English model for the candidate entry."
+   ]
+  },
+  {
+   "day": 77,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Turn a proficiency claim into a useful distinction the learner can test."
+   ]
+  },
+  {
+   "day": 77,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Correct frequency placement and remove adjective klaro. Use a question to check an inference."
+   ]
+  },
+  {
+   "day": 77,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Avoid using the verb need as the adjective necessary."
+   ]
+  },
+  {
+   "day": 77,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Keep sempre before the verb consistently with Day 9."
+   ]
+  },
+  {
+   "day": 78,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid claiming that active vocabulary ends here."
+   ]
+  },
+  {
+   "day": 78,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "A low price can be confused with no charge. Teach a clarification."
+   ]
+  },
+  {
+   "day": 78,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Brata alone does not guarantee a zero price."
+   ]
+  },
+  {
+   "day": 78,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Repeat the subject and evince a felt state distinct from being alone."
+   ]
+  },
+  {
+   "day": 79,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Avoid claiming that this vocabulary covers all natural phenomena."
+   ]
+  },
+  {
+   "day": 79,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Distinguish the plant from the culinary ingredient."
+   ]
+  },
+  {
+   "day": 80,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "The curriculum does not exhaust the spectrum or the body."
+   ]
+  },
+  {
+   "day": 80,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "The original sentence treated several words as different parts of speech."
+   ]
+  },
+  {
+   "day": 80,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "The English term strong overstated the descriptor hard."
+   ]
+  },
+  {
+   "day": 80,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Only six of these seven cards name specific colors."
+   ]
+  },
+  {
+   "day": 80,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Avoid the categorical claim that the rainbow has every color."
+   ]
+  },
+  {
+   "day": 81,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Distinguish calendar terms from tense particles."
+   ]
+  },
+  {
+   "day": 81,
+   "old": 2,
+   "new": 2,
+   "why": [
+    "Do not universalize a five-day work schedule."
+   ]
+  },
+  {
+   "day": 81,
+   "old": 5,
+   "new": 5,
+   "why": [
+    "Teach the stack explicitly before the final assessment."
+   ]
+  },
+  {
+   "day": 81,
+   "old": 8,
+   "new": 8,
+   "why": [
+    "January is not cold everywhere."
+   ]
+  },
+  {
+   "day": 81,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 14,
+   "new": 14,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 15,
+   "new": 15,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 17,
+   "new": 17,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 18,
+   "new": 18,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 81,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 82,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Separate optional strong language from the required math task."
+   ]
+  },
+  {
+   "day": 82,
+   "old": 7,
+   "new": 7,
+   "why": [
+    "Align the card with the lexical entry",
+    "Review the registered meaning without labeling a person"
+   ]
+  },
+  {
+   "day": 82,
+   "old": 9,
+   "new": 9,
+   "why": [
+    "Iti means this."
+   ]
+  },
+  {
+   "day": 82,
+   "old": 13,
+   "new": 13,
+   "why": [
+    "Three times four is twelve, des-du. Du-des-du means twenty-two."
+   ]
+  },
+  {
+   "day": 82,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Separate a contextual insult from the dictionary meaning of malu."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "The lesson quoted the v17 total of 948 as current.",
+    "Offer short separate studies"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 10,
+   "new": 10,
+   "why": [
+    "Avoid an implied standard for large-number or decimal strings."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 11,
+   "new": 11,
+   "why": [
+    "Uno stands alone. It does not modify dina and ven does not mean someday."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 12,
+   "new": 12,
+   "why": [
+    "Do not extend emotional clarity to a property of stored memory.",
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "Do not teach an unsettled decimal reading convention."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "A transparent pattern still merits practice."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 23,
+   "new": 23,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 24,
+   "new": 24,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 27,
+   "new": 27,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 28,
+   "new": 28,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 31,
+   "new": 31,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 32,
+   "new": 32,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 37,
+   "new": 37,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 38,
+   "new": 38,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 40,
+   "new": 40,
+   "why": [
+    "Remove the unintended double negative in the English gloss and avoid asking learners to share credentials."
+   ]
+  },
+  {
+   "day": 83,
+   "old": 41,
+   "new": 41,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 42,
+   "new": 42,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 43,
+   "new": 43,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 44,
+   "new": 44,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 45,
+   "new": 45,
+   "why": [
+    "Give a usable model without circular prerequisites"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 51,
+   "new": 51,
+   "why": [
+    "Align the card with the lexical entry"
+   ]
+  },
+  {
+   "day": 83,
+   "old": 52,
+   "new": 52,
+   "why": [
+    "Use klosa as the verb close, not a bare adjective."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 0,
+   "new": 0,
+   "why": [
+    "Treat the end as a conversation checkpoint"
+   ]
+  },
+  {
+   "day": 84,
+   "old": 1,
+   "new": 1,
+   "why": [
+    "Name the scope of this assessment"
+   ]
+  },
+  {
+   "day": 84,
+   "old": 6,
+   "new": 6,
+   "why": [
+    "Keep both readings of abi in the answer guidance."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 16,
+   "new": 16,
+   "why": [
+    "The regular-looking addition in the explanation concealed a stem change."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 19,
+   "new": 19,
+   "why": [
+    "Remove a deprecated form from an active exercise."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 24,
+   "new": 24,
+   "why": [
+    "Remove an invented six-hundred-word guarantee, unregistered number formation, attributive uno and unsupported word-class shifts."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 25,
+   "new": 25,
+   "why": [
+    "Model a real repair rather than asserting mastery, assigning feelings to others or treating the verb respond as a noun."
+   ]
+  },
+  {
+   "day": 84,
+   "old": 26,
+   "new": 26,
+   "why": [
+    "Replace stale v17 entry and card counts with candidate values."
+   ]
+  }
+ ],
+ "quizKey": "Recompute from correctIndex. Never migrate a selection by its button position.",
+ "englishQuizKeys": [
+  [
+   6,
+   12
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   58,
+   17
+  ],
+  [
+   63,
+   2
+  ],
+  [
+   63,
+   8
+  ],
+  [
+   70,
+   6
+  ],
+  [
+   73,
+   20
+  ],
+  [
+   76,
+   14
+  ],
+  [
+   77,
+   2
+  ],
+  [
+   77,
+   6
+  ],
+  [
+   82,
+   20
+  ],
+  [
+   83,
+   20
+  ],
+  [
+   84,
+   2
+  ],
+  [
+   84,
+   4
+  ],
+  [
+   84,
+   5
+  ],
+  [
+   84,
+   7
+  ],
+  [
+   84,
+   15
+  ],
+  [
+   84,
+   16
+  ],
+  [
+   84,
+   17
+  ],
+  [
+   84,
+   18
+  ],
+  [
+   84,
+   22
+  ]
+ ]
+}
