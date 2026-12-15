@@ -1,5 +1,6 @@
 // Small monoline portal symbols. All ornament is inert.
 const paths={
+ clock:'M21 13a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 8v5l3 2M9 1h6M19 6l2-2',
  journey:'M4 18h3c5 0 2-12 7-12h3 M7 18a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0 M22 6a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0',
  repeat:'M3 8a9 9 0 1 1 0 8 M3 3v5h5 M12 7v5l3 2',
  practice:'M21 7H7a4 4 0 0 0-4 4v1 M17 3l4 4-4 4 M3 17h14a4 4 0 0 0 4-4v-1 M7 21l-4-4 4-4',

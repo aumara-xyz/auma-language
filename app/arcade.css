@@ -60,9 +60,7 @@
 .jg-options button b{overflow-wrap:anywhere}
 .jg-options kbd{position:absolute;left:14px;font:13px system-ui;color:var(--muted)}
 .jg-options i{width:15px;height:15px;border-radius:100%;flex:none}
-.jg-options .jg-right,.jg-options .jg-wrong,.jg-cards button:disabled{opacity:1}
-.jg-options .jg-right{color:#9cf4d2;border-color:#78d8b6;background:#193931}
-.jg-options .jg-wrong{color:#ffc2b6;border-color:#cc756b;background:#3a2029}
+.jg-cards button:disabled{opacity:1}
 .jg-note{margin-top:14px;min-height:54px}
 .jg-note button{flex:none}
 .jg-correction{color:#ffb5a5}
@@ -149,3 +147,49 @@
  .jg-guide{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.jg *:not(.jg-time i){animation:none!important;transform:none!important}}
+
+/* Keep all four tap targets still while the prompt and score change. */
+.jg-rules{border:1px solid var(--border);background:color-mix(in srgb,var(--tone) 5%,transparent);padding:14px 16px;border-radius:13px;margin-top:19px}
+.jg-rules b{display:flex;align-items:center;gap:8px;font-size:19px;color:var(--tone)}
+.jg-rules p{font-size:14px;margin-top:4px;line-height:1.45}
+.jg-rules+.jg-start small{text-align:right}
+.jg-sprint{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:25px;position:relative;margin-top:16px;padding:0 0 14px}
+.jg-sprint .jg-time{position:static;margin:0;background:none;height:auto;display:flex;align-items:baseline;color:var(--tone)}
+.jg-sprint .jg-time:before,.jg-sprint .jg-time i{display:block;position:absolute;bottom:0;left:0;width:100%;height:6px;border-radius:999px;background:#2c3544;content:''}
+.jg-sprint .jg-time i{background:currentColor}
+.jg-sprint .jg-time span{position:static;letter-spacing:-.04em;font-size:42px;font-weight:630;color:inherit;line-height:1.2}
+.jg-sprint .jg-time.is-low{color:#ff917e}
+.jg-sprint .jg-meter{margin:0;gap:6px;display:grid;grid-template-columns:repeat(4,1fr)}
+.jg-sprint .jg-meter>span{flex-direction:column;gap:3px;margin:0;border-left:1px solid var(--line);justify-content:center;line-height:1.2;font-size:12px;color:var(--muted);text-transform:capitalize}
+.jg-sprint .jg-meter b{font-size:22px;color:var(--ink);font-weight:600}
+.jg-sprint .jg-meter>span.jg-lumo,.jg-sprint .jg-lumo b{color:var(--gold)}
+.jg-sprint+.jg-question{margin-top:16px;padding-block:clamp(12px,2.6vh,30px)}
+.jg-sprint~.jg-note b{display:inline-flex;align-items:center;gap:5px;margin-right:8px;font-size:14px}
+.jg-sprint~.jg-note .ico{width:16px;height:16px;align-self:center}
+.jg-sprint~.jg-note p{font-size:14px;color:#bfd0de}
+.jg-sprint~.jg-options button:hover:not(:disabled){transform:none}
+@media(max-width:560px){
+ .jg-sprint{grid-template-columns:68px 1fr;gap:7px;margin-top:15px;padding-bottom:11px}
+ .jg-sprint .jg-time span{font-size:30px}
+ .jg-sprint .jg-meter{gap:1px}
+ .jg-sprint .jg-meter>span{font-size:10.5px}
+ .jg-sprint .jg-meter>span b{font-size:18px}
+ .jg-sprint~.jg-note{margin-top:8px;min-height:48px}
+ .jg-rules+.jg-start{gap:8px;flex-wrap:wrap}
+ .jg-rules+.jg-start .primary{padding:11px 13px}
+ .jg-rules+.jg-start small{font-size:12px}
+ .jg-sprint+.jg-question p{font-size:14px}
+}
+@media(max-width:370px){
+ .jg-sprint .jg-meter>span{font-size:9px}
+ .jg-sprint{grid-template-columns:56px 1fr}
+ .jg-sprint .jg-time span{font-size:25px}
+}
+@media(max-height:600px) and (min-width:590px){
+ .jg.in-game:has(.jg-sprint) .jg-bar{margin:0}
+ .jg-sprint{margin-top:4px;padding-bottom:8px}
+ .jg-sprint+.jg-question{margin:9px 0;padding:6px}
+ .jg-sprint+.jg-question strong{font-size:38px;margin:0}
+ .jg-sprint~.jg-options button{min-height:48px}
+ .jg-sprint~.jg-note{min-height:28px;margin-top:6px}
+}

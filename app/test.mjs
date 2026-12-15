@@ -345,29 +345,67 @@ test('number mistakes are explained in both directions and retries never award a
     assert.ok(options.includes(answer))
     game('choose:'+options.findIndex(x=>miss?x!==answer:x===answer))
   }
+  let clock=0
+  ui.w.performance.now=()=>clock
+  assert.match(ui.text('.jg-config'),/60 seconds/)
+  assert.equal(ui.one('[data-game^="pace:"]'),null)
   game('start')
-  for(let i=0;i<10;i++){
+  assert.equal(ui.text('.jg-time span'),'1:00')
+  for(let i=0;i<26;i++){
+    const before=ui.text('.jg-question strong')
+    clock+=2000
     solve(i===0||i===9)
-    if(i===9)break
+    assert.notEqual(ui.text('.jg-question strong'),before)
     assert.ok(ui.text('.jg-note').includes('means'))
-    assert.equal(ui.all('.jg-options button:disabled').length,4)
-    game('next')
+    assert.equal(ui.all('.jg-options button:enabled').length,4)
+    assert.equal(ui.one('[data-game="next"]'),null)
+    assert.equal(ui.text('.jg-meter b'),String(i+1))
+    assert.equal(ui.raw(),null)
   }
+  assert.equal(ui.text('.jg-time span'),'0:08')
+  assert.ok(ui.one('.jg-time.is-low'))
+  clock=60000
+  solve()
+  assert.equal(ui.text('.jg-summary h2'),'Time’s up')
+  assert.match(ui.text('.jg-summary'),/24 correct · 26 answered · 92% accuracy/)
   assert.equal(ui.all('.jg-problem').length,2)
   const original=ui.state().arcade
-  assert.equal(original.lumo,110)
+  assert.equal(original.lumo,340)
   game('retry')
   solve()
-  game('next')
+  assert.equal(ui.one('[data-game="next"]'),null)
+  clock+=500
   solve()
   assert.equal(ui.text('.jg-summary h2'),'Perfect round')
   assert.deepEqual(ui.state().arcade,original)
   game('again')
-  assert.match(ui.text('.jg-meter'),/Question 1 of 10/)
+  assert.equal(ui.text('.jg-meter b'),'0')
+  assert.equal(ui.text('.jg-time span'),'1:00')
   ui.go('play')
   const next=open(t,{saved:ui.raw(),hash:'#play'})
-  assert.match(next.text('.jg-ledger'),/110 lumo/)
+  assert.match(next.text('.jg-ledger'),/340 lumo/)
   assert.match(next.text('.jg-ledger'),/1 round played/)
+})
+
+for(const id of ['stroop','nume'])test(id+' finishes on the clock without an answer or a final tap',t=>{
+  const ui=open(t,{hash:'#'+id})
+  let current=400,tick
+  ui.w.performance.now=()=>current
+  ui.w.setTimeout=fn=>{tick=fn;return 1}
+  ui.click('[data-game="start"]')
+  current+=60000
+  tick()
+  assert.equal(ui.text('.jg-summary h2'),'Time’s up')
+  assert.match(ui.text('.jg-summary'),/0 correct · 0 answered/)
+  assert.equal(ui.one('.jg-review'),null)
+  assert.equal(ui.one('[data-game="retry"]'),null)
+  assert.equal(ui.state().arcade.lumo,0)
+  assert.equal(ui.state().arcade.records[id+'-0-s60'].rounds,1)
+  const stale=tick
+  ui.click('[data-game="again"]')
+  stale()
+  assert.equal(ui.text('.jg-time span'),'1:00')
+  assert.equal(ui.state().arcade.records[id+'-0-s60'].rounds,1)
 })
 
 test('clock expiration, visibility and audio cleanup survive navigation with storage blocked',t=>{

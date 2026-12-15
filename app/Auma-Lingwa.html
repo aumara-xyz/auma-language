@@ -427,9 +427,7 @@ dialog .heading{margin-bottom:10px}dialog h3{margin-top:8px}
 .jg-options button b{overflow-wrap:anywhere}
 .jg-options kbd{position:absolute;left:14px;font:13px system-ui;color:var(--muted)}
 .jg-options i{width:15px;height:15px;border-radius:100%;flex:none}
-.jg-options .jg-right,.jg-options .jg-wrong,.jg-cards button:disabled{opacity:1}
-.jg-options .jg-right{color:#9cf4d2;border-color:#78d8b6;background:#193931}
-.jg-options .jg-wrong{color:#ffc2b6;border-color:#cc756b;background:#3a2029}
+.jg-cards button:disabled{opacity:1}
 .jg-note{margin-top:14px;min-height:54px}
 .jg-note button{flex:none}
 .jg-correction{color:#ffb5a5}
@@ -516,6 +514,52 @@ dialog .heading{margin-bottom:10px}dialog h3{margin-top:8px}
  .jg-guide{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.jg *:not(.jg-time i){animation:none!important;transform:none!important}}
+
+/* Keep all four tap targets still while the prompt and score change. */
+.jg-rules{border:1px solid var(--border);background:color-mix(in srgb,var(--tone) 5%,transparent);padding:14px 16px;border-radius:13px;margin-top:19px}
+.jg-rules b{display:flex;align-items:center;gap:8px;font-size:19px;color:var(--tone)}
+.jg-rules p{font-size:14px;margin-top:4px;line-height:1.45}
+.jg-rules+.jg-start small{text-align:right}
+.jg-sprint{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:25px;position:relative;margin-top:16px;padding:0 0 14px}
+.jg-sprint .jg-time{position:static;margin:0;background:none;height:auto;display:flex;align-items:baseline;color:var(--tone)}
+.jg-sprint .jg-time:before,.jg-sprint .jg-time i{display:block;position:absolute;bottom:0;left:0;width:100%;height:6px;border-radius:999px;background:#2c3544;content:''}
+.jg-sprint .jg-time i{background:currentColor}
+.jg-sprint .jg-time span{position:static;letter-spacing:-.04em;font-size:42px;font-weight:630;color:inherit;line-height:1.2}
+.jg-sprint .jg-time.is-low{color:#ff917e}
+.jg-sprint .jg-meter{margin:0;gap:6px;display:grid;grid-template-columns:repeat(4,1fr)}
+.jg-sprint .jg-meter>span{flex-direction:column;gap:3px;margin:0;border-left:1px solid var(--line);justify-content:center;line-height:1.2;font-size:12px;color:var(--muted);text-transform:capitalize}
+.jg-sprint .jg-meter b{font-size:22px;color:var(--ink);font-weight:600}
+.jg-sprint .jg-meter>span.jg-lumo,.jg-sprint .jg-lumo b{color:var(--gold)}
+.jg-sprint+.jg-question{margin-top:16px;padding-block:clamp(12px,2.6vh,30px)}
+.jg-sprint~.jg-note b{display:inline-flex;align-items:center;gap:5px;margin-right:8px;font-size:14px}
+.jg-sprint~.jg-note .ico{width:16px;height:16px;align-self:center}
+.jg-sprint~.jg-note p{font-size:14px;color:#bfd0de}
+.jg-sprint~.jg-options button:hover:not(:disabled){transform:none}
+@media(max-width:560px){
+ .jg-sprint{grid-template-columns:68px 1fr;gap:7px;margin-top:15px;padding-bottom:11px}
+ .jg-sprint .jg-time span{font-size:30px}
+ .jg-sprint .jg-meter{gap:1px}
+ .jg-sprint .jg-meter>span{font-size:10.5px}
+ .jg-sprint .jg-meter>span b{font-size:18px}
+ .jg-sprint~.jg-note{margin-top:8px;min-height:48px}
+ .jg-rules+.jg-start{gap:8px;flex-wrap:wrap}
+ .jg-rules+.jg-start .primary{padding:11px 13px}
+ .jg-rules+.jg-start small{font-size:12px}
+ .jg-sprint+.jg-question p{font-size:14px}
+}
+@media(max-width:370px){
+ .jg-sprint .jg-meter>span{font-size:9px}
+ .jg-sprint{grid-template-columns:56px 1fr}
+ .jg-sprint .jg-time span{font-size:25px}
+}
+@media(max-height:600px) and (min-width:590px){
+ .jg.in-game:has(.jg-sprint) .jg-bar{margin:0}
+ .jg-sprint{margin-top:4px;padding-bottom:8px}
+ .jg-sprint+.jg-question{margin:9px 0;padding:6px}
+ .jg-sprint+.jg-question strong{font-size:38px;margin:0}
+ .jg-sprint~.jg-options button{min-height:48px}
+ .jg-sprint~.jg-note{min-height:28px;margin-top:6px}
+}
 </style>
 </head>
 <body>
@@ -534,6 +578,7 @@ dialog .heading{margin-bottom:10px}dialog h3{margin-top:8px}
 'use strict'
 // Small monoline portal symbols. All ornament is inert.
 const paths={
+ clock:'M21 13a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 8v5l3 2M9 1h6M19 6l2-2',
  journey:'M4 18h3c5 0 2-12 7-12h3 M7 18a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0 M22 6a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0',
  repeat:'M3 8a9 9 0 1 1 0 8 M3 3v5h5 M12 7v5l3 2',
  practice:'M21 7H7a4 4 0 0 0-4 4v1 M17 3l4 4-4 4 M3 17h14a4 4 0 0 0 4-4v-1 M7 21l-4-4 4-4',
@@ -567,7 +612,7 @@ const paths={
 }
 function ico(name){return `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"><path d="${paths[name]||paths.spark}"/></svg>`}
 
-// All questions are dealt before play. Redrawing the board or pausing a clock
+// Deal short batches as needed. Redrawing the board or pausing a clock
 // cannot change the answer. The caller can supply a seeded RNG to replay a run.
 function makeDeck(vocab, random=Math.random){
   const lexicon=new Map(vocab.map(w=>[w.token,w.translation]))
@@ -687,24 +732,34 @@ function makeDeck(vocab, random=Math.random){
 // Pure game rules. The only clock input is monotonic time from the host.
 // No callback owns a score. Actions check the deadline before accepting input.
 const gameIds=['stroop','nume','stela']
+const sprintSeconds=60
+function gameKey(id,level,timed){
+  return id+'-'+level+'-'+(id==='stela'?Number(timed):'s'+sprintSeconds)
+}
 function gameStats(raw){
   const safe=n=>Number.isSafeInteger(n)&&n>=0?n:0
   const records={}
   for(const [key,row] of Object.entries(raw?.records||{})){
-    if(/^(stroop|nume|stela)-[012]-[01]$/.test(key)&&safe(row?.rounds)){
+    // Keep legacy ten-question records without comparing them to sprints.
+    const sprint=/^(stroop|nume)-[012]-s60$/.test(key)
+    if((sprint||/^(stroop|nume|stela)-[012]-[01]$/.test(key))&&safe(row?.rounds)){
       records[key]={rounds:row.rounds,best:safe(row.best),streak:safe(row.streak)}
+      if(sprint)records[key].mostCorrect=safe(row.mostCorrect)
     }
   }
   return {lumo:safe(raw?.lumo),sound:raw?.sound===true,records}
 }
 function gameTime(id,level){
-  return id==='stela'?[60,75,90][level]:[10,7,5][level]
+  return id==='stela'?[60,75,90][level]:sprintSeconds
 }
 function newRound(deck,id,level,timed,now,random=Math.random,review=null){
   if(!gameIds.includes(id)||![0,1,2].includes(level))throw Error('Invalid game')
   if(review&&(!review.length||id==='stela'))throw Error('Invalid review')
   const memory=id==='stela'
-  const items=review||deck[id](level,10,true)
+  const speed=!memory&&!review
+  timed=memory?timed:speed
+  const deal=()=>deck[id](level,24,true)
+  const items=review||(memory?deck.stela(level):deal())
   const cards=memory?items.flatMap(({word,meaning},pair)=>[
     {pair,label:word,lang:'Auma'},{pair,label:meaning,lang:'English'}
   ]):[]
@@ -713,10 +768,25 @@ function newRound(deck,id,level,timed,now,random=Math.random,review=null){
     ;[cards[i],cards[j]]=[cards[j],cards[i]]
   }
   const limit=timed?1000*gameTime(id,level):0
-  return {id,level,timed,limit,items,cards,memory,review:!!review,
-    key:id+'-'+level+'-'+Number(timed),phase:'ask',paused:false,
+  const round={id,level,timed,limit,items,cards,memory,speed,review:!!review,
+    key:gameKey(id,level,timed),phase:'ask',paused:false,
     until:limit?now+limit:null,remaining:limit,open:[],pairs:new Set(),moves:0,
-    history:[],score:0,streak:0,peak:0,correct:0,recorded:false}
+    history:[],lastInput:-Infinity,score:0,streak:0,peak:0,correct:0,recorded:false}
+  if(speed)Object.defineProperty(round,'deal',{value:deal})
+  return round
+}
+// A batch only limits work at deal time. Refills never touch the clock.
+// Avoid repeating a number across a refill even in the opposite direction.
+function refill(r){
+  const batch=r.deal()
+  const token=q=>r.id==='nume'&&/^\d+$/.test(q.prompt)?q.answer:q.prompt
+  // Each fresh bag starts with at least four distinct targets.
+  if(token(batch[0])===token(r.items.at(-1))){
+    const first=batch[0]
+    batch[0]=batch[1]
+    batch[1]=first
+  }
+  r.items.push(...batch)
 }
 function recordRound(r,stats){
   if(r.phase!=='done'||r.recorded||r.review)return false
@@ -724,6 +794,7 @@ function recordRound(r,stats){
   const row=stats.records[r.key]||{rounds:0,best:0,streak:0}
   r.personalBest=r.score>row.best
   stats.records[r.key]={rounds:Math.min(Number.MAX_SAFE_INTEGER,row.rounds+1),best:Math.max(row.best,r.score),streak:Math.max(row.streak,r.peak)}
+  if(r.speed)stats.records[r.key].mostCorrect=Math.max(row.mostCorrect||0,r.correct)
   stats.lumo=Math.min(Number.MAX_SAFE_INTEGER,stats.lumo+r.score)
   return true
 }
@@ -745,20 +816,25 @@ function playRound(r,action,index,now){
     }
   }
   function answer(i){
+    // Coalesce duplicate touch/click events without delaying the next prompt.
+    if(now-r.lastInput<80)return false
+    r.lastInput=now
     const q=r.items[r.history.length]
-    const choice=q.choices[i]?.label
+    const choice=q.choices[i].label
     const ok=choice===q.answer
     r.history.push({question:q,choice,ok})
     mark(ok)
-    if(r.history.length===r.items.length)return stop()
-    r.phase='feedback'
-    r.until=r.timed?now+1300:null
+    if(r.history.length===r.items.length){
+      if(r.review)return stop()
+      refill(r)
+    }
+    // The next question is immediately playable against the original deadline.
     return true
   }
   function advance(){
     r.phase='ask'
     r.open=[]
-    r.until=r.limit?now+(r.memory?r.remaining:r.limit):null
+    r.until=r.limit?now+r.remaining:null
     return true
   }
   if(action==='pause'){
@@ -772,12 +848,10 @@ function playRound(r,action,index,now){
   }
   if(r.until!==null&&now>=r.until){
     if(r.phase==='feedback')return advance()
-    if(r.memory){r.expired=true;return stop()}
-    return answer(-1)
+    r.expired=true
+    return stop()
   }
-  if(r.phase==='feedback'){
-    return !r.memory&&action==='next'?advance():false
-  }
+  if(r.phase==='feedback')return false
   if(!Number.isInteger(index))return false
   if(!r.memory)return action==='choose'&&index>=0&&index<4?answer(index):false
   const card=r.cards[index]
@@ -1400,13 +1474,13 @@ const juga=(()=>{
       ranges:['4 pairs · Week 1','6 pairs · Weeks 2–4','8 pairs · Weeks 5–12']}
   }
   const sessions=new Map()
-  const config=Object.fromEntries(gameIds.map(id=>[id,{level:0,timed:false}]))
+  const config=Object.fromEntries(gameIds.map(id=>[id,{level:0,timed:id!=='stela'}]))
   const art=id=>`<span class="jg-art jg-${id}" aria-hidden="true"></span>`
   const act=(key,text,cls='secondary',attr='')=>`<button class="${cls}" data-game="${key}" ${attr}>${text}</button>`
   const score=n=>`<span class="jg-lumo">${ico('spark')} ${n} lumo</span>`
   const tidy=(n,s)=>n+' '+s+(n===1?'':'s')
-  const record=(id,level,timed)=>state.arcade.records[id+'-'+level+'-'+Number(timed)]
-  const saved=id=>Object.entries(state.arcade.records).filter(([key])=>key.startsWith(id+'-')).map(([,row])=>row)
+  const record=(id,level,timed)=>state.arcade.records[gameKey(id,level,timed)]
+  const saved=id=>Object.entries(state.arcade.records).filter(([key])=>key.startsWith(id+'-')&&(id==='stela'||key.endsWith('-s'+sprintSeconds))).map(([,row])=>row)
   const rounds=rows=>rows.reduce((n,v)=>n+v.rounds,0)
   function sound(){
     const on=state.arcade.sound
@@ -1416,20 +1490,20 @@ const juga=(()=>{
     return `<section class="page jg jg-hub">
       <div class="heading"><div class="eyebrow">${ico('play')} Juga · Play</div>${sound()}</div>
       <h1>The arcade of light</h1>
-      <p class="lead">Choose a game. Take your time or race the clock.</p>
+      <p class="lead">Race the clock in two 60-second sprints, or match pairs at your own pace.</p>
       <div class="jg-portals">${gameIds.map(id=>{
         const item=games[id],r=sessions.get(id),list=saved(id)
         const next=r?.paused?'Resume round':r?.phase==='done'?'View results':'Play'
         return `<button data-go="${id}" class="jg-portal ${item.tone}" aria-label="${item.name}">
           ${art(id)}<span class="jg-body">
-          <span class="eyebrow">${ico(item.icon)} ${item.type}</span>
+          <span class="eyebrow">${ico(item.icon)} ${item.type}${id==='stela'?'':' · 60 seconds'}</span>
           <strong>${item.name}</strong><span>${item.intro}</span>
-          <span class="jg-link"><span>${next} ${ico('arrow')}</span><small>${list.length?'Best · '+Math.max(...list.map(x=>x.best))+' lumo':id==='stela'?'4–8 pairs':'10 questions'}</small></span>
+          <span class="jg-link"><span>${next} ${ico('arrow')}</span><small>${list.length?'Best · '+Math.max(...list.map(x=>x.best))+' lumo':id==='stela'?'4–8 pairs':'60 seconds'}</small></span>
           </span></button>`
       }).join('')}</div>
       <div class="jg-ledger">${score(state.arcade.lumo)} <span>${tidy(rounds(Object.values(state.arcade.records)),'round')} played</span>
         <details><summary>How scoring works</summary>
-        <p>Earn 10 lumo per answer or pair. A streak of three or more gives 5 extra for every hit from the third onward. Each game, level and clock setting keeps its own best score.</p>
+        <p>Earn 10 lumo per correct answer or matched pair. A streak of three or more gives 5 extra for every hit from the third onward. Each game, level and clock setting keeps its own best score.</p>
         <p>Only completed rounds count. Arcade points stay in V19 on this device. You can replay mistakes freely without earning extra points or changing your lesson progress.</p></details></div>
       </section>`
   }
@@ -1441,7 +1515,7 @@ const juga=(()=>{
   }
   function setup(id){
     const g=games[id],{level,timed}=config[id],row=record(id,level,timed)
-    const clock=gameTime(id,level)+' seconds per '+(id==='stela'?'board':'question')
+    const memory=id==='stela'
     const choices=(label,key,options,value)=>`<div class="jg-select" role="group" aria-label="${label}">
       ${options.map((opt,i)=>act(key+':'+i,opt,'','aria-pressed="'+(i===value)+'"')).join('')}</div>`
     return `<div class="jg-setup"><div class="jg-demo">${art(id)}
@@ -1449,36 +1523,45 @@ const juga=(()=>{
       <div class="jg-config"><h1>${g.name}</h1><p>${g.intro}</p>
       <h3>Level</h3>${choices('Level','level',names,level)}
       <small>${g.ranges[level]}</small>
-      <h3>Pace</h3>${choices('Pace','pace',['Untimed','Timed'],Number(timed))}
-      <small>${timed?clock:id==='stela'?'Find every pair at your own pace.':'See an explanation after every answer.'}</small>
-      <div class="jg-start">${act('start','Start game '+ico('arrow'),'primary')}
-      <small>${row?'Best · '+row.best+' lumo':id==='stela'?tidy(4+level*2,'pair'):'10 questions'}</small></div>
+      ${memory?`<h3>Pace</h3>${choices('Pace','pace',['Untimed','Timed'],Number(timed))}
+      <small>${timed?gameTime(id,level)+' seconds per board':'Find every pair at your own pace.'}</small>`:
+      `<div class="jg-rules"><b>${ico('clock')} 60 seconds</b><p>Get as many right as you can. Every answer brings up the next question instantly.</p></div>`}
+      <div class="jg-start">${act('start',(memory?'Start game':'Start 60s sprint')+' '+ico('arrow'),'primary')}
+      <small>${row?'Best · '+row.best+' lumo'+(memory?'':'<br>Most correct · '+row.mostCorrect):memory?tidy(4+level*2,'pair'):'10 lumo per hit<br>+5 from streak 3'}</small></div>
       </div></div>${guide(id,level)}`
   }
+  function clockText(ms){
+    const seconds=Math.ceil(ms/1000)
+    return Math.floor(seconds/60)+':'+pad(seconds%60)
+  }
   function progressBar(r){
+    if(r.speed)return `<div class="jg-sprint">
+      <div class="jg-time" role="timer" aria-label="Time left"><i></i><span>${clockText(r.limit)}</span></div>
+      <div class="jg-meter">
+        <span><b>${r.history.length}</b>Answered</span><span><b>${r.correct}</b>Correct</span>
+        <span><b>${r.streak}</b>Streak</span><span class="jg-lumo"><b>${r.score}</b> lumo</span>
+      </div></div>`
     const completed=r.memory?r.pairs.size:r.history.length
     const n=r.items.length
     const info=r.memory?completed+' / '+n+' pairs · '+tidy(r.moves,'move'):
-      'Question '+(completed+Number(r.phase==='ask'))+' of '+n
+      'Retry '+(completed+1)+' of '+n
     return `<div class="jg-meter"><span>${info}</span>
-      <span>${ico('bolt')} ${r.streak} streak</span>${score(r.score)}</div>
+      <span>${ico('bolt')} ${r.streak} streak</span>${r.review?'<span>Unscored</span>':score(r.score)}</div>
       <div class="jg-track" aria-hidden="true">${r.items.map((_,i)=>
         `<i class="${i<completed?(r.memory||r.history[i].ok?'jg-win':'jg-miss'):i===completed?'jg-now':''}"></i>`).join('')}</div>`
   }
   function question(r){
-    const seen=r.phase==='feedback'?r.history.at(-1):null
-    const q=seen?.question||r.items[r.history.length]
+    const last=r.history.at(-1),q=r.items[r.history.length]
     const label=r.id==='stroop'?'What color does the word mean?':q.prompt.match(/^\d/) ? 'How do you write it in Auma?' : 'Which number is this?'
+    const feedback=last?.ok?'Correct'+(r.review?'':' · +'+(r.streak>=3?15:10)):'Miss'
     return `<div class="jg-question">
       <p>${label}</p><strong aria-live="polite" style="color:${q.ink||'var(--tone)'}" lang="und">${esc(q.prompt)}</strong></div>
       <div class="jg-options">${q.choices.map(({label,ink},i)=>{
-        const right=seen&&label===q.answer,wrong=seen&&label===seen.choice&&!right
         const chip=ink?`<i style="background:${ink}"></i>`:''
-        return act('choose:'+i,`<kbd>${i+1}</kbd>${chip}<b>${esc(label)}</b>${right||wrong?ico(right?'check':'x'):''}`,
-          right?'jg-right':wrong?'jg-wrong':'',seen?'disabled':'')
+        return act('choose:'+i,`<kbd>${i+1}</kbd>${chip}<b>${esc(label)}</b>`,'')
       }).join('')}</div>
-      <div class="jg-note" role="status">${seen?`<p><b class="${seen.ok?'accent':'jg-correction'}">${seen.ok?'Correct.':seen.choice?'Try this.':'Time’s up.'}</b> ${esc(q.explain)}</p>
-         ${act('next','Next '+ico('arrow'),'primary')}`:'<small>Choose an answer<span class="key-tip"> or press 1–4</span>.</small>'}</div>`
+      <div class="jg-note" role="status">${last?`<p><b class="${last.ok?'accent':'jg-correction'}">${ico(last.ok?'check':'x')} ${feedback}</b> ${esc(last.question.explain)}</p>`:
+        '<small>Choose an answer<span class="key-tip"> or press 1–4</span>.</small>'}</div>`
   }
   function board(r){
     const first=r.cards[r.open[0]],second=r.cards[r.open[1]]
@@ -1496,30 +1579,33 @@ const juga=(()=>{
   }
   function result(r){
     const mistakes=r.history.filter(h=>!h.ok)
+    const attempts=r.history.length
+    const accuracy=attempts?Math.round(100*r.correct/attempts)+'% accuracy':'No answers yet'
     const title=r.expired?'Time’s up':r.correct===r.items.length?(r.memory?'All pairs found':'Perfect round'):'Round complete'
     const review=r.memory?r.items.map(({word,meaning},i)=>`<li>${ico(r.pairs.has(i)?'check':'book')}<b>${esc(word)}</b> ${esc(meaning)}</li>`):
       r.history.map(h=>`<li class="${h.ok?'':'jg-problem'}">${ico(h.ok?'check':'x')}<span>${esc(h.question.explain)}
       ${h.ok?'':`<small>${h.choice?'You chose '+esc(h.choice):'Out of time'}</small>`}</span></li>`)
     return `<div class="jg-summary">
       <div class="eyebrow">${ico('spark')} ${r.review?'Review':r.personalBest?'New personal best':'Results'}</div>
-      <h2>${title}</h2><p>${r.correct} / ${r.items.length} ${r.memory?'pairs · '+tidy(r.moves,'move'):'correct'} · Best streak ${r.peak}</p>
-      ${!r.memory?`<p class="jg-last">${r.history.at(-1).ok?'Correct!':r.history.at(-1).choice?'Last answer missed.':'Time’s up.'} ${esc(r.history.at(-1).question.explain)}</p>`:''}
-      ${r.review?'':score('+'+r.score)}
+      <h2>${title}</h2>${r.speed?`<p>${r.correct} correct · ${attempts} answered · ${accuracy}</p>
+        <p class="jg-last">Best streak ${r.peak} · Personal best ${state.arcade.records[r.key]?.best??r.score} lumo</p>`:
+        `<p>${r.correct} / ${r.items.length} ${r.memory?'pairs · '+tidy(r.moves,'move'):'correct'} · Best streak ${r.peak}</p>`}
+      ${r.review?`<p class="jg-last">${esc(r.history.at(-1).question.explain)}</p>`:score('+'+r.score)}
       <div class="jg-actions">${act('again','Play again '+ico('repeat'),'primary')}
       ${mistakes.length?act('retry','Retry missed ('+mistakes.length+')'):''}
       ${act('setup','Change settings')}</div></div>
-      <details class="jg-review" ${mistakes.length||r.expired?'open':''}><summary>${r.memory?'Word pairs':'Review answers'}</summary><ul>${review.join('')}</ul></details>`
+      ${review.length?`<details class="jg-review" ${mistakes.length||r.memory&&r.expired?'open':''}><summary>${r.memory?'Word pairs':'Review answers'}</summary><ul>${review.join('')}</ul></details>`:''}`
   }
   function screen(id){
     const r=sessions.get(id),g=games[id],live=r&&r.phase!=='done'
     let content
     if(!r)content=setup(id)
     else{
-      const title=`<div class="heading"><div><div class="eyebrow">${r.review?'Retry':names[r.level]+' · '+(r.timed?'Timed':'Untimed')}</div>
+      const title=`<div class="heading"><div><div class="eyebrow">${r.review?'Retry':names[r.level]+' · '+(r.speed?'60-second sprint':r.timed?'Timed':'Untimed')}</div>
       <h1>${g.name}</h1></div>${live&&!r.paused?act('pause','Pause','secondary'):''}</div>`
-      content=title+(r.paused?`<div class="jg-summary"><h2>Round paused</h2><p>Your place is saved while this page stays open.</p>
+      content=title+(r.paused?`<div class="jg-summary"><h2>Round paused</h2>${r.speed?`<p>${clockText(r.saved)} left · ${r.correct} correct · ${r.score} lumo</p>`:''}<p>Your place is saved while this page stays open.</p>
         <div class="jg-actions">${act('resume','Resume '+ico('arrow'),'primary') }${act('setup','Discard round')}</div></div>`:
-        live?`${progressBar(r)}${r.timed?'<div class="jg-time"><i></i><span></span></div>':''}
+        live?`${progressBar(r)}${r.timed&&r.memory?'<div class="jg-time"><i></i><span></span></div>':''}
         ${r.memory?board(r):question(r)}`:result(r))
     }
     return `<section class="page jg jg-game ${g.tone} ${r?'in-game':''}"><div class="heading jg-bar">${back('play','Arcade') }${sound()}</div>${content}</section>`
@@ -1566,7 +1652,9 @@ const juga=(()=>{
     if(bar){
       const amount=r.phase==='feedback'?r.remaining:left
       bar.firstChild.style.transform='scaleX('+Math.min(1,amount/r.limit)+')'
-      bar.lastChild.textContent=r.phase==='feedback'&&!r.memory?'Next':' '+Math.ceil(amount/1000)+'s'
+      const text=r.speed?clockText(amount):' '+Math.ceil(amount/1000)+'s'
+      if(bar.lastChild.textContent!==text)bar.lastChild.textContent=text
+      if(r.speed)bar.classList.toggle('is-low',amount<=10000)
     }
     timer=setTimeout(()=>{
       if(sessions.get(page)!==r||r.paused||!active)return
@@ -1596,7 +1684,7 @@ const juga=(()=>{
     }
     if(action!=='pause'&&r.moves+r.history.length!==previous)chime(r.streak>0,r.phase==='done'&&r.streak>0)
     if(action==='pause')quiet()
-    draw(r.paused?'resume':r.phase==='done'?'again':r.phase==='feedback'&&!r.memory?'next':'')
+    draw(r.paused?'resume':r.phase==='done'?'again':'')
     return true
   }
   function click(command){
@@ -1610,7 +1698,7 @@ const juga=(()=>{
     }
     if(page==='play')return
     if(!r&&action==='level'&&names[i]){config[page].level=i;draw();return}
-    if(!r&&action==='pace'&&[0,1].includes(i)){config[page].timed=!!i;draw();return}
+    if(page==='stela'&&!r&&action==='pace'&&[0,1].includes(i)){config[page].timed=!!i;draw();return}
     if(action==='setup'&&(r?.paused||r?.phase==='done')){
       sessions.delete(page);quiet();draw('start');return
     }

@@ -1,4 +1,4 @@
-// All questions are dealt before play. Redrawing the board or pausing a clock
+// Deal short batches as needed. Redrawing the board or pausing a clock
 // cannot change the answer. The caller can supply a seeded RNG to replay a run.
 function makeDeck(vocab, random=Math.random){
   const lexicon=new Map(vocab.map(w=>[w.token,w.translation]))
