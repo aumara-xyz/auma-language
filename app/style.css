@@ -273,4 +273,40 @@ dialog .heading{margin-bottom:10px}dialog h3{margin-top:8px}
  .top .brand img{width:32px;height:32px}.orb{width:28px;height:28px}#ask .ico{display:none}.intro .eyebrow em{display:none}
  .map-tools{right:10px}.peek{padding:16px}.portal{padding:12px}.weeks{grid-template-columns:1fr}
 }
+/* Keep all seven day targets visible while the selected lesson changes. */
+.map-tools{z-index:2}
+.lesson-status:before{content:"·";padding-right:9px}
+.lesson-facts{display:none;color:var(--muted);font-size:12.5px;margin-top:15px}
+.access,.access>span{display:flex;align-items:center}
+.access{justify-content:space-between;gap:4px;margin:9px 3px 0;font-size:13px;color:var(--muted)}
+.access>span>.ico{height:17px;width:17px;margin-right:8px}
+.access .extra{margin-left:.25em}
+.access+.explore{margin-top:18px}
+#jump{display:flex;gap:12px;align-items:center;margin:18px 0 0}
+#jump-day{width:78px;font:inherit;color:var(--ink);padding:10px 12px;border-radius:10px;background:#0d1522;border:1px solid #bfdaff4a}
+@media(min-width:1000px){
+ .map{display:grid;grid-template-columns:minmax(0,1fr) clamp(282px,26vw,316px)}
+ .map .sky{height:auto;min-height:clamp(350px,29vw,384px);background-position:56% center}
+ .map .intro{left:4.5%;width:61%}
+ .map .intro h1{font-size:clamp(33px,3.22vw,43px)}
+ .map .map-tools{right:19px;top:22px}
+ .map .trail{bottom:11%}
+ .map .node-text{width:clamp(82px,8.7vw,112px);font-size:12px;line-height:1.27;overflow-wrap:anywhere}
+ .map .peek{align-items:flex-start;justify-content:center;flex-direction:column;gap:18px;padding:26px;border-top:0;border-left:1px solid var(--line)}
+ .peek .stamp{width:48px;height:48px;border-radius:14px}
+ .peek .stamp .ico{width:26px;height:26px}
+ .peek .detail{flex:0 1 auto}
+ .peek h2{font-size:27px;margin:7px 0 8px}
+ .peek .primary{width:100%}
+ .lesson-facts{display:block}
+ .lesson-status:not(.persistent){display:none}
+}
+@media(max-width:650px){
+ .access .extra{display:none}
+ .access,.access .textbtn{font-size:12px}
+ .access>span>.ico{display:none}
+ #jump{gap:8px}
+ #jump button{padding:10px;font-size:13px}
+ #jump-day{width:62px;padding:10px 6px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

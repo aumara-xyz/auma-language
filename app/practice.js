@@ -13,7 +13,7 @@ const drill = (() => {
   }
   let day, picking, lesson, round
   function reset(){
-    day = P.partnerDays[state.day-1]?.day || 1
+    day = P.partnerDays[selected-1]?.day || 1
     picking = false
     lesson = null
     round = null

@@ -55,10 +55,13 @@ function selectDay(d){
   if(!dayOK(d))return
   selected=d
   if(modal.open)modal.close()
-  repaint()
+  if(page!=='journey')go('journey')
+  else repaint()
+  document.querySelector('.node.chosen')?.focus({preventScroll:true})
 }
 function showWeeks(){
-  pop('Your 12 weeks',`<p class="muted">Choose a week to explore its seven lessons.</p><div class="weeks">${weekNames.map((name,i)=>`<button data-do="week:${i}" class="${weekOf(selected)===i?'selected':''}"><small>${pad(i+1)} · ${levels[Math.floor(i/4)]}</small><b>${name}</b><span>Days ${7*i+1}–${7*i+7} · ${countDone(i)}/7 done</span></button>`).join('')}</div>`,'wide')
+  pop('Your 12 weeks',`<p class="muted">All 84 lessons are open. Choose a week or go straight to a day.</p>
+    <form id="jump"><label for="jump-day">Day</label><input id="jump-day" type="number" min="1" max="84" required inputmode="numeric" value="${selected}"><button type="submit" class="secondary">Open lesson ${ico('arrow')}</button></form><div class="weeks">${weekNames.map((name,i)=>`<button data-do="week:${i}" class="${weekOf(selected)===i?'selected':''}"><small>${pad(i+1)} · ${levels[Math.floor(i/4)]}</small><b>${name}</b><span>Days ${7*i+1}–${7*i+7} · ${countDone(i)}/7 done</span></button>`).join('')}</div>`,'wide')
 }
 function chooseWeek(w){
   if(w<0||w>11)return
@@ -70,6 +73,11 @@ function journey(){
   const points=[[48,25,48,30,55,34,21],[30,49,24,40,27,49,25],[44,22,32,52,40,22,35],[45,28,48,31,18,40,23]][w%4]
   const path=points.slice(1).reduce((p,y,i)=>p+` C${100*i+43} ${points[i]} ${100*i+57} ${y} ${100*i+100} ${y}`,'M0 '+points[0])
   const due=drill.dueCount()
+  const entries=indexes(selected).map(i=>D.lessons[selected][i])
+  const words=entries.filter(s=>s.type==='word').length
+  const quizzes=entries.filter(s=>s.type==='quiz').length
+  const status=resume?'In progress':done?'Completed':words?words+' words':'Review'
+  const counts=[words?words+' words':'', quizzes?quizzes+(quizzes===1?' quiz':' quizzes'):'', 'Conversation'].filter(Boolean).join(' · ')
   return `<section class="map phase-${Math.floor(w/4)}" aria-label="Week ${w+1}">
     <div class="sky">
       <div class="map-tools"><button class="minibtn" aria-label="All weeks" data-do="weeks">${ico('grid')} All weeks</button>
@@ -85,12 +93,13 @@ function journey(){
         }).join('')}
       </div>
     </div>
-    <div class="peek"><div class="stamp">${ico(topics[(selected-1)%7])}</div>
-      <div class="detail"><div class="eyebrow">Day ${pad(selected)}<i></i>${done?'Completed':resume?'In progress':item.wordCount?item.wordCount+' words':'Review'}</div>
-      <h2>${esc(item.title)}</h2><p>${esc(item.subtitle)}</p></div>
+    <div class="peek" aria-live="polite"><div class="stamp">${ico(topics[(selected-1)%7])}</div>
+      <div class="detail"><div class="eyebrow">Day ${pad(selected)}<span class="lesson-status ${resume||done?'persistent':''}">${status}</span></div>
+      <h2>${esc(item.title)}</h2><p>${esc(item.subtitle)}</p><div class="lesson-facts">${esc(counts)}</div></div>
       <button class="primary" data-go="${dayID(selected)}">${resume?'Resume lesson':done?'Review lesson':'Begin lesson'} ${ico('arrow')}</button>
     </div>
   </section>
+  <div class="access"><span>${ico('journey')} All 84 lessons are open.<span class="extra"> Start anywhere.</span></span><button class="textbtn" data-do="weeks">Jump to day ${ico('next')}</button></div>
   <div class="heading explore"><h2>Explore Auma</h2><button class="textbtn" data-go="progress">${state.done.length} / 84 days ${ico('next')}</button></div>
   <section class="portals home">
     ${portal('practice','cards','Practice',due?due+' due for review':'Review your words','mint')}

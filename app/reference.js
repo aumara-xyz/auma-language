@@ -27,7 +27,7 @@ function about(){
   <p>Each day ends with a conversation. Change one thing about the model reply and ask your partner what changed. When the course is over, return to Practice for words still due.</p>
   <p>Adapted from AUMA Language by Aumara / Peter Viviani. This edition adds the interactive journey, study tools and a revised Codex and Vision.</p>
   <div class="footlinks">${external(repo+'/tree/main/v19.0','Language release')}
-  ${external(repo+'/blob/main/v19.0/GARDEN.md','Community Garden')}${external(site+'/','Original site')}
+  ${external(repo+'/blob/main/v19.0/GARDEN.md','Community Garden')}${external(repo+'/raw/main/app/Auma-Lingwa.html','Download the standalone app')}
   ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}</div></div></section>`
 }
 function shelf(id){
@@ -89,7 +89,7 @@ function tutor(){
   <div class="panel article"><span class="eyebrow">Try Day ${d} · ${esc(D.journey[d-1].title)}</span><h2>${esc(a.title)}</h2><p>${esc(a.task)}</p>
    <details><summary>See a possible reply</summary>${examples(a.model,a.english)}<p>${esc(a.swap)}</p><p>${esc(a.listenFor)}</p></details>
    <button class="textbtn" data-go="${dayID(d)}">Open the lesson ${ico('arrow')}</button></div>
-   <p class="muted">For a free-form conversation, the original site has a separate chat. It may use an earlier edition. Nothing here is sent to it.</p>${external(site+'/chat','Open the original chat')}</section>`
+   <p class="muted">For a free-form conversation, the original site has a separate chat. It may use an earlier edition. Nothing here is sent to it.</p>${external(site+'/chat','Open chat on auma.one')}</section>`
 }
 function askLocal(q){
  tutorQuery=q.trim().toLowerCase().replace(/\s+/g,' ')

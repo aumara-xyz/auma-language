@@ -6,7 +6,7 @@
 
 Select **Day 1** on the mountain map. Read the first examples, then try a change of speaker. Try `mi no komprende` and `ripeta, plisa` with a friend. The last step of each day offers a new situation, a reply to compare with yours, and an invitation to switch roles.
 
-**All weeks** leads to any of the 84 days. The landscape changes with each four-week stage. There is no penalty for moving back and forth. A visit never counts as finishing a lesson. On Day 82 arithmetic works independently of the optional strong-language section.
+All 84 days are open from the start. On a wide screen, select a day to see its lesson on the right. On a narrow screen, look just below the map. Use **Jump to day** to enter a number or **All weeks** to browse. [Day 84](https://auma.one/day/84) opens directly even on a first visit. The landscape changes with each four-week stage. There is no penalty for moving back and forth. A visit never counts as finishing a lesson. On Day 82 arithmetic works independently of the optional strong-language section.
 
 - **Practice** brings back words after one, seven and 21 days from first study. A word that needed a cue returns the next day. You can preview a short round without affecting the schedule.
 - **Phrasebook**, **Conversations** and **Stories** let you try 14 expressions, 16 scenes and eight bilingual readings. Reveal an English line when you need it.

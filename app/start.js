@@ -1,12 +1,40 @@
 const destinations=['journey','practice','phrases','stories','conversations','dictionary','codex','vision','media','tutor','progress','about','play','weeks',...D.book.codex.map(x=>x.id),...D.book.vision.map(x=>x.id)]
-function go(id){
+// Only auma.one serves real course paths. Downloaded copies use fragments,
+// and the Spatial adapter owns its own history.
+const webPaths={journey:'/',practice:'/practice',dictionary:'/lexicon',codex:'/codex',vision:'/vision',phrases:'/parla'}
+const nativePaths=/^(www\.)?auma\.one$/.test(location.hostname)
+if(nativePaths&&!window.LingwaSpatial?.embedded){
+  const manifest=document.createElement('link')
+  manifest.rel='manifest'
+  manifest.href='/manifest.webmanifest'
+  document.head.append(manifest)
+}
+function fromAddress(){
+  const path=location.pathname.replace(/\/$/,'')||'/'
+  const match=/^\/day\/(\d{1,2})$/.exec(path)
+  const id=location.hash.slice(1) || (match?dayID(Number(match[1])):Object.keys(webPaths).find(k=>webPaths[k]===path))
+  if(!go(id,false))go('journey',false)
+  if(page==='dictionary'){
+    lexQuery=(new URLSearchParams(location.search).get('q')||'').slice(0,100)
+    $('#query').value=lexQuery
+    paintWords()
+  }
+}
+function syncRoute(id,d){
+  if(window.LingwaSpatial?.embedded||!['http:','https:','file:'].includes(location.protocol))return
+  const url=nativePaths?(d?'/day/'+d:webPaths[id]||'/#'+id):'#'+id
+  try{
+    if(new URL(url,location.href).href!==location.href)history.pushState(null,'',url)
+  }catch{} // A file viewer may disable history. In-app navigation still works.
+}
+function go(id,updateAddress=true){
   const aliases=new Map([['first-lesson','day-01'],['lexicon','dictionary'],['podcast','media'],['esperanto','media']])
   id=aliases.get(id)||id
   if(typeof id!=='string')return false
   const d=/^day-\d{2}$/.test(id)?Number(id.slice(4)):0
   if(!destinations.includes(id)&&!dayOK(d))return false
   if(modal.open)modal.close()
-  if(id==='weeks'){showWeeks();return true}
+  if(id==='weeks'){if(page!=='journey')go('journey',updateAddress);showWeeks();return true}
   if(d)startDay(d)
   if(['practice','conversations','stories','phrases'].includes(id))drill.reset()
   if(id==='dictionary'){onlyStars=false;lexLimit=32;lexQuery=''}
@@ -15,6 +43,7 @@ function go(id){
     tutorQuery=source?.word||''
   }
   page=id
+  if(updateAddress)syncRoute(id,d)
   repaint()
   return true
 }
@@ -73,6 +102,10 @@ document.addEventListener('input',e=>{
 document.addEventListener('submit',e=>{
   e.preventDefault()
   if(e.target.id==='tutor-form')askLocal($('#question').value)
+  if(e.target.id==='jump'){
+    const d=Number($('#jump-day').value)
+    if(dayOK(d))go(dayID(d))
+  }
 })
 document.addEventListener('keydown',e=>{
   if(!active||modal.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||e.target.matches('input,textarea'))return
@@ -85,10 +118,10 @@ document.addEventListener('keydown',e=>{
 $('#ask').innerHTML=ico('spark')+'Ask Auma'
 if(window.LingwaSpatial?.embedded)document.documentElement.classList.add('spatial')
 stamp()
-if(!go(location.hash.slice(1)))go('journey')
-window.addEventListener('hashchange',()=>{if(!location.hash)go('journey');else go(location.hash.slice(1))})
+fromAddress()
+window.addEventListener('popstate',fromAddress)
 window.Lingwa=Object.freeze({
-  openRecord:go,
+  openRecord:id=>go(id),
   setActive(value){active=!!value;if(!active){clearTimeout(noticeTimer);$('#notice').textContent=''}},
   edition:'canon-v19'
 })

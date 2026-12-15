@@ -12,11 +12,11 @@ const canon=JSON.parse(readFileSync(new URL('../v19.0/auma-canon-v19.json',impor
 const key='auma.lingwa.v19.study'
 const dayID=d=>'day-'+String(d).padStart(2,'0')
 
-function open(t, {saved,day=21000,blocked=false,hash=''}={}){
+function open(t, {saved,day=21000,blocked=false,hash='',url='https://lingwa.invalid/'+hash}={}){
   const errors=[], requests=[], virtualConsole=new VirtualConsole()
   virtualConsole.on('jsdomError',error=>errors.push(error.message))
   const dom=new JSDOM(html,{
-    url:'https://lingwa.invalid/'+hash,runScripts:'dangerously',virtualConsole,
+    url,runScripts:'dangerously',virtualConsole,
     beforeParse(w){
       w.scrollTo=()=>{}
       w.HTMLDialogElement.prototype.showModal ??= function(){this.open=true}
@@ -83,6 +83,51 @@ test('the shipped file reproduces the locked edition and navigation has no study
   act('continue')
   w.Lingwa.setActive(true)
   assert.equal(raw(),null)
+})
+
+test('every map node opens without prerequisites, and previews follow the selected day',t=>{
+  const ui=open(t)
+  for(let d=84;d>=1;d--){
+    if(d%7===0){
+      ui.act('weeks')
+      ui.act('week:'+Math.floor((d-1)/7))
+    }
+    ui.act('select:'+d)
+    assert.equal(ui.text('.peek h2'),canon.journey[d-1].title)
+    ui.click('.peek .primary')
+    assert.ok(ui.text('#view').includes(canon.journey[d-1].title))
+    ui.go('journey')
+  }
+  assert.equal(ui.raw(),null)
+  ui.go('practice')
+  ui.go('weeks')
+  ui.act('week:11')
+  ui.act('select:84')
+  ui.go('practice')
+  assert.match(ui.text('[data-drill="pick"]'),/Day 84/)
+  ui.go('weeks')
+  ui.input('#jump-day','82')
+  ui.click('#jump button')
+  assert.ok(ui.text('#view').includes(canon.journey[81].title))
+  assert.equal(ui.raw(),null)
+})
+
+test('public routes, lexicon searches, history and offline links lead to the same records',t=>{
+  const ui=open(t,{url:'https://auma.one/day/84'})
+  assert.ok(ui.text('#view').includes(canon.journey[83].title))
+  ui.go('journey')
+  assert.equal(ui.w.location.pathname,'/')
+  ui.go('day-02')
+  assert.equal(ui.w.location.pathname,'/day/2')
+  ui.w.history.replaceState(null,'','/lexicon?q=auma')
+  ui.w.dispatchEvent(new ui.w.PopStateEvent('popstate'))
+  assert.equal(ui.one('#query').value,'auma')
+  assert.equal(ui.raw(),null)
+  const local=open(t,{hash:'#day-84'})
+  assert.ok(local.text('#view').includes(canon.journey[83].title))
+  local.go('dictionary')
+  assert.equal(local.w.location.hash,'#dictionary')
+  assert.equal(local.one('link[rel="manifest"]'),null)
 })
 
 test('Day 1 resumes on reload, gives feedback and completes only through the finish button',t=>{
