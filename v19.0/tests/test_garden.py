@@ -28,7 +28,7 @@ class Garden(unittest.TestCase):
         self.assertEqual(bag["checkScope"], ["bagajo (luggage / baggage)"])
         self.assertIn("paketo (package / parcel)", bag["distanceTwo"])
         self.assertEqual(set(pain["dependsOn"]), {"dolo", "en", "kapo"})
-        self.assertEqual(call["candidateDependencies"], ["apela"])
+        self.assertEqual(call["adoptedFromV18"], ["apela"])
         self.assertIn("telefona (phone)", call["glossOverlap"])
         self.assertTrue(all(not d["usage"] and not d["dissentIssues"] for d in rows))
         self.assertNotIn("sakelo", g.VOCAB)

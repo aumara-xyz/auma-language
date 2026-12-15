@@ -25,20 +25,20 @@ def support(v):
         words = list(dict.fromkeys(re.findall('[a-z]+',au)))
         out.append(dict(goal=goal,auma=au,english=en,note=note,
                         gloss=[dict(token=t,meaning=v[t]['translation'],sound=v[t]['pronunciation'],
-                                    day=v[t]['introducedDay'],candidate=v[t]['canonStatus']=='candidate') for t in words],
+                                    day=v[t]['introducedDay'],adoptedIn19=v[t]['v18Status']=='candidate') for t in words],
                         independentAfterDay=max(v[t]['introducedDay'] for t in words)))
     return out
 
 def quick_sheet(rows):
     out = ['# Auma • A first conversation', '',
-           'V19 candidate · AUMA Language · CC BY-SA 4.0', '',
+           'V19 · AUMA Language · CC BY-SA 4.0', '',
            'Choose one line. Cover its English. Say it to a partner. Give them time to reply in any language or by pointing. Swap roles.', '',
-           'You can borrow a whole phrase before learning its parts. Day numbers show where to find the parts later. The sounds are reading aids. A small ° marks a v18 candidate word.', '',
+           'You can borrow a whole phrase before learning its parts. Day numbers show where to find the parts later. The sounds are reading aids. A small ° marks a word adopted from v18.', '',
            'Try `mi no komprende` when the question itself is unclear. Try `mi no sabe` when you understood but do not know the answer. Your partner should respond differently.', '']
     for item in rows:
         out.extend(['## '+item['goal'],'','**'+item['auma']+'**  '+item['english'],'',
                     ' · '.join(g['sound'] for g in item['gloss']),'',
-                    ' · '.join('`'+g['token']+'`'+('°' if g['candidate'] else '')+' '+g['meaning']+' (D'+str(g['day'])+')' for g in item['gloss']),'',
+                    ' · '.join('`'+g['token']+'`'+('°' if g['adoptedIn19'] else '')+' '+g['meaning']+' (D'+str(g['day'])+')' for g in item['gloss']),'',
                     item['note'],''])
     out += ['---','','Adapted from [AUMA Language](https://github.com/aumara-xyz/auma-language), v18 candidate, with new practice for v19. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).','']
     return '\n'.join(out)
@@ -57,14 +57,14 @@ def practice(c, scenes, grammar, senses):
             for delta,action in ((1,'recognize'),(7,'recall'),(21,'transfer')):
                 reviews[str(int(d)+delta)].append([t,action])
     return {
-        'status':'v19 candidate · optional practice',
+        'status':'v19 · optional practice',
         'instructions':{
             'start':'Keep the conversation sheet available. Only the main sequence assumes prior cards.',
             'recognize':'Read the word without the gloss. Give one registered sense, then check the entry.',
             'recall':'Use the gloss and its card context to retrieve the form. If another word fits, contrast them without penalizing a valid reading.',
             'transfer':'Cover the example. Use the word for a different person, time or object. For a fixed expression, name a new situation where it fits. Compare with a partner.',
             'assessment':'Self-check as “used independently”, “needed a cue” or “meaning unresolved”. Repeat the last two in a later session. Never award mastery for opening a card.',
-            'pacing':'Offsets of 1, 7 and 21 days are a starting schedule. Work in small batches, carry unfinished reviews forward and use days 85–105 for the tail. Participation is optional.',
+            'pacing':'Offsets of 1, 7 and 21 days are a starting schedule. Work in small batches, carry unfinished reviews forward and use days 85–104 for the tail. Participation is optional.',
             'content':'Day 82 contains strong language. Keep that day and its later reviews optional. Never assign an insult to another learner.',
         },
         'support':support(v),'firstCard':first,'reviews':reviews,

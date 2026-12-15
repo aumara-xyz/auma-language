@@ -1,5 +1,8 @@
 {
-  "version": "v19-candidate",
+  "version": "v19",
+  "canonVersion": "canon-v19",
+  "status": "locked",
+  "vocabularyNote": "Each v18Additions list identifies words proposed in v18 and adopted in v19.",
   "placement": "After each named day, including its final card.",
   "assessment": "Use the answers as models. Accept an equivalent response that preserves the requested meaning and any explicitly requested form. The contrast is a possible reply to a different situation. It is never a correct model for the stated task.",
   "scenes": [
@@ -11,7 +14,7 @@
       "lessonDays": [
         1
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -54,7 +57,7 @@
         1,
         3
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -102,7 +105,7 @@
         1,
         5
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -153,7 +156,7 @@
         8,
         11
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -204,7 +207,7 @@
         13,
         14
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "blanketo",
         "sejo"
       ],
@@ -259,7 +262,7 @@
         23,
         24
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "apuda",
         "intrada",
         "klefa",
@@ -320,7 +323,7 @@
         11,
         29
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "apuda",
         "ripeta"
       ],
@@ -364,7 +367,7 @@
           "ketu esi hotelo?",
           "ketu hotelo esi?"
         ],
-        "why": "Ketu invites a location. It takes the first position without ka. For a named place like hotelo, the v19 candidate accepts esi on either side of the place name.",
+        "why": "Ketu invites a location. It takes the first position without ka. For a named place like hotelo, v19 accepts esi on either side of the place name.",
         "contrast": {
           "auma": "ka hotelo esi apuda parko?",
           "effect": "You asked your partner to confirm one guess. They could say no and leave you lost."
@@ -384,7 +387,7 @@
         30,
         32
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -436,7 +439,7 @@
         30,
         38
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "labori"
       ],
       "recognitionTokens": [],
@@ -497,7 +500,7 @@
         45,
         46
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "fazolo",
         "patato",
         "pikanta",
@@ -560,7 +563,7 @@
         51,
         54
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "arivada",
         "treno"
       ],
@@ -620,7 +623,7 @@
         37,
         57
       ],
-      "candidateTokens": [],
+      "v18Additions": [],
       "recognitionTokens": [],
       "turns": [
         {
@@ -675,7 +678,7 @@
         54,
         61
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "apela",
         "ekipo"
       ],
@@ -730,7 +733,7 @@
         64,
         67
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "akorda",
         "ekipo"
       ],
@@ -791,7 +794,7 @@
         65,
         81
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "ekipo",
         "gidisto"
       ],
@@ -850,7 +853,7 @@
         54,
         84
       ],
-      "candidateTokens": [
+      "v18Additions": [
         "ekipo"
       ],
       "recognitionTokens": [

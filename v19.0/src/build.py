@@ -1,4 +1,4 @@
-"""Offline reproducible candidate. No edits to the active release or the historical sources."""
+"""Build the locked v19 edition from pinned sources. No historical edits."""
 import argparse
 import copy
 import hashlib
@@ -9,6 +9,8 @@ import re
 import sys
 
 from handbook import book
+from sequence import DAY, BRIDGES, entry, move, sample
+from partners import partners
 from transfer import QUESTIONS, SUBTITLES
 from first_week import edit
 from practice import practice, quick_sheet
@@ -34,12 +36,12 @@ def sha(data):
 
 def schema():
     s=read('../v18.0/auma-canon-v18.schema.json')
-    s['title']='Auma v19 review candidate'
-    s['properties']['version']['const']='canon-v19-candidate'
+    s['title']='Auma v19 canonical release'
+    s['properties']['version']['const']='canon-v19'
     meta=s['properties']['releaseMetadata']['properties']
-    for k,val in [('version','19.0'),('schema','auma-canon-v19.schema.json'),('grammarReference','grammarReference_v19'),('inherits','grammarReference_v17')]:
+    for k,val in [('status','locked'),('version','19.0'),('schema','auma-canon-v19.schema.json'),('grammarReference','grammarReference_v19'),('inherits','grammarReference_v17')]:
         meta[k]={'const':val}
-    s['properties']['contentStatus']={'const':'v19-candidate'}
+    s['properties']['contentStatus']={'const':'locked-v19'}
     for k,keys in [('grammarReference_v19',['rules','cases','openIssueCoverage']),
                    ('practice_v19',['support','firstCard','reviews','dialogues','grammarCases','senses']),
                    ('v19ChangeLog',['date','status','base','changes'])]:
@@ -47,6 +49,11 @@ def schema():
         s['required'].append(k)
     s['properties']['vocab']['minItems']=1086
     s['properties']['vocab']['maxItems']=1086
+    item=s['properties']['vocab']['items']
+    item['properties']['canonStatus']={'const':'canon'}
+    item['properties']['contentStatus']={'const':'locked-v19'}
+    item['required']+=['canonStatus','contentStatus','v18Day','v18Status']
+    s['properties']['practice_v19']['required']+=['partnerDays','sample','batches']
     return s
 
 # This is a small licensed construction inventory, not a general morphological parser.
@@ -227,37 +234,31 @@ def produce():
             previous.append(target)
             s.update(options=wrong,correctIndex=target)
             quiz_no+=1
-        # Indices are zero-based and ranges are half-open. Keep short days intact.
-        starts=[0]
-        n=0
-        for index,s in enumerate(ordered[day]):
-            if s['type']=='word':
-                if n==8:
-                    starts.append(index)
-                    n=0
-                n+=1
-        batches[day]=list(map(list,zip(starts,starts[1:]+[len(steps)])))
     c['lessons']=ordered
+    migration,batches=move(c,migration,scaffolds,reasons)
+    c['vocab']=[entry(a,aid) for a in CANON['vocab']]
     c['stats'].update(totalQuizzes=quiz_no,totalSteps=sum(map(len,ordered.values())))
-    c['version']='canon-v19-candidate'
-    c['contentStatus']='v19-candidate'
+    c['version']='canon-v19'
+    c['contentStatus']='locked-v19'
     c['exportDate']='2026-12-15'
     c['track'].update(contentStatus=c['contentStatus'], sourceVersion=c['version'])
-    c['assemblyNote']='Candidate over pinned v18. SourceVersion and canonStatus on lexical entries are inherited provenance. No status promotion. Explicit v19 teaching decisions supersede conflicting historical lesson wording in this candidate only.'
-    c['releaseMetadata']=dict(version='19.0',status='candidate-not-locked',baseGitSha='dfe0f89ae7c6200b424c30a5c167eeeb5b1e29e9',
+    c['assemblyNote']='Locked v19. All 1,086 entries belong to this edition. SourceVersion and v18 fields preserve history. The 13 teaching decisions apply within their stated bounds. Ask and hold cases remain unresolved. Garden drafts are excluded.'
+    c['releaseMetadata']=dict(version='19.0',status='locked',baseGitSha='dfe0f89ae7c6200b424c30a5c167eeeb5b1e29e9',
         schema='auma-canon-v19.schema.json',grammarReference='grammarReference_v19',inherits='grammarReference_v17',
-        experimentalProfile='../v17.0/intent-evidence-profile-v0.1.md',publication='Review candidate only. No canon lock, app migration, training or authorization of effects.')
-    c['v19ChangeLog']=dict(date=c['exportDate'],status='candidate-not-locked',base=SHA,
+        experimentalProfile='../v17.0/intent-evidence-profile-v0.1.md',publication='Version-level adoption authorized by Peter Viviani. No app migration, fine-tuning, expert consensus or authorization of effects is implied.')
+    c['v19ChangeLog']=dict(date=c['exportDate'],status='locked',base=SHA,
         changes=['Clarify grammar and overlapping senses','Repair lessons, align reading aids and reorder dependencies',
-                 'Add conversation, recall, clarification and open community review material'])
+                 'Adopt 138 v18 proposals and add 84 partner tasks, earlier repair, distributed practice and community review'])
     grammar=read('grammar.json')
     c['grammarReference_v19']=grammar
     c['practice_v19']=practice(c,read('dialogues.json'),grammar['cases'],read('senses.json'))
     c['practice_v19'].update(previews=scaffolds,batches=batches,readersFile="readers-v3.json")
+    c['practice_v19']['partnerDays']=partners()
+    c['practice_v19']['sample']=sample(c['practice_v19'],{x['token']:x for x in c['vocab']})
     # Keep the cases in one place in the distributed JSON.
     c['practice_v19']['grammarCases']=[case['id'] for case in grammar['cases']]
     edits=[dict(day=d,old=i,new=migration[str(d)][i],why=why) for (d,i),why in sorted(reasons.items())]
-    changes=dict(base=SHA,oldToNew=migration,addedQuizDays=sorted(QUESTIONS),edits=edits,quizKey='Recompute from correctIndex. Never migrate a selection by its button position.',
+    changes=dict(base=SHA,coordinates='oldToNew[oldDay][oldIndex] gives [newDay,newIndex]. Days start at 1. Step indices start at 0.',movedEarlier=DAY,oldToNew=migration,addedQuizDays=sorted(QUESTIONS),edits=edits,quizKey='Recompute from correctIndex. Never migrate a selection by its button position.',
                  englishQuizKeys=[list(pair) for pair in sorted(EN)])
     return c,changes
 
@@ -298,27 +299,33 @@ def check(c,m):
     v={x['token']:x for x in c['vocab']}
     require(len(v)==1086,'lost or duplicate entries')
     for a,b in zip(CANON['vocab'],c['vocab']):
-        require(dict(a,pronunciation=aid(a['token']))==b,'Lexical drift '+a['token'])
+        require(entry(a,aid)==b,'Lexical drift '+a['token'])
     p=c['practice_v19']
     require(not quiz_pairs(c['lessons']),'Indistinguishable choices')
     keys=[]
     first={}
     checks=0
+    inverse={}
+    for day,ix in m['oldToNew'].items():
+        require(len(ix)==len(CANON['lessons'][day]),'Incomplete migration')
+        for i,(d,j) in enumerate(ix):
+            require((d,j) not in inverse and d<=int(day),'Bad relocation')
+            inverse[d,j]=(int(day),i)
+            before=CANON['lessons'][day][i]
+            after=c['lessons'][str(d)][j]
+            require(before['type']==after['type'] and before.get('word')==after.get('word'),('Wrong mapping',day,i))
+    require(len(inverse)==1602,'Missing v18 steps')
+    require(c['stats']['totalSteps']==1602+len(BRIDGES)+len(QUESTIONS),'Unexpected step count')
     for day,steps in c['lessons'].items():
         d=int(day)
-        ix=m['oldToNew'][day]
-        require(len(ix)==len(CANON['lessons'][day]) and len(set(ix))==len(ix),'Broken migration')
-        rev={index:i for i,index in enumerate(ix)}
-        require(len(steps)==len(ix)+(d in QUESTIONS),'Unexpected step count')
-        require(c['journey'][d-1]['wordCount']==sum(s['type']=='word' for s in steps),('Journey count',d))
+        require(c['journey'][d-1]['wordCount']==sum(s['type']=='word' for s in steps)<=16,('Journey count',d))
+        require(len(p['batches'][day])<=2,'Too many groups')
         for j,s in enumerate(steps):
-            k=(d,rev.get(j,-1))
-            if j in rev:
-                before=CANON['lessons'][day][rev[j]]
-                require(before['type']==s['type'] and before.get('word')==s.get('word'),('Wrong mapping',k))
+            k=inverse.get((d,j),(d,-1))
             if s['type']=='word':
                 t=s['word']
                 first.setdefault(t,[d,j])
+                require(first[t][0]==v[t]['introducedDay'],('First appearance mismatch',t))
                 require(all(s[f]==v[t][f] for f in ('translation','pronunciation')),('Card drift',t))
                 require(t in words(s.get('sentence','')) and bool(s.get('sentenceTranslation')),('Word absent',t))
                 if t in ('adita','subtra','multa','divida','egala'):
@@ -331,7 +338,7 @@ def check(c,m):
                         for t in words(option):
                             if t in v and t!='auma' and v[t]['teachingMode']=='card':
                                 require(t in first,('Unseen quiz word',k,t))
-                if j not in rev:
+                if (d,j) not in inverse:
                     require(s['options'][s['correctIndex']]==QUESTIONS[d][1],('Bad key',d))
             for surface in surfaces(s,k):
                 tt=eligible(surface,v,d)
@@ -371,9 +378,11 @@ def check(c,m):
         challenge=scene['challenge']
         lines=[a['auma'] for a in scene['turns']]+challenge['answers']+[challenge['contrast']['auma']]
         used=set().union(*(eligible(line,v,scene['day']) for line in lines))
-        require({t for t in used if v[t]['canonStatus']=='candidate'}==set(scene['candidateTokens']),scene['id'])
+        require({t for t in used if v[t]['v18Status']=='candidate'}==set(scene['v18Additions']),scene['id'])
         require({t for t in used if v[t]['teachingMode']=='recognition'}==set(scene['recognitionTokens']),scene['id'])
         require(challenge['contrast']['auma'] not in challenge['answers'],scene['id'])
+    require([r['day'] for r in p['partnerDays']]==list(range(1,85)), 'Partner coverage')
+    for row in p['partnerDays']:eligible(row['model'],v,row['day'])
     for row in p['support']:
         eligible(row['auma'],v,row['independentAfterDay'])
         require([x['token'] for x in row['gloss']]==list(dict.fromkeys(words(row['auma']))),row['goal'])
@@ -383,7 +392,7 @@ def check(c,m):
         used=set()
         for line in [r['title']]+[a['a'] for a in r['lines']]:
             used.update(eligible(line,v,r['maxDay']))
-        require({t for t in used if v[t]['canonStatus']=='candidate'}==set(r['candidateTokens']),r['id'])
+        require({t for t in used if v[t]['v18Status']=='candidate'}==set(r['v18Additions']),r['id'])
     return checks
 
 def outputs():
@@ -392,10 +401,10 @@ def outputs():
     files={'auma-canon-v19.json':dump(c),'auma-canon-v19.schema.json':dump(schema()),
            'migration.json':dump(m),'FIRST-CONVERSATION.md':quick_sheet(c['practice_v19']['support'])}
     files.update(book(c,read("readers-v3.json")))
-    report=dict(status='candidate-not-locked',v18=SHA,v19=sha(files['auma-canon-v19.json']),
+    report=dict(status='locked',v18=SHA,v19=sha(files['auma-canon-v19.json']),
                 lessons=84,steps=c['stats']['totalSteps'],vocabulary=len(c['vocab']),editedOldSteps=len(m['edits']),
-                reindexedSteps=sum(i!=j for ix in m['oldToNew'].values() for i,j in enumerate(ix)),
-                teachingSurfaces=checks,cards=c['stats']['totalWordCards'],distinctCards=len(c['practice_v19']['firstCard']),
+                reindexedSteps=sum([int(day),i]!=coord for day,ix in m['oldToNew'].items() for i,coord in enumerate(ix)),
+                movedToEarlierDays=len(DAY),maxCards=max(x["wordCount"] for x in c["journey"]),partnerTasks=84,teachingSurfaces=checks,cards=c['stats']['totalWordCards'],distinctCards=len(c['practice_v19']['firstCard']),
                 quizzes=c['stats']['totalQuizzes'],additionalQuizzes=len(QUESTIONS),
                 answerPositions=[sum(s.get('correctIndex')==i for ls in c['lessons'].values() for s in ls) for i in range(3)],
                 retrievalPrompts=sum(map(len,c['practice_v19']['reviews'].values())),

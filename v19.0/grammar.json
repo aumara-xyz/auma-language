@@ -1,8 +1,9 @@
 {
-  "version": "AUMA_GRAMMAR_CANDIDATE_v19",
-  "status": "candidate-not-locked",
+  "version": "AUMA_GRAMMAR_REFERENCE_v19",
+  "canonVersion": "canon-v19",
+  "status": "locked",
   "base": "v18.0/auma-canon-v18.json",
-  "scope": "Proposed teaching choices for particular readings. Preservation of the inherited grammar and the status of the v18 entries is mandatory.",
+  "scope": "Thirteen v19 decisions apply within their stated limits. The inherited reference remains the basis for other constructions. The vocabulary includes the 138 additions proposed in v18 and adopted in v19.",
   "references": {
     "vocab": "Token in the v18 vocabulary",
     "lessons": "v18 day and zero-based step before v19 changes",
@@ -10,11 +11,11 @@
     "grammarReference_v17": "Named field or open issue ID inside the v18 snapshot"
   },
   "interpretation": {
-    "day": "Earliest suggested day after the day’s introductions. Examples outside the lesson sequence require a preview label if their words or patterns are new.",
+    "day": "Suggested practice day, after the day’s introductions. Some words have been available since an earlier lesson. Examples outside the lesson sequence require a preview label if their words or patterns are new.",
     "english": "Translation or, for repair and hold, the intended interpretation under review.",
-    "basis": "A candidate label flags a trial example. Absence of a label never certifies quotation or active canon status.",
+    "basis": "An adopted label flags a v19 example of a newly approved convention. Always use the verdict to decide how to teach the particular example.",
     "use": "Model examples for recasting or clarifying. Some require the speaker to choose a reading first.",
-    "ruleStatus": "clarification explains a prior distinction. candidate proposes a limited v19 convention. Both are subject to review.",
+    "ruleStatus": "A clarification explains a prior distinction. An adopted rule establishes a v19 convention only within its stated scope.",
     "verdict": {
       "model": "Preferred example for this particular meaning",
       "also-valid": "Accept this reading in context, including identified historical forms",
@@ -104,7 +105,7 @@
         "lessons/29/11",
         "lessons/72/14"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "Use a two-turn exchange while indirect questions remain open."
     },
     {
@@ -117,7 +118,7 @@
         "lessons/29/12",
         "grammarReference_v17/questions"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "Only the location pair gets this limited alternation. No general inversion or focus rule follows."
     },
     {
@@ -140,7 +141,7 @@
     {
       "id": "G19-06",
       "title": "Negate the intended predicate",
-      "decision": "Place no before a bare verb or before pude and devri in the attested patterns. For a simple tensed negative, the v19 trial order is subject + time + no + verb. Time locates the denied action.",
+      "decision": "Place no before a bare verb or before pude and devri in the attested patterns. For a simple tensed negative, the v19 order is subject + time + no + verb. Time locates the denied action.",
       "source": [
         "lessons/1/12",
         "lessons/30/4",
@@ -148,7 +149,7 @@
         "r3/10",
         "grammarReference_v17/openIssues/G17-01"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "Keep no + debe, no + moga, negated aspect and modal combinations out of single-answer grading. No default reading of a prohibition, permission or exemption."
     },
     {
@@ -179,7 +180,7 @@
         "lessons/76/10",
         "lessons/76/11"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "Use vela and rongo for acts of seeing and hearing. Recognize inherited predicate nuna without extending it to a new paradigm. A claim of evidence supplies no verification or authority."
     },
     {
@@ -214,7 +215,7 @@
         "vocab/risao",
         "vocab/sorao"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "A bare ami leaves the number of friends to context. New derivatives and unlisted collectives require review."
     },
     {
@@ -243,7 +244,7 @@
         "grammarReference_v17/numberReference",
         "r3/2"
       ],
-      "status": "candidate",
+      "status": "adopted",
       "limit": "This production profile covers 0–100. Keep uno as a listed standalone form. Registered larger names and attested expressions remain readable without extrapolating a full arithmetic grammar."
     },
     {
@@ -257,8 +258,8 @@
         "lessons/36/6",
         "lessons/84/12"
       ],
-      "status": "candidate",
-      "limit": "ripeta is a v18 candidate. Offer the exchange in candidate-mode teaching only."
+      "status": "adopted",
+      "limit": "Day 1 introduces ripeta and plisa. A request to repeat gives the speaker another turn. It does not establish that the listener understood or agreed."
     }
   ],
   "cases": [
@@ -511,7 +512,7 @@
       "english": "I do not know why.",
       "verdict": "model",
       "reason": "Here the missing information is the reason.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-026",
@@ -559,8 +560,8 @@
       "auma": "ketu merkato esi?",
       "english": "Where is the market?",
       "verdict": "also-valid",
-      "reason": "The family example licenses this candidate location variant. Score both word orders alike.",
-      "basis": "candidate",
+      "reason": "The family example licenses this location variant. Score both word orders alike.",
+      "basis": "adopted",
       "equivalent": "C19-029"
     },
     {
@@ -579,8 +580,8 @@
       "auma": "ketu esi amili di tu?",
       "english": "Where is your family?",
       "verdict": "also-valid",
-      "reason": "The market example licenses this candidate counterpart.",
-      "basis": "candidate",
+      "reason": "The market example licenses this counterpart.",
+      "basis": "adopted",
       "equivalent": "C19-031"
     },
     {
@@ -769,8 +770,8 @@
       "auma": "mi pasa no kani",
       "english": "I did not eat.",
       "verdict": "model",
-      "reason": "This trial puts past time outside the denial.",
-      "basis": "candidate"
+      "reason": "The past marker locates the denied event in the past.",
+      "basis": "adopted"
     },
     {
       "id": "C19-053",
@@ -779,8 +780,8 @@
       "auma": "mi fura no kani",
       "english": "I will not eat.",
       "verdict": "model",
-      "reason": "The trial places denial in the future.",
-      "basis": "candidate"
+      "reason": "The future marker locates the denied event in the future.",
+      "basis": "adopted"
     },
     {
       "id": "C19-054",
@@ -909,7 +910,7 @@
       "english": "I heard that they ate.",
       "verdict": "model",
       "reason": "The past marker locates the eating. It does not date the report.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-067",
@@ -919,7 +920,7 @@
       "english": "I see that the sky is blue. I hear that they are at home.",
       "verdict": "model",
       "reason": "Separate assertions allow different sources.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-068",
@@ -1079,7 +1080,7 @@
       "english": "Two friends are at home.",
       "verdict": "model",
       "reason": "Use a numeral with the bare noun for this count.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-085",
@@ -1116,7 +1117,7 @@
       "english": "two hearts",
       "verdict": "model",
       "reason": "A counted phrase avoids the coral collision.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-089",
@@ -1208,7 +1209,7 @@
       "english": "sixty-eight",
       "verdict": "model",
       "reason": "The last digit is eight. Contrast with the next item.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-099",
@@ -1218,7 +1219,7 @@
       "english": "sixty-nine",
       "verdict": "model",
       "reason": "The last digit is nine. Ask for the number again when mishearing would matter.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-100",
@@ -1259,7 +1260,7 @@
     {
       "id": "C19-104",
       "rule": "G19-13",
-      "day": 11,
+      "day": 1,
       "auma": "mi no komprende",
       "english": "I do not understand.",
       "verdict": "model",
@@ -1268,12 +1269,12 @@
     {
       "id": "C19-105",
       "rule": "G19-13",
-      "day": 29,
+      "day": 1,
       "auma": "ripeta, plisa",
       "english": "Repeat, please.",
       "verdict": "model",
       "reason": "A short request gives the speaker another turn.",
-      "basis": "candidate"
+      "basis": "adopted"
     },
     {
       "id": "C19-106",

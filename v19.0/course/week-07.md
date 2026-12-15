@@ -1,8 +1,8 @@
 # Auma • Week 7
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 43 · The Healing
 
@@ -37,6 +37,11 @@ How would you ask for rest or describe pain? Practice naming what you need and a
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **eneria** | eh-neh-ree-ah | energy | mi teni molta eneria en matina<br>I have much energy in the morning |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **fortia** | fohr-tee-ah | strength | fortia beni de reposa<br>strength comes from rest |
 | **kurita** | koo-ree-tah | cure / healing | mi spera kurita<br>I hope for healing |
 
@@ -72,21 +77,33 @@ what do you need? · I need rest · do you want water?
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **kliniko** | klee-nee-koh | clinic | mi neda kliniko<br>I need a clinic. |
 | **apunto** | ah-poon-toh | appointment | mi neda apunto<br>I need an appointment. |
 | **dezerto**° | deh-zehr-toh | desert | dezerto esi seka<br>the desert is dry |
 
+### Practice together · Rest or a walk?
+
+Choose what a tired traveler wants next. Their partner offers an activity.
+
+<details><summary>One possible turn</summary>
+
+`mi voli reposa ante festa.`  I want to rest before the celebration.
+
+</details>
+
+**Switch roles**  Offer the same activity after the celebration. Invite the traveler to correct the timing.
+
+**Listen for meaning**  The time of the rest is distinct from the time of the event.
+
 **Return to an earlier word**
 
-- Cover the word and recall it from the gloss — idea · purpose · destiny
+- Cover the word and recall it from the gloss — force / power · meaning / significance · consciousness / living knowledge / awareness-field
 
 <details><summary>One possible set</summary>
 
-idea · purpusa · destina
+forsa · signifa · kira
 
 </details>
 
@@ -124,6 +141,11 @@ Foundation gave you monta, mara, arbo, flora. Now you explore the wilder side of
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **palma** | pahl-mah | palm tree | palma kresa en isla<br>palm trees grow on the island |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **loto** | loh-toh | lotus | loto esi flora di kalma<br>the lotus is the flower of calm |
 | **bambu** | bahm-boo | bamboo | bambu kresa rapida<br>bamboo grows fast |
 | **koko** | koh-koh | coconut | koko kresa en palma<br>coconuts grow on palm trees |
@@ -160,25 +182,37 @@ Coral is redder than rock in the sea. · The butterfly is the smallest in the fo
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **maizo**° | mah-ee-zoh | corn / maize | mi koka maizo<br>I cook corn |
 | **sauso**° | sah-oo-soh | sauce | ka sauso esi pikanta?<br>is the sauce spicy? |
 
-**Return to an earlier word**
+### Practice together · The island sketch
 
-- Say what it means — `medika` · `sanita` · `vita`
-- Cover the word and recall it from the gloss — joke / jest · laugh · hug / embrace
+Pick a plant and an animal on an imaginary island. Describe their relative positions.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-joka · riso · abraso
+`maripi esi supra loto.`  The butterfly is above the lotus.
 
 </details>
 
-- Use it in another situation — `nori` · `sudi` · `esti`
+**Switch roles**  Move the animal beside the flower. Let the partner reconstruct the scene.
+
+**Listen for meaning**  The same two living things occupy a new arrangement.
+
+**Return to an earlier word**
+
+- Say what it means — `dezerto` · `medika` · `sanita`
+- Cover the word and recall it from the gloss — hug / embrace · kiss · promise
+
+<details><summary>One possible set</summary>
+
+abraso · besa · promisa
+
+</details>
+
+- Use it in another situation — `sudi` · `esti` · `westi`
 
 ## Day 45 · The Position
 
@@ -255,19 +289,37 @@ I walk through the forest and around the park to find calm · my house is near t
 | **patato**° | pah-tah-toh | potato | mi koka patato<br>I cook a potato |
 | **fazolo**° | fah-zoh-loh | bean | mi koka sopa kon fazolo<br>I cook soup with beans |
 | **oleo**° | oh-leh-oh | oil | mi koka sen oleo<br>I cook without oil |
+| **plasa** | plah-sah | plaza / square | we anda a plasa<br>We go to the square. |
+| **medi** | meh-dee | half | medi di pano esi por tu<br>half of the bread is for you |
+| **infra** | een-frah | below / underneath | libro esi infra tablo<br>The book is under the table. |
+| **suloa** | soo-loh-ah | floor / ground level | suloa esi seka<br>The floor is dry. |
 
-**Return to an earlier word**
+### Practice together · An order with an exception
 
-- Say what it means — `korali` · `isla` · `boski`
-- Cover the word and recall it from the gloss — computer · phone · network / internet
+Imagine a market stall. Choose an ingredient for the cook to leave out of the soup.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-komputa · telefona · reta
+`mi voli sopa sen oleo, plisa.`  I want soup without oil, please.
 
 </details>
 
-- Use it in another situation — `konstrui` · `pinta` · `kresa`
+**Switch roles**  Keep the soup. Ask for beans instead of potatoes. Have the cook check the order.
+
+**Listen for meaning**  The cook names what to include and what to omit.
+
+**Return to an earlier word**
+
+- Say what it means — `maizo` · `sauso` · `korali`
+- Cover the word and recall it from the gloss — phone · network / internet · screen
+
+<details><summary>One possible set</summary>
+
+telefona · reta · skirmo
+
+</details>
+
+- Use it in another situation — `repari` · `trova` · `serka`
 
 ## Day 46 · The Feast
 
@@ -303,6 +355,11 @@ Foundation gave you akwa, pano, kopi, teo, sopa, fruta, karni, ovo. Now you deep
 | --- | --- | --- | --- |
 | **salo** | sah-loh | salt | sopa neda salo<br>soup needs salt |
 | **keso** | keh-soh | cheese | mi kani pano kon keso<br>I eat bread with cheese |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **hambre** | hahm-breh | hungry / hunger | mi senti hambre<br>I feel hungry |
 
 **Describing food and meals**
@@ -337,13 +394,27 @@ I feel hungry in the evening · the flavor of cheese is stronger than the flavor
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **faruno**° | fah-roo-noh | flour | mi neda faruno por pano<br>I need flour for bread |
 | **formiko**° | fohr-mee-koh | ant | mi vela formiko sub tablo<br>I see an ant under the table |
 | **bastono**° | bah-stoh-noh | stick / rod | mi trova bastono en boski<br>I find a stick in the forest |
+| **tomato**° | toh-mah-toh | tomato | mi koka sopa kon tomato<br>I make soup with tomatoes |
+| **resta** | rehs-tah | restaurant | mi kani en resta<br>I eat in a restaurant. |
+
+### Practice together · Which taste?
+
+Choose a snack and a flavor. Tell your partner the flavor first and let them guess the food.
+
+<details><summary>One possible turn</summary>
+
+`mi voli pano kon miela.`  I want bread with honey.
+
+</details>
+
+**Switch roles**  Choose cheese instead. Can your partner recover the change?
+
+**Listen for meaning**  The listener distinguishes a guessed ingredient from a confirmed one.
 
 ### Take the other part
 
@@ -367,16 +438,16 @@ Sen excludes the ingredient. Plisa works both when you say what you want and whe
 
 **Return to an earlier word**
 
-- Say what it means — `kontra` · `lonta` · `sirka`
-- Cover the word and recall it from the gloss — price · reserve / book · contract
+- Say what it means — `patato` · `fazolo` · `oleo`
+- Cover the word and recall it from the gloss — discount · cancel · office
 
 <details><summary>One possible set</summary>
 
-preka · rezerva · kontrato
+diskonto · kansela · ofisa
 
 </details>
 
-- Use it in another situation — `spirito` · `natura` · `alma`
+- Use it in another situation — `kredo` · `verao` · `devoto`
 
 ## Day 47 · The Absence
 
@@ -388,7 +459,9 @@ Distinguish nobody, nowhere, never and other negative expressions.
 
 Foundation gave you no (not). Today you learn nokemo (never), nokeno (for no reason), nomodo (in no way), and nosapa (no one), plus words for emptiness and falseness. Some forms resemble question words; learn the listed forms rather than inventing new ones.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nokemo` never (at no time) · `nokeno` for no reason · `nomodo` in no way · `nosapa` no one / nobody
 
 no → nokemo, nokeno, nomodo, nosapa
 
@@ -426,6 +499,11 @@ when? → never · why? → for no reason · how? → in no way · who? → no o
 | **nulao** | noo-lah-oh | nothing / nil | mi teni nulao<br>I have nothing |
 | **falsa** | fahl-sah | false / fake | iti vorto esi falsa<br>this word is false |
 | **vakua** | vah-koo-ah | empty / void | tomo esi vakua<br>the house is empty |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **malu** | mah-loo | bad / evil | malu no esi plu forta ke bona<br>bad is not stronger than good |
 
 **Negation in conversation**
@@ -460,8 +538,6 @@ I never speak false words · no one knows my secret · an empty house brings cal
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **akorda**° | ah-kohr-dah | agree | mi akorda kon tu<br>I agree with you |
@@ -481,18 +557,36 @@ I never speak false words · no one knows my secret · an empty house brings cal
 
 </details>
 
-**Return to an earlier word**
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **nulo** | noo-loh | null / empty value | iti esi nulo.<br>This is a null value. |
 
-- Say what it means — `manja` · `dulsa` · `miela`
-- Cover the word and recall it from the gloss — spring · summer · autumn
+### Practice together · Disagree gently
 
-<details><summary>One possible set</summary>
+Propose music or dancing for a party. Your partner understands but has another idea.
 
-verino · estino · otunio
+<details><summary>One possible turn</summary>
+
+`mi komprende tu pero mi no akorda kon tu.`  I understand you but I do not agree with you.
 
 </details>
 
-- Use it in another situation — `vorto` · `frasa` · `lingwa`
+**Switch roles**  Give a counterproposal. Let the first speaker accept or decline.
+
+**Listen for meaning**  Understanding is explicit. Agreement still needs a separate answer.
+
+**Return to an earlier word**
+
+- Say what it means — `faruno` · `formiko` · `bastono`
+- Cover the word and recall it from the gloss — autumn · winter · dry season
+
+<details><summary>One possible set</summary>
+
+otunio · hiverno · sekino
+
+</details>
+
+- Use it in another situation — `frasa` · `lingwa` · `libro`
 
 ## Day 48 · The Voice
 
@@ -572,15 +666,30 @@ what is your opinion? · I believe poetry is art · the elder’s story holds kn
 | **triangulo**° | tree-ahn-goo-loh | triangle | mi pinta triangulo<br>I paint a triangle |
 | **linio**° | lee-nee-oh | line (geometric) | mi pinta linio<br>I paint a line |
 | **dimensio**° | dee-mehn-see-oh | size / dimensions | kosa esi dimensio di tablo?<br>what are the dimensions of the table? |
+| **punta** | poon-tah | point / dot / decimal | mi skrivi punta.<br>I write a dot. |
+
+### Practice together · A shape from words
+
+Pick a square or triangle and one color. Tell the artist just enough to choose the right shape.
+
+<details><summary>One possible turn</summary>
+
+`mi elekta triangulo verda.`  I choose a green triangle.
+
+</details>
+
+**Switch roles**  Keep the color, change the shape and check both details.
+
+**Listen for meaning**  The listener can name what stayed fixed and what changed.
 
 **Return to an earlier word**
 
-- Say what it means — `nokemo` · `nokeno` · `nomodo`
-- Cover the word and recall it from the gloss — inspired · courageous / brave-hearted · creative
+- Say what it means — `akorda` · `abelo` · `araneo`
+- Cover the word and recall it from the gloss — cozy / warm togetherness · focused · distracted
 
 <details><summary>One possible set</summary>
 
-inspira · kori · kreati
+huga · foka · distra
 
 </details>
 
@@ -642,8 +751,22 @@ A: Hello, friend. How do you feel?<br>B: I am tired and I feel pain. I need rest
 
 </details>
 
+### Practice together · Checkpoint · A shared meal
+
+Plan a meal. Give one required ingredient and one exclusion. The cook makes a deliberate mistake in the readback.
+
+<details><summary>One possible turn</summary>
+
+`mi voli sopa kon fazolo pero sen salo.`  I want soup with beans but without salt.
+
+</details>
+
+**Switch roles**  Correct the mistaken ingredient, then reverse the roles with a different recipe.
+
+**Listen for meaning**  Both partners end with the same ingredient list.
+
 **Return to an earlier word**
 
-- Say what it means — `opina` · `poema` · `signo`
+- Say what it means — `rekorda` · `elekta` · `kvadrato`
 
 [Continue to Week 8](week-08.md)

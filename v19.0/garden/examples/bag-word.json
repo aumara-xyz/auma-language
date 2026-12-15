@@ -3,7 +3,7 @@
   "revision": 1,
   "previousSha256": null,
   "meaningId": "individual-bag",
-  "baseSha256": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
+  "baseSha256": "b0ea69bcaf0de6d499b35f1dc4807455a46e19c5d2b1cbf52882b2b830fbc88c",
   "sourceGroups": [
     "G143",
     "G179"
@@ -15,7 +15,7 @@
   "partOfSpeech": "noun",
   "reason": "Ask for a single bag at a market without implying travel or a parcel. Two v18 groups point to this single gap.",
   "etymology": "Trial form coined here with English sack as a memory cue. The ending carries no independent meaning.",
-  "collisionCheck": "Compare a loose bag, a wrapped parcel (paketo) and packed luggage (candidate bagajo). If speakers can already distinguish them reliably, drop the proposed root.",
+  "collisionCheck": "Compare a loose bag, a wrapped parcel (paketo) and packed luggage (bagajo). If speakers can already distinguish them reliably, drop the proposed root.",
   "pronunciation": "sah-keh-loh",
   "introducedDayRecommendation": 19,
   "exampleSentences": [

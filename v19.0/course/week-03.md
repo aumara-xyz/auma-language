@@ -1,8 +1,8 @@
 # Auma • Week 3
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 15 · The Food
 
@@ -14,7 +14,9 @@ Drinks, meals, and ordering — the vocabulary of nourishment.
 
 Imagine ordering something at a cafe. Start with mi voli and choose a food or drink. A polite plisa can follow your request.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`fruta` fruit
 
 mi kani pano · mi beva akwa · mi voli fruta
 
@@ -24,7 +26,9 @@ I eat bread · I drink water · I want fruit
 
 Auma has simple words for common drinks. Combine them with beva (drink) and voli (want) to make requests.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`kopi` coffee · `teo` tea · `suko` juice
 
 mi beva kopi · mi beva teo · mi beva suko
 
@@ -53,7 +57,9 @@ I drink coffee · I drink tea · I drink juice
 
 Now add some foods to your vocabulary. These combine with kani (eat) and koka (cook) just like pano.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`fruta` fruit · `karni` meat · `ovo` egg
 
 mi kani fruta · mi koka karni · mi kani ovo
 
@@ -118,14 +124,32 @@ I want soup, please · do you want coffee or tea? · I want eggs and bread, plea
 | **farmasia**° | fahr-mah-see-ah | pharmacy | ka farmasia esi en sita?<br>is the pharmacy in the city? |
 | **bruluro**° | broo-loo-roh | burn injury | iti esi bruluro<br>this is a burn injury |
 | **tablo**° | tah-bloh | table (furniture) | tablo esi en kafe<br>the table is in the cafe |
+| **alkolo**° | ahl-koh-loh | alcoholic drink | mi no voli alkolo, gratao<br>I do not want an alcoholic drink, thank you |
+| **bulira**° | boo-lee-rah | boil (a liquid, intransitive) | akwa bulira<br>the water boils |
+| **pikanta**° | pee-kahn-tah | spicy / hot-tasting | ka sopa esi pikanta?<br>is the soup spicy? |
+| **asido**° | ah-see-doh | sour / acidic (taste) | fruta esi asido<br>the fruit is sour |
+
+### Practice together · Three drinks
+
+Choose tea, coffee or juice for a guest. The server checks the order.
+
+<details><summary>One possible turn</summary>
+
+`mi voli teo e mi no voli lakto.`  I want tea and I do not want milk.
+
+</details>
+
+**Switch roles**  Choose a different drink and one thing to leave out.
+
+**Listen for meaning**  The server repeats the drink and the exclusion separately.
 
 **Return to an earlier word**
 
-- Cover the word and recall it from the gloss — in / at · to (direction) · walk / go
+- Cover the word and recall it from the gloss — to (direction) · walk / go · house / building
 
 <details><summary>One possible set</summary>
 
-en · a · anda
+a · anda · tomo
 
 </details>
 
@@ -140,7 +164,9 @@ Colors and descriptors — painting the world with words.
 
 Today you learn colors. In Auma, colors work as descriptors — they come after esi just like bona or nova. You can describe anything you already know: sielo esi blu, arbo esi verda.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`blu` blue · `verda` green · `dora` golden
 
 sielo esi blu · arbo esi verda · stela esi dora
 
@@ -156,7 +182,9 @@ the sky is blue · the tree is green · the star is golden
 
 Combine your colors with nature words from Day 12. Predicate color uses noun + esi + color: mara esi blu. Attributive color uses noun + color: mara blu means blue sea. Both patterns are regular.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`blanka` white
 
 mara esi blu · tera esi verda · luna esi blanka
 
@@ -179,6 +207,8 @@ the sea is blue · the earth is green · the moon is white
 **C. sielo esi blu**  Noun + esi + descriptor: sielo esi blu.
 
 </details>
+
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -229,22 +259,35 @@ is the sky blue? · the sky is not red · is the tree green? · the tree is not 
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **vertiga**° | vehr-tee-gah | dizzy | mi esi vertiga<br>I am dizzy |
 | **elektro**° | eh-lehk-troh | electricity | iti esi elektro<br>this is electricity |
 | **tondro**° | tohn-droh | thunder | iti esi tondro<br>this is thunder |
+| **kosina** | koh-see-nah | kitchen | mi koka en kosina<br>I cook in the kitchen |
+
+### Practice together · The right ticket
+
+There are red and blue tickets. Choose one for the traveler and give one clue.
+
+<details><summary>One possible turn</summary>
+
+`bileto di mi esi blu.`  My ticket is blue.
+
+</details>
+
+**Switch roles**  The traveler guesses the other color. Correct them.
+
+**Listen for meaning**  The listener can match color to owner.
 
 **Return to an earlier word**
 
-- Say what it means — `kopi` · `teo` · `suko`
-- Cover the word and recall it from the gloss — now · before · after / later
+- Say what it means — `febro` · `farmasia` · `bruluro`
+- Cover the word and recall it from the gloss — train · boat / ship · airplane
 
 <details><summary>One possible set</summary>
 
-nau · ante · pos
+treno · navisa · aviono
 
 </details>
 
@@ -259,7 +302,9 @@ Family, relationships, and possessives — the people closest to you.
 
 You know ami (friend) and ama (love). Today you learn family words. Use di (possessive) to say whose family member: mama di mi means my mother, papa di tu means your father.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`mama` mother · `papa` father · `sina` child / son / daughter
 
 mama di mi · papa di tu · sina di ta
 
@@ -276,7 +321,9 @@ my mother · your father · their child
 
 Say the family word first, then di and the person it relates to. Think of the difference between my sibling and your sibling.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`sibra` sibling / brother / sister
 
 sibra di mi · mama di tu · papa di ta · sina di we
 
@@ -373,14 +420,33 @@ is your mother at home? · my father is not tired · our family is good
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **interfida** | een-tehr-fee-dah | reciprocal trust | mi respeta interfida di tu<br>I respect your reciprocal trust. |
+| **gemelo**° | gheh-meh-loh | twin | mi esi gemelo<br>I am a twin |
+
+### Practice together · A family outing
+
+Invent a family with two siblings. Say which relative is at the park.
+
+<details><summary>One possible turn</summary>
+
+`mama di mi esi en parko.`  My mother is at the park.
+
+</details>
+
+**Switch roles**  Move the mother to the market. Name who is still at the park.
+
+**Listen for meaning**  The listener can identify both the person and the current place.
+
 **Return to an earlier word**
 
-- Say what it means — `roja` · `blu` · `verda`
-- Cover the word and recall it from the gloss — sleep · wash · cook
+- Say what it means — `vertiga` · `elektro` · `tondro`
+- Cover the word and recall it from the gloss — bicycle · drive a vehicle · luggage / baggage
 
 <details><summary>One possible set</summary>
 
-domi · lava · koka
+bisiklo · konduka · bagajo
 
 </details>
 
@@ -395,7 +461,9 @@ Weather and climate — describing the day around you.
 
 You know sielo (sky), luna (moon), and stela (star). Today you learn to describe the weather. Weather words work as descriptors with esi, just like colors: hodi esi ventosa means today is windy.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`ventosa` windy · `varma` hot / warm · `frida` cold
 
 hodi esi ventosa · dina esi varma · noka esi frida
 
@@ -412,7 +480,9 @@ today is windy · the day is hot · the night is cold
 
 Use hodi (today), dina (day), matina (morning), and sera (evening) with weather words. The pattern is always: time + esi + weather descriptor.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nubosa` cloudy · `frida` cold
 
 matina esi nubosa · sera esi frida · hodi no esi solosa
 
@@ -435,6 +505,8 @@ the morning is cloudy · the evening is cold · today is not sunny
 **A. hodi esi nubosa**  Time + esi + descriptor: hodi esi nubosa.
 
 </details>
+
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -484,8 +556,6 @@ is today cold? · today is not windy · is the weather good? · the weather is n
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **polisi**° | poh-lee-see | police (institution) | iti esi polisi<br>this is the police service |
@@ -495,14 +565,28 @@ is today cold? · today is not windy · is the weather good? · the weather is n
 | **sismo**° | see-smoh | earthquake | iti esi sismo<br>this is an earthquake |
 | **fulmo**° | fool-moh | lightning | mi vela fulmo en sielo<br>I see lightning in the sky |
 
+### Practice together · Change of weather
+
+Make a two-day forecast. One day is cold, the other warm. Keep the order private.
+
+<details><summary>One possible turn</summary>
+
+`hodi esi frida. doma esi varma.`  Today is cold. Tomorrow is warm.
+
+</details>
+
+**Switch roles**  Choose the sunny day. Check which day the listener heard.
+
+**Listen for meaning**  Today and tomorrow stay attached to the right descriptions.
+
 **Return to an earlier word**
 
-- Say what it means — `amili` · `sina` · `mama`
-- Cover the word and recall it from the gloss — and · or · but
+- Say what it means — `salvara` · `gelo` · `polvera`
+- Cover the word and recall it from the gloss — key (for a physical lock) · lamp · blanket
 
 <details><summary>One possible set</summary>
 
-e · o · pero
+klefa · lampada · blanketo
 
 </details>
 
@@ -517,7 +601,9 @@ Run, swim, jump, fly — verbs of motion and thought.
 
 You know anda (walk), domi (sleep), lava (wash), koka (cook), and other daily verbs. Today you learn verbs of motion and thought. They follow the same pattern: mi + verb, or mi + verb + en + place.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`kuri` run · `nada` swim · `salta` jump · `pensa` think
 
 mi kuri · mi nada · mi salta · mi pensa
 
@@ -616,14 +702,28 @@ I run because I feel happy · I swim and I feel calm · I think because I want t
 | **prudenta**° | proo-dehn-tah | careful / cautious | mi esi prudenta<br>I am careful |
 | **inundo**° | ee-noon-doh | flood | iti esi inundo<br>this is a flood |
 
+### Practice together · Who carries it?
+
+A friend and a traveler leave the hotel. Decide who carries the luggage.
+
+<details><summary>One possible turn</summary>
+
+`ami di mi porta bagajo di mi.`  My friend carries my luggage.
+
+</details>
+
+**Switch roles**  Keep the same owner but change who carries the luggage.
+
+**Listen for meaning**  The person doing the carrying need not own the luggage.
+
 **Return to an earlier word**
 
-- Say what it means — `ventosa` · `pluva` · `varma`
-- Cover the word and recall it from the gloss — earth / ground · sky · moon
+- Say what it means — `polisi` · `pompiero` · `furti`
+- Cover the word and recall it from the gloss — vomit · pregnant · lock (physical fastening device)
 
 <details><summary>One possible set</summary>
 
-tera · sielo · luna
+vomita · gravida · seruro
 
 </details>
 
@@ -632,13 +732,15 @@ tera · sielo · luna
 
 Love, hope, freedom — the deeper emotions.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Feel Deep**
 
 On Day 4 you learned basic emotions: hapi, trisa, sereni, ira, lasa, sori, kalma. Today you go deeper — love, hope, freedom, and more. These work the same way with senti and esi.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`amora` love (feeling) · `libre` free · `pronta` ready
 
 mi senti amora · mi senti libre · mi esi pronta
 
@@ -654,7 +756,9 @@ I feel love · I feel free · I am ready
 
 Use senti (feel) with these deeper emotions. You can add porke (because) to explain why you feel that way.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`libre` free
 
 mi senti libre porke mi kuri en parko · mi senti amora porke amili di mi esi bona
 
@@ -727,7 +831,7 @@ do you feel free? · I do not feel alone · I feel content and ready · do they 
 
 </details>
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -736,15 +840,6 @@ do you feel free? · I do not feel alone · I feel content and ready · do they 
 | **vulno** | vool-noh | wound / emotional wound | mi senti vulno en kora di mi<br>I feel a wound in my heart |
 | **eskapa**° | ehs-kah-pah | escape / flee | mi eskapa<br>I escape |
 | **refujio**° | reh-foo-jee-oh | shelter / refuge | we anda a refujio<br>we go to a shelter |
-| **alkolo**° | ahl-koh-loh | alcoholic drink | mi no voli alkolo, gratao<br>I do not want an alcoholic drink, thank you |
-| **bulira**° | boo-lee-rah | boil (a liquid, intransitive) | akwa bulira<br>the water boils |
-| **pikanta**° | pee-kahn-tah | spicy / hot-tasting | ka sopa esi pikanta?<br>is the soup spicy? |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **asido**° | ah-see-doh | sour / acidic (taste) | fruta esi asido<br>the fruit is sour |
 
 **You want shelter. Which word names the place of refuge?**
 
@@ -758,14 +853,33 @@ do you feel free? · I do not feel alone · I feel content and ready · do they 
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kompato** | kohm-pah-toh | compassion | mi senti kompato<br>I feel compassion. |
+| **kati** | kah-tee | sharp / keen / intense | dolo esi kati<br>the pain is sharp |
+
+### Practice together · Ready or waiting?
+
+Choose a character who wants to go but may need time. Let a partner ask about readiness.
+
+<details><summary>One possible turn</summary>
+
+`mi voli anda pero mi no esi pronta.`  I want to go but I am not ready.
+
+</details>
+
+**Switch roles**  Offer a later departure. Let the traveler say whether it works.
+
+**Listen for meaning**  Wanting the trip does not settle the departure time.
+
 **Return to an earlier word**
 
-- Say what it means — `kuri` · `nada` · `salta`
-- Cover the word and recall it from the gloss — body · head · heart
+- Say what it means — `aksidento` · `ataka` · `prudenta`
+- Cover the word and recall it from the gloss — pill / medicinal tablet · diarrhea · chair / seat
 
 <details><summary>One possible set</summary>
 
-korpo · kapo · kora
+pilula · diarea · sejo
 
 </details>
 
@@ -890,8 +1004,22 @@ A: salama, ami! ka tu esi bona?<br>B: mi esi kontenta. klima esi solosa hodi!<br
 
 A: Hello, friend! Are you good?<br>B: I am content. The weather is sunny today!<br>A: Yes! I run in the park in the morning. Do you want coffee?<br>B: I want tea, please. I do not drink coffee.<br>A: Good. Is your family good?<br>B: Yes, thank you. My mother is happy. And you?<br>A: I feel hope and freedom. Goodbye, friend!<br>B: Goodbye!
 
+### Practice together · Checkpoint · The outing
+
+Arrange an imaginary family outing. Give the destination and day. Let the listener guess who is invited.
+
+<details><summary>One possible turn</summary>
+
+`doma mili anda a mara.`  Tomorrow we go to the sea, excluding you.
+
+</details>
+
+**Switch roles**  Include the listener. Change one other detail and ask for the revised plan.
+
+**Listen for meaning**  The listener can name the destination, time and group membership.
+
 **Return to an earlier word**
 
-- Say what it means — `amora` · `spera` · `kontenta`
+- Say what it means — `eskapa` · `refujio` · `amora`
 
 [Continue to Week 4](week-04.md)

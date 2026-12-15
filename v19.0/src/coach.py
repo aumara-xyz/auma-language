@@ -1,11 +1,15 @@
 """Offline reference for human and Auma teachers. Exact lookup, no model or external calls."""
 import argparse
+from copy import deepcopy
+import hashlib
 import json
 from pathlib import Path
 import re
 
 HERE=Path(__file__).resolve().parents[1]
-C=json.loads((HERE/'auma-canon-v19.json').read_bytes())
+RAW=(HERE/'auma-canon-v19.json').read_bytes()
+SHA=hashlib.sha256(RAW).hexdigest()
+C=json.loads(RAW)
 P=C['practice_v19']
 V={x['token']:x for x in C['vocab']}
 CASES={g['id']:g for g in C['grammarReference_v19']['cases']}
@@ -14,7 +18,7 @@ REVERSE={a['key']:a for a in P['senses']['reverseLookup']}
 def info(t):
     x=V[t]
     return dict(token=t,gloss=x['translation'],cue=x['pronunciation'],
-                sourceStatus=x['canonStatus'],protected=x['protectedCore'] or x['sacredCore'],
+                sourceStatus=x['v18Status'],canonStatus=x['canonStatus'],protected=x['protectedCore'] or x['sacredCore'],
                 lesson=x['introducedDay'],mode=x['teachingMode'])
 
 def lookup(direction, query):
@@ -54,20 +58,47 @@ def review(day, strong=False):
         out.append(dict(task=act,dayLearned=d,prompt=prompt,entry=info(t),example=s['sentence'],meaning=s['sentenceTranslation']))
     return out
 
+def lesson(day, strong=False):
+    """Return public teaching material. Preserve source indices across optional sections."""
+    if type(day) is not int or not 1<=day<=84:
+        raise ValueError("Use a lesson day from 1 through 84")
+    manifest=json.loads((HERE.parent/'CURRENT.json').read_bytes())
+    if manifest['canonVersion']!=C['version'] or manifest['canonSha256']!=SHA:
+        raise ValueError("Edition mismatch. Check the selected canon before teaching.")
+    key=str(day)
+    optional=set(range(10))|{16,19,20} if day==82 and not strong else set()
+    sets=[]
+    for start,end in P['batches'][key]:
+        steps=[{'source':f'/lessons/{key}/{i}', 'step':C['lessons'][key][i]}
+               for i in range(start,end) if i not in optional]
+        if steps: sets.append(steps)
+    packet=dict(edition=C['version'],canonSha256=SHA,record=f'day-{day:02d}',
+        day=day,title='Mathematics' if optional else C['journey'][day-1]['title'],
+        sets=sets,previews=[x for x in P['previews'] if x['day']==day and x['index'] not in optional],
+        partner=P['partnerDays'][day-1],partnerSource=f'/practice_v19/partnerDays/{day-1}',
+        scenes=[s for s in P['dialogues']['scenes'] if s['day']==day],
+        review=P['sample'][key],guidance={k:P['instructions'][k] for k in
+            ('recognize','recall','transfer','assessment')},
+        scope='Public teaching reference. Offer the prompt first. Wait for an attempt before showing a model. Ask about unclear meaning. This record grants no authority to act.')
+    return deepcopy(packet)
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     group=parser.add_mutually_exclusive_group(required=True)
     group.add_argument('--english')
     group.add_argument('--auma')
+    group.add_argument('--lesson',type=int,choices=range(1,85),metavar='DAY',help='Export one public teaching record (1–84).')
     group.add_argument('--review',type=int,help='1–105. Press Return to check each model.')
     parser.add_argument('--include-strong-language',action='store_true')
     args=parser.parse_args()
-    if args.review is not None:
-        print('Auma v19 candidate. Try a response aloud. A model is one possible answer. Type q to finish.')
+    if args.lesson is not None:
+        print(json.dumps(lesson(args.lesson,args.include_strong_language),indent=2,ensure_ascii=False))
+    elif args.review is not None:
+        print('Auma v19. Try a response aloud. A model is one possible answer. Type q to finish.')
         for item in review(args.review,args.include_strong_language):
             if input(item['task']+' · '+item['prompt']+'  ').strip().lower()=='q':break
             x=item['entry']
-            print(x['token'],x['cue'],'·',x['gloss'],'·',item['example'],'·',item['meaning'],'·',x['sourceStatus'])
+            print(x['token'],x['cue'],'·',x['gloss'],'·',item['example'],'·',item['meaning'],'·',x['canonStatus'])
     else:
         mode='english' if args.english is not None else 'auma'
         print(json.dumps(lookup(mode,getattr(args,mode)),indent=2,ensure_ascii=False))

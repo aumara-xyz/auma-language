@@ -1,5 +1,6 @@
 """Generate the v19 speech companion and a printable, speaker-only listening deck."""
 import argparse
+from sequence import DAY
 import hashlib
 import itertools
 import json
@@ -110,7 +111,7 @@ TIES = [('konsento', 'kon sento'), ('ami', 'a mi'), ('esi', 'e si')]
 
 
 def first_day(*items):
-    return max(VOCAB[t]['introducedDay'] for phrase in items for t in phrase.replace(',', '').split())
+    return max(DAY.get(t,VOCAB[t]['introducedDay']) for phrase in items for t in phrase.replace(',', '').split())
 
 
 def pilot(code, day=84, first=False):
@@ -142,7 +143,7 @@ def build():
                                 reason=reason, day=item['introducedDay'], ttsKey=item['ttsKey']))
     size, splits = boundaries()
     return {
-        'version': 'v19-candidate',
+        'version': 'v19', 'status':'locked',
         'baseSha256': SHA,
         'guide': 'Broad segments per letter. ɾ also allows clear r. Hyphens are silent. '
                  'No stress inferred. Null means expressive. Read SPEECH.md before using.',
@@ -152,7 +153,7 @@ def build():
         'boundarySplits': splits,
         'writtenQuizTiesV18': quiz_pairs(CANON['lessons']),
         'pilot': {'status': 'proposed, no listener data',
-                  'candidateWords': sorted({w for _, phrase, _ in pilot('A')
+                  'v18Additions': sorted({w for _, phrase, _ in pilot('A')
                                             for w in phrase.replace(',', '').split()
                                             if VOCAB[w]['canonStatus'] == 'candidate'}),
                   'contrasts': [dict(id=name, day=first_day(a, b), first=name in FIRST,

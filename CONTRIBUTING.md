@@ -1,111 +1,57 @@
 # Contributing to AUMA Language
 
-Thank you for wanting to help grow this language. AUMA is alive because people use it, refine it, and care about its integrity. Here is how to participate.
+**Start with the [v19 dictionary](v19.0/DICTIONARY.md) and [grammar](v19.0/GRAMMAR.md).** Show us the sentence you wanted to say, what another person understood and what you tried next. A small misunderstanding between speakers can tell us more than a long list of synonyms.
 
----
+The active definition lives in the [v19 canon JSON](v19.0/auma-canon-v19.json), identified by [CURRENT.json](CURRENT.json). Check it before relying on an older lesson, a model response or a remembered expression. The [v18 proposal records](v18.0/README.md) remain historical. Their 138 proposed entries were adopted in v19.
 
-## The Authority Order
+## Choose the right path
 
-Before proposing anything, understand the chain:
+| What happened | Where to start |
+| --- | --- |
+| The lesson, teacher or dictionary display disagrees with the active canon. | [Report canon drift](https://github.com/aumara-xyz/auma-language/issues/new?template=canon-drift.yml) under `bug: canon drift`. Include the incorrect form, correct entry, version and location. |
+| You need a phrase, a new meaning or a new word. | Start in the [Community Garden](v19.0/GARDEN.md). Use the [new word form](https://github.com/aumara-xyz/auma-language/issues/new?template=propose-new-word.yml) for a new root. |
+| An existing form causes repeated misunderstandings or harm. | [Propose a deprecation](https://github.com/aumara-xyz/auma-language/issues/new?template=propose-deprecation.yml) under `proposal: deprecation`. Name the precise form or sense, a possible replacement and how speakers, lessons and tools should migrate. |
+| You want to change who decides or how a decision is appealed. | Open a [governance discussion](https://github.com/aumara-xyz/auma-language/issues) using the `governance` label. Describe the current rule, proposed change and affected people. |
 
-1. **Active canon JSON** — the file wins
-2. **Canon policy / governance docs** — this file and the training doctrine
-3. **Community proposals** — evaluated against canon principles
-4. **Model weights** — always subordinate to the living file
-5. **User habit** — what people say informally is not automatically canon
+Use short, fictional examples when reporting a problem. Keep private messages, recordings, identities and personal details out of public issues.
 
-A word is not AUMA until it is in the canon. A deprecated word is not AUMA even if a model says it.
+## Try an existing expression first
 
----
+Suppose a learner wants to say “headache.” Test `dolo en kapo` with a partner. If that works across the situations you care about, a phrase may be enough. If it repeatedly fails, explain exactly what meaning was lost. That gives the next proposal a test.
 
-## Proposing a New Word
+For a new word, open one issue per proposed form and include the following.
 
-Open a GitHub Issue with the label **`proposal: new word`**.
+- Lowercase spelling, intended meaning, part of speech, pronunciation and the source of the idea.
+- A natural example with an English gloss, plus the closest existing expression and why it falls short.
+- Nearby sounds or spellings, possible collisions with protected roots and relevant cultural concerns.
+- A proposed teaching point, the words learners need first and the effect on existing material.
 
-Your proposal must include:
+The [proposal template](v19.0/garden/template.json) and [examples](v19.0/garden/examples/) distinguish a phrase, a new sense and a proposed root. Run the offline checks from the repository root.
 
+```sh
+python3 v19.0/src/garden.py
+python3 v19.0/src/garden.py path/to/your-draft.json
 ```
-Token: [the word, all lowercase]
-Meaning: [primary English meaning, brief]
-Part of speech: [noun / verb / adjective / adverb / particle / exclamation]
-Etymology: [what roots it draws from, if any]
-Usage example: [one sentence using it naturally]
-Why it belongs: [what gap in the vocabulary it fills — be specific]
-Cultural note: [any cultural weight, sensitivity, or boundary to name]
-```
 
-Proposals without all fields will be closed without review. This is not gatekeeping — it is clarity.
+The first command checks the examples. The second checks your own draft. Keep earlier revisions and disagreements visible. Use only consented, anonymous aggregates for public feedback. If nobody has tried the expression yet, say so. A clean check establishes no consensus.
 
----
+## How a proposal becomes canon
 
-## Proposing a Deprecation
+Auma can help draft alternatives and explain existing entries. Speakers can test and challenge them. Peter Viviani holds final canon authority in this phase. A proposal remains in the Garden until a recorded decision and versioned release admit it. Protect sacred and seed meanings, distinguish original words from added senses and preserve dissent. A decision about an edition does not establish separate owner review of each example.
 
-Open a GitHub Issue with the label **`proposal: deprecation`**.
+Hard profanity can express frustration or intensity. Identity slurs, dehumanizing attacks and language designed to demean a group have no place in the canon. For a sensitive concern, describe the issue without targeting an individual.
 
-Include:
-- The token to deprecate
-- Why (meaning collision, phonetic confusion, cultural harm, superseded by a better word)
-- Proposed replacement token, if any
-- Migration note (what existing speakers / models should do)
+## For maintainers
 
-Deprecations are serious. The training data must be updated, eval antibodies added, and TTS lexicon cleaned. Do not propose lightly.
+Keep locked releases immutable. Prepare amendments in a new edition. For a changed or retired form, review pronunciation cues, speech keys, exercises, readers, retrieval data and any affected model evaluations. Carry corrections forward with regression tests and a migration note. Keep learner progress tied to its source version. Publish a new release record and lock only after review and authorization.
 
----
-
-## Reporting a Hallucination or Canon Error
-
-If you find a place where AUMA is being spoken incorrectly — by a model, in training data, in documentation — open an Issue with the label **`bug: canon drift`**.
-
-Include:
-- The incorrect form you encountered
-- The correct canonical form
-- Where you found it (app, training file, doc)
-
-These are treated as bugs, not proposals. Fast track.
-
----
-
-## What Will Not Be Canonized
-
-AUMA does not canonize:
-- Identity slurs
-- Dehumanizing language targeting groups
-- Words designed to demean rather than to express
-
-Hard profanity (emotional pressure-release, intensity, frustration) is already in canon. The line is between human emotional expression and weaponized hate. If you are unsure which side your proposal is on, ask in the Issue before submitting.
-
----
-
-## Canon Authority
-
-Peter Viviani holds final canon authority in this phase. This will open to a broader council as the community grows. The governance model itself is versioned — proposals to change governance belong in Issues labeled **`governance`**.
-
----
-
-## The Lint Is the Gate
-
-Since v16, every canon release must pass the automated validator with **zero errors**:
+Run the checks from the repository root using Python 3.9 or later and Bun.
 
 ```sh
 bun tools/aumaCanonLint.ts
+sh v19.0/verify.sh
 ```
 
-It checks duplicates, pronunciation/ttsKey drift, words used before their introduction
-day, deprecated forms in teaching surfaces, ghost tokens, quiz integrity, and the
-graded readers' day gates. If your proposal is accepted, it lands through a versioned
-release that passes this gate — no hand edit ships unchecked. When proposing, it helps
-to state the lint-relevant facts yourself: nearest existing tokens (one-edit
-neighbours), pronunciation under the AUMA phonology, and a suggested introduction day.
+The default lint targets v19. Every release must have zero lint errors. Review warnings and retain evidence of unresolved issues. The verifier also exercises historical checks. Passing tests cannot establish semantic completeness, community adoption, cultural acceptance or listening performance.
 
----
-
-## Style
-
-- All tokens lowercase
-- Keep proposals focused — one word per Issue
-- Cite the canon file version you are working against (current release: **v17**; historical baseline: **v16**)
-- Be direct. AUMA's voice does not flatter. Neither should proposals.
-
-## v17 release gate
-
-In addition to lint, run `python3 tools/releaseCheck.py` and `python3 -m unittest discover -s tests -v`, regenerate with `bun tools/renderDocs.ts`, and compare `docs/` and `v17.0/GRAMMAR-v17.md`. Schema success is structural, not semantic proof. See v17 migration notes for compatibility boundaries and open decisions. Canon authority and independent review govern publication; version-level authorization must not be misrepresented as individual owner review of every rule. Consumer deployment is separate. Historical release directories must remain unchanged.
+The old `docs/` pages, `tools/renderDocs.ts` and `tools/releaseCheck.py` belong to the v17 reproducibility checks. Generate v19 material through its own [versioned tools](v19.0/src/) as described in [MIGRATION.md](v19.0/MIGRATION.md). Teaching app updates, deployment and model training each have a separate lifecycle.

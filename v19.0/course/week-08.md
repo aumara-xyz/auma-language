@@ -1,8 +1,8 @@
 # Auma • Week 8
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 50 · The Wisdom
 
@@ -38,6 +38,11 @@ Compare the name Auma with its registered meanings of dawn and soul-together. Le
 | **konsensa** | kohn-sehn-sah | consensus / shared agreement (not consciousness) | konsensa esi bona en komunita<br>consensus is good in community |
 | **sonia** | soh-nee-ah | dream (noun) | sonia di mi esi granda<br>my dream is great |
 | **auma** | ah-oo-mah | dawn / soul-together | auma esi lingwa di kira<br>Auma is the language of consciousness |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **ubuntu** | oo-boon-too | I am because we are | ubuntu esi kredo di komunita<br>ubuntu is the belief of community |
 
 **Philosophy in Auma**
@@ -72,8 +77,6 @@ wisdom comes from knowledge and time · I feel ubuntu · I am because we are
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **silenso** | see-lehn-soh | silence | we usa silenso en ritua<br>We use silence in ritual. |
@@ -95,17 +98,31 @@ wisdom comes from knowledge and time · I feel ubuntu · I am because we are
 
 </details>
 
-**Return to an earlier word**
+### Practice together · One voice or a group?
 
-- Cover the word and recall it from the gloss — medicine / medical · health / wellness · life
+A fictional club is choosing a song. Give one person’s preference and leave the vote open.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-medika · sanita · vita
+`mi prefera iti kanto.`  I prefer this song.
 
 </details>
 
-- Use it in another situation — `sapa` · `kosa` · `ketu`
+**Switch roles**  Ask whether the whole group agrees. Report only what you know.
+
+**Listen for meaning**  A single preference does not amount to consensus.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — life · balance · rest / repose
+
+<details><summary>One possible set</summary>
+
+vita · balansa · reposa
+
+</details>
+
+- Use it in another situation — `itali` · `uno-uno` · `weto`
 
 ## Day 51 · The Mastery
 
@@ -187,18 +204,32 @@ why do you hide this? · I should practice more · we celebrate when we are happ
 | **televido**° | teh-leh-vee-doh | television | mi vela televido en sera<br>I watch television in the evening |
 | **gazeto**° | gah-zeh-toh | newspaper | mi legi gazeto matina<br>I read the newspaper in the morning |
 
-**Return to an earlier word**
+### Practice together · Start over
 
-- Say what it means — `sorao` · `bonina` · `belina`
-- Cover the word and recall it from the gloss — coral · island · forest
+Set a practice task. Tell a partner to finish it or start again, leaving them to identify which.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-korali · isla · boski
+`plisa, tu rekina.`  Please start again.
 
 </details>
 
-- Use it in another situation — `pude` · `debe` · `devri`
+**Switch roles**  Change to finishing. Let the other person check before replying.
+
+**Listen for meaning**  The partner distinguishes a restart from a finish.
+
+**Return to an earlier word**
+
+- Say what it means — `olvida` · `prefera` · `sorao`
+- Cover the word and recall it from the gloss — island · forest · butterfly
+
+<details><summary>One possible set</summary>
+
+isla · boski · maripi
+
+</details>
+
+- Use it in another situation — `rongo` · `pude` · `debe`
 
 ## Day 52 · The Measure
 
@@ -293,9 +324,28 @@ how many kilometers do you run? · I need one liter of milk · the temperature i
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **milona** | mee-loh-nah | million | milona anima en tera<br>a million creatures on earth |
+| **eskalti** | ehs-kahl-tee | escalate | mi eskalti problemo<br>I escalate the problem. |
+
+### Practice together · Exact quantities
+
+One team needs water. Choose a volume and let the other team take the order.
+
+<details><summary>One possible turn</summary>
+
+`ekipo di mi neda tri litro di akwa.`  My team needs three liters of water.
+
+</details>
+
+**Switch roles**  Change the quantity to thirteen. Check both the digits and the unit.
+
+**Listen for meaning**  The listener can distinguish three from thirteen and retain liters.
+
 **Return to an earlier word**
 
-- Say what it means — `eskondi` · `konfirma` · `verifi`
+- Say what it means — `kamero` · `televido` · `gazeto`
 - Cover the word and recall it from the gloss — against · far from · around
 
 <details><summary>One possible set</summary>
@@ -304,7 +354,7 @@ kontra · lonta · sirka
 
 </details>
 
-- Use it in another situation — `plu` · `maks` · `min`
+- Use it in another situation — `basta` · `kasi` · `tota`
 
 ## Day 53 · The Bridge
 
@@ -386,30 +436,44 @@ I love nature. For example, I love trees. We should respect trees. In conclusion
 | **strikte** | streek-teh | strictly | mi strikte parla<br>I speak strictly. |
 | **intertempe** | een-tehr-tehm-peh | meanwhile | intertempe, mi pensa<br>Meanwhile, I think. |
 
-**Return to an earlier word**
+### Practice together · Two jobs at once
 
-- Say what it means — `alta` · `metro` · `sentimetro`
-- Cover the word and recall it from the gloss — food / nourishment · sugar / sweet · honey
+Choose who is cooking and who is singing at a gathering. Say whether the jobs overlap.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-manja · dulsa · miela
+`mi koka dum tu kanta.`  I cook while you sing.
 
 </details>
 
-- Use it in another situation — `tempo` · `semana` · `mensa`
+**Switch roles**  Keep the jobs but tell them in sequence. Ask whether they still happen together.
+
+**Listen for meaning**  Dum coordinates the activities in time. The two subjects keep distinct jobs.
+
+**Return to an earlier word**
+
+- Say what it means — `ekipo` · `projekto` · `problemo`
+- Cover the word and recall it from the gloss — tomato · food / nourishment · sugar / sweet
+
+<details><summary>One possible set</summary>
+
+tomato · manja · dulsa
+
+</details>
+
+- Use it in another situation — `hori` · `minuta` · `sekunda`
 
 ## Day 54 · The Source
 
 Say how you came to a claim and what you still need to check.
 
-### Set 1 of 2
-
 **The Source**
 
 Two speakers can make the same claim for different reasons. Listen for how each says they learned it. A source word alone cannot tell you whether a statement is true, current or authorized.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nuna` I know by seeing · `odi` I know by hearing
 
 nuna, sielo esi blu · odi, sielo esi blu
 
@@ -446,7 +510,6 @@ I see that they are in the park · I hear that they are in the park · I infer t
 | --- | --- | --- | --- |
 | **yari** | yah-ree | ready / willing | mi esi yari a anda<br>I am ready to go |
 | **ankora** | ahn-koh-rah | still / yet / again | mi ankora legi libro<br>I am still reading the book |
-| **pasa** | pah-sah | past / ago | mi pasa esi en isla<br>I was on the island |
 
 **Temporal attitude markers**
 
@@ -483,11 +546,6 @@ I already found the island · I am still searching · I was in the forest · I a
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **makino**° | mah-kee-noh | machine | mi repari makino<br>I repair the machine |
-
-### Set 2 of 2
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **kauzo**° | kah-oo-zoh | reason / cause | mi no sabe kauzo<br>I do not know the cause |
 
 **Your only source is a friend’s report. Which marker gives your listener that information?**
@@ -501,6 +559,20 @@ I already found the island · I am still searching · I was in the forest · I a
 **C. odi**  Odi attributes the report. It leaves the underlying claim open to checking.
 
 </details>
+
+### Practice together · The train report
+
+Pretend you either saw a train arrive or heard about it from a friend. State the event and its source.
+
+<details><summary>One possible turn</summary>
+
+`odi, treno pasa arivada.`  I heard that the train arrived.
+
+</details>
+
+**Switch roles**  Change only the source to direct sight. Ask the listener what changed.
+
+**Listen for meaning**  The report changes basis. Neither source marker guarantees the train is still there.
 
 ### Take the other part
 
@@ -525,15 +597,15 @@ Nuna makes a claim about sight. Nau locates the event in time. You can move nau 
 **Return to an earlier word**
 
 - Say what it means — `ademas` · `enfakta` · `konklusio`
-- Cover the word and recall it from the gloss — never (at no time) · for no reason · in no way
+- Cover the word and recall it from the gloss — elephant · never (at no time) · for no reason
 
 <details><summary>One possible set</summary>
 
-nokemo · nokeno · nomodo
+elefanto · nokemo · nokeno
 
 </details>
 
-- Use it in another situation — `klaro` · `beno` · `enton`
+- Use it in another situation — `tipo` · `aktua` · `esepte`
 
 ## Day 55 · The Nuance
 
@@ -601,20 +673,34 @@ the mountain is heavy and rock is heavy, but the butterfly is light · I feel lo
 
 </details>
 
+### Practice together · A missing bag
+
+Imagine a lost bag. Give its weight and color while a partner offers two possible matches.
+
+<details><summary>One possible turn</summary>
+
+`bagajo di mi esi pesada e nera.`  My luggage is heavy and black.
+
+</details>
+
+**Switch roles**  Describe a light bag of the same color. Let the partner choose again.
+
+**Listen for meaning**  One shared trait alone cannot identify the bag.
+
 [Read the Day 55 story with a partner](../READERS.md).
 
 **Return to an earlier word**
 
-- Say what it means — `intu` · `odi` · `padi`
-- Cover the word and recall it from the gloss — opinion · poem · sign / symbol
+- Say what it means — `makino` · `kauzo` · `intu`
+- Cover the word and recall it from the gloss — triangle · line (geometric) · size / dimensions
 
 <details><summary>One possible set</summary>
 
-opina · poema · signo
+triangulo · linio · dimensio
 
 </details>
 
-- Use it in another situation — `deside` · `kreda` · `prova`
+- Use it in another situation — `ruma` · `standi` · `moneta`
 
 ## Day 56 · The Expansion
 
@@ -656,6 +742,20 @@ Cover the dialogue. Give your partner the two places and the two days in your ow
 ka tu pude ripeta, plisa? · gratao, mi komprende nau
 
 can you repeat that, please? · thank you, I understand now
+
+### Practice together · Checkpoint · Two sources
+
+Tell a friend one thing you saw and another you heard. Use one short claim for each.
+
+<details><summary>One possible turn</summary>
+
+`nuna, buso arivada. odi, treno pasa arivada.`  I see the bus arrive. I heard that the train arrived.
+
+</details>
+
+**Switch roles**  Retell what the first speaker claimed without turning their observation into your own.
+
+**Listen for meaning**  The partner can recover the vehicle and source for each claim.
 
 [Read the Day 56 story with a partner](../READERS.md).
 

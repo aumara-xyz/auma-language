@@ -1,5 +1,7 @@
 {
-  "version": "19.0-candidate",
+  "version": "19.0",
+  "canonVersion": "canon-v19",
+  "status": "locked",
   "base": "canon-v18-candidate",
   "scope": "Teaching guidance only. Check the vocabulary first. All evidence pointers address frozen historical files.",
   "groups": [
@@ -486,7 +488,7 @@
         "salvara",
         "salama"
       ],
-      "guide": "Aida covers help broadly. Salvara is the candidate verb for physical rescue. Salama is a sacred greeting or peace. Avoid treating an uncertain word as a harmless greeting just because it looks familiar.",
+      "guide": "Aida covers help broadly. Salvara is the verb for physical rescue. Salama is a sacred greeting or peace. Avoid treating an uncertain word as a harmless greeting just because it looks familiar.",
       "examples": [
         {
           "auma": "salama, ami",
@@ -509,7 +511,7 @@
       ],
       "check": {
         "mode": "select",
-        "prompt": "Which word was proposed specifically for rescue from physical danger?",
+        "prompt": "Which verb means to rescue someone from physical danger?",
         "answers": [
           "salvara"
         ],
@@ -1260,7 +1262,7 @@
       ],
       "check": {
         "mode": "select",
-        "prompt": "Name the health professional introduced in the vocabulary candidate.",
+        "prompt": "Which of these three words names a health professional?",
         "answers": [
           "nursa"
         ],

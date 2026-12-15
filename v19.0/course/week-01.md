@@ -1,12 +1,12 @@
 # Auma • Week 1
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 1 · The Spark
 
-How Auma works — the shape of the language in five minutes.
+Greet someone. Ask them to repeat. Know how to stop.
 
 ### Set 1 of 2
 
@@ -80,14 +80,11 @@ ka tu no esi bona? · mi esi bona. · mi no esi bona.
 
 Are you not good? · I am good. · I am not good.
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **salama** | sah-lah-mah | hello / peace | salama!<br>hello! / peace! |
-
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **salama** | sah-lah-mah | hello / peace | salama!<br>hello! / peace! |
 | **ya** | yah | yes | ka tu esi bona? ya!<br>are you good? yes! |
 
 **Take both turns**
@@ -146,6 +143,35 @@ Hello! Are you good? · Yes! I am good. · Another possible reply is “I am not
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **plisa** | plee-sah | please | plisa.<br>Please. |
+| **komprende** | kohm-prehn-deh | understand | mi no komprende.<br>I do not understand. |
+| **ripeta**° | ree-peh-tah | repeat | ripeta, plisa<br>repeat that, please |
+| **kesi** | keh-see | stop / cease | kesi!<br>Stop! |
+
+**Keep control of the conversation**
+
+If a word goes by too fast, say you did not understand and ask for it again. If your partner says kesi, stop.
+
+mi no komprende. ripeta, plisa. · kesi!
+
+I don’t understand. Repeat, please. · Stop!
+
+### Practice together · First reply
+
+Play a traveler who feels well or unwell. Your partner asks how you are.
+
+<details><summary>One possible turn</summary>
+
+`mi no esi bona.`  I am not well.
+
+</details>
+
+**Switch roles**  Ask the question. Let the other traveler choose a reply.
+
+**Listen for meaning**  Did the listener catch the negative before answering?
+
 ### Take the other part
 
 You meet someone at the door. Ask how they are. Give them room to answer honestly.
@@ -174,7 +200,9 @@ Count from 0 to 100 through one transparent pattern.
 
 First learn the digits. Then build tens and add the last digit. Have someone say a number and write it down before you look at the answer.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nula` zero · `un` one · `du` two · `tri` three · `fo` four · `han` five · `sisa` six · `seti` seven · `soka` eight · `suna` nine
 
 nula · un · du · tri · fo · han · sisa · seti · soka · suna
 
@@ -201,15 +229,12 @@ nula · un · du · tri · fo · han · sisa · seti · soka · suna
 
 </details>
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **sisa** | see-sah | six | sisa<br>six |
-| **seti** | seh-tee | seven | seti<br>seven |
-
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **sisa** | see-sah | six | sisa<br>six |
+| **seti** | seh-tee | seven | seti<br>seven |
 | **soka** | soh-kah | eight | soka<br>eight |
 | **suna** | soo-nah | nine | suna<br>nine |
 | **des** | dehs | ten | des<br>ten |
@@ -278,9 +303,23 @@ tri-des-sisa · sisa-des-tri · sento
 
 </details>
 
+### Practice together · Ticket numbers
+
+Choose 23 or 32 in secret. Give the number in Auma. Your partner writes digits.
+
+<details><summary>One possible turn</summary>
+
+`du-des-tri`  Twenty-three.
+
+</details>
+
+**Switch roles**  Try 47 and 74. Reveal the chosen number only after the guess.
+
+**Listen for meaning**  The digit before des counts tens. The last digit counts ones.
+
 **Return to an earlier word**
 
-- Say what it means — `mi` · `tu` · `ta`
+- Say what it means — `ripeta` · `mi` · `tu`
 
 ## Day 3 · The Self
 
@@ -292,7 +331,9 @@ Pronouns, possessives, demonstratives, and saying who you are.
 
 Imagine three people. You and one friend are speaking to a visitor. Can the visitor tell whether your “we” includes them?
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`mili` we (exclusive) · `we` we (inclusive) · `tuli` you all · `tali` they (plural)
 
 mi esi bona — tu esi bona — mili · we · tuli · tali
 
@@ -328,6 +369,11 @@ my peace · your peace · our peace (including you) · our peace (excluding you)
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **noma** | noh-mah | name | noma di mi esi ...<br>my name is ... |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **nova** | noh-vah | new | noma di mi esi nova<br>my name is new |
 | **yuna** | yoo-nah | young | ta esi yuna<br>they are young |
 
@@ -338,8 +384,6 @@ Now you can make full identity statements. Combine the possessive 'di' with 'esi
 noma di mi esi Auma · we esi nova · ka tuli esi yuna?
 
 my name is Auma · we are all new · are you all young?
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -403,6 +447,20 @@ this is good · that is new · is this yours?
 
 </details>
 
+### Practice together · Room for one more
+
+Two travelers meet a visitor. Say “we are well” and decide whether the visitor is included.
+
+<details><summary>One possible turn</summary>
+
+`mili esi bona.`  We are well, excluding you.
+
+</details>
+
+**Switch roles**  Make the visitor part of the group. Ask who now belongs.
+
+**Listen for meaning**  The listener joins we and stays outside mili.
+
 ### Take the other part
 
 A greets two visitors together. B speaks for both visitors. Neither knows that A has also just arrived.
@@ -436,7 +494,9 @@ Emotions, size descriptors, and the difference between being and feeling.
 
 You can say who you are and describe yourself as bona, nova, or yuna. Today you go deeper — learning words for how you feel inside. These work exactly like the descriptors you already know: subject + esi + feeling.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`hapi` happy
 
 mi esi bona → mi esi hapi
 
@@ -488,6 +548,11 @@ they are all tired · are you all happy? · I am not angry
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **kalma** | kahl-mah | calm | mi esi kalma<br>I am calm |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **senti** | sehn-tee | feel | mi senti bona<br>I feel good |
 
 **esi vs. senti**
@@ -505,8 +570,6 @@ Auma has two words for calm states. 'sereni' means serene — a deep, luminous p
 mi esi sereni · mi esi kalma · mi senti sereni
 
 I am serene · I am calm · I feel serene
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -556,19 +619,37 @@ I am serene · I am calm · I feel serene
 | **kulpa** | kool-pah | guilt / guilty | mi senti kulpa<br>I feel guilt. |
 | **panika** | pah-nee-kah | panic | mi senti panika<br>I feel panic. |
 
+### Practice together · Guess the feeling
+
+Choose happy or tired for a character. Let a partner guess with a yes/no question.
+
+<details><summary>One possible turn</summary>
+
+`ka tu esi lasa?`  Are you tired?
+
+</details>
+
+**Switch roles**  Change the feeling. Correct a wrong guess with a full sentence.
+
+**Listen for meaning**  A negative reply rules out one feeling. It need not identify the other.
+
 **Return to an earlier word**
 
 - Say what it means — `mili` · `we` · `tuli`
 
 ## Day 5 · The Need
 
-Want, please, and first useful requests.
+Offer food or water, ask for help and decline a choice.
+
+### Set 1 of 2
 
 **The Need**
 
 So far you can describe who you are and how you feel. Now Auma becomes useful — you learn to say what you want or need, how to ask for things politely, and words for food and drink. Same word order: subject + verb + object.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`voli` want / wish
 
 mi esi hapi → mi voli ...
 
@@ -588,7 +669,6 @@ I want · you want · they all want
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **plisa** | plee-sah | please | plisa, mi voli salama<br>please, I want peace |
 | **akwa** | ahk-wah | water | mi voli akwa<br>I want water |
 | **pano** | pah-noh | bread | mi voli pano<br>I want bread |
 
@@ -697,6 +777,39 @@ I want water, please. · You give water. · Thank you!
 
 </details>
 
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **neda** | neh-dah | need | mi neda akwa<br>I need water |
+| **aida** | ah-ee-dah | help / aid | mi neda aida.<br>I need help. |
+| **atenda** | ah-tehn-dah | wait / pause / hold | plisa, tu atenda.<br>Please wait. |
+| **kosa** | koh-sah | what | kosa tu voli?<br>what do you want? |
+| **tasa** | tah-sah | cup / small vessel | tasa esi pika<br>the cup is small |
+| **tirsta** | teers-tah | thirsty | mi esi tirsta — dona akwa plisa<br>I am thirsty — give water please |
+
+**Want, need or decline**
+
+Ask an open question with kosa. The answer fills the place of the missing thing. Leave ka for a yes/no question.
+
+kosa tu voli? · mi voli akwa. · mi no voli akwa. · mi neda aida.
+
+What do you want? · I want water. · I don’t want water. · I need help.
+
+### Practice together · A choice at the table
+
+Offer bread or water. Keep your own choice hidden until your partner offers something.
+
+<details><summary>One possible turn</summary>
+
+`mi no voli pano. mi voli akwa, plisa.`  I do not want bread. I want water, please.
+
+</details>
+
+**Switch roles**  Offer the other item first. Let the guest decline both.
+
+**Listen for meaning**  The reply identifies what to leave out and, if requested, what to bring.
+
 ### Take the other part
 
 You are setting the table. The guest wants a drink instead of food.
@@ -722,13 +835,17 @@ Put no before voli in the refusal. For the request you can say what you want or 
 
 ## Day 6 · The Day
 
-Day names built from the same number logic.
+Set a day for a trip and ask when to meet.
+
+### Set 1 of 2
 
 **The Day**
 
 You already know the numbers un through seti from Day 2. Auma day names are built directly from these numbers — no new roots to memorize. Just learn one new word, 'dina' (day), and combine it with what you already know.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`dina` day
 
 dina + un = dina-un
 
@@ -828,13 +945,44 @@ I am happy on Monday · I am tired on Friday · are you good on Sunday?
 
 </details>
 
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kemo** | keh-moh | when (question) | kemo tu kani?<br>When do you eat? |
+| **pasporto** | pahs-pohr-toh | passport | mi voli pasporto<br>I want a passport |
+| **hotelo** | hoh-teh-loh | hotel | mi voli hotelo<br>I want a hotel |
+| **taksi** | tahk-see | taxi | mi voli taksi<br>I want a taxi |
+
+**Set a time**
+
+Kemo asks when. Plan a trip and choose a day for it. Try changing only the day.
+
+kemo tu voli taksi? · mi voli taksi doma.
+
+When do you want a taxi? · I want a taxi tomorrow.
+
+### Practice together · Choose a day
+
+Pick Friday or Sunday. Your partner must discover which day to bring the bread.
+
+<details><summary>One possible turn</summary>
+
+`ka tu voli pano dina-han?`  Do you want bread on Friday?
+
+</details>
+
+**Switch roles**  Choose morning or evening as well. Check one detail at a time.
+
+**Listen for meaning**  The answer distinguishes day five from day seven.
+
 **Return to an earlier word**
 
-- Say what it means — `voli` · `plisa` · `akwa`
+- Say what it means — `voli` · `akwa` · `pano`
 
 ## Day 7 · Hello, World
 
-Social words, conversation, and leaving well.
+Meet someone, ask how they feel and respect their space.
 
 ### Set 1 of 2
 
@@ -854,11 +1002,11 @@ hello — I am good
 
 **Introductions**
 
-You learned noma (name) and di (of/possessive) on Day 3. Combine them to introduce yourself. The pattern is: noma di mi esi [your name]. To ask a yes/no name question, use ka with a guessed name: ka noma di tu esi Nami? The open 'what is your name?' form uses kosa later on Day 29.
+Use noma di mi esi and a chosen name. Ask about a guessed name with ka. To ask openly use kosa, the word for what.
 
-noma di mi esi Nami · ka noma di tu esi Nami?
+noma di mi esi Nami · ka noma di tu esi Nami? · kosa esi noma di tu?
 
-my name is Nami · is your name Nami?
+My name is Nami. · Is your name Nami? · What is your name?
 
 **How do you say 'my name is Kano'?**
 
@@ -938,6 +1086,32 @@ Your friend says someone is tired. Did they see the person or hear it from someo
 | **rifuza** | ree-foo-zah | refuse / refusal | mi rifuza iti<br>I refuse this |
 | **promeso** | proh-meh-soh | vow / oath / solemn promise | promeso di mi esi salama<br>My vow is peace. |
 | **lumo** | loo-moh | light / luminance | ama esi lumo<br>love is light |
+| **sapa** | sah-pah | who | sapa esi tu?<br>who are you? |
+| **komo** | koh-moh | how | komo tu senti?<br>how do you feel? |
+| **konsento** | kohn-sehn-toh | consent | mi respeta konsento di tu<br>I respect your consent. |
+| **espaso** | ehs-pah-soh | personal space | mi respeta espaso di tu<br>I respect your personal space. |
+
+**Room to answer**
+
+Ask who someone is or how they feel. An introduction or greeting says nothing about consent. Let the person set a boundary.
+
+sapa esi tu? · komo tu senti? · mi respeta espaso di tu.
+
+Who are you? · How do you feel? · I respect your personal space.
+
+### Practice together · Checkpoint · An invitation
+
+Invite a friend to talk today. The guest chooses today, tomorrow or neither.
+
+<details><summary>One possible turn</summary>
+
+`mi no voli parla hodi. mi voli parla doma.`  I do not want to talk today. I want to talk tomorrow.
+
+</details>
+
+**Switch roles**  Invite the other friend. Let a refusal end the exchange.
+
+**Listen for meaning**  Both partners can say whether a conversation was wanted and on which day.
 
 **Return to an earlier word**
 

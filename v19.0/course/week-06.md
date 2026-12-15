@@ -1,8 +1,8 @@
 # Auma • Week 6
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 36 · The Abstract
 
@@ -14,7 +14,9 @@ Idea, purpose, destiny, meaning — the vocabulary of thought.
 
 Kira names consciousness or living knowledge. Konosia is knowledge such as stored facts. Sabe is the verb to know. Compare a thought, an idea and a feeling of awareness.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`idea` idea · `konosia` knowledge (facts / stored knowledge) · `kira` consciousness / living knowledge / awareness-field
 
 mi pensa → mi teni idea · mi sabe → mi teni konosia · mi senti kira
 
@@ -42,6 +44,11 @@ I think → I have an idea · I know → I have knowledge · I feel consciousnes
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **signifa** | seeg-nee-fah | meaning / significance | kosa esi signifa di iti vorto?<br>what is the meaning of this word? |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **kira** | kee-rah | consciousness / living knowledge / awareness-field | kira esi en mi<br>consciousness is in me |
 | **penso** | pehn-soh | thought | mi skrivi penso di mi<br>I write my thought |
 | **memo** | meh-moh | memory | memo di we esi forta<br>our memories are strong |
@@ -78,23 +85,35 @@ your idea is very good · I know that consciousness is in me · the meaning of l
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **konosia** | koh-noh-see-ah | knowledge (facts / stored knowledge) | mi teni konosia<br>I have knowledge |
 
-**Return to an earlier word**
+### Practice together · Name the gap
 
-- Cover the word and recall it from the gloss — who · what · where
+Use one familiar word in an unfamiliar setting. Your partner asks about its meaning.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-sapa · kosa · ketu
+`kosa esi signifa di iti vorto?`  What does this word mean?
 
 </details>
 
-- Use it in another situation — `kopi` · `teo` · `suko`
+**Switch roles**  Offer an example rather than a translation. Ask for the meaning back.
+
+**Listen for meaning**  The partner can explain which sense the example supports.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — that one (distant) · those ones (distant) · these (plural)
+
+<details><summary>One possible set</summary>
+
+aku · akuli · itili
+
+</details>
+
+- Use it in another situation — `pikanta` · `asido` · `kopi`
 
 ## Day 37 · The Bond
 
@@ -106,7 +125,9 @@ Joke, laugh, hug, kiss — the social gestures that connect us.
 
 Foundation taught you festa, dansa, musika, kanta for celebration. Now you learn the intimate social words — joking, laughing, hugging, kissing, promising, secrets, trust, and face/dignity.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`joka` joke / jest · `riso` laugh
 
 we dansa → we joka e riso
 
@@ -136,6 +157,11 @@ we dance → we joke and laugh
 | **promisa** | proh-mee-sah | promise | mi dona promisa a tu<br>I give a promise to you |
 | **sekreta** | seh-kreh-tah | secret | mi teni sekreta<br>I have a secret |
 | **konfida** | kohn-fee-dah | confide / trust | mi konfida en tu<br>I confide in you |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **mianzi** | mee-ahn-zee | face / dignity | mianzi esi mui importa en komunita<br>face is very important in community |
 
 **Social bonds in Auma**
@@ -170,24 +196,40 @@ I trust in my friend · we give a promise to our community · I have a secret bu
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **monero**° | moh-neh-roh | coin | mi trova monero en via<br>I find a coin on the road |
+| **konfidenso** | kohn-fee-dehn-soh | confidentiality | mi respeta konfidenso di tu<br>I respect your confidentiality. |
+| **sala** | sah-lah | living room / hall | we esi en sala<br>we are in the room |
+| **humi** | hoo-mee | humble | tana esi humi<br>the elder is humble |
+| **sorio** | soh-ree-oh | smile (noun) | sorio di tu esi bona.<br>Your smile is good. |
+
+### Practice together · A promised visit
+
+Choose a day for a fictional visit. Tell the listener whether it is a promise or a possibility.
+
+<details><summary>One possible turn</summary>
+
+`mi dona promisa a tu. doma mi beni.`  I give you a promise. I will come tomorrow.
+
+</details>
+
+**Switch roles**  Keep tomorrow but change the promise to a possibility.
+
+**Listen for meaning**  Both partners agree on whether a commitment was made.
 
 **Return to an earlier word**
 
 - Say what it means — `idea` · `purpusa` · `destina`
-- Cover the word and recall it from the gloss — can / able to · must / have to · should
+- Cover the word and recall it from the gloss — might / may · seem / appear · soar / ascend
 
 <details><summary>One possible set</summary>
 
-pude · debe · devri
+moga · sembla · lani
 
 </details>
 
-- Use it in another situation — `roja` · `blu` · `verda`
+- Use it in another situation — `blanka` · `nera` · `dora`
 
 ## Day 38 · The Digital
 
@@ -223,12 +265,12 @@ Tell someone what arrived, who sent it and where it came from. On the message ca
 | **tekla** | tehk-lah | keyboard / type | mi tekla en komputa<br>I type on the computer |
 | **klika** | klee-kah | click | mi klika en skirmo<br>I click on the screen |
 | **senda** | sehn-dah | send | mi senda mesaja a ami<br>I send a message to a friend |
-| **de** | deh | from / of (origin) | mesaja de ami esi bona<br>the message from a friend is good |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **de** | deh | from / of (origin) | mesaja de ami esi bona<br>the message from a friend is good |
 | **resiva** | reh-see-vah | receive | mi resiva mesaja de ami<br>I receive a message from a friend |
 
 **Digital communication**
@@ -280,6 +322,26 @@ I send a message to my family · I receive a letter from my mother · I type on 
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **konto** | kohn-toh | account | mi teni konto en reta<br>I have an account on the internet |
+| **karga** | kahr-gah | charge / load | mi karga telefona<br>I charge the phone |
+| **memoria** | meh-moh-ree-ah | memory / stored memory | mi pensa de memoria<br>I think about memory |
+
+### Practice together · Trace the message
+
+Invent a message from a friend or a teacher. State who received it and who sent it.
+
+<details><summary>One possible turn</summary>
+
+`mi resiva mesaja de ensenisto di mi.`  I receive a message from my teacher.
+
+</details>
+
+**Switch roles**  Reverse sender and recipient. Ask who received the new message.
+
+**Listen for meaning**  The listener identifies the sender from de and the receiver from the subject.
+
 ### Take the other part
 
 B is waiting for news from a friend. A has just read a message.
@@ -302,22 +364,22 @@ The sender follows de. Within the sender’s name, di tu connects the mother to 
 
 **Return to an earlier word**
 
-- Say what it means — `joka` · `riso` · `abraso`
-- Cover the word and recall it from the gloss — more / -er · most / -est · less
+- Say what it means — `monero` · `joka` · `riso`
+- Cover the word and recall it from the gloss — least · very · too (much)
 
 <details><summary>One possible set</summary>
 
-plu · maks · min
+minim · mui · tro
 
 </details>
 
-- Use it in another situation — `amili` · `sina` · `mama`
+- Use it in another situation — `mama` · `papa` · `sibra`
 
 ## Day 39 · The Exchange
 
 Price, reserve, contract, cancel — the language of business.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Exchange**
 
@@ -346,8 +408,6 @@ A reservation has a name, a price and a person who makes it. Today you can ask a
 | --- | --- | --- | --- |
 | **kansela** | kahn-seh-lah | cancel | mi kansela kontrato<br>I cancel the contract |
 | **ofisa** | oh-fee-sah | office | mi anda a ofisa en matina<br>I go to the office in the morning |
-| **konto** | kohn-toh | account | mi teni konto en reta<br>I have an account on the internet |
-| **karga** | kahr-gah | charge / load | mi karga telefona<br>I charge the phone |
 
 **Business conversation**
 
@@ -356,8 +416,6 @@ Rezerva means to book. A booking is a rezervo. Asking whether cancellation is po
 mi voli rezerva, plisa · kosa esi preka? · ka mi pude kansela? · mi debe lipa nau
 
 I want to book, please · what is the price? · can I cancel? · I must pay now
-
-### Set 2 of 3
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -389,23 +447,19 @@ I want to book, please · what is the price? · can I cancel? · I must pay now
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **konfidenso** | kohn-fee-dehn-soh | confidentiality | mi respeta konfidenso di tu<br>I respect your confidentiality. |
 | **fakturo** | fahk-too-roh | bill / invoice | mi neda fakturo<br>I need a bill. |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **bankaro** | bahn-kah-roh | bank / financial institution | mi neda bankaro<br>I need a bank. |
 | **pagado** | pah-gah-doh | payment | mi neda pagado<br>I need a payment. |
 | **paketo** | pah-keh-toh | package / parcel | mi neda paketo<br>I need a package. |
 | **asekuro** | ah-seh-koo-roh | insurance | mi neda asekuro<br>I need insurance. |
 | **dokumento** | doh-koo-mehn-toh | document | mi neda dokumento<br>I need a document. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **lisenso** | lee-sehn-soh | license / permit | mi neda lisenso<br>I need a license. |
 | **transporto** | trahn-spohr-toh | transport | mi neda transporto<br>I need transportation. |
-| **moneta** | moh-neh-tah | money | mi teni moneta<br>I hold money |
-| **kompra** | kohm-prah | buy | mi kompra pano kon moneta<br>I buy bread with money |
-| **venda** | vehn-dah | sell | ta venda fruta en merkato<br>they sell fruit at the market |
 
 **You want to cancel a reservation. Which word names the booking itself?**
 
@@ -419,14 +473,28 @@ I want to book, please · what is the price? · can I cancel? · I must pay now
 
 </details>
 
+### Practice together · The wrong booking
+
+Choose whether a traveler needs to make or cancel a hotel reservation. Play the desk clerk.
+
+<details><summary>One possible turn</summary>
+
+`mi neda kansela rezervo.`  I need to cancel a reservation.
+
+</details>
+
+**Switch roles**  Change the request. Ask the clerk to restate the task before anything happens.
+
+**Listen for meaning**  The clerk can distinguish the action from the booking itself.
+
 **Return to an earlier word**
 
-- Say what it means — `komputa` · `telefona` · `reta`
-- Cover the word and recall it from the gloss — time · week · month
+- Say what it means — `kontanto` · `labori` · `komputa`
+- Cover the word and recall it from the gloss — month · year · for / during (a span of time)
 
 <details><summary>One possible set</summary>
 
-tempo · semana · mensa
+mensa · anua · durante
 
 </details>
 
@@ -464,6 +532,11 @@ You learned sezoni (season) on Day 32. Now you name the seasons themselves — s
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **sekino** | seh-kee-noh | dry season | sekino esi varma e seka<br>dry season is hot and dry |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **pluvino** | ploo-vee-noh | rainy season | pluvino dona akwa<br>rainy season gives water |
 | **rapida** | rah-pee-dah | fast / quick | tempo esi rapida en estino<br>time is fast in summer |
 | **lenta** | lehn-tah | slow | tempo esi lenta en hiverno<br>time is slow in winter |
@@ -500,24 +573,36 @@ I love spring more than winter · summer is the hottest · in autumn I feel calm
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **kolego**° | koh-leh-goh | colleague | mi senda mesaja a kolego<br>I send a message to a colleague |
 
-**Return to an earlier word**
+### Practice together · Seasonal travel
 
-- Say what it means — `preka` · `rezerva` · `kontrato`
-- Cover the word and recall it from the gloss — clearly / of course · well (filler) · so / then
+Choose the wet or dry season and a destination. Give the partner just one clue at a time.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-klaro · beno · enton
+`mi anda a sita en pluvino.`  I go to the city in the rainy season.
 
 </details>
 
-- Use it in another situation — `kuri` · `nada` · `salta`
+**Switch roles**  Keep the season. Change the destination and check it.
+
+**Listen for meaning**  The listener identifies the season independently of the place.
+
+**Return to an earlier word**
+
+- Say what it means — `preka` · `rezerva` · `kontrato`
+- Cover the word and recall it from the gloss — seriously · look / see (discourse) · alright / okay
+
+<details><summary>One possible set</summary>
+
+serio · mira · bweno
+
+</details>
+
+- Use it in another situation — `salta` · `flugi` · `mota`
 
 ## Day 41 · The Depth
 
@@ -553,6 +638,11 @@ Foundation gave you basic emotions — hapi, trisa, ira, kalma. Now you explore 
 | **foka** | foh-kah | focused | mi esi foka kwando mi skrivi<br>I am focused when I write |
 | **distra** | dees-trah | distracted | mi esi distra en ofisa<br>I am distracted in the office |
 | **tensa** | tehn-sah | tense / stressed | mi no devri esi tensa<br>I should not be tense |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **sabar** | sah-bahr | patient / patience | tu debe esi sabar<br>you must be patient |
 
 **Emotional nuance**
@@ -587,29 +677,40 @@ I feel more inspired in the morning · I am too tense, I need to be calmer · ac
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **trauma** | trah-oo-mah | trauma | mi senti trauma en kora<br>I feel trauma in the heart. |
-| **atenda** | ah-tehn-dah | wait / pause / hold | mi atenda ami di mi<br>I wait for my friend |
 | **reakta** | reh-ahk-tah | post-stressor activation state | mi senti reakta e mi voli atenda<br>I feel activated and I want to wait |
 | **evada** | eh-vah-dah | avoid / avoidance | mi evada merkato<br>I avoid the market |
 | **defensa** | deh-fehn-sah | defense / defensive pattern | mi senti defensa en kora<br>I feel defensive in the heart. |
 | **neado** | neh-ah-doh | denial / refusal-to-see (as inner-work state) | mi senti neado en kora<br>I feel denial in the heart. |
 
-**Return to an earlier word**
+### Practice together · Time to pause
 
-- Say what it means — `verino` · `estino` · `otunio`
-- Cover the word and recall it from the gloss — decide · believe · prove
+One speaker needs a pause in a story. Ask the other to wait, then choose when to resume.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-deside · kreda · prova
+`mi no esi foka. plisa, tu atenda.`  I am not focused. Please wait.
 
 </details>
 
-- Use it in another situation — `amora` · `spera` · `kontenta`
+**Switch roles**  Wait for a new invitation. Then switch who asks for a pause.
+
+**Listen for meaning**  The partner waits and checks readiness before continuing.
+
+**Return to an earlier word**
+
+- Say what it means — `kolego` · `verino` · `estino`
+- Cover the word and recall it from the gloss — prove · doubt · pay
+
+<details><summary>One possible set</summary>
+
+prova · duba · lipa
+
+</details>
+
+- Use it in another situation — `libre` · `kura` · `sola`
 
 ## Day 42 · The Checkpoint
 
@@ -674,6 +775,20 @@ Hello, friend! How do you feel today? I am inspired because spring is coming. I 
 **B. mi joka e riso kwando mi esi kon amili**  Amili means family. Ami means friend. Kwando joins the two parts of the sentence.
 
 </details>
+
+### Practice together · Checkpoint · Two different plans
+
+A guest sends one plan in a message and changes it later. Retell the original and the revision.
+
+<details><summary>One possible turn</summary>
+
+`ante, mi voli rezerva. nau mi voli kansela rezervo.`  Earlier I wanted to book. Now I want to cancel the reservation.
+
+</details>
+
+**Switch roles**  Ask what changed and whose request is current. Confirm it in your own words.
+
+**Listen for meaning**  Both can distinguish the current request from the superseded one.
 
 [Read the Day 42 story with a partner](../READERS.md).
 

@@ -1,10 +1,10 @@
 {
   "version": "auma-readers-v3",
-  "canonVersion": "canon-v19-candidate",
+  "canonVersion": "canon-v19",
   "exportDate": "2026-12-15",
   "source": "v17.0/auma-readers-v2.json",
-  "status": "candidate-not-locked",
-  "note": "Read each story after the final card of its day. The six inherited stories keep their IDs and levels. R7 and R8 are new and use v18 candidate words. Candidate terms are listed in candidateTokens. Compare each reply by its meaning. Follow-up prompts invite discussion and have no automatic pass mark. Changes use one-based line numbers from the inherited story.",
+  "status": "locked",
+  "note": "Read each story after the final card of its day. The six inherited stories keep their IDs and levels. R7 and R8 are new. Each reader lists words first proposed in v18 and adopted in v19 under v18Additions. Compare each reply by its meaning. Follow-up prompts invite discussion and have no automatic pass mark. Changes use one-based line numbers from the inherited story.",
   "readers": [
     {
       "id": "r1",
@@ -81,7 +81,7 @@
           "reason": "Answer the question about well-being."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     },
     {
       "id": "r2",
@@ -163,7 +163,7 @@
           "reason": "Use the registered group pronoun for the two animals. Ta would cue a single person."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     },
     {
       "id": "r7",
@@ -233,7 +233,7 @@
         "sense.repair"
       ],
       "changes": [],
-      "candidateTokens": [
+      "v18Additions": [
         "apela",
         "apuda",
         "intrada",
@@ -241,7 +241,7 @@
         "ripeta",
         "sejo"
       ],
-      "newIn": "v19-candidate"
+      "newIn": "canon-v19"
     },
     {
       "id": "r3",
@@ -324,7 +324,7 @@
           "reason": "Keep the pointer iti visible in the English line."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     },
     {
       "id": "r8",
@@ -395,12 +395,12 @@
         "sense.transfer"
       ],
       "changes": [],
-      "candidateTokens": [
+      "v18Additions": [
         "apela",
         "ekipo",
         "kolego"
       ],
-      "newIn": "v19-candidate"
+      "newIn": "canon-v19"
     },
     {
       "id": "r4",
@@ -486,7 +486,7 @@
           "reason": "Pos marks a later event. Soon would add a claim about the length of the wait."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     },
     {
       "id": "r5",
@@ -582,7 +582,7 @@
           "reason": "An explicit recurring time makes the habitual reading of abi clear."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     },
     {
       "id": "r6",
@@ -699,7 +699,7 @@
           "reason": "Keep the last image of beginning again and give the verb rekina a collective subject."
         }
       ],
-      "candidateTokens": []
+      "v18Additions": []
     }
   ]
 }

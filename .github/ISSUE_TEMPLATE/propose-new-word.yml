@@ -7,8 +7,8 @@ body:
     attributes:
       value: |
         A word is not AUMA until it is in the canon. Proposals move through the garden:
-        `community_garden` → `candidate` → `accepted_canon` — see [GOVERNANCE](../blob/main/docs/GOVERNANCE.md)
-        for the promotion gates. Check the [DICTIONARY](../blob/main/docs/DICTIONARY.md) first: the gap
+        `community_garden` → `candidate` → `accepted_canon` — see [GOVERNANCE](https://github.com/aumara-xyz/auma-language/blob/main/docs/GOVERNANCE.md)
+        for the promotion gates. Check the [DICTIONARY](https://github.com/aumara-xyz/auma-language/blob/main/v19.0/DICTIONARY.md) first: the gap
         must be real, and not better handled by a transparent compound.
   - type: input
     id: token

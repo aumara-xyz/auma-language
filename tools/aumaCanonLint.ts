@@ -12,13 +12,16 @@
 
 import { readFileSync } from 'fs';
 
-const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'v17.0/auma-canon-v17.json';
+const defaultPath = 'v19.0/auma-canon-v19.json';
+const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? defaultPath;
 const canon = JSON.parse(readFileSync(path, 'utf8'));
+const v19 = canon.version === 'canon-v19';
 const V: any[] = canon.vocab;
 const L: Record<string, any[]> = canon.lessons;
 
 const errors: string[] = [];
 const warnings: string[] = [];
+if (path === defaultPath && !v19) errors.push('active canon version must be canon-v19');
 
 // Tokens that are legitimate outside the lexicon: the language's own name in
 // metatext, and paralinguistic sound tokens (see pronunciationPolicy).
@@ -119,11 +122,20 @@ for (const day of canon.journey ?? []) {
 // and no deprecated forms. The corpus must never outrun the curriculum.
 {
   let readers: any = null;
-  for (const name of ['auma-readers-v2.json', 'readers-v1.json', 'auma-readers-v1.json']) {
+  // V19 requires its own complete corpus. Preserve the historical optional lookup.
+  const names = v19 ? ['readers-v3.json'] : ['auma-readers-v2.json', 'readers-v1.json', 'auma-readers-v1.json'];
+  for (const name of names) {
     try { readers = JSON.parse(readFileSync(path.replace(/[^/\\]+$/, name), 'utf8')); break; } catch { /* optional */ }
   }
-  if (readers?.readers) {
+  if (v19 && (!Array.isArray(readers?.readers) || readers.readers.length !== 8 || readers.canonVersion !== canon.version)) {
+    errors.push('expected readers-v3.json with eight readers for canon-v19');
+  }
+  if (Array.isArray(readers?.readers)) {
     for (const r of readers.readers) {
+      if (v19 && (!Array.isArray(r.lines) || !r.lines.length || !Number.isInteger(r.maxDay))) {
+        errors.push(`reader ${r.id}: expected lines and integer maxDay`);
+        continue;
+      }
       if (!(r.maxDay >= 1 && r.maxDay <= 84)) errors.push(`reader ${r.id}: bad maxDay ${r.maxDay}`);
       for (let li = 0; li < (r.lines ?? []).length; li++) {
         const line = r.lines[li];
@@ -136,7 +148,8 @@ for (const day of canon.journey ?? []) {
         }
       }
     }
-    warnings.push(`readers: validated ${readers.readers.length} graded readers against their day gates`);
+    if (v19) console.log(`readers: checked ${readers.readers.length} graded readers against their day gates`);
+    else warnings.push(`readers: validated ${readers.readers.length} graded readers against their day gates`);
   }
 }
 
@@ -160,8 +173,8 @@ for (const day of canon.journey ?? []) {
   warnings.push(`confusability: ${close} near-homophone pairs introduced within 2 days of each other (design metric, not a failure)`);
 }
 
-// ---- v17 additional structural gates (not a complete language parser) ----------
-if (canon.version === 'canon-v17') {
+// ---- v17 and v19 additional structural gates (not a complete language parser) ----------
+if (canon.version === 'canon-v17' || v19) {
   const normalized = new Map<string, string>();
   for (const v of V) {
     const key = v.token.normalize('NFKC').toLowerCase().trim();
@@ -176,7 +189,7 @@ if (canon.version === 'canon-v17') {
       if (v && s.pronunciation !== v.pronunciation) errors.push(`day ${d}: card/vocab pronunciation mismatch: ${s.word}`);
     }
     if (s.type === 'quiz' && !Number.isInteger(s.correctIndex)) errors.push(`day ${d}: correctIndex must be integer`);
-    if (s.type === 'quiz' && new Set(s.options).size !== s.options.length) errors.push(`day ${d}: duplicate quiz options`);
+    if (s.type === 'quiz' && Array.isArray(s.options) && new Set(s.options).size !== s.options.length) errors.push(`day ${d}: duplicate quiz options`);
   });
   if (V.find(v => v.token === '-iva')?.pronunciation !== 'ee-vah') errors.push('passive -iva pronunciation must reflect /v/: ee-vah');
 }

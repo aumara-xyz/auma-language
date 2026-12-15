@@ -17,7 +17,8 @@ class Course(unittest.TestCase):
         cls.p=cls.c['practice_v19']
 
     def step(self,d,i):
-        return self.c['lessons'][str(d)][self.m['oldToNew'][str(d)][i]]
+        day,index=self.m['oldToNew'][str(d)][i]
+        return self.c['lessons'][str(day)][index]
 
     def test_repeatable_outputs(self):
         for k,v in build.outputs().items():
@@ -25,8 +26,9 @@ class Course(unittest.TestCase):
 
     def test_old_grammar_and_all_lexemes_retained(self):
         self.assertEqual(len(self.c['vocab']),1086)
-        self.assertEqual(sum(a!=b for a,b in zip(build.CANON['vocab'],self.c['vocab'])),9)
-        self.assertEqual(sum(x['canonStatus']=='candidate' for x in self.c['vocab']),138)
+        self.assertEqual(sum(a['pronunciation']!=b['pronunciation'] for a,b in zip(build.CANON['vocab'],self.c['vocab'])),9)
+        self.assertEqual(sum(x['v18Status']=='candidate' for x in self.c['vocab']),138)
+        self.assertTrue(all(x['canonStatus']=='canon' for x in self.c['vocab']))
         damaged=copy.deepcopy(self.c)
         next(x for x in damaged['vocab'] if x['token']=='kira')['translation']='want'
         with self.assertRaisesRegex(ValueError,'Lexical drift'):
@@ -72,7 +74,7 @@ class Course(unittest.TestCase):
         all_reviews=[r for d in range(1,106) for r in coach.review(d,True)]
         self.assertEqual(len(all_reviews),2952)
         uses=Counter(r['entry']['token'] for r in all_reviews)
-        self.assertTrue(all(uses[t]==3 for t,x in coach.V.items() if x['canonStatus']=='candidate'))
+        self.assertTrue(all(uses[t]==3 for t,x in coach.V.items() if x['v18Status']=='candidate'))
         self.assertTrue(all(uses[t]==0 for t,x in coach.V.items() if x['teachingMode']!='card'))
         self.assertNotIn('feka',[i['entry']['token'] for i in coach.review(83)])
         self.assertIn('adita',[i['entry']['token'] for i in coach.review(83)])
@@ -81,8 +83,9 @@ class Course(unittest.TestCase):
         self.assertEqual(coach.review(105),[]) # No new word cards on day 84.
 
     def test_damaged_future_words_rejected(self):
+        self.assertIn('fura',build.eligible('mi fura kani',coach.V,9))
         with self.assertRaisesRegex(ValueError,'Too early'):
-            build.eligible('mi fura kani',coach.V,58)
+            build.eligible('mi fura kani',coach.V,8)
         with self.assertRaisesRegex(ValueError,'Too early'):
             build.eligible('a mi',coach.V,1)
         with self.assertRaisesRegex(ValueError,'Unregistered'):

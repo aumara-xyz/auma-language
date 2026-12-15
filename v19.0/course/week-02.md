@@ -1,20 +1,22 @@
 # Auma • Week 2
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 8 · The Place
 
 Locations and prepositions — where things are and where you go.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Place**
 
 At the house or on the way there? Today you will tell a friend where you are and where you want to go.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`en` in / at · `tomo` house / building · `anda` walk / go · `a` to (direction)
 
 mi esi en tomo · mi anda a tomo
 
@@ -24,7 +26,9 @@ I am in the house · I walk to the house
 
 Use en for a location and a for a destination. With dona, a can mark the person receiving something.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`en` in / at · `tomo` house / building · `anda` walk / go · `a` to (direction)
 
 mi esi en tomo · mi anda a tomo · mi dona pano a tu
 
@@ -64,7 +68,7 @@ I am in the house · I want to go to the market · please, come to the house
 
 </details>
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -118,34 +122,49 @@ are you in the house? · my house · is the cafe good?
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **bileto** | bee-leh-toh | ticket | dona bileto a mi plisa<br>give me a ticket, please |
-| **pasporto** | pahs-pohr-toh | passport | mi voli pasporto<br>I want a passport |
-| **hotelo** | hoh-teh-loh | hotel | mi voli hotelo<br>I want a hotel |
-| **taksi** | tahk-see | taxi | mi voli taksi<br>I want a taxi |
 | **maparo** | mah-pah-roh | map / map set | dona maparo a mi plisa<br>give me a map, please |
 | **adreso** | ahd-reh-soh | address | dona adreso a mi plisa<br>give me the address, please |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **arivada**° | ah-ree-vah-dah | arrive | mi arivada<br>I arrive |
 | **benzina**° | behn-zee-nah | petrol / gasoline | iti esi benzina<br>this is petrol |
+| **ketu** | keh-too | where | ketu tu anda?<br>where do you walk? |
+
+**Ask for a destination**
+
+Ketu asks where. Change the place while leaving the question alone.
+
+ketu tu anda? · mi anda a merkato.
+
+Where are you walking? · I’m walking to the market.
+
+### Practice together · On the way
+
+Choose two places. Say where your traveler is and where they are going.
+
+<details><summary>One possible turn</summary>
+
+`mi esi en hotelo. mi anda a merkato.`  I am at the hotel. I am going to the market.
+
+</details>
+
+**Switch roles**  Reverse the route. Ask if your partner is at the new destination.
+
+**Listen for meaning**  The listener distinguishes a destination from a current location.
 
 **Return to an earlier word**
 
 - Say what it means — `adio` · `ami` · `ama`
-- Cover the word and recall it from the gloss — I / me · you · they / that person
+- Cover the word and recall it from the gloss — they / that person · am / is / are · good
 
 <details><summary>One possible set</summary>
 
-mi · tu · ta
+ta · esi · bona
 
 </details>
 
 
 ## Day 9 · The Time
 
-Now, before, after, yesterday, and always — when things happen.
+Place events in the past, present or future.
 
 ### Set 1 of 2
 
@@ -153,7 +172,9 @@ Now, before, after, yesterday, and always — when things happen.
 
 When do you feel happy? Compare hodi and nau in the same sentence. An expression like hodi may come first or last. Listen for a different pattern with frequency words later today.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nau` now
 
 mi esi hapi hodi → mi esi hapi nau
 
@@ -263,14 +284,41 @@ today I feel happy · are you in the house now? · yesterday I was at the market
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **pasa** | pah-sah | past / ago | mi pasa kani.<br>I ate. |
+| **fura** | foo-rah | future / ahead | mi fura kani.<br>I will eat. |
+
+**Then, now, later**
+
+Pasa places the action in the past. Fura places it in the future. A time word can locate the event without either marker.
+
+mi pasa kani. · mi kani nau. · mi fura kani. · doma mi kani.
+
+I ate. · I eat now. · I will eat. · I eat tomorrow.
+
+### Practice together · At the station
+
+Choose whether a traveler is on the bus already. Let your partner check.
+
+<details><summary>One possible turn</summary>
+
+`ka tu suda esi en buso?`  Are you already on the bus?
+
+</details>
+
+**Switch roles**  Change the vehicle and give an answer that locates the traveler now.
+
+**Listen for meaning**  A destination or a ticket alone does not establish that someone is aboard.
+
 **Return to an earlier word**
 
-- Say what it means — `en` · `a` · `anda`
-- Cover the word and recall it from the gloss — zero · one · two
+- Say what it means — `arivada` · `benzina` · `en`
+- Cover the word and recall it from the gloss — three · four · five
 
 <details><summary>One possible set</summary>
 
-nula · un · du
+tri · fo · han
 
 </details>
 
@@ -285,7 +333,9 @@ Walk, sleep, cook, read, write — verbs for daily life.
 
 You already know several verbs: esi (am/is/are), senti (feel), voli (want), dona (give), beni (come), kani (eat), beva (drink), parla (speak), and anda (walk/go). Today you add more verbs of daily life. Remember — Auma verbs never change form. The same word works for every person.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`domi` sleep · `koka` cook
 
 mi voli → mi domi · mi kani → mi koka
 
@@ -326,6 +376,11 @@ I walk to the park in the morning · I sleep in the house at night · you go to 
 | **legi** | leh-ghee | read | tu legi sera<br>you read in the evening |
 | **toka** | toh-kah | touch | mi toka pano<br>I touch bread |
 | **vela** | veh-lah | watch / see | mi vela tu<br>I see you |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **manea** | mah-neh-ah | stay / remain | mi manea en tomo<br>I stay in the house |
 
 **A daily routine**
@@ -380,8 +435,6 @@ I do not sleep · do you want to cook? · I do not want to cook
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **emerjensa**° | eh-mehr-jehn-sah | emergency | iti esi emerjensa<br>this is an emergency |
@@ -391,21 +444,35 @@ I do not sleep · do you want to cook? · I do not want to cook
 | **konduka**° | kohn-doo-kah | drive a vehicle | mi konduka buso<br>I drive a bus |
 | **bagajo**° | bah-gah-joh | luggage / baggage | bagajo di mi esi en hotelo<br>my luggage is at the hotel |
 
+### Practice together · Two things to pack
+
+Imagine a towel and a bag. Tell your partner which one you see in the hotel.
+
+<details><summary>One possible turn</summary>
+
+`mi vela tualo en hotelo.`  I see a towel at the hotel.
+
+</details>
+
+**Switch roles**  Choose the other object or a different place. Ask for a readback.
+
+**Listen for meaning**  The listener identifies the visible object without assuming the other is lost.
+
 **Return to an earlier word**
 
-- Say what it means — `nau` · `ante` · `pos`
-- Cover the word and recall it from the gloss — we (exclusive) · we (inclusive) · you all
+- Say what it means — `sapone` · `vindelo` · `buso`
+- Cover the word and recall it from the gloss — they (plural) · of / possessive · name
 
 <details><summary>One possible set</summary>
 
-mili · we · tuli
+tali · di · noma
 
 </details>
 
 
 ## Day 11 · The Link
 
-And, or, but, because, if — connecting your thoughts.
+Give a reason and tell a partner when you don’t know.
 
 ### Set 1 of 2
 
@@ -413,7 +480,9 @@ And, or, but, because, if — connecting your thoughts.
 
 You can build many sentences now — but they stand alone. Today you learn the words that link thoughts together. Connectors let you combine ideas, give reasons, and express choices. These small words unlock complex expression.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`e` and
 
 mi esi hapi · tu esi hapi → mi esi hapi e tu esi hapi
 
@@ -454,7 +523,7 @@ water and bread · I go home and you go to the market
 
 **Giving reasons with porke**
 
-Give the statement first, then porke, then its reason. Try changing only the reason. The question word for asking why comes on Day 29.
+Give a statement, add porke and give its reason. Try a different reason. At the end of today you can ask for a reason, too.
 
 mi esi trisa porke mi esi lasa · mi esi trisa porke tu no esi en tomo
 
@@ -476,7 +545,6 @@ I feel that you are good · the friend who gives bread is good · the house that
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **anke** | ahn-keh | also / too | mi anke esi hapi<br>I am also happy |
-| **komprende** | kohm-prehn-deh | understand | mi komprende tu<br>I understand you |
 
 **Complex thoughts from simple pieces**
 
@@ -522,11 +590,14 @@ if you are sad, I am sad too · I am tired but I am happy · I am happy because 
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **objeto**° | ohb-jeh-toh | thing / object | iti esi objeto pika<br>this is a small object |
+
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **objeto**° | ohb-jeh-toh | thing / object | iti esi objeto pika<br>this is a small object |
 | **tuse**° | too-seh | cough | mi tuse<br>I cough |
 | **ambulansa**° | ahm-boo-lahn-sah | ambulance | mi vela ambulansa<br>I see an ambulance |
 | **klefa**° | kleh-fah | key (for a physical lock) | klefa di mi esi en tomo<br>my key is in the house |
@@ -544,6 +615,33 @@ if you are sad, I am sad too · I am tired but I am happy · I am happy because 
 **C. mi no voli iti**  No negates voli. Saying you do not understand asks for a different kind of response.
 
 </details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **keno** | keh-noh | why | keno tu esi trisa?<br>why are you sad? |
+| **sabe** | sah-beh | know | mi sabe ke tu esi en tomo<br>I know that you are at home. |
+
+**Do you need an explanation or a repeat?**
+
+Keno asks why. Porke introduces the reason. Separate an unknown answer from a question you did not understand.
+
+keno tu esi trisa? · mi esi trisa porke mi esi lasa. · mi no sabe. · mi no komprende.
+
+Why are you sad? · I am sad because I am tired. · I don’t know. · I don’t understand.
+
+### Practice together · The missed word
+
+Say a sentence about a key or a lamp. Your partner pretends one word was unclear.
+
+<details><summary>One possible turn</summary>
+
+`mi no komprende. ka tu voli klefa?`  I do not understand. Do you want a key?
+
+</details>
+
+**Switch roles**  Guess the other object. Resolve the mismatch before acting.
+
+**Listen for meaning**  A guess about the word is a question. The original speaker confirms or repairs it.
 
 ### Take the other part
 
@@ -566,12 +664,12 @@ Listen for two facts. The hotel is ruled out and the market is the present locat
 
 **Return to an earlier word**
 
-- Say what it means — `domi` · `lava` · `koka`
-- Cover the word and recall it from the gloss — happy · sad · serene / at peace
+- Say what it means — `emerjensa` · `derma` · `tualo`
+- Cover the word and recall it from the gloss — angry · tired · sorry
 
 <details><summary>One possible set</summary>
 
-hapi · trisa · sereni
+ira · lasa · sori
 
 </details>
 
@@ -586,7 +684,9 @@ Earth, sky, moon, stars — the natural world around you.
 
 You have been describing yourself, your feelings, and the places you go. Today the view opens wide — you learn the words for the natural world around you. These are nouns, and they work exactly like tomo and merkato. Use them with esi, en, a, and di.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`luna` moon · `sielo` sky
 
 mi esi en tomo → luna esi en sielo
 
@@ -602,7 +702,9 @@ I am in the house → the moon is in the sky
 
 Nature words slot into every pattern you already know. Use en for where they are. Use di for what belongs to whom. Use ka to ask about them. The grammar never changes.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`stela` star
 
 luna esi en sielo · ka stela esi en sielo? · tera di mili
 
@@ -629,6 +731,11 @@ the moon is in the sky · are the stars in the sky? · our earth
 | --- | --- | --- | --- |
 | **mara** | mah-rah | sea / ocean | mara esi bona<br>the sea is good |
 | **rivo** | ree-voh | river | mi anda a rivo<br>I walk to the river |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **monta** | mohn-tah | mountain | monta esi bona<br>the mountain is good |
 
 **Describing the world around you**
@@ -675,8 +782,6 @@ I walk to the mountain in the morning · I feel calm at the sea · the tree is o
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **doktoro**° | dohk-toh-roh | doctor (medical practitioner) | ka tu esi doktoro?<br>are you a doctor? |
@@ -698,14 +803,28 @@ I walk to the mountain in the morning · I feel calm at the sea · the tree is o
 
 </details>
 
+### Practice together · A place to look
+
+Choose a river or the sea. Describe one more thing in the imaginary scene.
+
+<details><summary>One possible turn</summary>
+
+`mi vela rivo e monta.`  I see a river and a mountain.
+
+</details>
+
+**Switch roles**  Change one feature. Let the listener name what stayed the same.
+
+**Listen for meaning**  The listener distinguishes the water feature from the mountain.
+
 **Return to an earlier word**
 
-- Say what it means — `e` · `o` · `pero`
-- Cover the word and recall it from the gloss — want / wish · please · water
+- Say what it means — `objeto` · `tuse` · `ambulansa`
+- Cover the word and recall it from the gloss — eat · drink · give
 
 <details><summary>One possible set</summary>
 
-voli · plisa · akwa
+kani · beva · dona
 
 </details>
 
@@ -720,7 +839,9 @@ Body, heart, hand, head — naming yourself from inside out.
 
 You can talk about the world, places, time, and feelings. Now you learn the words for your own body. Body parts are nouns — they combine with di (possessive) and esi just like everything else you know. Today you also learn a pain word and a healing verb.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`kapo` head · `mano` hand · `kora` heart
 
 kapo di mi · mano di tu · kora di mili
 
@@ -735,7 +856,9 @@ my head · your hand · our heart
 
 Use the possessive di from Day 3 to say whose body part it is. The pattern is always: body part + di + person. You already know this — it works just like tomo di mi (my house) or noma di tu (your name).
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`mano` hand · `kora` heart
 
 kapo di mi · mano di tu · kora di ta
 
@@ -822,7 +945,6 @@ I feel pain in my body but I want to heal · my heart is calm because I am in th
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **sensado** | sehn-sah-doh | felt sensation / body-sense | mi senti sensado en mano<br>I feel a sensation in my hand |
-| **aida** | ah-ee-dah | help / aid | mi aida ami di mi<br>I help my friend |
 | **nursa**° | noor-sah | nurse (health professional) | nursa esi en hospitalo<br>the nurse is in the hospital |
 | **enferma**° | ehn-fehr-mah | sick / ill | mi esi enferma<br>I am sick |
 | **lesiona**° | leh-see-oh-nah | physical wound / injury | iti esi lesiona<br>this is a physical injury |
@@ -842,14 +964,28 @@ I feel pain in my body but I want to heal · my heart is calm because I am in th
 
 </details>
 
+### Practice together · Offer a seat
+
+Play a visitor who wants a chair, water or neither. A host offers one at a time.
+
+<details><summary>One possible turn</summary>
+
+`ka tu voli sejo?`  Do you want a chair?
+
+</details>
+
+**Switch roles**  Be the visitor. If the offer misses, ask for what you want.
+
+**Listen for meaning**  One accepted offer does not settle the second choice.
+
 **Return to an earlier word**
 
-- Say what it means — `tera` · `sielo` · `luna`
-- Cover the word and recall it from the gloss — day · today · tomorrow
+- Say what it means — `doktoro` · `hospitalo` · `vulnera`
+- Cover the word and recall it from the gloss — morning · evening · when (question)
 
 <details><summary>One possible set</summary>
 
-dina · hodi · doma
+matina · sera · kemo
 
 </details>
 
@@ -998,6 +1134,20 @@ gratao. mi esi kalma e bona. kora di mi esi bona. adio, ami.
 
 Thank you. I am calm and good. My heart is good. Goodbye, friend.
 
+### Practice together · Checkpoint · A changed meeting
+
+Plan a meeting at the hotel. Change the place or the day without announcing which detail changed.
+
+<details><summary>One possible turn</summary>
+
+`hodi mi no esi en hotelo. mi esi en kafe.`  Today I am not at the hotel. I am at the café.
+
+</details>
+
+**Switch roles**  Ask a yes/no question about the updated meeting. Wait for confirmation.
+
+**Listen for meaning**  Both people recover the same place and day, even after a correction.
+
 ### Take the other part
 
 A visitor looks uncomfortable. Check a guess about the pain and let the visitor choose the help.
@@ -1021,12 +1171,12 @@ The listener should be able to put the chair aside and bring the blanket. Sejo n
 
 **Return to an earlier word**
 
-- Say what it means — `korpo` · `kapo` · `kora`
-- Cover the word and recall it from the gloss — goodbye · friend · love (verb/noun)
+- Say what it means — `nursa` · `enferma` · `lesiona`
+- Cover the word and recall it from the gloss — welcome / come · speak / talk (the activity) · respect
 
 <details><summary>One possible set</summary>
 
-adio · ami · ama
+beni · parla · respeta
 
 </details>
 

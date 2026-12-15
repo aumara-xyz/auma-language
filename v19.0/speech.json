@@ -1,5 +1,6 @@
 {
-  "version": "v19-candidate",
+  "version": "v19",
+  "status": "locked",
   "baseSha256": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
   "guide": "Broad segments per letter. ɾ also allows clear r. Hyphens are silent. No stress inferred. Null means expressive. Read SPEECH.md before using.",
   "repairs": [
@@ -496,7 +497,7 @@
   ],
   "pilot": {
     "status": "proposed, no listener data",
-    "candidateWords": [
+    "v18Additions": [
       "kontanto",
       "nursa",
       "salvara"
@@ -522,7 +523,7 @@
       },
       {
         "id": "money",
-        "day": 57,
+        "day": 38,
         "first": true,
         "a": "kontanto",
         "glossA": "cash",
@@ -531,7 +532,7 @@
       },
       {
         "id": "choice",
-        "day": 57,
+        "day": 50,
         "first": true,
         "a": "konsensa",
         "glossA": "shared agreement",
@@ -585,7 +586,7 @@
       },
       {
         "id": "question",
-        "day": 29,
+        "day": 11,
         "first": false,
         "a": "kemo",
         "glossA": "when?",
@@ -631,7 +632,7 @@
     ],
     "askForContext": [
       {
-        "day": 57,
+        "day": 23,
         "readings": [
           "konsento",
           "kon sento"

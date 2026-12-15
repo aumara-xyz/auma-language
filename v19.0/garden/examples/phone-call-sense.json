@@ -3,7 +3,7 @@
   "revision": 1,
   "previousSha256": null,
   "meaningId": "phone-call-event",
-  "baseSha256": "d202bb90de0d45a57a370529f6e945a9e080d712bdbea27b8b07c6bd2005fdf2",
+  "baseSha256": "b0ea69bcaf0de6d499b35f1dc4807455a46e19c5d2b1cbf52882b2b830fbc88c",
   "sourceGroups": [
     "G065"
   ],
@@ -12,9 +12,9 @@
   "proposedToken": "apela",
   "intendedMeaning": "one phone call as an event",
   "partOfSpeech": "noun",
-  "reason": "The v18 candidate verb names calling someone. Can listeners recognize an event in subject position without inferring a new conversion rule?",
-  "etymology": "Experimental noun reading of the proposed verb apela. The verb itself still needs review.",
-  "collisionCheck": "telefona names the device. The candidate verb apela covers calling by voice as well. Ask whether the new examples suggest a shout, a device, or a phone conversation.",
+  "reason": "The v19 verb names calling someone. Can listeners recognize an event in subject position without inferring a new conversion rule?",
+  "etymology": "Experimental noun reading of the registered verb apela. Only the noun is under review.",
+  "collisionCheck": "telefona names the device. The verb apela covers calling by voice as well. Ask whether the new examples suggest a shout, a device, or a phone conversation.",
   "pronunciation": "ah-peh-lah",
   "introducedDayRecommendation": 74,
   "exampleSentences": [

@@ -1,6 +1,6 @@
 # When two answers fit
 
-**Auma v19 candidate · a field guide for teachers and contributors**
+**Auma v19 · a field guide for teachers and contributors**
 
 “Can you translate *our children are happy*?” Try saying it to your co-parent. Then turn to a visitor who just arrived. In English the sentence stays the same. In Auma one word can change.
 
@@ -9,7 +9,7 @@
 | Someone included in “our” | `sinali di we esi hapi` | You are part of the group I mean. |
 | Someone outside that “our” | `sinali di mili esi hapi` | I am speaking about a different group that includes me. |
 
-The old Day 57 quiz offered both sentences and accepted only the first. The missing piece was in the prompt. Ask **“Does that include the person you’re speaking to?”** Then switch roles and let the listener explain who belongs.
+The v18 Day 57 quiz offered both sentences and accepted only the first. The missing piece was in the prompt. Ask **“Does that include the person you’re speaking to?”** Then switch roles and let the listener explain who belongs.
 
 ## Three ways to answer well
 
@@ -27,10 +27,10 @@ For a clarification, give credit for naming what is missing. The speaker may als
 
 | Situation | What goes wrong | Better practice |
 | --- | --- | --- |
-| A class sees `ami` and the plural pattern | Someone decodes `amili` as “friends”, reinforced by Day 42. | Look up the whole word first. `amili` means family. Compare `sina` and `sinali`, an actual registered pair. |
-| A speaker needs to book a place | Day 39 teaches the action `rezerva` but uses it for the booking itself. | Say `mi rezerva tomo` for booking a house and `mi kansela rezervo` for cancelling a reservation. A pair of words cannot establish a universal vowel-changing rule. |
+| A class sees `ami` and the plural pattern | Someone decodes `amili` as “friends”, reinforced by Day 42 in v18. | Look up the whole word first. `amili` means family. Compare `sina` and `sinali`, an actual registered pair. |
+| A speaker needs to book a place | Day 39 in v18 taught the action `rezerva` but used it for the booking itself. | Say `mi rezerva tomo` for booking a house and `mi kansela rezervo` for cancelling a reservation. A pair of words cannot establish a universal vowel-changing rule. |
 | A learner needs water | A teacher treats `akwa` as drinking water only, reserving `wata` for every lake and ocean. | Use `akwa` as a broad default. It flows and freezes in the course. The reader uses it around an island. `wata` names water as an element and appears with a lake. |
-| A visitor asks the price | Day 78 renders `brata` as free of charge. The same entry allows cheap. | Ask `ka preka esi nula?` for “Is the price zero?” |
+| A visitor asks the price | Day 78 in v18 rendered `brata` as free of charge. The same entry allows cheap. | Ask `ka preka esi nula?` for “Is the price zero?” |
 | A meeting reaches `konsensa` | A summary silently attributes individual consent to everyone. | Report the consensus. Seek a person’s own answer about the specific act. `konsento` means consent, `permisa` permission, and `kira` consciousness or living knowledge. |
 
 ### One sky, two speakers
@@ -43,7 +43,7 @@ Try the same exercise with a photograph of yesterday’s sky. Ask which moment t
 
 A reverse dictionary that returns the first match can quietly choose a meaning for the speaker. The test deliberately loses information. It splits each of the 1,086 English glosses on a spaced slash, lowercases each part, and removes any qualifier starting with a space and an opening parenthesis. It then collects distinct Auma entries by key.
 
-**71 keys point to multiple entries.** These include ordinary English ambiguities like May and may. They are a review queue, not a count of defective Auma words. The test misses synonyms written with different words and almost all sentence-level ambiguity.
+**71 keys point to multiple entries.** These include ordinary English ambiguities like May and may. Each one is a place to check the speaker’s meaning. The test misses synonyms written with different words and almost all sentence-level ambiguity.
 
 | Disposition | Keys | What a teacher should do |
 | --- | ---: | --- |
@@ -52,7 +52,7 @@ A reverse dictionary that returns the first match can quietly choose a meaning f
 | `hold` | 5 | Keep the entries. Seek paired examples for *below*, *courageous*, *destiny*, *fruit* and *strength* before inventing a difference. |
 | `profile` | 5 | Keep the undated technical extension separate from daily exercises. |
 
-The `reverseLookup` array in [senses.json](senses.json) gives a question or teaching note for each key. Use this array for teacher review. Always show the complete original gloss when teaching from the [v18 vocabulary](../v18.0/auma-canon-v18.json).
+The `reverseLookup` array in [senses.json](senses.json) gives a question or teaching note for each key. Use this array for teacher review. Always check the complete entry in the [v19 vocabulary](auma-canon-v19.json).
 
 ## How to test a proposed distinction
 
@@ -63,7 +63,7 @@ For listening, try `proba` (try) and `prova` (prove) in fresh sentences. Let a l
 ## Using the data
 
 - `id` names a teaching contrast. `tokens` point to full vocabulary records. A group can include multiple related senses and does not replace a dictionary entry.
-- `reviewAfterDay` is the latest inherited introduction day among the group’s target words and Auma examples. Review after that day’s material. Preserve recognition-only and pattern status. Check the learner’s actual exposure when importing progress.
+- `reviewAfterDay` uses the latest v18 introduction day among the group’s target words and Auma examples. This is a conservative review point because v19 introduces some words earlier. Preserve recognition-only and pattern status. Check the learner’s actual exposure when importing progress.
 - `check.mode` is `select`, `accept-any` or `clarify`. An empty answer list requests a human clarification exercise. Do not feed it into a forced-choice grader.
-- `evidence` points by zero-based JSON Pointer into frozen v18 lessons, the inherited grammar and [v17 readers](../v17.0/auma-readers-v2.json). Those passages may show a problem rather than endorse the proposed repair. The new examples are teaching proposals.
-- The deck includes candidate vocabulary. No form, definition, pronunciation or protected root is promoted by this guide. Coverage is selective and learner outcomes remain untested.
+- `evidence` points by zero-based JSON Pointer into frozen v18 lessons, the inherited grammar and [v17 readers](../v17.0/auma-readers-v2.json). Some passages illustrate older teaching errors. Use the v19 examples for current instruction.
+- The deck includes words adopted in v19 from the v18 candidate. The guide preserves registered meanings and protected roots. Coverage is selective and learner outcomes remain untested.

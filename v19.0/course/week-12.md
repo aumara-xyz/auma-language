@@ -1,8 +1,8 @@
 # Auma • Week 12
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 78 · The Action
 
@@ -101,17 +101,31 @@ what is the price? · is the price zero?
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Cheap or free?
 
-- Cover the word and recall it from the gloss — condition · change / transformation · mind / intellect
+A stall advertises cheap water. Ask whether the price is actually zero before making a choice.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-kondisio · kambio · mente
+`akwa esi brata. ka preka esi nula?`  The water is inexpensive. Is the price zero?
 
 </details>
 
-- Use it in another situation — `novio` · `nuri` · `alohi`
+**Switch roles**  Set a small positive price. Ask your partner to distinguish it from free.
+
+**Listen for meaning**  A low price and a zero price are separate possibilities.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — mind / intellect · passion / suffering · doubt (noun)
+
+<details><summary>One possible set</summary>
+
+mente · pasi · dubio
+
+</details>
+
+- Use it in another situation — `ekso` · `luma` · `amala`
 
 ## Day 79 · The Elements
 
@@ -208,18 +222,32 @@ arkoiris is rainbow, humida is humid, nebla is fog, snova is snow, torma is stor
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Along the coast
 
-- Say what it means — `beta` · `klosa` · `hana`
-- Cover the word and recall it from the gloss — brave / courageous · excited / enthusiastic · humble
+Describe an invented morning at the coast. Choose fog or wind, and say how you know.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-brani · enti · humi
+`nuna, nebla esi en kosta.`  I see fog on the coast.
 
 </details>
 
-- Use it in another situation — `solo` · `fin` · `sta`
+**Switch roles**  Retell the same event as a secondhand report. Keep the place.
+
+**Listen for meaning**  The phenomenon remains the same while the source changes.
+
+**Return to an earlier word**
+
+- Say what it means — `beta` · `klosa` · `hana`
+- Cover the word and recall it from the gloss — grateful · empty (emotionally) · anxious / nervous
+
+<details><summary>One possible set</summary>
+
+grata · vako · ansi
+
+</details>
+
+- Use it in another situation — `par` · `forsi` · `ambi`
 
 ## Day 80 · The Life Cycle
 
@@ -317,24 +345,38 @@ Kolori means color. Use it when speaking about color in general. The next cards 
 
 </details>
 
-**Return to an earlier word**
+### Practice together · The portrait clue
 
-- Say what it means — `fira` · `wenta` · `solar`
-- Cover the word and recall it from the gloss — clean / pure · soft / gentle · dark / dim
+Choose two colors for a fictional portrait. Describe the character’s hair and one object.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-limpa · mola · oska
+`peli di ta esi bruna. libro di ta esi orani.`  Their hair is brown. Their book is orange.
 
 </details>
 
-- Use it in another situation — `kokoa` · `nudi` · `nusi`
+**Switch roles**  Keep the book and change the hair. Let the listener correct the first portrait.
+
+**Listen for meaning**  Each color remains attached to the intended detail.
+
+**Return to an earlier word**
+
+- Say what it means — `fira` · `wenta` · `solar`
+- Cover the word and recall it from the gloss — soft / gentle · dark / dim · hard / tough
+
+<details><summary>One possible set</summary>
+
+mola · oska · dura
+
+</details>
+
+- Use it in another situation — `legu` · `risao` · `frutao`
 
 ## Day 81 · The Calendar
 
 Name the months and give an explicit future time.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Calendar**
 
@@ -351,21 +393,17 @@ You already know the names of the seven days. Name a month, describe one thing y
 
 Pasa marks past and fura marks future. In these patterns, place the time marker before suda or abi and leave the action unchanged. Compare what had already happened with what will already have happened.
 
-_Preview. Read with the glosses. No recall expected yet._
-
 mi pasa suda kani · mi fura suda kani · mi fura suda termina
 
 I had already eaten · I will have eaten · I will have finished
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **fura** | foo-rah | future / ahead | mi fura lero plu<br>I will learn more (future) |
 
 **The twelve months**
 
 Auma months follow the same number logic as days. mensa-un is January (month one), mensa-du is February, and so on through mensa-des-du (December).
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`mensa-un` January · `mensa-du` February · `mensa-tri` March · `mensa-fo` April · `mensa-han` May · `mensa-sisa` June · `mensa-seti` July · `mensa-soka` August · `mensa-suna` September · `mensa-des` October · `mensa-des-un` November · `mensa-des-du` December
 
 mensa-un · mensa-du · mensa-tri · mensa-fo · mensa-han · mensa-sisa · mensa-seti · mensa-soka · mensa-suna · mensa-des · mensa-des-un · mensa-des-du
 
@@ -376,12 +414,12 @@ January · February · March · April · May · June · July · August · Septem
 | **mensa-un** | mehn-sah oon | January | mensa-un esi varma hiro<br>January is hot here |
 | **mensa-du** | mehn-sah doo | February | iti esi mensa-du<br>This is February. |
 | **mensa-tri** | mehn-sah tree | March | iti esi mensa-tri<br>This is March. |
+| **mensa-fo** | mehn-sah foh | April | iti esi mensa-fo<br>This is April. |
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **mensa-fo** | mehn-sah foh | April | iti esi mensa-fo<br>This is April. |
 | **mensa-han** | mehn-sah hahn | May | iti esi mensa-han<br>This is May. |
 | **mensa-sisa** | mehn-sah see-sah | June | iti esi mensa-sisa<br>This is June. |
 | **mensa-seti** | mehn-sah seh-tee | July | iti esi mensa-seti<br>This is July. |
@@ -389,11 +427,6 @@ January · February · March · April · May · June · July · August · Septem
 | **mensa-suna** | mehn-sah soo-nah | September | iti esi mensa-suna<br>This is September. |
 | **mensa-des** | mehn-sah dehs | October | iti esi mensa-des<br>This is October. |
 | **mensa-des-un** | mehn-sah dehs oon | November | iti esi mensa-des-un<br>This is November. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **mensa-des-du** | mehn-sah dehs doo | December | iti esi mensa-des-du<br>This is December. |
 
 **What is 'July' in Auma?**
@@ -456,6 +489,20 @@ January · February · March · April · May · June · July · August · Septem
 
 </details>
 
+### Practice together · Two dates
+
+A gathering moves from June to July. Announce the new month with an explicit future marker.
+
+<details><summary>One possible turn</summary>
+
+`we fura renkonta en mensa-seti.`  We will meet in July, including you.
+
+</details>
+
+**Switch roles**  Retell the plan to someone who is outside the group. Change the pronoun.
+
+**Listen for meaning**  The new date stays fixed when the listener changes.
+
 ### Take the other part
 
 The guide has just received the festival timetable. The rest of the team is waiting for it.
@@ -478,15 +525,15 @@ Fura puts the reference point ahead of us. Suda presents the sending as already 
 **Return to an earlier word**
 
 - Say what it means — `timio` · `eneriao` · `justia`
-- Cover the word and recall it from the gloss — brief / short (time) · long (duration) · first
+- Cover the word and recall it from the gloss — gold (metal) · metal · iron (metal)
 
 <details><summary>One possible set</summary>
 
-breva · longo · prima
+goldo · metalo · ferumo
 
 </details>
 
-- Use it in another situation — `peli` · `fasa` · `oreki`
+- Use it in another situation — `stoma` · `kolo` · `spala`
 
 ## Day 82 · The Raw
 
@@ -513,13 +560,16 @@ Auma treats hard profanity as emotional release and intensity, not as hate. You 
 | **skata** | skah-tah | shit / crap / filthy mess | skata! mi rompi telefona<br>shit! I broke the phone |
 | **malu** | mah-loo | bad / evil | iti esi malu<br>This is bad. |
 | **pesta** | pehs-tah | plague / pest / curse | pesta en datos di mi!<br>a plague on my data! |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **skota** | skoh-tah | burn / sting (expletive) | iti skota — dolo!<br>this burns — pain! |
 
 **Mathematics**
 
 From the crude to the precise — the five mathematical operations. These are verbs in Auma.
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -589,34 +639,50 @@ From the crude to the precise — the five mathematical operations. These are ve
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Check the count
 
-- Say what it means — `findina` · `laborina` · `medidina`
-- Cover the word and recall it from the gloss — truthfulness / factual truth · sure / certain · smile (noun)
+Imagine three tables with four chairs each. Tell your partner the calculation without its result first.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-verita · suro · sorio
+`multa tri kon fo — des-du.`  Multiply three by four. Twelve.
 
 </details>
 
-- Use it in another situation — `sanatano` · `lerotano` · `kampo`
+**Switch roles**  Reverse the factors. Check whether the listener still gets the same total.
+
+**Listen for meaning**  Des-du is twelve. Du-des-du would be twenty-two.
+
+**Return to an earlier word**
+
+- Say what it means — `findina` · `laborina` · `medidina`
+- Cover the word and recall it from the gloss — step / pace · rich / abundant · culture
+
+<details><summary>One possible set</summary>
+
+paso · rika · kultura
+
+</details>
+
+- Use it in another situation — `kama` · `teto` · `altaro`
 
 ## Day 83 · Short Studies
 
-Take a break between short sets of pronouns, numbers, places and technology.
+Review familiar forms and learn the last short sets of cards.
 
-### Set 1 of 5
+### Set 1 of 2
 
 **A few words at a time**
 
-This day groups 36 cards. Pick one area first. Pause after a short set, put the words away and try one new sentence before continuing. Keep the reference lists nearby.
+Start with a familiar form and give an example. A few new forms follow each review. Stop between sets and try a brief exchange from memory.
 
 **Advanced pronouns**
 
 You know mi, tu, ta, mili, tuli, tali, we. Now learn the demonstratives, reflexives, and special forms.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`siri` self / reflexive
 
 aku · akuli · iti · ita · itili · itali · siri · uno-uno · weto
 
@@ -624,13 +690,7 @@ that one · those ones · this · that · these · those · self/reflexive · ea
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **aku** | ah-koo | that one (distant) | aku esi tomo di mi<br>that one is my house |
-| **akuli** | ah-koo-lee | those ones (distant) | akuli esi ami di mi<br>those ones are my friends |
-| **itili** | ee-tee-lee | these (plural) | itili esi flora de gardi<br>these are flowers from the garden |
-| **itali** | ee-tah-lee | those (plural) | itali esi stela en sielo<br>those are stars in the sky |
 | **siri** | see-ree | self / reflexive | mi kona siri<br>I know myself |
-| **uno-uno** | oo-noh oo-noh | each other | we ama uno-uno<br>we love each other |
-| **weto** | weh-toh | together (pronoun) | we anda weto<br>we go together |
 
 **How do you say ‘we go together’?**
 
@@ -648,7 +708,9 @@ that one · those ones · this · that · these · those · self/reflexive · ea
 
 Use un before a counted noun. Uno stands alone. Milona means a million. Bilona and trilona are registered names, but the large-number scale and rules for combining them remain open. Medi is half and kuarta is a quarter. Punta names the decimal point. There is no settled reading rule for a decimal string. Compare the listed ordinals below.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`un-imo` first (ordinal)
 
 uno · mila · milona · bilona · trilona · medi · kuarta · punta · un-imo · du-imo · des-imo
 
@@ -656,17 +718,6 @@ one (standalone) · thousand · million · billion · trillion · half · quarte
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **uno** | oo-noh | one (standalone) | kwanto libro tu voli? uno.<br>how many books do you want? One. |
-
-### Set 2 of 5
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **memoria** | meh-moh-ree-ah | memory / stored memory | mi pensa de memoria<br>I think about memory |
-| **milona** | mee-loh-nah | million | milona anima en tera<br>a million creatures on earth |
-| **medi** | meh-dee | half | medi di pano esi por tu<br>half of the bread is for you |
-| **kuarta** | koo-ahr-tah | quarter / fourth | kuarta di hori esi des-han minuta<br>a quarter of an hour is fifteen minutes |
-| **punta** | poon-tah | point / dot / decimal | mi skrivi punta<br>I write a decimal point |
 | **un-imo** | oon-ee-moh | first (ordinal) | un-imo dina esi difisa<br>the first day is difficult |
 
 **What is the ordinal ‘second’?**
@@ -705,7 +756,9 @@ du-des · tri-des · fo-des · han-des · sisa-des · seti-des · soka-des · su
 
 The last domestic and spatial places in the canon.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`fena` window · `ponta` bridge · `pora` door / gate · `denta` inside / within · `eksta` outside / beyond · `senta` center / middle
 
 fena · muro · plasa · ponta · pora · resta · suloa · denta · eksta · senta · infra · hiro · tiro
 
@@ -714,26 +767,16 @@ window · wall · plaza · bridge · door · restaurant · floor · inside · ou
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **fena** | feh-nah | window | beta fena — wenta beni<br>open the window — the wind comes |
-| **muro** | moo-roh | wall | muro esi alta<br>The wall is tall. |
-
-### Set 3 of 5
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **plasa** | plah-sah | plaza / square | we anda a plasa<br>We go to the square. |
 | **ponta** | pohn-tah | bridge | ponta uni du vila<br>the bridge unites two villages |
 | **forma** | fohr-mah | form / shape | forma di ita esi bona<br>its form is good |
-| **resta** | rehs-tah | restaurant | mi kani en resta<br>I eat in a restaurant. |
-| **suloa** | soo-loh-ah | floor / ground level | suloa esi seka<br>The floor is dry. |
 | **denta** | dehn-tah | inside / within | denta tomo esi kalma<br>inside the house is calm |
 | **eksta** | ehk-stah | outside / beyond | eksta esi fira e wenta<br>outside is fire and wind |
-| **senta** | sehn-tah | center / middle | senta di vila<br>The center of the village. |
 
-### Set 4 of 5
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **infra** | een-frah | below / underneath | libro esi infra tablo<br>The book is under the table. |
+| **senta** | sehn-tah | center / middle | senta di vila<br>The center of the village. |
 
 **How do you say ‘inside the house is calm’?**
 
@@ -771,7 +814,9 @@ northeast · northwest · southeast · southwest
 
 The final digital vocabulary — system operations and media tools.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`mesia` media · `parta` share / portion · `pasvordo` password · `prosa` process · `aborti` abort / cancel operation
 
 mesia · nulo · parta · pasvordo · prosa · eskalti · aborti · delega · audita
 
@@ -780,19 +825,10 @@ media · null/empty · share/part · password · process · escalate · abort ·
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **mesia** | meh-see-ah | media | mi labori en mesia<br>I work in media. |
-| **nulo** | noo-loh | null / empty value | iti esi nulo<br>This is a null value. |
 | **parta** | pahr-tah | share / portion | mi parta manja kon tu<br>I share food with you |
 | **pasvordo** | pahs-vohr-doh | password | mi no parta pasvordo di mi<br>I do not share my password |
 | **prosa** | proh-sah | process | prosa esi lenta<br>The process is slow. |
-| **eskalti** | ehs-kahl-tee | escalate | mi eskalti problemo<br>I escalate the problem. |
 | **aborti** | ah-bohr-tee | abort / cancel operation | mi aborti prosa<br>I cancel the process. |
-
-### Set 5 of 5
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **delega** | deh-leh-gah | delegate / assign | mi delega labori a tu<br>I assign the job to you. |
-| **audita** | ah-oo-dee-tah | audit / review | mi audita projekto<br>I review the project. |
 
 **Which word means ‘password’?**
 
@@ -856,11 +892,25 @@ media · null/empty · share/part · password · process · escalate · abort ·
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **tasa** | tah-sah | cup / small vessel | tasa esi pika<br>the cup is small |
 | **pora** | poh-rah | door / gate | mi klosa pora<br>I close the door |
+
+### Practice together · Two meeting points
+
+A friend is waiting outside a restaurant. You are inside by the door. Explain exactly where you are.
+
+<details><summary>One possible turn</summary>
+
+`mi esi denta resta apuda pora.`  I am inside the restaurant beside the door.
+
+</details>
+
+**Switch roles**  Switch places. Ask a follow-up if the listener only gives the name of the building.
+
+**Listen for meaning**  The partner can find both people on opposite sides of the same door.
 
 **Return to an earlier word**
 
+- Say what it means — `adita` · `subtra` · `multa`
 - Cover the word and recall it from the gloss — error: wrong expectation · error: broken chain · error: intuition wrong
 
 <details><summary>One possible set</summary>
@@ -869,7 +919,7 @@ erospeka · erokatena · erointu
 
 </details>
 
-- Use it in another situation — `wa` · `opa` · `aya`
+- Use it in another situation — `uf` · `hm` · `sh`
 
 ## Day 84 · The Conversation Checkpoint
 
@@ -1165,15 +1215,31 @@ A: Hello, friend! Do you want to sing with me tomorrow?<br>B: Yes! When do we si
 
 **The journey continues**
 
-You have reached Day 84. This candidate has 984 card entries, 26 pattern entries and 76 recognition entries. The 985 cards include a second visit to malu. Choose one exchange to try with a friend. Write down one misunderstanding and the question that helped you fix it. Return to that question tomorrow.
+You have reached Day 84. Across 1,086 entries, 984 have cards, 26 are patterns and 76 are for recognition. The 985 card appearances include a second visit to malu. Try an exchange with a friend. Remember the moment something was unclear. Which question helped?
 
 gratao, alohi. mi ankora lero. we esi auma. salama.
 
 Thank you, beloved. I am still learning. We are Auma. Peace.
 
+### Practice together · Checkpoint · Plan a gathering
+
+Agree on a fictional gathering. One partner suggests a day and place. The other changes one detail or declines.
+
+<details><summary>One possible turn</summary>
+
+`mi no pude beni hodi. ka we pude renkonta doma en plasa?`  I cannot come today. Can we meet tomorrow in the square?
+
+</details>
+
+**Switch roles**  Invite a newcomer. Give only confirmed details, identify who is included and name the source of one claim.
+
+**Listen for meaning**  Both can retell the same plan or explain why there is none. A follow-up resolves any missing detail.
+
 ### Take the other part
 
 Two learners see a proposed word on a community card. The card gives no release decision. Read the three glosses first. Keep them in sight.
+
+`apruva` approve / approval · `kanon` canon / official source of the language · `propono` proposal
 
 **A**  mi resiva propono de ami di mi.<br>
 **B**  ka iti vorto esi en kanon?<br>
@@ -1194,4 +1260,4 @@ Odi gives the source of the report. The pronoun we includes the listener in the 
 
 **Return to an earlier word**
 
-- Say what it means — `aku` · `akuli` · `itili`
+- Say what it means — `siri` · `un-imo` · `fena`

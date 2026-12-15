@@ -1,6 +1,6 @@
 # Speak Auma together
 
-*V19 candidate • 16 conversations • two voices or one learner taking both parts*
+*Auma v19 • 16 conversations • two voices or one learner taking both parts*
 
 A train is arriving. You can see it. I only heard about it from you. We can give the same news to someone else, but our first words should differ. That shift is the point of this course.
 
@@ -8,7 +8,7 @@ A train is arriving. You can see it. I only heard about it from you. We can give
 
 ## Take a turn
 
-1. Finish that day’s cards. Read the scene once together. Terms marked **candidate** come from the v18 proposal. Keep the glosses visible. Day 84 also gives three words to recognize when reading.
+1. Finish that day’s cards. Read the scene once together. Terms marked **New in v19** were proposed in v18 and adopted in this release. Keep the glosses visible. Day 84 also gives three words to recognize when reading.
 2. Switch roles. Cover the English. Try the changed situation before opening the replies. If practicing alone, write a reply, then say what the other person would understand.
 3. Have the listener tell you who did what, where or when. If the listener got the wrong idea, check one detail and try again. After a refusal, respect it immediately. Skip any scene you prefer.
 4. Try the replay on another day with a different person, place, time or source. Once you can repeat a line, see whether you can change it.
@@ -130,7 +130,7 @@ Listen for two facts. The hotel is ruled out and the market is the present locat
 
 A visitor looks uncomfortable. Check a guess about the pain and let the visitor choose the help.
 
-**Candidate**  `blanketo` blanket · `sejo` chair / seat
+**New in v19**  `blanketo` blanket · `sejo` chair / seat
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -160,7 +160,7 @@ The listener should be able to put the chair aside and bring the blanket. Sejo n
 
 At the entrance two people are looking at different keys. B holds up a blue one.
 
-**Candidate**  `apuda` beside / next to · `intrada` entrance / way in · `klefa` key (for a physical lock) · `sejo` chair / seat
+**New in v19**  `apuda` beside / next to · `intrada` entrance / way in · `klefa` key (for a physical lock) · `sejo` chair / seat
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -190,7 +190,7 @@ Di tu tells us whose key it is. Apuda identifies the landmark. A separate senten
 
 Someone gives you directions. You only catch the word for market.
 
-**Candidate**  `apuda` beside / next to · `ripeta` repeat
+**New in v19**  `apuda` beside / next to · `ripeta` repeat
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ Someone gives you directions. You only catch the word for market.
 - `ketu esi hotelo?`
 - `ketu hotelo esi?`
 
-Ketu invites a location. It takes the first position without ka. For a named place like hotelo, the v19 candidate accepts esi on either side of the place name.
+Ketu invites a location. It takes the first position without ka. For a named place like hotelo, v19 accepts esi on either side of the place name.
 
 **Different message**  `ka hotelo esi apuda parko?`  You asked your partner to confirm one guess. They could say no and leave you lost.
 
@@ -248,7 +248,7 @@ Durante marks the span of the stay. Keep the ability to stay distinct from a pro
 
 B is waiting for news from a friend. A has just read a message.
 
-**Candidate**  `labori` work (activity) / job
+**New in v19**  `labori` work (activity) / job
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -278,7 +278,7 @@ The sender follows de. Within the sender’s name, di tu connects the mother to 
 
 Two neighbors plan a shared meal. Nothing has gone into the pot yet.
 
-**Candidate**  `fazolo` bean · `patato` potato · `pikanta` spicy / hot-tasting · `sauso` sauce
+**New in v19**  `fazolo` bean · `patato` potato · `pikanta` spicy / hot-tasting · `sauso` sauce
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -309,7 +309,7 @@ Sen excludes the ingredient. Plisa works both when you say what you want and whe
 
 A traveler has heard an arrival estimate from another passenger. Neither person has checked the timetable.
 
-**Candidate**  `arivada` arrive · `treno` train
+**New in v19**  `arivada` arrive · `treno` train
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -367,7 +367,7 @@ Listen for a clear refusal of the hug and a separate wish to talk. In a real exc
 
 The team rehearses either in the hall or in the garden. A is looking into the hall. B cannot see the garden.
 
-**Candidate**  `apela` call (by telephone or voice) · `ekipo` team
+**New in v19**  `apela` call (by telephone or voice) · `ekipo` team
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -395,7 +395,7 @@ Intu labels the hunch. Keep the team and the garden in the claim. Padi would sug
 
 Two people discuss a portrait and a possible audience. Use an imaginary camera. No image or message is needed.
 
-**Candidate**  `akorda` agree · `ekipo` team
+**New in v19**  `akorda` agree · `ekipo` team
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -425,7 +425,7 @@ Kesi! tells the other person to stop. They should stop on that word alone. The l
 
 The guide has just received the festival timetable. The rest of the team is waiting for it.
 
-**Candidate**  `ekipo` team · `gidisto` leader / guide
+**New in v19**  `ekipo` team · `gidisto` leader / guide
 
 | Voice | Auma | English |
 | --- | --- | --- |
@@ -453,7 +453,7 @@ Fura puts the reference point ahead of us. Suda presents the sending as already 
 
 Two learners see a proposed word on a community card. The card gives no release decision. Read the three glosses first. Keep them in sight.
 
-**Candidate**  `ekipo` team
+**New in v19**  `ekipo` team
 
 **Reading support**  `apruva` approve / approval · `kanon` canon / official source of the language · `propono` proposal
 
@@ -491,4 +491,4 @@ A useful checkpoint is whether you can now correct a location, decline a request
 
 ## Edition notes
 
-[Dialogue data](dialogues.json) carries the scenes, role prompts, alternatives, contrasting replies, lesson references and vocabulary flags. The conversations are new practice composed for this candidate. Each follows the named day’s final card. The three recognition terms appear with help on Day 84 and are unnecessary for its independent reply. All model replies use card vocabulary. The hotel question accepts both orders described in [G19-04](grammar.json). A wider account of word order around `esi` remains open.
+[Dialogue data](dialogues.json) carries the scenes, role prompts, alternatives, contrasting replies, lesson references and vocabulary flags. The conversations are original practice for v19. The `v18Additions` lists trace the origin of words first proposed in v18. Each follows the named day’s final card. The three recognition terms appear with help on Day 84 and are unnecessary for its independent reply. All model replies use card vocabulary. The hotel question accepts both orders described in [G19-04](grammar.json). A wider account of word order around `esi` remains open.

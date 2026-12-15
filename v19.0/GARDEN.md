@@ -9,8 +9,8 @@ A learner can bring just that story to [a discussion in the language repository]
 | Situation | First experiment | What would change our minds? |
 | --- | --- | --- |
 | [G037 · phrase](garden/examples/head-pain-phrase.json) | `mi senti dolo en kapo` means “I feel pain in my head.” Try teaching the three existing words together. | If listeners identify the location, add a dictionary search for “headache” and a practice item. No extra root is needed. |
-| [G065 · sense](garden/examples/phone-call-sense.json) | V18 proposes `apela` for **calling**. Does **PROPOSED** `apela esi breva` suggest “the phone call is brief” when a listener cannot see the English? | A reading of “a shout” or “a phone” leaves the noun unresolved. Keep it out of beginner lessons. Even a successful trial would apply to this word alone. |
-| [G143 and G179 · word](garden/examples/bag-word.json) | Ask for one bag at a market. Compare **PROPOSED** `sakelo` with `paketo` (parcel) and candidate `bagajo` (luggage). | If the existing wording works, drop the new word. If listeners confuse it with `paketo`, try a different form. Two source entries for one gap count as one question. |
+| [G065 · sense](garden/examples/phone-call-sense.json) | V19 uses `apela` for **calling**. Does **PROPOSED** `apela esi breva` suggest “the phone call is brief” when a listener cannot see the English? | A reading of “a shout” or “a phone” leaves the noun unresolved. Keep it out of beginner lessons. Even a successful trial would apply to this word alone. |
+| [G143 and G179 · word](garden/examples/bag-word.json) | Ask for one bag at a market. Compare **PROPOSED** `sakelo` with `paketo` (parcel) and `bagajo` (luggage). | If the existing wording works, drop the new word. If listeners confuse it with `paketo`, try a different form. Two source entries for one gap count as one question. |
 
 These are author-created experiments. No trial has run. The Garden contributes **zero entries** to the lexicon, lessons, tests of learner mastery, TTS dictionary or model training. Auma may show proposals marked **PROPOSED** in a discussion. She should explain what the selected release already supports first.
 
@@ -27,7 +27,7 @@ Leave `usage` empty unless there is a real, consented public aggregate. Cite an 
 
 - Give the **communicative need** a stable `meaningId`. Give each alternative a distinct `proposalId`. Keep both across spelling revisions. New meaning or new kind means a separate proposal. Use lowercase letters, digits and hyphens. Cite relevant [v18 groups](../v18.0/concept-coverage.json) or use `[]`. A group may combine several meanings and cover only one.
 - Choose `phrase` for a sequence of existing words, `sense` for a new use of one existing word, `word` for a new root. Supply a natural example and gloss, its nearest competing expression, why that falls short, the cultural risk and what would change for teachers, speakers and existing data. Plain discussion of spelling mistakes or an existing sense belongs in a correction report.
-- Keep `status` as `community_garden`. The baseline digest pins v18 for comparison, including its 138 candidates. A candidate dependency stays visible. The proposed introduction day is the earliest **after** all prerequisite cards, never evidence that a learner has mastered them.
+- Keep `status` as `community_garden`. The baseline digest pins the v19 canon. The report lists dependencies adopted from v18 separately for comparison. The proposed introduction day is the earliest **after** all prerequisite cards, never evidence that a learner has mastered them.
 
 From the repository root, with Python 3.9 or newer, run the offline checks.
 

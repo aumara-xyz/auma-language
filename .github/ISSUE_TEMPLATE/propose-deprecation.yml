@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         A deprecated word is not AUMA even if a model says it. Every accepted deprecation becomes
-        an **antibody** (see the table in [GOVERNANCE](../blob/main/docs/GOVERNANCE.md)) so teachers —
+        an **antibody** (see the table in [GOVERNANCE](https://github.com/aumara-xyz/auma-language/blob/main/docs/GOVERNANCE.md)) so teachers —
         human or model — correct it gently. Do not propose lightly.
   - type: input
     id: token

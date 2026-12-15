@@ -1,8 +1,8 @@
 # Auma • Week 10
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 64 · The Craft I
 
@@ -28,14 +28,13 @@ kesi means to stop or cease. kina means to move or stir. kona means to know thro
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **peligro** | peh-lee-groh | danger | tu esi en peligro<br>you are in danger |
-| **kesi** | keh-see | stop / cease | kesi! tu esi en peligro<br>stop! you are in danger |
 | **kina** | kee-nah | move / stir | mi kina korpo di mi<br>I move my body |
-| **kona** | koh-nah | know by lived experience | mi kona dolo e mi kona hapi<br>I know pain and I know happiness |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **kona** | koh-nah | know by lived experience | mi kona dolo e mi kona hapi<br>I know pain and I know happiness |
 | **lero** | leh-roh | learn / study | mi lero auma tota dina<br>I learn Auma every day |
 | **pona** | poh-nah | put / place | pona libro en kama<br>put the book on the bed |
 | **rompi** | rohm-pee | break / shatter | mi pasa rompi telefona. sori!<br>I broke the phone. Sorry! |
@@ -89,17 +88,31 @@ kesi means to stop or cease. kina means to move or stir. kona means to know thro
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Stop the scene
 
-- Cover the word and recall it from the gloss — boyfriend / girlfriend / partner · baby / infant · beloved / darling
+Role-play a film crew. A guest wants the imaginary filming to stop. No real recording is needed.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-novio · nuri · alohi
+`kesi! mi no voli iti.`  Stop! I do not want this.
 
 </details>
 
-- Use it in another situation — `medika` · `sanita` · `vita`
+**Switch roles**  End the scene immediately. Let the guest decide whether to play again.
+
+**Listen for meaning**  The crew stops before asking for an explanation.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — spouse · widow / widower · children / child group (regular plural of sina + -li)
+
+<details><summary>One possible set</summary>
+
+sposo · viduo · sinali
+
+</details>
+
+- Use it in another situation — `eneria` · `fortia` · `kurita`
 
 ## Day 65 · The Craft II
 
@@ -127,6 +140,11 @@ parti means to leave or depart. pali means to say or tell — parla (Day 7) is t
 | **parti** | pahr-tee | leave / depart | mi parti doma<br>I leave tomorrow |
 | **pali** | pah-lee | say / tell (report words) | ta pali vorto bona<br>they say good words |
 | **mori** | moh-ree | die / pass away | flora mori en hiverno<br>flowers die in winter |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **medita** | meh-dee-tah | meditate | mi medita tota matina<br>I meditate every morning |
 
 **How do you say 'the baby cries because they are hungry'?**
@@ -177,8 +195,6 @@ parti means to leave or depart. pali means to say or tell — parla (Day 7) is t
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **laboristo**° | lah-boh-rees-toh | worker | laboristo repari tomo<br>a worker repairs the house |
@@ -197,18 +213,37 @@ parti means to leave or depart. pali means to say or tell — parla (Day 7) is t
 
 </details>
 
-**Return to an earlier word**
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **delega** | deh-leh-gah | delegate / assign | mi delega labori a tu<br>I assign the job to you. |
+| **audita** | ah-oo-dee-tah | audit / review | mi audita projekto<br>I review the project. |
 
-- Say what it means — `filma` · `fota` · `gana`
-- Cover the word and recall it from the gloss — only / just · finally / at last · currently / right now
+### Practice together · Before leaving
 
-<details><summary>One possible set</summary>
+At an imaginary market, ask for a receipt before leaving. Let the seller guess what you need.
 
-solo · fin · sta
+<details><summary>One possible turn</summary>
+
+`mi neda kvitanso. pos, mi parti.`  I need a receipt. Then I leave.
 
 </details>
 
-- Use it in another situation — `korali` · `isla` · `boski`
+**Switch roles**  Play the seller. Offer the wrong item and let your partner correct it.
+
+**Listen for meaning**  The shopper is asking for a record of payment, not another payment.
+
+**Return to an earlier word**
+
+- Say what it means — `filma` · `fota` · `gana`
+- Cover the word and recall it from the gloss — just (past) / recently · habitually / have been · about to / going to
+
+<details><summary>One possible set</summary>
+
+te · abi · ven
+
+</details>
+
+- Use it in another situation — `palma` · `loto` · `bambu`
 
 ## Day 66 · The Craft III
 
@@ -284,18 +319,32 @@ timi means to time or measure duration. sora means to sound or ring. uni means t
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Divide the tasks
 
-- Say what it means — `laka` · `lomi` · `miksa`
-- Cover the word and recall it from the gloss — cocoa / chocolate · noodles · nuts
+Choose who will cut the fruit and who will mix the salad. Confirm one role.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-kokoa · nudi · nusi
+`mi seki mango e tu miksa salada.`  I cut the mango and you mix the salad.
 
 </details>
 
-- Use it in another situation — `kontra` · `lonta` · `sirka`
+**Switch roles**  Switch the jobs and check who handles the mango now.
+
+**Listen for meaning**  Each partner can name their own job after the swap.
+
+**Return to an earlier word**
+
+- Say what it means — `laboristo` · `kvitanso` · `gidisto`
+- Cover the word and recall it from the gloss — papaya · banana · salad
+
+<details><summary>One possible set</summary>
+
+papaya · banana · salada
+
+</details>
+
+- Use it in another situation — `tra` · `proksima` · `sen`
 
 ## Day 67 · The Network
 
@@ -393,6 +442,20 @@ I download a photo from the network · I upload a photo to the network
 | --- | --- | --- | --- |
 | **tiro** | tee-roh | there | wifai esi bona tiro<br>WiFi is good there |
 
+### Practice together · Which way?
+
+Imagine an image moving between a computer and a phone. Describe the direction without moving a real file.
+
+<details><summary>One possible turn</summary>
+
+`mi senda foto de komputa a telefona.`  I send a photo from the computer to the phone.
+
+</details>
+
+**Switch roles**  Reverse direction. Check where the image started and where it ended.
+
+**Listen for meaning**  The partner names both ends. A transfer verb alone could leave the direction open.
+
 ### Take the other part
 
 Two people discuss a portrait and a possible audience. Use an imaginary camera. No image or message is needed.
@@ -416,15 +479,15 @@ Kesi! tells the other person to stop. They should stop on that word alone. The l
 **Return to an earlier word**
 
 - Say what it means — `seda` · `seki` · `separi`
-- Cover the word and recall it from the gloss — hair / fur · face · ear
+- Cover the word and recall it from the gloss — nose · tongue · teeth
 
 <details><summary>One possible set</summary>
 
-peli · fasa · oreki
+naso · linga · denti
 
 </details>
 
-- Use it in another situation — `manja` · `dulsa` · `miela`
+- Use it in another situation — `miela` · `sabora` · `spisao`
 
 ## Day 68 · The Bestiary
 
@@ -452,12 +515,12 @@ tortu is turtle, serpa is snake, rana is frog, korvo is crow. These creatures co
 | **lako** | lah-koh | lake | lako esi sereni en matina<br>the lake is serene in the morning |
 | **tortu** | tohr-too | turtle / tortoise | tortu nada en lako<br>a turtle swims in the lake |
 | **herba** | hehr-bah | grass / herb | herba esi verda en kampo<br>the grass is green in the field |
-| **serpa** | sehr-pah | snake / serpent | serpa esi en herba<br>the snake is in the grass |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **serpa** | sehr-pah | snake / serpent | serpa esi en herba<br>the snake is in the grass |
 | **rana** | rah-nah | frog | rana salta en lako<br>the frog jumps in the lake |
 | **korvo** | kohr-voh | crow / raven | korvo esi nera e bona<br>the crow is black and good |
 
@@ -520,18 +583,32 @@ Every creature needs a home. nido is nest, koli is hill, fola is leaf, herba is 
 
 </details>
 
-**Return to an earlier word**
+### Practice together · A sound at the lake
 
-- Say what it means — `foto` · `subi` · `aplika`
-- Cover the word and recall it from the gloss — shrine / sanctuary · school / learning place · field / countryside
+Invent a lake scene. Hear a dog or a frog without seeing the animal. Report what you heard.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-sanatano · lerotano · kampo
+`mi rongo hundo apuda lako.`  I hear a dog beside the lake.
 
 </details>
 
-- Use it in another situation — `nokemo` · `nokeno` · `nomodo`
+**Switch roles**  Change the animal and describe a sighting. Keep the lake.
+
+**Listen for meaning**  The listener distinguishes a sound from a sighting.
+
+**Return to an earlier word**
+
+- Say what it means — `foto` · `subi` · `aplika`
+- Cover the word and recall it from the gloss — town / small city · land / ground · bathroom
+
+<details><summary>One possible set</summary>
+
+pola · tano · bano
+
+</details>
+
+- Use it in another situation — `nomodo` · `nosapa` · `nulao`
 
 ## Day 69 · The Measure
 
@@ -552,7 +629,9 @@ You know bona, malu, nova, varma, frida. Today you learn the physical dimensions
 
 Use alta and basa for height. Use longa and kurta for length. Compare a tall tree and a long road.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`longa` long
 
 arbo esi alta · via esi longa
 
@@ -573,15 +652,12 @@ longa is long, kurta is short (length). larga is wide, streta is narrow. These d
 
 Anti can describe an old object. Veka can mean ancient or elderly. Rapi means swift or agile. Fortao names strength, while forta describes someone as strong.
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **anti** | ahn-tee | old (thing) | tomo di mi esi anti<br>my house is old |
-| **veka** | veh-kah | ancient / elderly | arbo esi veka e granda<br>the tree is ancient and big |
-
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **anti** | ahn-tee | old (thing) | tomo di mi esi anti<br>my house is old |
+| **veka** | veh-kah | ancient / elderly | arbo esi veka e granda<br>the tree is ancient and big |
 | **rapi** | rah-pee | swift / agile | delfina esi rapi en mara<br>the dolphin is swift in the sea |
 | **fortao** | fohr-tah-oh | strength (noun) | fortao beni de pratika<br>strength comes from practice |
 
@@ -633,14 +709,32 @@ Anti can describe an old object. Veka can mean ancient or elderly. Rapi means sw
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **muro** | moo-roh | wall | muro esi alta<br>The wall is tall. |
+
+### Practice together · A road or a journey?
+
+Choose a short narrow road or a long wide one. Give its width first.
+
+<details><summary>One possible turn</summary>
+
+`via esi streta e kurta.`  The road is narrow and short.
+
+</details>
+
+**Switch roles**  Describe the other road. Ask what the listener knows about travel time.
+
+**Listen for meaning**  The descriptions give distance and width. Travel time is still unknown.
+
 **Return to an earlier word**
 
 - Say what it means — `delfina` · `feli` · `hundo`
-- Cover the word and recall it from the gloss — wow / amazing · oops / careful · ouch / pain
+- Cover the word and recall it from the gloss — ouch / pain · yay / hooray · hey / attention
 
 <details><summary>One possible set</summary>
 
-wa · opa · aya
+aya · yei · he
 
 </details>
 
@@ -745,6 +839,20 @@ Today I leave the city and walk to a lake. The road is long and narrow. I see wa
 **C. we uni por armoni**  we uni (we unite) + por armoni (for harmony).
 
 </details>
+
+### Practice together · Checkpoint · The missing picture
+
+In a fictional team chat, someone expected a picture of the sea. Explain what was actually sent and to whom.
+
+<details><summary>One possible turn</summary>
+
+`mi pasa senda foto di lako a gidisto.`  I sent a picture of the lake to the guide.
+
+</details>
+
+**Switch roles**  Give a different recipient and ask for a readback. Keep the actual picture private.
+
+**Listen for meaning**  The listener corrects the subject of the image and the recipient without requesting the file.
 
 [Read the Day 70 story with a partner](../READERS.md).
 

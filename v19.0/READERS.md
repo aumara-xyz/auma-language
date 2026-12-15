@@ -1,6 +1,6 @@
 # Auma • Read with a partner
 
-V19 candidate. Start after the last card for the day shown. Read one line and cover the English. Take turns retelling what happened. Ask what each speaker knew and what they assumed.
+V19. Start after the last card for the day shown. Read one line and cover the English. Take turns retelling what happened. Ask what each speaker knew and what they assumed.
 
 ## Day 14 · Hello, friend
 
@@ -67,7 +67,7 @@ The animals jump and the child watches. Du gives their exact number. Tali points
 
 Two friends make a plan that sounds clear until they arrive. Pause after the fourth line. Draw where each friend could be. Then add the landmarks as you read.
 
-V18 candidate words include `apela`, `apuda`, `intrada`, `renkonta`, `ripeta`, `sejo`.
+New in v19 `apela`, `apuda`, `intrada`, `renkonta`, `ripeta`, `sejo`.
 
 | Auma | English |
 | --- | --- |
@@ -129,7 +129,7 @@ The same object, tempo, stays in both lines. No pude denies ability to buy it. P
 
 You and two friends belong to the same singing team. Yesterday’s message is still on your screen. Compare the day the sender meant with the day you first imagine.
 
-V18 candidate words include `apela`, `ekipo`, `kolego`.
+New in v19 `apela`, `ekipo`, `kolego`.
 
 | Auma | English |
 | --- | --- |

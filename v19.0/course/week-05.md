@@ -1,45 +1,30 @@
 # Auma • Week 5
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 29 · The Question
 
-Who, what, where, when, why, how — the seven keys to any conversation.
+Bring together six earlier questions and add quantity.
 
 ### Set 1 of 2
 
 **The Question**
 
-In Foundation you learned to ask yes/no questions with ka. Now you unlock the seven question words that let you ask open-ended questions — who, what, where, when, why, how, and how much. Plus a conjunction for when.
-
-_Preview. Read with the glosses. No recall expected yet._
+Recall who, what, where, when, why and how. Today add how much or how many. Put each question to a partner. Listen for the difference between asking when and joining two events.
 
 ka tu esi bona? → sapa esi tu?
 
 are you good? → who are you?
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **sapa** | sah-pah | who | sapa esi tu?<br>who are you? |
-| **kosa** | koh-sah | what | kosa tu voli?<br>what do you want? |
-| **ketu** | keh-too | where | ketu tu anda?<br>where do you walk? |
-
 **Question words replace ka**
 
 A question word replaces ka. For a subject question, it occupies the subject slot: sapa koka sopa? For another question, front the question word and keep the remaining clause order: kemo tu beni? Do not repeat a subject or object that the question word replaces. Existing copular forms such as sapa esi tu? remain valid.
 
-_Preview. Read with the glosses. No recall expected yet._
-
 ka tu esi bona? → komo tu esi?
 
 are you good? → how are you?
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **kemo** | keh-moh | when (question) | kemo tu beni?<br>when do you come? |
-| **keno** | keh-noh | why | keno tu esi trisa?<br>why are you sad? |
 
 **How do you ask 'where is the market?'**
 
@@ -55,7 +40,6 @@ are you good? → how are you?
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **komo** | koh-moh | how | komo tu senti?<br>how do you feel? |
 | **kwanto** | kwahn-toh | how much / how many | kwanto tu voli?<br>how much do you want? |
 | **kwando** | kwahn-doh | when (conjunction) | mi esi hapi kwando mi kanta<br>I am happy when I sing |
 
@@ -111,12 +95,9 @@ who cooks soup? · what is at the market? · where is the market? · when do you
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **governo**° | goh-vehr-noh | government | iti esi governo di lando<br>this is the government of the country |
-| **ripeta**° | ree-peh-tah | repeat | ripeta, plisa<br>repeat that, please |
 
 **The speaker spoke too quickly. Ask them to repeat, without claiming you understood.**
 
@@ -129,6 +110,35 @@ who cooks soup? · what is at the market? · where is the market? · when do you
 **A. plisa, tu ripeta**  Ripeta requests another attempt. Not understanding and declining are different.
 
 </details>
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **aku** | ah-koo | that one (distant) | aku esi tomo di mi<br>that one is my house |
+| **akuli** | ah-koo-lee | those ones (distant) | akuli esi ami di mi<br>those ones are my friends |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **itili** | ee-tee-lee | these (plural) | itili esi flora.<br>These are flowers. |
+| **itali** | ee-tah-lee | those (plural) | itali esi stela en sielo<br>those are stars in the sky |
+| **uno-uno** | oo-noh oo-noh | each other | we ama uno-uno<br>we love each other |
+| **weto** | weh-toh | together (pronoun) | we anda weto<br>we go together |
+| **uno** | oo-noh | one (standalone) | kwanto libro tu voli? uno.<br>how many books do you want? One. |
+
+### Practice together · Time or reason?
+
+A friend is going to the park. Choose whether to ask for a time or a reason.
+
+<details><summary>One possible turn</summary>
+
+`keno tu anda a parko?`  Why are you going to the park?
+
+</details>
+
+**Switch roles**  Ask about the time of the same trip. Answer with a day.
+
+**Listen for meaning**  Keno asks why. Kemo asks when. A day alone answers only the second question.
 
 ### Take the other part
 
@@ -147,21 +157,21 @@ This time you need to find the hotel. Ask for its location without guessing a la
 
 ketu esi hotelo? · ketu hotelo esi?
 
-Ketu invites a location. It takes the first position without ka. For a named place like hotelo, the v19 candidate accepts esi on either side of the place name.
+Ketu invites a location. It takes the first position without ka. For a named place like hotelo, v19 accepts esi on either side of the place name.
 
 </details>
 
 **Return to an earlier word**
 
-- Cover the word and recall it from the gloss — flower · seed · fish
+- Cover the word and recall it from the gloss — bitter (taste) · horse · cow
 
 <details><summary>One possible set</summary>
 
-flora · sema · pesa
+bitera · kavalo · bovino
 
 </details>
 
-- Use it in another situation — `en` · `a` · `anda`
+- Use it in another situation — `merkato` · `parko` · `via`
 
 ## Day 30 · The Ability
 
@@ -171,7 +181,9 @@ Can, must, should, might — modal verbs that shape possibility.
 
 Foundation gave you action verbs — anda, koka, legi. Now you learn modal verbs that modify those actions. These go before the main verb: mi pude anda (I can walk). The main verb stays unchanged.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`pude` can / able to
 
 mi anda → mi pude anda
 
@@ -194,7 +206,6 @@ I can cook · I must wash · I cannot walk
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **moga** | moh-gah | might / may | ta moga beni doma<br>they might come tomorrow |
-| **neda** | neh-dah | need | mi neda akwa<br>I need water |
 
 **Which sentence means “you cannot swim”?**
 
@@ -258,14 +269,28 @@ what can you cook? · when must we walk? · why can you not sleep?
 
 </details>
 
+### Practice together · A possible visit
+
+Choose how sure you are that a guest will come tomorrow. Let the host decide whether to ask again.
+
+<details><summary>One possible turn</summary>
+
+`ta moga beni doma.`  They might come tomorrow.
+
+</details>
+
+**Switch roles**  Change the report to a statement of ability. Ask if the guest has promised to come.
+
+**Listen for meaning**  Neither possibility nor ability establishes a commitment.
+
 **Return to an earlier word**
 
-- Say what it means — `sapa` · `kosa` · `ketu`
-- Cover the word and recall it from the gloss — north · south · east
+- Say what it means — `governo` · `kwanto` · `kwando`
+- Cover the word and recall it from the gloss — chicken / hen · mosquito · north
 
 <details><summary>One possible set</summary>
 
-nori · sudi · esti
+galino · moskito · nori
 
 </details>
 
@@ -281,7 +306,9 @@ More, less, most, very — comparing and intensifying.
 
 You can describe things as bona, varma, or granda. Now you learn to compare them — more, less, most, very. These modifier words go directly before the quality they modify.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`plu` more / -er · `maks` most / -est
 
 bona → plu bona → maks bona
 
@@ -319,6 +346,11 @@ hotter · coldest · less tired · least sad
 | **mui** | moo-ee | very | sopa esi mui bona<br>the soup is very good |
 | **tro** | troh | too (much) | dina esi tro varma<br>the day is too hot |
 | **basta** | bahs-tah | enough | mi teni basta akwa<br>I have enough water |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **kasi** | kah-see | almost | mi esi kasi pronta<br>I am almost ready |
 
 **Intensifiers in conversation**
@@ -365,8 +397,6 @@ why are you too tired? · I am very happy when I sing · I can almost swim
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **tota** | toh-tah | every / all / total | tota ami esi bona<br>every friend is good |
@@ -375,6 +405,20 @@ why are you too tired? · I am very happy when I sing · I can almost swim
 | **opte** | ohp-teh | optionally / as an option | mi opte parla<br>I speak optionally. |
 | **almena** | ahl-meh-nah | at least / minimally | almena, mi pensa<br>At least, I think. |
 | **aproksime** | ahp-rohk-see-meh | roughly / approximately | mi aproksime parla<br>I speak roughly. |
+
+### Practice together · A comparison
+
+Imagine two trees, one bigger than the other. Name them by location and describe the difference.
+
+<details><summary>One possible turn</summary>
+
+`arbo en parko esi plu granda ke arbo en merkato.`  The tree in the park is bigger than the tree at the market.
+
+</details>
+
+**Switch roles**  Reverse the order and use the word for smaller. Keep the relative sizes.
+
+**Listen for meaning**  Both descriptions point to the same larger tree.
 
 [Read the Day 31 story with a partner](../READERS.md).
 
@@ -401,7 +445,9 @@ Weeks, months, years, hours — measuring time with precision.
 
 Foundation gave you dina (day), matina (morning), sera (evening). Now you expand into larger and smaller time units — weeks, months, years, hours, minutes, seconds, and seasons.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`semana` week · `mensa` month · `anua` year
 
 dina → semana → mensa → anua
 
@@ -418,7 +464,9 @@ day → week → month → year
 
 For precise time, Auma uses hori (hour), minuta (minute), and sekunda (second). These follow the same patterns as all other nouns.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`hori` hour · `minuta` minute · `sekunda` second
 
 un hori teni sisa-des minuta · un minuta teni sisa-des sekunda
 
@@ -428,6 +476,11 @@ one hour has sixty minutes · one minute has sixty seconds
 | --- | --- | --- | --- |
 | **durante** | doo-rahn-teh | for / during (a span of time) | mi domi durante noka<br>I sleep during the night |
 | **hori** | hoh-ree | hour | mi anda durante du hori<br>I walk for two hours |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **minuta** | mee-noo-tah | minute | mi neda des minuta<br>I need ten minutes |
 | **sekunda** | seh-koon-dah | second | un sekunda esi pika<br>one second is small / brief |
 
@@ -442,8 +495,6 @@ one hour has sixty minutes · one minute has sixty seconds
 **B. mi kuri durante un hori tota matina**  Durante marks the span. Un hori is one hour. Tota matina means every morning.
 
 </details>
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -498,6 +549,24 @@ when can you come? · I must go in two hours · I walk for two hours
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **kuarta** | koo-ahr-tah | quarter / fourth | kuarta di hori esi des-han minuta.<br>A quarter of an hour is fifteen minutes. |
+
+### Practice together · How long?
+
+Choose a morning or evening walk and a length between ten and thirty minutes.
+
+<details><summary>One possible turn</summary>
+
+`mi anda durante du-des minuta en matina.`  I walk for twenty minutes in the morning.
+
+</details>
+
+**Switch roles**  Change the duration, keeping the same part of the day.
+
+**Listen for meaning**  The partner can distinguish how long from when.
+
 ### Take the other part
 
 A needs someone to stay at the café during a busy hour. B can come tomorrow.
@@ -520,11 +589,11 @@ Durante marks the span of the stay. Keep the ability to stay distinct from a pro
 **Return to an earlier word**
 
 - Say what it means — `plu` · `maks` · `min`
-- Cover the word and recall it from the gloss — spirit · nature · soul
+- Cover the word and recall it from the gloss — freedom · courage · faith / trust
 
 <details><summary>One possible set</summary>
 
-spirito · natura · alma
+libra · kuraji · fida
 
 </details>
 
@@ -540,7 +609,9 @@ Clearly, well, so, seriously — discourse words that shape conversation.
 
 A speaker may pause to think, agree or move to a new question. Try one opener with a full question about cooking.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`beno` well (filler) · `klaro` clearly / of course · `enton` so / then
 
 beno, mi pensa ke… · klaro! · enton, kosa we pude koka?
 
@@ -570,6 +641,11 @@ well, I think that… · of course! · so, what can we cook?
 | **mira** | mee-rah | look / see (discourse) | mira, avi flugi supra arbo!<br>look, a bird flies above the tree! |
 | **bweno** | bweh-noh | alright / okay | bweno, mi anda a merkato<br>alright, I walk to the market |
 | **tipo** | tee-poh | like / sort of | mi senti tipo kalma<br>I feel sort of calm |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **aktua** | ahk-too-ah | actually | aktua, mi no esi lasa<br>actually, I am not tired |
 
 **Natural speech patterns**
@@ -604,8 +680,6 @@ of course, you can come! · seriously, I need water · actually, I cannot come
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **esepte** | eh-sehp-teh | except / unless | esepte, mi pensa<br>Except, I think. |
@@ -614,14 +688,28 @@ of course, you can come! · seriously, I need water · actually, I cannot come
 | **probabla** | proh-bahb-lah | probably | probabla, mi pensa<br>Probably, I think. |
 | **kutime** | koo-tee-meh | usually | kutime, mi pensa<br>Usually, I think. |
 
+### Practice together · The exception
+
+Make up a routine. Change one detail for today. Have the listener guess what is usual.
+
+<details><summary>One possible turn</summary>
+
+`kutime mi beva teo. hodi mi beva kopi.`  I usually drink tea. Today I drink coffee.
+
+</details>
+
+**Switch roles**  Give the exception first. Ask which drink belongs to the routine.
+
+**Listen for meaning**  The listener keeps the usual and exceptional choices separate.
+
 **Return to an earlier word**
 
-- Say what it means — `tempo` · `semana` · `mensa`
-- Cover the word and recall it from the gloss — word · phrase / sentence · language
+- Say what it means — `horlojo` · `tempo` · `semana`
+- Cover the word and recall it from the gloss — some (unspecified quantity) · number (label, e.g. phone or room number) · word
 
 <details><summary>One possible set</summary>
 
-vorto · frasa · lingwa
+kelka · numero · vorto
 
 </details>
 
@@ -637,7 +725,9 @@ Decide, believe, prove, know — verbs of thought and judgment.
 
 You know pensa and senti. Today you can distinguish a thought from a belief, a decision and a doubt. You will also meet verbs for everyday actions like paying.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`deside` decide · `kreda` believe
 
 mi pensa → mi deside · mi senti → mi kreda
 
@@ -648,7 +738,6 @@ I think → I decide · I feel → I believe
 | **deside** | deh-see-deh | decide | mi deside a anda en matina<br>I decide to walk in the morning |
 | **kreda** | kreh-dah | believe | mi kreda ke tu esi bona<br>I believe that you are good |
 | **prova** | proh-vah | prove | tu prova ke tu esi forta<br>you prove that you are strong |
-| **sabe** | sah-beh | know | mi sabe ke tu esi en tomo<br>I know that you are at home. |
 
 **Using ke (that) with mental verbs**
 
@@ -675,6 +764,11 @@ I believe that nature is good · I know that you can cook
 | **duba** | doo-bah | doubt | mi no duba ke tu esi ami<br>I do not doubt that you are a friend |
 | **lipa** | lee-pah | pay | mi lipa en merkato<br>I pay at the market |
 | **ruma** | roo-mah | dream | mi ruma en noka<br>I dream at night |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **standi** | stahn-dee | stand | mi standi en monta<br>I stand on the mountain |
 
 **Building complex thoughts**
@@ -709,20 +803,36 @@ I believe that we can find harmony · why do you doubt? · I dream that I soar a
 
 </details>
 
-### Set 2 of 2
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **pasajero**° | pah-sah-jeh-roh | passenger | mi esi pasajero en treno<br>I am a passenger on the train |
+| **moneta** | moh-neh-tah | money | mi teni moneta<br>I hold money |
+| **kompra** | kohm-prah | buy | mi kompra pano kon moneta<br>I buy bread with money |
+| **venda** | vehn-dah | sell | ta venda fruta en merkato<br>they sell fruit at the market |
+| **dubi** | doo-bee | doubtful / uncertain | mi esi dubi<br>I am doubtful |
+
+### Practice together · An uncertain answer
+
+Invent a visitor’s destination. Decide whether you know it or only believe it.
+
+<details><summary>One possible turn</summary>
+
+`mi kreda ke ta esi en templo.`  I believe they are at the temple.
+
+</details>
+
+**Switch roles**  Repeat the location as a claim of knowledge. Ask whether the place changed.
+
+**Listen for meaning**  The claim became stronger. The destination stayed the same.
 
 **Return to an earlier word**
 
 - Say what it means — `klaro` · `beno` · `enton`
-- Cover the word and recall it from the gloss — community · unity · festival / celebration
+- Cover the word and recall it from the gloss — round (shape) · other · law / legal rule
 
 <details><summary>One possible set</summary>
 
-komunita · unita · festa
+rotunda · altera · kanuni
 
 </details>
 
@@ -792,8 +902,22 @@ A: Hello! How do you feel today?<br>B: I feel sort of tired. I did not sleep wel
 
 </details>
 
+### Practice together · Checkpoint · One missing detail
+
+Offer to meet at the café in the evening. Leave out who is coming, then answer one question.
+
+<details><summary>One possible turn</summary>
+
+`sapa beni a kafe en sera?`  Who is coming to the café in the evening?
+
+</details>
+
+**Switch roles**  Give the person but omit the place. Your partner must change the question.
+
+**Listen for meaning**  The response supplies the missing detail without replacing the rest of the plan.
+
 **Return to an earlier word**
 
-- Say what it means — `deside` · `kreda` · `prova`
+- Say what it means — `pasajero` · `deside` · `kreda`
 
 [Continue to Week 6](week-06.md)

@@ -1,14 +1,14 @@
 # Auma • Week 11
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 71 · The Deep
 
 Love, change, mind, circle — the concepts behind consciousness.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Deep**
 
@@ -32,7 +32,7 @@ nasita is birth, morta is death, kresao is growth. These name the arc of all exi
 | **morta** | mohr-tah | death | mi pensa de nasita e morta<br>I think about birth and death |
 | **kresao** | kreh-sah-oh | growth | kresao neda tempo e sabar<br>growth needs time and patience |
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -42,7 +42,9 @@ nasita is birth, morta is death, kresao is growth. These name the arc of all exi
 
 Sirkulo means circle. Here ikigai names a reason for being and wabi names beauty in imperfection. These are short Auma glosses. The Japanese terms have cultural contexts that a flashcard cannot capture. Ask what gives a person purpose instead of fitting them to a formula.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`wabi` beauty of imperfection
 
 kosa esi purpusa di tu? · mi trova wabi en tomo anti
 
@@ -109,36 +111,45 @@ what is your purpose? · I find beauty in imperfection in an old house
 | **integra** | een-tehg-rah | integrate / integration | mi integra ombra<br>I integrate the shadow. |
 | **kaverno**° | kah-vehr-noh | cave | ketu esi intrada di kaverno?<br>where is the entrance to the cave? |
 
-### Set 3 of 3
+### Practice together · A change of mind
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **tomato**° | toh-mah-toh | tomato | mi koka sopa kon tomato<br>I make soup with tomatoes |
-| **gemelo**° | gheh-meh-loh | twin | mi esi gemelo<br>I am a twin |
+Choose a speaker whose mood changes after a walk. Give the old state and the new one.
 
-**Return to an earlier word**
+<details><summary>One possible turn</summary>
 
-- Cover the word and recall it from the gloss — film / record video · photograph · win / earn
-
-<details><summary>One possible set</summary>
-
-filma · fota · gana
+`ante, mi senti dubio. nau mente di mi esi kalma.`  Earlier I felt doubt. Now my mind is calm.
 
 </details>
 
-- Use it in another situation — `sorao` · `bonina` · `belina`
+**Switch roles**  Keep the ending. Change the starting feeling and ask which part changed.
+
+**Listen for meaning**  The listener identifies a change in feeling, without inventing a cause.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — guide / lead · danger · move / stir
+
+<details><summary>One possible set</summary>
+
+gida · peligro · kina
+
+</details>
+
+- Use it in another situation — `konsensa` · `sonia` · `auma`
 
 ## Day 72 · The Spectrum
 
 Describe feelings and tell a listener when you are unsure.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Spectrum**
 
 A friend may be both excited and anxious. Learn to describe your own experience without assigning anyone else a feeling.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`enti` excited / enthusiastic · `ansi` anxious / nervous
 
 mi esi enti e mi senti ansi
 
@@ -148,8 +159,6 @@ I am excited and I feel anxious
 | --- | --- | --- | --- |
 | **brani** | brah-nee | brave / courageous | ta esi brani pero ta senti dubio<br>they are brave but they feel doubt |
 | **enti** | ehn-tee | excited / enthusiastic | mi esi enti por doma<br>I am excited for tomorrow |
-| **humi** | hoo-mee | humble | tana esi humi<br>the elder is humble |
-| **kati** | kah-tee | sharp / keen / intense | dolo esi kati<br>the pain is sharp |
 
 **Pride, doubt, and gratitude**
 
@@ -158,17 +167,16 @@ proda is proud, dubi is doubtful, grata is grateful. These three shape how we se
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **proda** | proh-dah | proud | mama esi proda de sinali<br>mother is proud of the children |
-| **dubi** | doo-bee | doubtful / uncertain | mi esi dubi<br>I am doubtful |
 | **grata** | grah-tah | grateful | mi esi grata por vita<br>I am grateful for life |
 | **vako** | vah-koh | empty (emotionally) | ta senti vako pos morta di ami<br>they feel emptiness after a friend dies |
-
-### Set 2 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **ansi** | ahn-see | anxious / nervous | mi esi ansi por doma<br>I am anxious about tomorrow |
 | **bora** | boh-rah | bored | sinali esi bora en lerotano<br>the children are bored at school |
 | **despa** | dehs-pah | desperate / in despair | no esi despa — spera esi hiro<br>do not despair — hope is here |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **klara** | klah-rah | clear (emotionally) | mente di mi esi klara nau<br>my mind is clear now |
 | **konfu** | kohn-foo | confused | mi esi konfu. kemo tu parti?<br>I am confused. When do you leave? |
 
@@ -225,18 +233,27 @@ proda is proud, dubi is doubtful, grata is grateful. These three shape how we se
 | **projeta** | proh-jeh-tah | projection | ka iti esi projeta?<br>is this projection? |
 | **forglisa** | fohr-glee-sah | mentally slip away / dissociate-like spacing out | mi forglisa<br>I mentally slip away |
 | **terora** | teh-roh-rah | dread / terror | mi senti terora<br>I feel dread. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **furora** | foo-roh-rah | fury / raw rage | mi senti furora en kora<br>I feel fury in the heart. |
 | **trogarda** | troh-gahr-dah | over-guarded / hypervigilant-like guardedness | korpo esi trogarda pos peligro<br>The body is over-guarded after danger. |
 | **kolapsa** | koh-lahp-sah | collapse / shutdown response | kosa esi kolapsa?<br>what is a shutdown response? |
 
+### Practice together · Lost in a story
+
+Your character understood the place but missed the time. Express confusion and ask only for the missing detail.
+
+<details><summary>One possible turn</summary>
+
+`mi esi konfu. kemo tu parti?`  I am confused. When do you leave?
+
+</details>
+
+**Switch roles**  Miss the destination instead. Give the new listener a chance to clarify.
+
+**Listen for meaning**  The answer addresses the precise gap and preserves what was already understood.
+
 **Return to an earlier word**
 
-- Say what it means — `kondisio` · `kambio` · `mente`
+- Say what it means — `kaverno` · `kondisio` · `kambio`
 - Cover the word and recall it from the gloss — cry / weep · massage / knead · mix / blend
 
 <details><summary>One possible set</summary>
@@ -245,7 +262,7 @@ laka · lomi · miksa
 
 </details>
 
-- Use it in another situation — `eskondi` · `konfirma` · `verifi`
+- Use it in another situation — `rekina` · `selebra` · `respira`
 
 ## Day 73 · The Texture
 
@@ -355,18 +372,32 @@ Belao describes something beautiful. Belina names beauty. Kara means dear, preci
 
 </details>
 
-**Return to an earlier word**
+### Practice together · Material or condition?
 
-- Say what it means — `brani` · `enti` · `humi`
-- Cover the word and recall it from the gloss — sit / be seated · cut / slice · separate / divide
+Pick a paper or plastic object from an invented scene. Describe both its material and condition.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-seda · seki · separi
+`papero esi moda.`  The paper is wet.
 
 </details>
 
-- Use it in another situation — `alta` · `metro` · `sentimetro`
+**Switch roles**  Keep the material. Describe the opposite condition.
+
+**Listen for meaning**  The object stayed the same and its condition changed.
+
+**Return to an earlier word**
+
+- Say what it means — `brani` · `enti` · `proda`
+- Cover the word and recall it from the gloss — suck / absorb · time / measure duration · sound / ring
+
+<details><summary>One possible set</summary>
+
+supi · timi · sora
+
+</details>
+
+- Use it in another situation — `kilometro` · `kilogramo` · `mila`
 
 ## Day 74 · The Clock
 
@@ -399,7 +430,9 @@ ofta is often, rara is rarely, vesa is sometimes. These tell how frequently some
 
 Use nau for now, te before an action that just happened and pronto for soon. Ankora can mean still, yet or again. Sona names sleep. Use domi for the action of sleeping.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`pronto` soon / shortly
 
 mi te kani · mi kani nau · mi kani pronto
 
@@ -472,24 +505,38 @@ I just ate · I eat now · I will eat soon
 | **metalo**° | meh-tah-loh | metal | goldo esi metalo<br>gold is a metal |
 | **ferumo**° | feh-roo-moh | iron (metal) | ferumo esi metalo<br>iron is a metal |
 
-**Return to an earlier word**
+### Practice together · Length versus duration
 
-- Say what it means — `limpa` · `mola` · `oska`
-- Cover the word and recall it from the gloss — photo / image · download / upload · app / application
+Describe a physically short road that takes a long time to travel. Let a partner separate the two measures.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-foto · subi · aplika
+`via esi kurta pero tempo esi longo.`  The road is short but the time is long.
 
 </details>
 
-- Use it in another situation — `ademas` · `enfakta` · `konklusio`
+**Switch roles**  Change to a physically long road and a brief trip. Compare both descriptions.
+
+**Listen for meaning**  Longa describes length. Longo describes duration.
+
+**Return to an earlier word**
+
+- Say what it means — `plastiko` · `papero` · `limpa`
+- Cover the word and recall it from the gloss — audio / sound file · battery · data
+
+<details><summary>One possible set</summary>
+
+audio · bateria · datos
+
+</details>
+
+- Use it in another situation — `dono` · `dum` · `konflikto`
 
 ## Day 75 · The Village
 
 Truth, respect, culture, tradition — the vocabulary of community.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Village**
 
@@ -499,7 +546,6 @@ Compare verita, factual truth or truthfulness, with verao, lived or spiritual tr
 | --- | --- | --- | --- |
 | **verita** | veh-ree-tah | truthfulness / factual truth | mi voli sabe verita<br>I want to know the truth |
 | **suro** | soo-roh | sure / certain | mi esi suro de iti<br>I am sure of this |
-| **sorio** | soh-ree-oh | smile (noun) | sorio di tu dona hapi a mi<br>your smile gives happiness to me |
 | **belami** | beh-lah-mee | dear friend | salama, belami!<br>hello, dear friend! |
 
 **Culture and cooperation**
@@ -512,16 +558,13 @@ Paso means step or pace. Salama can mean peace. Kultura means culture, tradisa m
 | **rika** | ree-kah | rich / abundant | lingwa di we esi rika<br>Our language is rich. |
 | **kultura** | kool-too-rah | culture | kultura di we esi rika<br>our culture is rich |
 | **tradisa** | trah-dee-sah | tradition | tradisa uni komunita<br>tradition unites community |
-
-### Set 2 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **gotong** | goh-tohng | mutual cooperation | gotong esi kora di vila<br>mutual cooperation is the heart of the village |
 
 **The final emotions**
 
 mala is evil/wicked, peno is sorrow/grief, riska is risky/daring, santa is sacred/holy, tirsta is thirsty, sura is angry (sustained), viva is alive/vibrant, debi is weak (emotionally).
+
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -529,14 +572,8 @@ mala is evil/wicked, peno is sorrow/grief, riska is risky/daring, santa is sacre
 | **peno** | peh-noh | sorrow / grief | peno beni e peno parti<br>grief comes and grief leaves |
 | **riska** | rees-kah | risky / daring | kambio esi riska<br>change is risky |
 | **santa** | sahn-tah | sacred / holy | iti esi tano santa<br>this is sacred ground |
-| **tirsta** | teers-tah | thirsty | mi esi tirsta — dona akwa plisa<br>I am thirsty — give water please |
 | **sura** | soo-rah | angry (sustained) / furious | ta esi sura pero mi esi kalma<br>they are furious but I am calm |
 | **viva** | vee-vah | alive / vibrant | mi senti viva en natura<br>I feel alive in nature |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **debi** | deh-bee | weak (emotionally) | mi senti debi pero mi no esi perdita<br>I feel weak but I am not lost |
 
 **Which word names factual truth or truthfulness?**
@@ -591,18 +628,32 @@ mala is evil/wicked, peno is sorrow/grief, riska is risky/daring, santa is sacre
 | --- | --- | --- | --- |
 | **pardona** | pahr-doh-nah | forgive / forgiveness | mi pardona kon kura<br>I forgive with care. |
 
-**Return to an earlier word**
+### Practice together · Working together
 
-- Say what it means — `breva` · `longo` · `prima`
-- Cover the word and recall it from the gloss — dolphin · cat · dog
+Invent a village project where two neighbors work together. Give one task to each.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-delfina · feli · hundo
+`mi repari sejo e tu pinta sejo. iti esi gotong.`  I fix a chair and you paint the chair. This is cooperation.
 
 </details>
 
-- Use it in another situation — `intu` · `odi` · `padi`
+**Switch roles**  Name the shared purpose. Explain why the two jobs are an example of gotong.
+
+**Listen for meaning**  The partner can name both contributions and the shared result.
+
+**Return to an earlier word**
+
+- Say what it means — `oniono` · `limono` · `kuniklo`
+- Cover the word and recall it from the gloss — insect / bug · lake · turtle / tortoise
+
+<details><summary>One possible set</summary>
+
+insekto · lako · tortu
+
+</details>
+
+- Use it in another situation — `yari` · `ankora` · `makino`
 
 ## Day 76 · The Precision
 
@@ -630,19 +681,24 @@ eroporta means a transport/delivery error. erovalida means invalid input. eroper
 | **erovalida** | eh-roh-vah-lee-dah | error: invalid | erovalida — datos no esi bona<br>invalid — the data is not good |
 | **permisa** | pehr-mee-sah | permission | tu teni permisa<br>you have permission |
 | **eropermisa** | eh-roh-pehr-mee-sah | error: permission denied | eropermisa — tu no teni permisa<br>permission denied — you do not have permission |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **erosalama** | eh-roh-sah-lah-mah | error: safety violation | erosalama — iti no esi bona por sinali<br>safety violation — this is not good for children |
 
 **What is still unknown?**
 
 Nuna, odi, padi and intu introduce source claims. Nevidi describes something unwitnessed. Nontenta describes something untried. An unwitnessed event may still have happened. An untried action is not necessarily impossible.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nevidi` not witnessed / unseen · `nontenta` not attempted / untried
 
 iti esi nevidi · iti esi nontenta
 
 this is unwitnessed · this is untried
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -715,18 +771,32 @@ this is unwitnessed · this is untried
 
 </details>
 
-**Return to an earlier word**
+### Practice together · A real distinction
 
-- Say what it means — `verita` · `suro` · `sorio`
-- Cover the word and recall it from the gloss — deep / profound · low / short (height) · long
+In a fictional story, someone can take a picture but lacks permission. Tell the listener both facts.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-profunda · basa · longa
+`mi pude fota pero mi no teni permisa.`  I can take a photograph but I do not have permission.
 
 </details>
 
-- Use it in another situation — `debio` · `difa` · `kompla`
+**Switch roles**  As the listener, explain why the scene stops here. Do not take a picture.
+
+**Listen for meaning**  Ability and permission have different answers. A sentence never grants access.
+
+**Return to an earlier word**
+
+- Say what it means — `verita` · `suro` · `belami`
+- Cover the word and recall it from the gloss — short (length) · wide / broad · narrow / tight
+
+<details><summary>One possible set</summary>
+
+kurta · larga · streta
+
+</details>
+
+- Use it in another situation — `pesada` · `levi` · `debio`
 
 ## Day 77 · The Reflection
 
@@ -828,9 +898,23 @@ I sit in the garden and think about change. My friend comes. They do not speak. 
 
 </details>
 
+### Practice together · Checkpoint · A report corrected
+
+An imagined guest heard a festival was today. A second guest knows the date changed. Give the original report first.
+
+<details><summary>One possible turn</summary>
+
+`odi, festa esi hodi. ka iti esi akurata?`  I heard the festival is today. Is that accurate?
+
+</details>
+
+**Switch roles**  Reply with tomorrow instead. Ask the reporter to give the revised date and source.
+
+**Listen for meaning**  Both people can distinguish the old report, new report and what remains unverified.
+
 **Return to an earlier word**
 
-- Say what it means — `erospeka` · `erokatena` · `erointu`
+- Say what it means — `armeo` · `tribunalo` · `signalo`
 - Use it in another situation — `au` · `ma`
 
 [Continue to Week 12](week-12.md)

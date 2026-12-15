@@ -1,14 +1,14 @@
 # Auma • Week 9
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 57 · The Beloved
 
 Talk about relationships and consent.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Beloved**
 
@@ -36,13 +36,15 @@ Your choice of word can depend on the relationship and the person you are speaki
 
 Learn these three relatives of ama as whole words. Amala is unconditional love, amara is romantic love and amana is communal love. Their endings do not define a general rule for making new words.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`amala` unconditional love · `amara` romantic love · `amana` communal love
 
 amala · amara · amana
 
 unconditional love · romantic love · communal love
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -100,16 +102,9 @@ unconditional love · romantic love · communal love
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **konsento** | kohn-sehn-toh | consent | mi respeta konsento di tu<br>I respect your consent. |
 | **limina** | lee-mee-nah | boundary / limit | mi respeta limina di tu<br>I respect your boundary. |
 | **intima** | een-tee-mah | intimacy / intimate | mi respeta intima di tu<br>I respect your intimacy. |
-| **espaso** | ehs-pah-soh | personal space | mi respeta espaso di tu<br>I respect your personal space. |
 | **molakora** | moh-lah-koh-rah | tender / soft-hearted | tu esi molakora hodi<br>You are tender today. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **fidela** | fee-deh-lah | loyal / faithful | tu esi fidela<br>you are loyal |
 
 **You heard a word in a noisy room. Ask for the word meaning individual consent, distinct from cash or group agreement.**
@@ -123,6 +118,20 @@ unconditional love · romantic love · communal love
 **C. konsento**  Konsento names consent. Hearing a word or learning that a group agreed does not show who consented to what.
 
 </details>
+
+### Practice together · A little room
+
+A character wants space at a gathering. Ask for it plainly without offering a reason.
+
+<details><summary>One possible turn</summary>
+
+`mi neda espaso.`  I need some space.
+
+</details>
+
+**Switch roles**  Acknowledge the request. Give the other person the choice of ending the scene.
+
+**Listen for meaning**  The reply respects the request without treating silence as consent.
 
 ### Take the other part
 
@@ -146,15 +155,15 @@ Listen for a clear refusal of the hug and a separate wish to talk. In a real exc
 **Return to an earlier word**
 
 - Say what it means — `au` · `ma`
-- Cover the word and recall it from the gloss — hope (abstract noun) · goodness · beauty
+- Cover the word and recall it from the gloss — goodness · beauty · wisdom
 
 <details><summary>One possible set</summary>
 
-sorao · bonina · belina
+bonina · belina · sabina
 
 </details>
 
-- Use it in another situation — `idea` · `purpusa` · `destina`
+- Use it in another situation — `penso` · `memo` · `konosia`
 
 ## Day 58 · The Modifier
 
@@ -177,7 +186,9 @@ Today you learn the small words that change meaning dramatically. Modifiers, con
 
 abi and ven mark direction in time. abi points to a habitual or ongoing action, ven points to something about to happen.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`abi` habitually / have been · `ven` about to / going to
 
 mi abi kani → mi ven kani
 
@@ -192,11 +203,15 @@ I have been eating → I am about to eat
 
 Bring what receives the action to the front. Use esi and keep the verb root before the hyphen and iva. You can add the doer with par.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`par` by (agent of a passive)
 
 pano esi kani-iva · libro esi skrivi-iva · sopa esi koka-iva par ami
 
 the bread is eaten · the book is written · the soup is cooked by a friend
+
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -204,20 +219,15 @@ the bread is eaten · the book is written · the soup is cooked by a friend
 
 **The AUMA tense system**
 
-A time word can locate an action by itself. Pasa makes the past explicit. Te places an action just behind you. Ven places it just ahead. A separate future marker comes on Day 81.
+Use a time word or give the time explicitly with pasa or fura. For an event just past use te. For one about to happen use ven.
 
-yesta mi kani · mi pasa kani · mi te kani · mi ven kani · doma mi kani
+yesta mi kani · mi pasa kani · mi te kani · mi ven kani · mi fura kani
 
-yesterday I ate · I ate · I just ate · I am about to eat · tomorrow I will eat
+Yesterday I ate. · I ate. · I just ate. · I am about to eat. · I will eat.
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **forsi** | fohr-see | perhaps / maybe | forsi mi beni doma<br>perhaps I will come tomorrow |
-
-### Set 2 of 2
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **ambi** | ahm-bee | both | ambi ami esi bona<br>both friends are good |
 
 **Connecting ideas**
@@ -290,6 +300,20 @@ You already know e (and), o (or), pero (but), and de (from/of). Now add asta (un
 
 </details>
 
+### Practice together · The gift changes hands
+
+Choose the giver and recipient of a book. Put the book first in your sentence.
+
+<details><summary>One possible turn</summary>
+
+`libro esi dona-iva a mi par ami di mi.`  The book is given to me by my friend.
+
+</details>
+
+**Switch roles**  Reverse the people. Ask the listener to retell it starting with the giver.
+
+**Listen for meaning**  The action changes direction when the recipient and agent exchange roles.
+
 **Return to an earlier word**
 
 - Say what it means — `novio` · `nuri` · `alohi`
@@ -301,7 +325,7 @@ eskondi · konfirma · verifi
 
 </details>
 
-- Use it in another situation — `joka` · `riso` · `abraso`
+- Use it in another situation — `sekreta` · `konfida` · `mianzi`
 
 ## Day 59 · The Harvest
 
@@ -328,13 +352,13 @@ Auma borrows food words transparently from world languages. You can already gues
 | --- | --- | --- | --- |
 | **banana** | bah-nah-nah | banana | mi kani banana e papaya<br>I eat banana and papaya |
 | **salada** | sah-lah-dah | salad | salada esi frida e bona<br>salad is cold and good |
-| **legu** | leh-goo | vegetables | mi voli legu e salada<br>I want vegetables and salad |
-| **risao** | ree-sah-oh | rice | risao kon legu esi bona<br>rice with vegetables is good |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **legu** | leh-goo | vegetables | mi voli legu e salada<br>I want vegetables and salad |
+| **risao** | ree-sah-oh | rice | risao kon legu esi bona<br>rice with vegetables is good |
 | **frutao** | froo-tah-oh | fruit (general) | frutao esi bona por vita<br>fruit is good for life |
 | **buta** | boo-tah | butter | buta en pano esi bona<br>butter on bread is good |
 | **mango** | mahn-goh | mango | mango esi frutao di mi<br>mango is my fruit |
@@ -388,6 +412,20 @@ Auma borrows food words transparently from world languages. You can already gues
 
 </details>
 
+### Practice together · Two kinds of fish
+
+Choose a fish swimming in the river or fish being served with rice. Give one clue.
+
+<details><summary>One possible turn</summary>
+
+`mi kani pesao kon risao.`  I eat fish with rice.
+
+</details>
+
+**Switch roles**  Describe the river scene instead. Ask which word named the living fish.
+
+**Listen for meaning**  Pesa is the animal. Pesao names fish as food.
+
 **Return to an earlier word**
 
 - Say what it means — `solo` · `fin` · `sta`
@@ -399,7 +437,7 @@ alta · metro · sentimetro
 
 </details>
 
-- Use it in another situation — `komputa` · `telefona` · `reta`
+- Use it in another situation — `tekla` · `klika` · `senda`
 
 ## Day 60 · The Temple
 
@@ -427,12 +465,12 @@ The mouth (boka) contains the tongue (linga), the teeth (denti), and the stomach
 | **linga** | leen-gah | tongue | linga esi por parla e kani<br>the tongue is for speaking and eating |
 | **denti** | dehn-tee | teeth | denti di mi esi blanka<br>my teeth are white |
 | **stoma** | stoh-mah | stomach | stoma di mi esi hambre<br>my stomach is hungry |
-| **kolo** | koh-loh | neck | kolo di mi esi forta<br>my neck is strong |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **kolo** | koh-loh | neck | kolo di mi esi forta<br>my neck is strong |
 | **spala** | spah-lah | shoulder | spala di mi esi forta<br>my shoulders are strong |
 | **dorso** | dohr-soh | back (body) | dorso di mi senti dolo<br>my back feels pain |
 | **peto** | peh-toh | chest | peto di mi esi forta<br>my chest is strong |
@@ -495,24 +533,38 @@ You know mano (hand). Now learn dita (finger), gamba (leg), and peda (foot) — 
 
 </details>
 
-**Return to an earlier word**
+### Practice together · A portrait from memory
 
-- Say what it means — `kokoa` · `nudi` · `nusi`
-- Cover the word and recall it from the gloss — furthermore / besides · in fact · in conclusion
+Imagine a character in a story. Give one clue about hair color and keep the length secret.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-ademas · enfakta · konklusio
+`peli di ta esi nera.`  Their hair is black.
 
 </details>
 
-- Use it in another situation — `preka` · `rezerva` · `kontrato`
+**Switch roles**  Keep the character. Ask about a different feature and check what was actually described.
+
+**Listen for meaning**  The listener can identify the color without guessing the length.
+
+**Return to an earlier word**
+
+- Say what it means — `kokoa` · `nudi` · `nusi`
+- Cover the word and recall it from the gloss — however / nevertheless · otherwise · for example
+
+<details><summary>One possible set</summary>
+
+sinembargo · altramente · porekzemplo
+
+</details>
+
+- Use it in another situation — `rezervo` · `fakturo` · `bankaro`
 
 ## Day 61 · The Sacred Place
 
 Temples, shrines, villages, fields — where life happens.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Sacred Place**
 
@@ -522,8 +574,6 @@ You know tomo (house), parko, kafe, merkato, ofisa, templo. Today you learn plac
 | --- | --- | --- | --- |
 | **sanatano** | sah-nah-tah-noh | shrine / sanctuary | sanatano esi en monta<br>the shrine is on the mountain |
 | **lerotano** | leh-roh-tah-noh | school / learning place | sinali anda a lerotano<br>the children go to school |
-| **kampo** | kahm-poh | field / countryside | kampo esi verda e granda<br>the field is green and big |
-| **playa** | plah-yah | beach | mi voli anda a playa<br>I want to go to the beach |
 
 **Settlement and community**
 
@@ -533,19 +583,14 @@ From the smallest village to the largest city — Auma names where people gather
 | --- | --- | --- | --- |
 | **vila** | vee-lah | village | vila di mi esi pika pero bona<br>my village is small but good |
 | **pola** | poh-lah | town / small city | pola esi inter vila e sita<br>a town is between a village and a city |
-| **gardi** | gahr-dee | garden | gardi di mi teni flora<br>my garden has flowers |
 | **tano** | tah-noh | land / ground | tano esi seka<br>the land is dry |
 
 **Rooms of the home**
 
 Picture a home you know or invent one. Choose words for the spaces where someone might eat, sleep or rest.
 
-### Set 2 of 3
-
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **sala** | sah-lah | living room / hall | we esi en sala<br>we are in the room |
-| **kosina** | koh-see-nah | kitchen | mi koka en kosina<br>I cook in the kitchen |
 | **bano** | bah-noh | bathroom | bano esi bona<br>the bathroom is good |
 | **kama** | kah-mah | bed / bedroom | mi domi en kama<br>I sleep in bed |
 | **teto** | teh-toh | roof / ceiling | teto di tomo esi roja<br>the roof of the house is red |
@@ -598,33 +643,44 @@ Picture a home you know or invent one. Choose words for the spaces where someone
 
 </details>
 
+### Set 2 of 2
+
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **altaro** | ahl-tah-roh | altar | we usa altaro en ritua<br>We use altar in ritual. |
 | **ofero** | oh-feh-roh | offering | we usa ofero en ritua<br>We use offering in ritual. |
 | **kandela** | kahn-deh-lah | candle | we usa kandela en ritua<br>We use candle in ritual. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **insenso** | een-sehn-soh | incense | we usa insenso en ritua<br>We use incense in ritual. |
 | **sonilo** | soh-nee-loh | bell / sounding instrument | we usa sonilo en ritua<br>We use bell in ritual. |
 | **tamburo** | tahm-boo-roh | drum | we usa tamburo en ritua<br>We use drum in ritual. |
 | **ankro** | ahn-kroh | anchor / grounding point | we usa ankro en ritua<br>We use anchor in ritual. |
 
-**Return to an earlier word**
+### Practice together · Where is the music?
 
-- Say what it means — `peli` · `fasa` · `oreki`
-- Cover the word and recall it from the gloss — I know by intuition · I know by hearing · I know by reasoning
+Place a bell or drum somewhere in an imagined village. A partner asks where to find it.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-intu · odi · padi
+`tamburo esi en gardi apuda lerotano.`  The drum is in the garden beside the school.
 
 </details>
 
-- Use it in another situation — `verino` · `estino` · `otunio`
+**Switch roles**  Move the other instrument. Ask the partner to locate both.
+
+**Listen for meaning**  The partner keeps the instruments and their landmarks distinct.
+
+**Return to an earlier word**
+
+- Say what it means — `peli` · `fasa` · `oreki`
+- Cover the word and recall it from the gloss — I know by hearing · I know by reasoning · I know by seeing
+
+<details><summary>One possible set</summary>
+
+odi · padi · nuna
+
+</details>
+
+- Use it in another situation — `pluvino` · `rapida` · `lenta`
 
 ## Day 62 · The Cry
 
@@ -651,14 +707,17 @@ Some interjections are just a breath — he for calling attention, uf for frustr
 | --- | --- | --- | --- |
 | **he** | heh | hey / attention | he! rongo a mi<br>hey! listen to me |
 | **uf** | oof | ugh / sigh | uf, mi esi lasa<br>ugh, I am tired |
+
+### Set 2 of 2
+
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
 | **hm** | hmm | hmm / thinking | hm, mi no sabe<br>hmm, I do not know |
 | **sh** | shh | shh / quiet | sh! nuri domi<br>shh! the baby is sleeping |
 
 **Discourse anchors**
 
 Basika means basically. Enverda means truly. Honesta means honestly. These frame what someone says, without telling you whether they saw it, heard it or inferred it.
-
-### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
@@ -718,18 +777,32 @@ Basika means basically. Enverda means truly. Honesta means honestly. These frame
 | --- | --- | --- | --- |
 | **imposto**° | eem-poh-stoh | tax | kwanto imposto mi debe lipa?<br>how much tax must I pay? |
 
-**Return to an earlier word**
+### Practice together · The smallest signal
 
-- Say what it means — `sanatano` · `lerotano` · `kampo`
-- Cover the word and recall it from the gloss — weak · different · complex
+Choose whether your character is thinking or celebrating. React to news of the festival with one sound.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-debio · difa · kompla
+`yei!`  Hooray!
 
 </details>
 
-- Use it in another situation — `inspira` · `kori` · `kreati`
+**Switch roles**  Reply with a thinking sound instead. Wait for the listener to ask what you mean.
+
+**Listen for meaning**  A pause for thought is neither a yes nor a no.
+
+**Return to an earlier word**
+
+- Say what it means — `sanatano` · `lerotano` · `vila`
+- Cover the word and recall it from the gloss — connected · urgent · lost
+
+<details><summary>One possible set</summary>
+
+konekta · urjenta · perdita
+
+</details>
+
+- Use it in another situation — `tensa` · `sabar` · `trauma`
 
 ## Day 63 · The Reflection
 
@@ -831,6 +904,20 @@ Hello, beloved. Today I speak of our village. You and I are in a small village. 
 
 </details>
 
+### Practice together · Checkpoint · Who brought what?
+
+Organize a village rehearsal. Choose a giver, a recipient and an instrument. Describe the handover.
+
+<details><summary>One possible turn</summary>
+
+`sonilo esi dona-iva a ensenisto par leristo.`  The bell is given to the teacher by the learner.
+
+</details>
+
+**Switch roles**  Reverse one role. Repair the listener’s account before assigning a rehearsal place.
+
+**Listen for meaning**  The listener recovers who now has the instrument and where to rehearse.
+
 ### Take the other part
 
 The team rehearses either in the hall or in the garden. A is looking into the hall. B cannot see the garden.
@@ -852,7 +939,7 @@ Intu labels the hunch. Keep the team and the garden in the claim. Padi would sug
 
 **Return to an earlier word**
 
-- Say what it means — `wa` · `opa` · `aya`
+- Say what it means — `imposto` · `wa` · `opa`
 - Cover the word and recall it from the gloss — spirit / breath · unite / joining principle
 
 <details><summary>One possible set</summary>

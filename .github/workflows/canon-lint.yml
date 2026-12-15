@@ -13,15 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-      - name: canon lint (0 errors required)
+      - name: Lint the active v19 canon
         run: bun tools/aumaCanonLint.ts
-      - name: historical v16 lint remains reproducible
-        run: bun tools/aumaCanonLint.ts v16.0/auma-canon-v16.json
-      - name: bounded v17 schemas and consistency
-        run: python3 tools/releaseCheck.py
-      - name: regression, history preservation and deterministic generation
-        run: python3 -m unittest discover -s tests -v
-      - name: docs are freshly generated from canon
+      - name: Verify the v19 release and historical v16, v17 and v18 checks
+        run: sh v19.0/verify.sh
+      - name: Reproduce the archived v17 documentation
         run: |
-          bun tools/renderDocs.ts
-          git diff --exit-code docs/ v17.0/GRAMMAR-v17.md || (echo '::error::docs/ drifted from the canon — run: bun tools/renderDocs.ts' && exit 1)
+          bun tools/renderDocs.ts v17.0/auma-canon-v17.json
+          git diff --exit-code docs/ v17.0/GRAMMAR-v17.md || (echo '::error::v17 historical docs drifted' && exit 1)

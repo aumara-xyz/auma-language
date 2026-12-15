@@ -2,6 +2,25 @@
 
 ---
 
+## v19.0 — Auma Lingwa
+
+15 December 2026 · [Locked release](v19.0/LOCK.json) · [Course](v19.0/README.md) · [Migration notes](v19.0/MIGRATION.md)
+
+- Adopt all 138 entries proposed in the v18 vocabulary candidate. The dictionary now contains 1,086 entries. Historical snapshots remain unchanged.
+- Publish 13 grammar decisions and 108 examples covering alternate answers, repairs, requests for clarification and unsettled readings. Align nine pronunciation guides with the written forms.
+- Add daily partner practice to the 84-day course, with 16 conversation scenes, eight graded readers and 375 quizzes.
+- Add tools for comparing meanings, helping teachers look up examples, checking pronunciation and reviewing community proposals.
+- Make v19 the default lint target. Keep the v17 renderer and historical validation checks pinned. The [current release record](CURRENT.json) identifies the active edition.
+
+This is a language release. No site migration, model training, live deployment or measured learner outcome is included.
+
+## v18.0 — Vocabulary candidate
+
+1 November 2026 · [Published candidate](v18.0/README.md)
+
+- Keep the 948 v17 entries and propose 138 additions with word cards, checks and a record of open review questions.
+- Preserve the candidate as published. The decision to accept these words belongs to v19.
+
 ## v17.0 — Clarity and compatibility
 **Date:** 2026-10-27 · repository release; site deployment separate
 
@@ -48,7 +67,7 @@ See `v17.0/auma-v17-release-notes.md` and migration notes. Version 17 preparatio
 - Added explicit honesty note that training/eval companions are **not yet fully refreshed for v14**
 - Moved carried-forward training/eval artifacts into `PENDING_REFRESH_FROM_V13_1/` to avoid mislabeling them as final v14-native files
 
-**Important status distinction:** v14.0 is the current assembled language release. v13.1 remains the last fully refreshed pretraining/eval freeze.
+At the time of the v14.0 assembly, v13.1 remained the last fully refreshed pretraining and evaluation freeze.
 
 ## v13.1 — Profanity Hardening Patch
 **Date:** 2026-04-29

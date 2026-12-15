@@ -2,7 +2,7 @@
 
 **A language you can repair together**
 
-Review candidate · 15 December 2026 · Based on the [v18 vocabulary candidate](../v18.0/README.md). The released reference remains [v17](../v17.0/GRAMMAR-v17.md).
+[Locked release](LOCK.json) · 15 December 2026 · [Dictionary](DICTIONARY.md) · [Auma tutor](TUTOR.md) · [Upgrade from v18](MIGRATION.md)
 
 Two people can speak beautifully and still walk away with different plans. Try saying “we’ll go tomorrow” to a visitor. Is the visitor coming? In Auma, `doma we anda` includes the listener. `doma mili anda` leaves them out. One question before translating can save a missed meeting.
 
@@ -13,12 +13,14 @@ Two people can speak beautifully and still walk away with different plans. Try s
 - **Protect meaning.** Thirteen focused grammar decisions and 108 worked contrasts distinguish a clear model, another good answer, a repair, a question to ask and an unsettled form. The [grammar](GRAMMAR.md) explains how to respond to each.
 - **Practice the conversation that goes wrong.** [16 scenes](SPEAK.md) contain 70 turns, changes of speaker, 35 model replies and 16 contrasts. Eight graded readings include new stories about choosing the right entrance and agreeing when to meet.
 - **Teach the difference.** The [sense guide](SENSES.md) pairs 50 groups of easily confused meanings with 156 examples. In eight tasks the best response is to ask for context. The [speech guide](SPEECH.md) includes scripts for listening tests.
-- **Keep the language recognizable.** All 1,086 spellings, meanings, source statuses and introduction days remain intact. Nine pronunciation aids change. The 138 v18 proposals remain proposals. The community examples live outside the vocabulary.
-- **Repair the learning sequence.** 402 inherited steps receive editorial changes. There are 375 quizzes, including 21 new ones. A learner can revisit each of 984 distinct card entries after one, seven and 21 days. These are starting intervals to test, with no claim about an optimal schedule.
+- **Keep the language recognizable.** All 1,086 spellings and meanings carry forward. Nine pronunciation aids change. The 138 v18 proposals enter the vocabulary. The original status and day remain in the record. The community examples live outside the vocabulary.
+- **Repair the learning sequence.** 404 inherited steps receive editorial changes. We moved 67 cards earlier, including “repeat” and “stop” on Day 1. There are 375 quizzes, including 21 new ones. A learner can revisit each of 984 distinct card entries after one, seven and 21 days. These are starting intervals to test, with no claim about an optimal schedule.
 
 ## The twelve-week course
 
-Start with the [conversation sheet](FIRST-CONVERSATION.md). You can point to a phrase before you know how to build it. The weeks introduce the parts in order. Each set has at most eight cards. On a hard day, pause after one set. The small circle ° marks a candidate card inherited from v18.
+Start with the [conversation sheet](FIRST-CONVERSATION.md). You can point to a phrase before you know how to build it. The weeks introduce the parts in order. Each day has at most two sets of up to eight cards. Pause after a set if you need to. The small circle ° marks a word adopted from v18.
+
+**Close the page before checking your answer.** Try the daily exchange by text or voice, with a friend or by playing both parts. After the first reply, swap roles and change one detail. At each seventh-day checkpoint, ask the listener what they understood before revealing the model. A useful correction repairs a misunderstanding. It need not reproduce the model word for word.
 
 | Week | Days | Try this with another person |
 | --- | --- | --- |
@@ -35,19 +37,17 @@ Start with the [conversation sheet](FIRST-CONVERSATION.md). You can point to a p
 | [11 · Living together](course/week-11.md) | 71–77 | Say when you are uncertain and explain a misunderstanding. |
 | [12 · In your own words](course/week-12.md) | 78–84 | Retell a story, use a calendar, check a calculation and try a new situation. |
 
-Day 82 includes an optional strong-language section. The weekly pages sample old words. The full recall schedule follows the last card through Day 104. Day 105 is an empty buffer. Use a fresh situation as the final check. There is no automatic certification of proficiency.
+Day 82 includes an optional strong-language section. The weekly pages revisit 583 different words across the 84 days, including all 138 additions. The full recall schedule follows the last card through Day 104. Day 105 is an empty buffer. Use a fresh situation as the final check. There is no automatic certification of proficiency.
 
 ## For teachers and builders
 
-The [candidate JSON](auma-canon-v19.json) contains the course, lexical data, grammar cases, practice scenes and recall schedule. [Readers](readers-v3.json), [speech](speech.json) and [community drafts](garden/examples/) have their own files. Read [migration notes](MIGRATION.md) before using the data. The [validation summary](VALIDATION.json) describes bounded checks. No running app, external model or active release has been changed.
+The [canon JSON](auma-canon-v19.json) contains the course, lexical data, grammar cases, practice scenes and recall schedule. [Readers](readers-v3.json), [speech](speech.json) and [community drafts](garden/examples/) have their own files. Read [migration notes](MIGRATION.md) before using the data. The [validation summary](VALIDATION.json) describes bounded checks. The language release changes no running app, progress record or external model.
 
 From the repository root, using Python 3.9 or newer and Bun for the inherited lint, run the following.
 
 ```sh
-python3 v19.0/src/build.py --check
-python3 v19.0/src/speech.py --check
-python3 -m unittest discover -s v19.0/tests -v
-bun tools/aumaCanonLint.ts v19.0/auma-canon-v19.json --verbose
+sh v19.0/verify.sh
+python3 v19.0/src/coach.py --lesson 3
 python3 v19.0/src/coach.py --english we
 python3 v19.0/src/coach.py --auma 'tu no debe anda'
 python3 v19.0/src/coach.py --review 30

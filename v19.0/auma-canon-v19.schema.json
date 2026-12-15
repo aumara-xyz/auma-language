@@ -1,10 +1,10 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "title": "Auma v19 review candidate",
+ "title": "Auma v19 canonical release",
  "type": "object",
  "properties": {
   "version": {
-   "const": "canon-v19-candidate"
+   "const": "canon-v19"
   },
   "exportDate": {
    "type": "string",
@@ -762,6 +762,12 @@
      "sourceVersion": {
       "type": "string",
       "minLength": 1
+     },
+     "canonStatus": {
+      "const": "canon"
+     },
+     "contentStatus": {
+      "const": "locked-v19"
      }
     },
     "required": [
@@ -770,7 +776,11 @@
      "pronunciation",
      "ttsKey",
      "teachingMode",
-     "sourceVersion"
+     "sourceVersion",
+     "canonStatus",
+     "contentStatus",
+     "v18Day",
+     "v18Status"
     ],
     "additionalProperties": true
    },
@@ -802,7 +812,7 @@
    "type": "object"
   },
   "contentStatus": {
-   "const": "v19-candidate"
+   "const": "locked-v19"
   },
   "assemblyNote": {
    "type": "string"
@@ -870,7 +880,7 @@
      "const": "19.0"
     },
     "status": {
-     "const": "candidate-not-locked"
+     "const": "locked"
     },
     "baseGitSha": {
      "type": "string",
@@ -926,7 +936,10 @@
     "reviews",
     "dialogues",
     "grammarCases",
-    "senses"
+    "senses",
+    "partnerDays",
+    "sample",
+    "batches"
    ]
   },
   "v19ChangeLog": {

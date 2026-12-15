@@ -12,7 +12,8 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT.parent / "v18.0"
-PIN = speech.SHA
+CANON_FILE = ROOT / "auma-canon-v19.json"
+PIN = hashlib.sha256(CANON_FILE.read_bytes()).hexdigest()
 
 
 def require(ok, message):
@@ -35,11 +36,13 @@ def digest(draft):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-VOCAB = speech.VOCAB  # speech verifies the same v18 digest before loading any entries.
+CANON = read(CANON_FILE)
+require(PIN == read(ROOT / "VALIDATION.json")["v19"], "v19 digest mismatch")
+VOCAB = {x["token"]:x for x in CANON["vocab"]}
 GAPS = {g["id"]: g for g in read(BASE / "concept-coverage.json")}
 DEAD = {"sega"}  # Model danger pattern, beyond the deprecatedForms table.
 OLD = {}
-for row in speech.CANON["deprecatedForms"]:
+for row in CANON["deprecatedForms"]:
     forms, _, senses = row["deprecated"].partition(" = ")
     for t in re.split(r", | / ", forms):
         if t in VOCAB:
@@ -148,7 +151,7 @@ def inspect(d):
             require(gloss.strip() != VOCAB[text]["translation"].lower(), "same gloss, document usage instead")
     checks = screen(text, d["intendedMeaning"])
     if kind == "word" and checks["near"]:
-        raise ValueError("v18 collision screen: " + ", ".join(checks["near"]))
+        raise ValueError("v19 collision screen: " + ", ".join(checks["near"]))
     lines = d["exampleSentences"]
     require(type(lines) is list and lines, "supply an example")
     used = set()
@@ -170,7 +173,7 @@ def inspect(d):
             "sources": {g: GAPS[g]["sourceConcept"] for g in refs},
             "checkScope": sorted({label(t) for g in refs for t in GAPS[g]["candidateTokens"]}),
             "dependsOn": {t: label(t) for t in parts if t in VOCAB},
-            "candidateDependencies": sorted(t for t in used if VOCAB[t]["canonStatus"] == "candidate"),
+            "adoptedFromV18": sorted(t for t in used if VOCAB[t]["v18Status"] == "candidate"),
             "retiredSenses": {t: OLD[t] for t in sorted(used & OLD.keys())},
             "usage": d["usage"], "dissentIssues": d["dissentIssues"], **checks}
 

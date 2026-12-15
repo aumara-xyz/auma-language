@@ -1,8 +1,8 @@
 # Auma • Week 4
 
-V19 candidate · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
+V19 · [Course](../README.md) · [First conversation](../FIRST-CONVERSATION.md) · [Partner practice](../SPEAK.md)
 
-° marks a word proposed in v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
+° marks a word adopted from v18. Cover the English before reading the example. Try replacing one detail, then check what your partner understood. Take breaks between sets.
 
 ## Day 22 · The Nature
 
@@ -14,7 +14,9 @@ Flowers, fish, birds, rocks — the living world in detail.
 
 You know arbo (tree), mara (sea), rivo (river), monta (mountain), tera (earth), and sielo (sky). Today you go deeper into nature — flowers, fish, birds, and the ground beneath your feet.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`flora` flower · `pesa` fish · `avi` bird
 
 flora esi en arbo · pesa esi en mara · avi esi en sielo
 
@@ -30,7 +32,9 @@ a flower is on the tree · a fish is in the sea · a bird is in the sky
 
 Combine nature words with movement verbs from Day 19 and colors from Day 16 to describe the living world.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`avi` bird · `anima` animal
 
 avi flugi en sielo · pesa nada en rivo · anima kuri en parko
 
@@ -113,18 +117,34 @@ the flower is yellow · the bird is black · the rock is on the mountain · the 
 | **bitera**° | bee-teh-rah | bitter (taste) | kopi esi bitera<br>the coffee is bitter |
 | **kavalo**° | kah-vah-loh | horse | kavalo kuri en parko<br>the horse runs in the park |
 | **bovino**° | boh-vee-noh | cow | mi vela bovino<br>I see a cow |
+| **kampo** | kahm-poh | field / countryside | kampo esi verda e granda<br>the field is green and big |
+| **playa** | plah-yah | beach | mi voli anda a playa<br>I want to go to the beach |
 
-**Return to an earlier word**
+### Practice together · A hidden landscape
 
-- Cover the word and recall it from the gloss — coffee · tea · juice
+Imagine one animal near a river. Give two details for a partner to picture.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-kopi · teo · suko
+`mi vela kavalo e petra.`  I see a horse and a rock.
 
 </details>
 
-- Use it in another situation — `mi` · `tu` · `ta`
+**Switch roles**  Change just the animal. Ask the listener to describe both scenes.
+
+**Listen for meaning**  One object remains while the animal changes.
+
+**Return to an earlier word**
+
+- Cover the word and recall it from the gloss — table (furniture) · alcoholic drink · boil (a liquid, intransitive)
+
+<details><summary>One possible set</summary>
+
+tablo · alkolo · bulira
+
+</details>
+
+- Use it in another situation — `ka` · `no` · `salama`
 
 ## Day 23 · The Direction
 
@@ -136,7 +156,9 @@ North, south, above, below — spatial language and prepositions.
 
 You know en (in/at), a (to), ante (before), and pos (after). Today you learn the four directions, plus spatial words that describe where things are in relation to each other.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`nori` north · `sudi` south · `esti` east · `westi` west · `supra` above / over · `sub` under / below
 
 nori · sudi · esti · westi · supra · sub
 
@@ -153,7 +175,9 @@ north · south · east · west · above · under
 
 These spatial words describe relationships between things. They work as prepositions, just like en and a.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`supra` above / over · `sub` under / below · `inter` between
 
 luna esi supra monta · pesa esi sub onda · tomo esi inter arbo
 
@@ -240,9 +264,23 @@ I walk with my mother to the park · the star is above the sky · the bird flies
 | **galino**° | gah-lee-noh | chicken / hen | galino esi sub arbo<br>the hen is under a tree |
 | **moskito**° | moh-skee-toh | mosquito | mi vela moskito<br>I see a mosquito |
 
+### Practice together · A landmark
+
+Choose a place for a key, under a chair or next to it. Offer one clue.
+
+<details><summary>One possible turn</summary>
+
+`klefa esi sub sejo.`  The key is under the chair.
+
+</details>
+
+**Switch roles**  Move the key and give the other clue. Let the seeker check.
+
+**Listen for meaning**  The partner can distinguish under from beside.
+
 **Return to an earlier word**
 
-- Say what it means — `flora` · `sema` · `pesa`
+- Say what it means — `turna` · `avanti` · `intrada`
 - Cover the word and recall it from the gloss — red · blue · green
 
 <details><summary>One possible set</summary>
@@ -251,7 +289,7 @@ roja · blu · verda
 
 </details>
 
-- Use it in another situation — `nula` · `un` · `du`
+- Use it in another situation — `sisa` · `seti` · `soka`
 
 ## Day 24 · The Craft
 
@@ -263,7 +301,9 @@ Build, paint, grow, fix — practical and creative verbs.
 
 You know many action verbs already — anda, kuri, nada, koka, legi, skrivi. Today you learn verbs for building, creating, finding, and trying. These are the verbs of craft and work.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`konstrui` build · `pinta` paint · `kresa` grow
 
 mi konstrui tomo · mi pinta arbo · mi kresa flora
 
@@ -279,7 +319,9 @@ I build a house · I paint a tree · I grow a flower
 
 Use these verbs with objects you already know — tomo (house), arbo (tree), flora (flower), pano (bread).
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`repari` fix / repair
 
 mi repari tomo · mi konstrui kon petra · flora kresa en parko
 
@@ -306,12 +348,12 @@ I fix the house · I build with rocks · flowers grow in the park
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **mostra** | mohs-trah | show | mi mostra flora a sina di mi<br>I show the flower to my child |
-| **proba** | proh-bah | try | mi proba e mi trova<br>I try and I find |
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **proba** | proh-bah | try | mi proba e mi trova<br>I try and I find |
 | **usa** | oo-sah | use | mi usa mano di mi<br>I use my hands |
 | **prende** | prehn-deh | take | mi prende pano<br>I take bread |
 
@@ -377,6 +419,24 @@ I search and I find · I try to build a house · I paint because I feel free
 
 </details>
 
+| Auma | Sound guide | Meaning | In context |
+| --- | --- | --- | --- |
+| **gardi** | gahr-dee | garden | gardi di mi teni flora<br>my garden has flowers |
+
+### Practice together · The borrowed bicycle
+
+Choose whether the person riding a bicycle owns it. Describe the situation.
+
+<details><summary>One possible turn</summary>
+
+`mi usa bisiklo pero mi no poseda bisiklo.`  I use a bicycle but I do not own it.
+
+</details>
+
+**Switch roles**  Make the bicycle your character’s own and ask who may be using it.
+
+**Listen for meaning**  The listener separates use from ownership.
+
 ### Take the other part
 
 At the entrance two people are looking at different keys. B holds up a blue one.
@@ -399,28 +459,30 @@ Di tu tells us whose key it is. Apuda identifies the landmark. A separate senten
 
 **Return to an earlier word**
 
-- Say what it means — `nori` · `sudi` · `esti`
-- Cover the word and recall it from the gloss — family · child / son / daughter · mother
+- Say what it means — `angulo` · `apuda` · `lando`
+- Cover the word and recall it from the gloss — twin · family · child / son / daughter
 
 <details><summary>One possible set</summary>
 
-amili · sina · mama
+gemelo · amili · sina
 
 </details>
 
-- Use it in another situation — `mili` · `we` · `tuli`
+- Use it in another situation — `nova` · `yuna` · `iti`
 
 ## Day 25 · The Spirit
 
 Spirit, soul, courage, truth — the deeper concepts.
 
-### Set 1 of 3
+### Set 1 of 2
 
 **The Spirit**
 
 You have learned the physical world — body, nature, food, movement. Today you learn words for the inner world: spirit, soul, courage, truth. These abstract words combine with senti and esi just like everything else.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`spirito` spirit · `verao` truth (lived / spiritual truth) · `kuraji` courage
 
 mi senti spirito · verao esi bona · mi senti kuraji
 
@@ -436,7 +498,9 @@ I feel spirit · truth is good · I feel courage
 
 These words express deep human experiences. Use them with senti, esi, and voli.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`libra` freedom · `kuraji` courage · `fida` faith / trust
 
 mi voli libra · mi senti kuraji · fida esi en kora
 
@@ -509,38 +573,45 @@ my spirit is free · I feel courage because I feel faith · truth is in nature
 
 </details>
 
-### Set 2 of 3
+### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **kompato** | kohm-pah-toh | compassion | mi senti kompato<br>I feel compassion. |
-| **interfida** | een-tehr-fee-dah | reciprocal trust | mi respeta interfida di tu<br>I respect your reciprocal trust. |
 | **devoto** | deh-voh-toh | commitment / devotion | mi respeta devoto di tu<br>I respect your commitment. |
 | **sintoniza** | seen-toh-nee-zah | attune / tune in to another | mi sintoniza kon kura<br>I attune with care. |
 | **ritua** | ree-too-ah | ritual | ritua esi en templo<br>the ritual is at the temple |
 | **konsekra** | kohn-sehk-rah | consecrate / make sacred | we konsekra en ritua<br>We consecrate in ritual. |
 | **invoka** | een-voh-kah | invoke / invocation | we invoka en ritua<br>We invoke in ritual. |
 | **purifika** | poo-ree-fee-kah | purify / cleanse | we purifika en ritua<br>We purify in ritual. |
-
-### Set 3 of 3
-
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
 | **vigilo** | vee-ghee-loh | vigil / watchful sacred waiting | we usa vigilo en ritua<br>We use vigil in ritual. |
 | **transo** | trahn-soh | trance | we usa transo en ritua<br>We use trance in ritual. |
 
-**Return to an earlier word**
+### Practice together · A small act
 
-- Say what it means — `konstrui` · `pinta` · `kresa`
-- Cover the word and recall it from the gloss — windy · rain · hot / warm
+A traveler offers a friend help. Choose whether to describe the act or the feeling behind it.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-ventosa · pluva · varma
+`mi aida ami di mi porke mi senti kompato.`  I help my friend because I feel compassion.
 
 </details>
 
-- Use it in another situation — `hapi` · `trisa` · `sereni`
+**Switch roles**  Keep the feeling. Give the friend water instead.
+
+**Listen for meaning**  The listener can name the action and the stated reason without inventing a motive.
+
+**Return to an earlier word**
+
+- Say what it means — `poseda` · `habita` · `flua`
+- Cover the word and recall it from the gloss — call (by telephone or voice) · earthquake · lightning
+
+<details><summary>One possible set</summary>
+
+apela · sismo · fulmo
+
+</details>
+
+- Use it in another situation — `kalma` · `senti` · `forta`
 
 ## Day 26 · The Speak
 
@@ -552,7 +623,9 @@ Words, phrases, books, messages — language about language.
 
 You know parla (speak), legi (read), and skrivi (write). Today you learn the things you speak, read, and write — words, phrases, books, and messages. These are the tools of communication.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`vorto` word · `libro` book · `mesaja` message
 
 mi parla vorto · mi legi libro · mi skrivi mesaja
 
@@ -568,7 +641,9 @@ I speak words · I read a book · I write a message
 
 Combine book, letter, and message with legi (read) and skrivi (write).
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`libro` book · `letera` letter · `mesaja` message
 
 mi legi libro en sera · mi skrivi letera a ami · mi skrivi mesaja a mama
 
@@ -657,18 +732,32 @@ I ask and you answer · I read a book and I write a sentence · I speak the Auma
 | **kelka**° | kehl-kah | some (unspecified quantity) | mi vela kelka arbo<br>I watch some trees |
 | **numero**° | noo-meh-roh | number (label, e.g. phone or room number) | iti esi numero di bisiklo<br>this is the bicycle number |
 
-**Return to an earlier word**
+### Practice together · A note or a book
 
-- Say what it means — `spirito` · `natura` · `alma`
-- Cover the word and recall it from the gloss — run · swim · jump
+Choose a word or a whole sentence for a fictional learner to write. Tell the teacher what was written.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-kuri · nada · salta
+`mi skrivi un frasa en libro di mi.`  I write one sentence in my book.
 
 </details>
 
-- Use it in another situation — `voli` · `plisa` · `akwa`
+**Switch roles**  Switch to one word in a message. Let the listener reconstruct the task.
+
+**Listen for meaning**  The listener can recover both the unit of language and its destination.
+
+**Return to an earlier word**
+
+- Say what it means — `spirito` · `natura` · `alma`
+- Cover the word and recall it from the gloss — flood · run · swim
+
+<details><summary>One possible set</summary>
+
+inundo · kuri · nada
+
+</details>
+
+- Use it in another situation — `gratao` · `neda` · `aida`
 
 ## Day 27 · The Society
 
@@ -680,7 +769,9 @@ Community, unity, music, dance — the language of togetherness.
 
 You have words for the self, family, nature, and spirit. Today you learn about community — coming together, singing, dancing, and celebrating. These are the words that connect people.
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`kanta` sing · `dansa` dance · `komunita` community · `unita` unity
 
 we kanta e we dansa · komunita esi bona · we senti unita
 
@@ -696,7 +787,9 @@ we sing and we dance · community is good · we feel unity
 
 Singing and dancing bring community together. Use these verbs with places and with kon (with).
 
-_Preview. Read with the glosses. No recall expected yet._
+_Preview. No recall expected yet._
+
+`kanta` sing · `dansa` dance · `musika` music
 
 we kanta en festa · we dansa kon ami · musika esi bona
 
@@ -768,14 +861,11 @@ community is unity and harmony · we feel spirit in the ritual · we sing and we
 
 </details>
 
-| Auma | Sound guide | Meaning | In context |
-| --- | --- | --- | --- |
-| **seremoni** | seh-reh-moh-nee | ceremony | we usa seremoni en ritua<br>We use ceremony in ritual. |
-
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
+| **seremoni** | seh-reh-moh-nee | ceremony | we usa seremoni en ritua<br>We use ceremony in ritual. |
 | **renkonta**° | rehn-kohn-tah | meet | mi renkonta ami<br>I meet a friend |
 | **lanza**° | lahn-zah | throw | mi lanza iti<br>I throw this |
 | **akurata**° | ah-koo-rah-tah | correct / accurate | ka iti esi akurata?<br>is this accurate? |
@@ -783,18 +873,32 @@ community is unity and harmony · we feel spirit in the ritual · we sing and we
 | **altera**° | ahl-teh-rah | other | mi voli altera libro<br>I want the other book (context-dependent) |
 | **kanuni**° | kah-noo-nee | law / legal rule | mi legi kanuni<br>I read the law |
 
-**Return to an earlier word**
+### Practice together · Festival roles
 
-- Say what it means — `vorto` · `frasa` · `lingwa`
-- Cover the word and recall it from the gloss — love (feeling) · hope · content / satisfied
+Pick a singer and a dancer for a festival. Let the audience guess who will sing.
 
-<details><summary>One possible set</summary>
+<details><summary>One possible turn</summary>
 
-amora · spera · kontenta
+`mi kanta e ami di mi dansa.`  I sing and my friend dances.
 
 </details>
 
-- Use it in another situation — `dina` · `hodi` · `doma`
+**Switch roles**  Trade the performers’ jobs. Ask the audience to name the singer.
+
+**Listen for meaning**  Each action is linked to the right performer.
+
+**Return to an earlier word**
+
+- Say what it means — `empura` · `frosta` · `posibla`
+- Cover the word and recall it from the gloss — hope · content / satisfied · frustrated
+
+<details><summary>One possible set</summary>
+
+spera · kontenta · frustra
+
+</details>
+
+- Use it in another situation — `pasporto` · `hotelo` · `taksi`
 
 ## Day 28 · The Celebration
 
@@ -920,11 +1024,25 @@ mi domi · mi legi libro
 
 I sleep · I read a book
 
+### Practice together · Checkpoint · Find a friend
+
+Set a festival meeting. Give two location clues and deliberately leave out the day.
+
+<details><summary>One possible turn</summary>
+
+`mi esi en parko apuda arbo.`  I am in the park beside a tree.
+
+</details>
+
+**Switch roles**  Check the day before joining. Then invent a meeting at a different landmark.
+
+**Listen for meaning**  The listener asks about the missing day and can repeat both location clues.
+
 [Read the Day 28 story with a partner](../READERS.md).
 
 **Return to an earlier word**
 
-- Say what it means — `komunita` · `unita` · `festa`
-- Use it in another situation — `adio` · `ami` · `ama`
+- Say what it means — `renkonta` · `lanza` · `akurata`
+- Use it in another situation — `onora` · `invita` · `rifuza`
 
 [Continue to Week 5](week-05.md)

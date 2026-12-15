@@ -1,10 +1,10 @@
 # Auma • A first conversation
 
-V19 candidate · AUMA Language · CC BY-SA 4.0
+V19 · AUMA Language · CC BY-SA 4.0
 
 Choose one line. Cover its English. Say it to a partner. Give them time to reply in any language or by pointing. Swap roles.
 
-You can borrow a whole phrase before learning its parts. Day numbers show where to find the parts later. The sounds are reading aids. A small ° marks a v18 candidate word.
+You can borrow a whole phrase before learning its parts. Day numbers show where to find the parts later. The sounds are reading aids. A small ° marks a word adopted from v18.
 
 Try `mi no komprende` when the question itself is unclear. Try `mi no sabe` when you understood but do not know the answer. Your partner should respond differently.
 
@@ -44,7 +44,7 @@ Point to the specific thing if there might be a misunderstanding.
 
 keh-see
 
-`kesi` stop / cease (D64)
+`kesi` stop / cease (D1)
 
 Stop first. Do not require an explanation.
 
@@ -54,7 +54,7 @@ Stop first. Do not require an explanation.
 
 plee-sah · too · ah-tehn-dah
 
-`plisa` please (D5) · `tu` you (D1) · `atenda` wait / pause / hold (D41)
+`plisa` please (D1) · `tu` you (D1) · `atenda` wait / pause / hold (D5)
 
 Allow silence. A pause is not a yes.
 
@@ -64,7 +64,7 @@ Allow silence. A pause is not a yes.
 
 mee · neh-dah · ah-ee-dah
 
-`mi` I / me (D1) · `neda` need (D30) · `aida` help / aid (D13)
+`mi` I / me (D1) · `neda` need (D5) · `aida` help / aid (D5)
 
 Switch to a shared language or gesture if that is clearer.
 
@@ -74,7 +74,7 @@ Switch to a shared language or gesture if that is clearer.
 
 mee · noh · kohm-prehn-deh
 
-`mi` I / me (D1) · `no` not (D1) · `komprende` understand (D11)
+`mi` I / me (D1) · `no` not (D1) · `komprende` understand (D1)
 
 Do not reward a guessed yes.
 
@@ -84,7 +84,7 @@ Do not reward a guessed yes.
 
 plee-sah · too · ree-peh-tah
 
-`plisa` please (D5) · `tu` you (D1) · `ripeta`° repeat (D29)
+`plisa` please (D1) · `tu` you (D1) · `ripeta`° repeat (D1)
 
 Repeat the same phrase before changing the words.
 
@@ -94,7 +94,7 @@ Repeat the same phrase before changing the words.
 
 plee-sah · too · skree-vee · ee-tee
 
-`plisa` please (D5) · `tu` you (D1) · `skrivi` write (D10) · `iti` this (D3)
+`plisa` please (D1) · `tu` you (D1) · `skrivi` write (D10) · `iti` this (D3)
 
 Useful when two words sound like one.
 
@@ -104,7 +104,7 @@ Useful when two words sound like one.
 
 koh-sah · eh-see · seeg-nee-fah · dee · ee-tee · vohr-toh
 
-`kosa` what (D29) · `esi` am / is / are (D1) · `signifa` meaning / significance (D36) · `di` of / possessive (D3) · `iti` this (D3) · `vorto` word (D26)
+`kosa` what (D5) · `esi` am / is / are (D1) · `signifa` meaning / significance (D36) · `di` of / possessive (D3) · `iti` this (D3) · `vorto` word (D26)
 
 Point to the word. Ask for an example as well.
 
@@ -124,7 +124,7 @@ Ask about one thing. Let the other speaker correct the guess.
 
 mee · noh · sah-beh
 
-`mi` I / me (D1) · `no` not (D1) · `sabe` know (D34)
+`mi` I / me (D1) · `no` not (D1) · `sabe` know (D11)
 
 Use this when you understood the question but lack an answer.
 
