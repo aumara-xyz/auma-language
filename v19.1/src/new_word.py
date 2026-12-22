@@ -42,6 +42,11 @@ def heard(word, ear):
     return ''.join(EARS[ear].get(ch, ch) for ch in word)
 
 
+def slid(word):
+    """The word with every glide written as a vowel. Two words may never differ only by this."""
+    return word.replace('w', 'u').replace('y', 'i')
+
+
 def distance(a, b):
     row = list(range(len(b)+1))
     for i, x in enumerate(a, 1):
@@ -72,6 +77,9 @@ def check(word, taken, retired=()):
     close = sorted(t for t in taken | set(retired) if distance(word, t) == 1)
     if close:
         out.append('One letter away from: '+', '.join(close))
+    same = sorted(t for t in taken if slid(t) == slid(word))
+    if same:
+        out.append('Only a glide keeps it apart from: '+', '.join(same))
     for ear in EARS:
         same = sorted(t for t in taken if t != word and heard(t, ear) == heard(word, ear))
         if same:

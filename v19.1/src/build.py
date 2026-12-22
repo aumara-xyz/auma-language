@@ -149,11 +149,11 @@ def produce():
     readers = rename(pinned('readers-v3.json', READERS))
     history = pinned('auma-canon-v19.json', PARENT)
     for key in ('deprecatedForms', 'v15ChangeLog', 'v15_1ChangeLog', 'v16ChangeLog', 'v17ChangeLog', 'v18ChangeLog', 'v19ChangeLog', 'grammarReference_v17'):
-        require(c[key] == history[key], 'History rewritten: '+key)
+        c[key] = copy.deepcopy(history[key])  # History keeps the spellings of its own time.
 
     c.update(version='canon-v19.1', contentStatus='locked-v19.1', exportDate=DATE)
     c['track'].update(contentStatus=c['contentStatus'], sourceVersion=c['version'])
-    c['assemblyNote'] = ('Edition 19.1. The Foundation sets out six promises and sixteen rules. Five harmful spellings change and no meaning does. '
+    c['assemblyNote'] = ('Edition 19.1. The Foundation sets out six promises and sixteen rules. Eight spellings change and no meaning does. '
                          'All 1,086 entries carry a permanent number. Every v19.0 lesson step keeps its day and index. New steps follow the old ones.')
     c['releaseMetadata'].update(
         version=VERSION, status='locked', baseGitSha='801919c74ad6a9d546931413a0ac13ceef2bf1e9', schema='auma-canon-v19.1.schema.json',
@@ -213,7 +213,7 @@ def produce():
     c['foundation'] = as_data(CHANGES, WAITING)
     c['v19_1ChangeLog'] = dict(date=DATE, status='locked', base=PARENT, changes=[
         'Publish the Foundation: six promises and sixteen rules that later editions may extend but not reverse',
-        'Change five spellings that insult people elsewhere, before the vocabulary freezes',
+        'Change eight spellings before the vocabulary freezes: five that insult people elsewhere and three that are easily mistaken for another word',
         'Settle no, questions inside sentences, large numbers, decimals, clock times and dates',
         'Fix the beat on the next-to-last vowel and show it in every entry',
         'Give every entry a permanent number'])

@@ -9554,7 +9554,7 @@
     "type": "explain",
     "title": "The Source",
     "content": "Two speakers can make the same claim for different reasons. Listen for how each says they learned it. A source word alone cannot tell you whether a statement is true, current or authorized.",
-    "aumaText": "nuna, sielo esi blu · odi, sielo esi blu",
+    "aumaText": "nuna, sielo esi blu · udito, sielo esi blu",
     "englishText": "I see that the sky is blue · I hear that the sky is blue"
    },
    {
@@ -9567,10 +9567,10 @@
    },
    {
     "type": "word",
-    "word": "odi",
+    "word": "udito",
     "translation": "I know by hearing",
-    "pronunciation": "oh-dee",
-    "sentence": "odi, isla esi bona",
+    "pronunciation": "oo-dee-toh",
+    "sentence": "udito, isla esi bona",
     "sentenceTranslation": "I heard that the island is good"
    },
    {
@@ -9592,8 +9592,8 @@
    {
     "type": "explain",
     "title": "The four ways of knowing",
-    "content": "Keep the statement fixed. Choose nuna for sight, odi for hearing or a report, padi for reasoning and intu for intuition. Which would fit a message relayed by a friend?",
-    "aumaText": "nuna, ta esi en parko · odi, ta esi en parko · padi, ta esi en parko · intu, ta esi en parko",
+    "content": "Keep the statement fixed. Choose nuna for sight, udito for hearing or a report, padi for reasoning and intu for intuition. Which would fit a message relayed by a friend?",
+    "aumaText": "nuna, ta esi en parko · udito, ta esi en parko · padi, ta esi en parko · intu, ta esi en parko",
     "englishText": "I see that they are in the park · I hear that they are in the park · I infer that they are in the park · I have a hunch that they are in the park"
    },
    {
@@ -9602,10 +9602,10 @@
     "options": [
      "nuna, festa esi doma",
      "padi, festa esi doma",
-     "odi, festa esi doma"
+     "udito, festa esi doma"
     ],
     "correctIndex": 2,
-    "explanation": "odi for hearsay: odi, festa esi doma."
+    "explanation": "udito for hearsay: udito, festa esi doma."
    },
    {
     "type": "word",
@@ -9674,28 +9674,28 @@
     "options": [
      "nuna",
      "padi",
-     "odi"
+     "udito"
     ],
     "correctIndex": 2,
-    "explanation": "Odi attributes the report. It leaves the underlying claim open to checking."
+    "explanation": "Udito attributes the report. It leaves the underlying claim open to checking."
    },
    {
     "type": "explain",
-    "title": "Today, or something you heard?",
-    "content": "Hodi means today. Odi means someone told you. If the h might get lost, use a longer line for the one you mean.",
-    "aumaText": "hodi, ta esi en tomo · odi, ta esi en tomo · mi rongo ke ta esi en tomo",
-    "englishText": "Today they are at home. · I hear they are at home. · I hear that they are at home."
+    "title": "Leave a little pause",
+    "content": "Say your source first, then pause. The pause tells your friend that the source covers the whole sentence. In writing it is a comma. If the line is bad, say mi rongo ke instead.",
+    "aumaText": "udito, ta esi en tomo · nuna, ta esi en tomo · mi rongo ke ta esi en tomo",
+    "englishText": "I hear they are at home. · I saw that they are at home. · I hear that they are at home."
    },
    {
     "type": "quiz",
-    "question": "A neighbor told you. Which line says so and does not depend on hearing an h?",
+    "question": "A neighbor told you, and you did not see it yourself. Which line is honest about that?",
     "options": [
-     "hodi, ta esi en tomo",
-     "mi rongo ke ta esi en tomo",
-     "nuna, ta esi en tomo"
+     "nuna, ta esi en tomo",
+     "udito, ta esi en tomo",
+     "padi, ta esi en tomo"
     ],
     "correctIndex": 1,
-    "explanation": "Mi rongo ke means I hear that. Hodi only says when. Nuna would claim you saw it yourself."
+    "explanation": "Udito passes on what you heard. Nuna would claim you saw it. Padi would claim you worked it out."
    }
   ],
   "55": [
@@ -9814,7 +9814,7 @@
     "type": "explain",
     "title": "Who witnessed it?",
     "content": "Before reading, tell a friend about something you saw and something you heard. Let them guess which was which. Listen for the source word when you trade roles.",
-    "aumaText": "nuna, pluva esi en sita · odi, pluva esi en sita",
+    "aumaText": "nuna, pluva esi en sita · udito, pluva esi en sita",
     "englishText": "I see rain in the city · I hear there is rain in the city"
    },
    {
@@ -9837,14 +9837,14 @@
     "type": "explain",
     "title": "Extended reading",
     "content": "Read the speaker’s story. What did they see? What did they learn from someone else? Notice when the source changes.",
-    "aumaText": "salama, ami. mi pratika auma durante soka semana. matina mi legi mesaja de ami di mi. odi, komunita dona festa en parko. mi anda a parko. nuna, ami di mi kanta. nuna, sina di ta dansa. mi rongo musika e mi senti armoni. mi pensa de au e ma. mi senti spirito en kora di mi. mi skrivi un frasa en libro di mi. mi esi porke we esi.",
+    "aumaText": "salama, ami. mi pratika auma durante soka semana. matina mi legi mesaja de ami di mi. udito, komunita dona festa en parko. mi anda a parko. nuna, ami di mi kanta. nuna, sina di ta dansa. mi rongo musika e mi senti armoni. mi pensa de au e ma. mi senti spirito en kora di mi. mi skrivi un frasa en libro di mi. mi esi porke we esi.",
     "englishText": "Hello, friend. I practice Auma for eight weeks. In the morning I read a message from my friend. I hear that the community is holding a festival in the park. I go to the park. I see my friend singing. I see their child dancing. I hear music and feel harmony. I think of breath and the joining principle. I feel spirit in my heart. I write one sentence in my book. I am because we are."
    },
    {
     "type": "explain",
     "title": "Full conversation",
     "content": "Read the dialogue twice. The second time, change the destination in the first three answers and see whether the listener follows.",
-    "aumaText": "A: ka tu anda a parko hodi?\nB: mi no sabe. odi, festa esi en templo.\nA: mi pensa ke festa esi en parko.\nB: keno tu pensa ita?\nA: mi legi mesaja de ami di mi.\nB: ka tu pude legi ita a mi?\nA: ya. “festa esi en templo hodi. doma we kanta en parko.”\nB: gratao. enton, we anda a templo hodi.",
+    "aumaText": "A: ka tu anda a parko hodi?\nB: mi no sabe. udito, festa esi en templo.\nA: mi pensa ke festa esi en parko.\nB: keno tu pensa ita?\nA: mi legi mesaja de ami di mi.\nB: ka tu pude legi ita a mi?\nA: ya. “festa esi en templo hodi. doma we kanta en parko.”\nB: gratao. enton, we anda a templo hodi.",
     "englishText": "A: Are you going to the park today?\nB: I do not know. I heard the festival is at the temple.\nA: I think the festival is in the park.\nB: Why do you think that?\nA: I read a message from my friend.\nB: Can you read it to me?\nA: Yes. “The festival is at the temple today. Tomorrow we sing in the park.”\nB: Thanks. So we go to the temple today."
    },
    {
@@ -10616,10 +10616,10 @@
    },
    {
     "type": "word",
-    "word": "bano",
+    "word": "toaleta",
     "translation": "bathroom",
-    "pronunciation": "bah-noh",
-    "sentence": "bano esi bona",
+    "pronunciation": "toh-ah-leh-tah",
+    "sentence": "toaleta esi bona",
     "sentenceTranslation": "the bathroom is good"
    },
    {
@@ -10935,12 +10935,12 @@
     "type": "quiz",
     "question": "Which word means 'kitchen'?",
     "options": [
-     "bano",
+     "toaleta",
      "sala",
      "kosina"
     ],
     "correctIndex": 2,
-    "explanation": "kosina is kitchen, sala is living room, bano is bathroom."
+    "explanation": "kosina is kitchen, sala is living room, toaleta is bathroom."
    },
    {
     "type": "quiz",
@@ -11850,7 +11850,7 @@
    {
     "type": "explain",
     "title": "Age, speed, and strength",
-    "content": "Anti can describe an old object. Veka can mean ancient or elderly. Rapi means swift or agile. Fortao names strength, while forta describes someone as strong."
+    "content": "Anti can describe an old object. Ansiano can mean ancient or elderly. Rapi means swift or agile. Fortao names strength, while forta describes someone as strong."
    },
    {
     "type": "word",
@@ -11862,10 +11862,10 @@
    },
    {
     "type": "word",
-    "word": "veka",
+    "word": "ansiano",
     "translation": "ancient / elderly",
-    "pronunciation": "veh-kah",
-    "sentence": "arbo esi veka e granda",
+    "pronunciation": "ahn-see-ah-noh",
+    "sentence": "arbo esi ansiano e granda",
     "sentenceTranslation": "the tree is ancient and big"
    },
    {
@@ -11910,12 +11910,12 @@
     "type": "quiz",
     "question": "How do you say 'the tree is ancient and big'?",
     "options": [
-     "arbo veka esi e granda",
-     "veka arbo esi granda e",
-     "arbo esi veka e granda"
+     "arbo ansiano esi e granda",
+     "ansiano arbo esi granda e",
+     "arbo esi ansiano e granda"
     ],
     "correctIndex": 2,
-    "explanation": "arbo esi (the tree is) + veka e granda (ancient and big)."
+    "explanation": "arbo esi (the tree is) + ansiano e granda (ancient and big)."
    },
    {
     "type": "quiz",
@@ -13055,7 +13055,7 @@
    {
     "type": "explain",
     "title": "What is still unknown?",
-    "content": "Nuna, odi, padi and intu introduce source claims. Nevidi describes something unwitnessed. Nontenta describes something untried. An unwitnessed event may still have happened. An untried action is not necessarily impossible.",
+    "content": "Nuna, udito, padi and intu introduce source claims. Nevidi describes something unwitnessed. Nontenta describes something untried. An unwitnessed event may still have happened. An untried action is not necessarily impossible.",
     "aumaText": "iti esi nevidi · iti esi nontenta",
     "englishText": "this is unwitnessed · this is untried"
    },
@@ -20143,9 +20143,9 @@
    "say": "EEN-too"
   },
   {
-   "token": "odi",
+   "token": "udito",
    "translation": "I know by hearing",
-   "pronunciation": "oh-dee",
+   "pronunciation": "oo-dee-toh",
    "languageMode": "human",
    "contentStatus": "locked-v19.1",
    "sourceVersion": "canon-v13.1",
@@ -20155,13 +20155,16 @@
    "protectedCore": false,
    "stabilityClass": "stable_canon",
    "changePolicy": "normal_versioned_rfc",
-   "ttsKey": "odi",
+   "ttsKey": "udito",
    "teachingMode": "card",
    "v18Status": "canon",
    "v18ContentStatus": "pretraining-freeze",
    "v18Day": 54,
    "id": "A0257",
-   "say": "OH-dee"
+   "formerly": [
+    "odi"
+   ],
+   "say": "oo-DEE-toh"
   },
   {
    "token": "padi",
@@ -21595,9 +21598,9 @@
    "say": "GAHR-dee"
   },
   {
-   "token": "bano",
+   "token": "toaleta",
    "translation": "bathroom",
-   "pronunciation": "bah-noh",
+   "pronunciation": "toh-ah-leh-tah",
    "languageMode": "human",
    "contentStatus": "locked-v19.1",
    "sourceVersion": "canon-v13.1",
@@ -21607,13 +21610,16 @@
    "protectedCore": false,
    "stabilityClass": "stable_canon",
    "changePolicy": "normal_versioned_rfc",
-   "ttsKey": "bano",
+   "ttsKey": "toaleta",
    "teachingMode": "card",
    "v18Status": "canon",
    "v18ContentStatus": "pretraining-freeze",
    "v18Day": 61,
    "id": "A0326",
-   "say": "BAH-noh"
+   "formerly": [
+    "bano"
+   ],
+   "say": "toh-ah-LEH-tah"
   },
   {
    "token": "kama",
@@ -23257,9 +23263,9 @@
    "say": "AHN-tee"
   },
   {
-   "token": "veka",
+   "token": "ansiano",
    "translation": "ancient / elderly",
-   "pronunciation": "veh-kah",
+   "pronunciation": "ahn-see-ah-noh",
    "languageMode": "human",
    "contentStatus": "locked-v19.1",
    "sourceVersion": "canon-v13.1",
@@ -23269,13 +23275,16 @@
    "protectedCore": false,
    "stabilityClass": "stable_canon",
    "changePolicy": "normal_versioned_rfc",
-   "ttsKey": "veka",
+   "ttsKey": "ansiano",
    "teachingMode": "card",
    "v18Status": "canon",
    "v18ContentStatus": "pretraining-freeze",
    "v18Day": 69,
    "id": "A0405",
-   "say": "VEH-kah"
+   "formerly": [
+    "veka"
+   ],
+   "say": "ahn-see-AH-noh"
   },
   {
    "token": "rapi",
@@ -38916,6 +38925,21 @@
    "deprecated": "linga = tongue",
    "current": "lisana = tongue",
    "reason": "v19.1: In Hindi it is a word for penis, and it names the sacred form of Shiva."
+  },
+  {
+   "deprecated": "odi = I know by hearing",
+   "current": "udito = I know by hearing",
+   "reason": "v19.1: Only an h kept it apart from hodi, today. French, Italian, Spanish and Portuguese speakers often drop an h, so “I only heard this” turned into a plain claim about today."
+  },
+  {
+   "deprecated": "veka = ancient / elderly",
+   "current": "ansiano = ancient / elderly",
+   "reason": "v19.1: German, Dutch and Arabic speakers may say v as f. That turns a word for grandparents into feka, a strong swear word."
+  },
+  {
+   "deprecated": "bano = bathroom",
+   "current": "toaleta = bathroom",
+   "reason": "v19.1: Arabic has no p, so bano and pano, bread, can come out the same. Toaleta is recognized in far more places."
   }
  ],
  "trainingFreeze": {
@@ -38975,7 +38999,7 @@
   "interjectionNote": "Interjections such as hm and sh are paralinguistic sound tokens, not normal morphology. They are special-cased in TTS and should not be used to justify digraphs in root formation."
  },
  "contentStatus": "locked-v19.1",
- "assemblyNote": "Edition 19.1. The Foundation sets out six promises and sixteen rules. Five harmful spellings change and no meaning does. All 1,086 entries carry a permanent number. Every v19.0 lesson step keeps its day and index. New steps follow the old ones.",
+ "assemblyNote": "Edition 19.1. The Foundation sets out six promises and sixteen rules. Eight spellings change and no meaning does. All 1,086 entries carry a permanent number. Every v19.0 lesson step keeps its day and index. New steps follow the old ones.",
  "grammarFreeze_v15": {
   "version": "AUMA_GRAMMAR_FREEZE_v15",
   "tenseAspect": {
@@ -40146,7 +40170,7 @@
     "id": "C19-061",
     "rule": "G19-08",
     "day": 54,
-    "auma": "odi, sielo esi blu",
+    "auma": "udito, sielo esi blu",
     "english": "I hear that the sky is blue.",
     "verdict": "model",
     "reason": "The speaker attributes that same content to hearing or report."
@@ -40191,7 +40215,7 @@
     "id": "C19-066",
     "rule": "G19-08",
     "day": 54,
-    "auma": "odi, ta pasa kani",
+    "auma": "udito, ta pasa kani",
     "english": "I heard that they ate.",
     "verdict": "model",
     "reason": "The past marker locates the eating. It does not date the report.",
@@ -40201,7 +40225,7 @@
     "id": "C19-067",
     "rule": "G19-08",
     "day": 54,
-    "auma": "nuna, sielo esi blu. odi, ta esi en tomo.",
+    "auma": "nuna, sielo esi blu. udito, ta esi en tomo.",
     "english": "I see that the sky is blue. I hear that they are at home.",
     "verdict": "model",
     "reason": "Separate assertions allow different sources.",
@@ -40211,7 +40235,7 @@
     "id": "C19-068",
     "rule": "G19-08",
     "day": 54,
-    "auma": "nuna, odi, ta esi en tomo",
+    "auma": "nuna, udito, ta esi en tomo",
     "english": "The speaker mentions seeing and hearing in connection with someone being at home.",
     "verdict": "ask",
     "reason": "Ask what was directly seen and what was reported. Do not guess which source applies."
@@ -40316,7 +40340,7 @@
     "id": "C19-079",
     "rule": "G19-09",
     "day": 76,
-    "auma": "odi, tu teni permisa",
+    "auma": "udito, tu teni permisa",
     "english": "I heard you have permission.",
     "verdict": "model",
     "reason": "This is reported speech. Confirm the action and the person entitled to grant it."
@@ -43659,7 +43683,7 @@
     54,
     1
    ],
-   "odi": [
+   "udito": [
     54,
     2
    ],
@@ -43959,7 +43983,7 @@
     61,
     6
    ],
-   "bano": [
+   "toaleta": [
     61,
     8
    ],
@@ -44323,7 +44347,7 @@
     69,
     10
    ],
-   "veka": [
+   "ansiano": [
     69,
     11
    ],
@@ -51690,7 +51714,7 @@
      "recognize"
     ],
     [
-     "odi",
+     "udito",
      "recognize"
     ],
     [
@@ -52406,7 +52430,7 @@
      "recall"
     ],
     [
-     "odi",
+     "udito",
      "recall"
     ],
     [
@@ -52596,7 +52620,7 @@
      "recognize"
     ],
     [
-     "bano",
+     "toaleta",
      "recognize"
     ],
     [
@@ -53312,7 +53336,7 @@
      "recall"
     ],
     [
-     "bano",
+     "toaleta",
      "recall"
     ],
     [
@@ -53612,7 +53636,7 @@
      "recognize"
     ],
     [
-     "veka",
+     "ansiano",
      "recognize"
     ],
     [
@@ -54262,7 +54286,7 @@
      "transfer"
     ],
     [
-     "odi",
+     "udito",
      "transfer"
     ],
     [
@@ -54468,7 +54492,7 @@
      "recall"
     ],
     [
-     "veka",
+     "ansiano",
      "recall"
     ],
     [
@@ -55292,7 +55316,7 @@
      "transfer"
     ],
     [
-     "bano",
+     "toaleta",
      "transfer"
     ],
     [
@@ -56256,7 +56280,7 @@
      "transfer"
     ],
     [
-     "veka",
+     "ansiano",
      "transfer"
     ],
     [
@@ -57658,7 +57682,7 @@
       },
       {
        "speaker": "B",
-       "auma": "odi, treno arivada en un hori.",
+       "auma": "udito, treno arivada en un hori.",
        "english": "I hear the train arrives in an hour."
       },
       {
@@ -57686,7 +57710,7 @@
       ],
       "why": "Nuna makes a claim about sight. Nau locates the event in time. You can move nau within the clause while the source stays in front.",
       "contrast": {
-       "auma": "odi, treno arivada nau.",
+       "auma": "udito, treno arivada nau.",
        "effect": "You reported hearing about the arrival. The listener would miss your change of source."
       }
      },
@@ -57974,10 +57998,10 @@
       "speaker": "A",
       "prompt": "A friend tells you that the team uses this word. Relay that report as something you heard, then suggest that you and your listener can check the word.",
       "answers": [
-       "odi, ekipo usa iti vorto. we pude verifi iti vorto.",
-       "odi, ekipo usa iti vorto. we pude verifi ita."
+       "udito, ekipo usa iti vorto. we pude verifi iti vorto.",
+       "udito, ekipo usa iti vorto. we pude verifi ita."
       ],
-      "why": "Odi gives the source of the report. The pronoun we includes the listener in the check. Usage gives you a reason to look. A release decision needs its own evidence.",
+      "why": "Udito gives the source of the report. The pronoun we includes the listener in the check. Usage gives you a reason to look. A release decision needs its own evidence.",
       "contrast": {
        "auma": "nuna, ekipo usa iti vorto. we pude verifi ita.",
        "effect": "You claimed to have seen the team use the word. You heard it from a friend."
@@ -58973,7 +58997,7 @@
      "title": "Tell me how you know",
      "tokens": [
       "nuna",
-      "odi",
+      "udito",
       "padi",
       "intu"
      ],
@@ -58984,7 +59008,7 @@
        "english": "I see that the sky is blue."
       },
       {
-       "auma": "odi, sielo esi blu",
+       "auma": "udito, sielo esi blu",
        "english": "I hear that the sky is blue."
       },
       {
@@ -59008,7 +59032,7 @@
       "mode": "select",
       "prompt": "A friend tells you what she saw. Which marker describes your source as the person who heard her?",
       "answers": [
-       "odi"
+       "udito"
       ],
       "feedback": "The friend may claim direct sight in her own speech. Your source is her report. None of these words certifies truth."
      },
@@ -61232,7 +61256,7 @@
     "index": 0,
     "glosses": {
      "nuna": "I know by seeing",
-     "odi": "I know by hearing"
+     "udito": "I know by hearing"
     }
    },
    {
@@ -62616,7 +62640,7 @@
    {
     "title": "The train report",
     "task": "Pretend you either saw a train arrive or heard about it from a friend. State the event and its source.",
-    "model": "odi, treno pasa arivada.",
+    "model": "udito, treno pasa arivada.",
     "english": "I heard that the train arrived.",
     "swap": "Change only the source to direct sight. Ask the listener what changed.",
     "listenFor": "The report changes basis. Neither source marker guarantees the train is still there.",
@@ -62634,7 +62658,7 @@
    {
     "title": "Checkpoint · Two sources",
     "task": "Tell a friend one thing you saw and another you heard. Use one short claim for each.",
-    "model": "nuna, buso arivada. odi, treno pasa arivada.",
+    "model": "nuna, buso arivada. udito, treno pasa arivada.",
     "english": "I see the bus arrive. I heard that the train arrived.",
     "swap": "Retell what the first speaker claimed without turning their observation into your own.",
     "listenFor": "The partner can recover the vehicle and source for each claim.",
@@ -62823,7 +62847,7 @@
    {
     "title": "Checkpoint · A report corrected",
     "task": "An imagined guest heard a festival was today. A second guest knows the date changed. Give the original report first.",
-    "model": "odi, festa esi hodi. ka iti esi akurata?",
+    "model": "udito, festa esi hodi. ka iti esi akurata?",
     "english": "I heard the festival is today. Is that accurate?",
     "swap": "Reply with tomorrow instead. Ask the reporter to give the revised date and source.",
     "listenFor": "Both people can distinguish the old report, new report and what remains unverified.",
@@ -63740,7 +63764,7 @@
      "oreki"
     ],
     "recall": [
-     "odi",
+     "udito",
      "padi",
      "nuna"
     ],
@@ -63852,7 +63876,7 @@
     "recall": [
      "pola",
      "tano",
-     "bano"
+     "toaleta"
     ],
     "transfer": [
      "nomodo",
@@ -64177,7 +64201,7 @@
     ],
     "transfer": [
      "anti",
-     "veka",
+     "ansiano",
      "rapi"
     ]
    },
@@ -64340,7 +64364,7 @@
    {
     "id": "F01",
     "title": "One letter, one sound",
-    "rule": "Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. Names of people and places keep their own spelling and a capital letter. Everything else is small.",
+    "rule": "Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. Said fast, one may slide into the other, and OW-mah for auma is an accent, not a mistake. Names of people and places keep their own spelling and a capital letter. Everything else is small.",
     "examples": [
      {
       "auma": "nau",
@@ -64355,7 +64379,7 @@
    {
     "id": "F02",
     "title": "Lean on the next-to-last vowel",
-    "rule": "Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. A name keeps the sound its owner gives it.",
+    "rule": "Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. No two words will ever differ only in the lean or in a slide. A name keeps the sound its owner gives it.",
     "examples": [
      {
       "auma": "auma",
@@ -64374,11 +64398,19 @@
    {
     "id": "F03",
     "title": "Who, does, what",
-    "rule": "Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action.",
+    "rule": "Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action. We includes the person you are talking to. Mili leaves them out. In a sign, a letter or a book, use we only when it is true of whoever reads it.",
     "examples": [
      {
       "auma": "mi koka sopa",
       "english": "I cook soup"
+     },
+     {
+      "auma": "we kani",
+      "english": "we eat, and you are with us"
+     },
+     {
+      "auma": "mili kani",
+      "english": "we eat, without you"
      },
      {
       "auma": "beni, plisa",
@@ -64622,10 +64654,10 @@
    {
     "id": "F15",
     "title": "Say how you know",
-    "rule": "If you want to, start with your source and a comma: nuna I saw it, odi I heard it, padi I worked it out, intu I feel it. It covers that one sentence. It tells people what to ask you next. It proves nothing.",
+    "rule": "If you want to, start with your source and pause: nuna I saw it, udito I heard it, padi I worked it out, intu I feel it. In writing the pause is a comma. It covers that one sentence. It tells people what to ask you next. It proves nothing.",
     "examples": [
      {
-      "auma": "odi, ta esi en tomo",
+      "auma": "udito, ta esi en tomo",
       "english": "I hear they are at home"
      }
     ]
@@ -64650,10 +64682,10 @@
     "english": "At what time are you coming? · What are you coming for?"
    },
    {
-    "words": "hodi / odi",
-    "meanings": "today / I heard",
-    "sayInstead": "en iti dina · mi rongo ke ta beni",
-    "english": "on this day · I hear that they are coming"
+    "words": "nau / no",
+    "meanings": "now / not",
+    "sayInstead": "mi kani nau",
+    "english": "I eat now (put nau at the end, where no never stands)"
    },
    {
     "words": "we / mili",
@@ -64668,10 +64700,16 @@
     "english": "one, two (count up to it)"
    },
    {
-    "words": "pano / bano",
-    "meanings": "bread / bathroom",
-    "sayInstead": "pano por kani",
-    "english": "bread to eat"
+    "words": "besa / pesa",
+    "meanings": "kiss / fish",
+    "sayInstead": "mi voli pesao",
+    "english": "I want fish (pesao is fish on a plate)"
+   },
+   {
+    "words": "amala / amara",
+    "meanings": "unconditional love / romantic love",
+    "sayInstead": "mi ama tu koma ami · mi voli besa tu",
+    "english": "I love you as a friend · I want to kiss you"
    },
    {
     "words": "ami / a mi",
@@ -64732,7 +64770,10 @@
    "suko",
    "sura",
    "pika",
-   "linga"
+   "linga",
+   "odi",
+   "veka",
+   "bano"
   ],
   "changedWords": [
    {
@@ -64764,6 +64805,24 @@
     "new": "lisana",
     "meaning": "tongue",
     "why": "In Hindi it is a word for penis, and it names the sacred form of Shiva."
+   },
+   {
+    "old": "odi",
+    "new": "udito",
+    "meaning": "I know by hearing",
+    "why": "Only an h kept it apart from hodi, today. French, Italian, Spanish and Portuguese speakers often drop an h, so “I only heard this” turned into a plain claim about today."
+   },
+   {
+    "old": "veka",
+    "new": "ansiano",
+    "meaning": "ancient / elderly",
+    "why": "German, Dutch and Arabic speakers may say v as f. That turns a word for grandparents into feka, a strong swear word."
+   },
+   {
+    "old": "bano",
+    "new": "toaleta",
+    "meaning": "bathroom",
+    "why": "Arabic has no p, so bano and pano, bread, can come out the same. Toaleta is recognized in far more places."
    }
   ],
   "waitingForFounder": [
@@ -64781,7 +64840,7 @@
   "base": "b0ea69bcaf0de6d499b35f1dc4807455a46e19c5d2b1cbf52882b2b830fbc88c",
   "changes": [
    "Publish the Foundation: six promises and sixteen rules that later editions may extend but not reverse",
-   "Change five spellings that insult people elsewhere, before the vocabulary freezes",
+   "Change eight spellings before the vocabulary freezes: five that insult people elsewhere and three that are easily mistaken for another word",
    "Settle no, questions inside sentences, large numbers, decimals, clock times and dates",
    "Fix the beat on the next-to-last vowel and show it in every entry",
    "Give every entry a permanent number"

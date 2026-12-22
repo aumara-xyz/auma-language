@@ -591,7 +591,7 @@ Picture a home you know or invent one. Choose words for the spaces where someone
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
-| **bano** | BAH-noh | bathroom | bano esi bona<br>the bathroom is good |
+| **toaleta** | toh-ah-LEH-tah | bathroom | toaleta esi bona<br>the bathroom is good |
 | **kama** | KAH-mah | bed / bedroom | mi domi en kama<br>I sleep in bed |
 | **teto** | TEH-toh | roof / ceiling | teto di tomo esi roja<br>the roof of the house is red |
 
@@ -676,7 +676,7 @@ Place a bell or drum somewhere in an imagined village. A partner asks where to f
 
 <details><summary>One possible set</summary>
 
-odi · padi · nuna
+udito · padi · nuna
 
 </details>
 
@@ -846,13 +846,13 @@ Hello, beloved. Today I speak of our village. You and I are in a small village. 
 
 **Which word means 'kitchen'?**
 
-- A. bano
+- A. toaleta
 - B. sala
 - C. kosina
 
 <details><summary>Check your answer</summary>
 
-**C. kosina**  kosina is kitchen, sala is living room, bano is bathroom.
+**C. kosina**  kosina is kitchen, sala is living room, toaleta is bathroom.
 
 </details>
 

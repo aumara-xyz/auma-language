@@ -59,6 +59,7 @@ class Words(unittest.TestCase):
         taken, retired = load()
         for bad in ('pika', 'kona', 'nasi', 'strento', 'Çava', 'bona'):
             self.assertTrue(check(bad, taken, retired), bad)
+        self.assertIn('Only a glide', ' '.join(check('kwarta', taken, retired)))
         self.assertEqual(check('lanterna', taken, retired), [])
 
     def test_rename_leaves_other_words_alone(self):

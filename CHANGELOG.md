@@ -7,7 +7,7 @@
 22 December 2026 · [Edition](v19.1/README.md) · [The Foundation](v19.1/FOUNDATION.md) · [Migration notes](v19.1/MIGRATION.md) · [What could still break](v19.1/WHAT-COULD-BREAK.md)
 
 - Publish six promises and sixteen rules that later editions may extend and may not reverse.
-- Change five spellings that insult or offend speakers of other languages: `nasi` → `naska`, `pika` → `mikro`, `linga` → `lisana`, `suko` → `juisi`, `sura` → `furiosa`. Meanings stay. `kona` is protected and waits for the founder.
+- Change five spellings that insult or offend speakers of other languages: `nasi` → `naska`, `pika` → `mikro`, `linga` → `lisana`, `suko` → `juisi`, `sura` → `furiosa`. Change three more that are easily heard as another word: `odi` → `udito`, `veka` → `ansiano`, `bano` → `toaleta`. Meanings stay. `kona` is protected and waits for the founder.
 - Settle what `no` denies, questions inside sentences, numbers of any size, decimals, clock times and dates.
 - Fix the beat on the next-to-last vowel. Show it in every entry. It never changes a meaning.
 - Give each of the 1,086 entries a permanent number.
@@ -15,7 +15,7 @@
 - Add a checker for new words and a number converter.
 - Rewrite the vision to say only what holds up. Carry learner progress across in the offline app.
 
-No learner, listener or native speaker has tested this edition. The website, voice recordings and model training are unchanged. A second review is still to come.
+No learner, listener or native speaker has tested this edition. The website, voice recordings and model training are unchanged. Two reviews were made, by Claude Opus 5.6 and by Mythos. [Where they disagree](v19.1/WHAT-COULD-BREAK.md#where-the-two-reviews-disagree) is written down.
 
 ## v19.0 — Auma Lingwa
 

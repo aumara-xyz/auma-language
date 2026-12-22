@@ -1,7 +1,7 @@
 {
  "status": "locked",
  "parent": "b0ea69bcaf0de6d499b35f1dc4807455a46e19c5d2b1cbf52882b2b830fbc88c",
- "canon": "d31d52b48a52477ea948164c421e9137be44c3bb8ab318dfbd73c3b3d96a192b",
+ "canon": "cc517e6bcbb8a26c493f93d9188385123914ddd6b1d20f263bf4c9c341153f07",
  "lessons": 84,
  "vocabulary": 1086,
  "steps": 1649,
@@ -12,25 +12,28 @@
   128
  ],
  "addedSteps": 19,
- "editedSteps": 35,
+ "editedSteps": 49,
  "changedWords": {
   "nasi": "naska",
   "suko": "juisi",
   "sura": "furiosa",
   "pika": "mikro",
-  "linga": "lisana"
+  "linga": "lisana",
+  "odi": "udito",
+  "veka": "ansiano",
+  "bano": "toaleta"
  },
- "wordUsesChecked": 5769,
+ "wordUsesChecked": 5775,
  "crowding": {
-  "oneLetterPairs": 816,
+  "oneLetterPairs": 803,
   "sharesByLength": {
    "4": [
-    231,
-    257
+    229,
+    255
    ],
    "5": [
     145,
-    251
+    252
    ],
    "6": [
     31,
@@ -38,7 +41,7 @@
    ],
    "7": [
     9,
-    113
+    115
    ],
    "8": [
     2,
@@ -50,10 +53,6 @@
     [
      "ante",
      "anti"
-    ],
-    [
-     "bano",
-     "pano"
     ],
     [
      "basa",
@@ -98,10 +97,6 @@
     [
      "dora",
      "dura"
-    ],
-    [
-     "feka",
-     "veka"
     ],
     [
      "fena",
@@ -168,10 +163,6 @@
     [
      "e",
      "he"
-    ],
-    [
-     "hodi",
-     "odi"
     ]
    ],
    "Hindi": [
@@ -378,10 +369,6 @@
     ]
    ],
    "Mandarin": [
-    [
-     "bano",
-     "pano"
-    ],
     [
      "basa",
      "pasa"

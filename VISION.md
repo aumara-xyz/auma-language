@@ -38,7 +38,7 @@ A language cannot make anyone honest or kind. It can make a good question easy t
 | | | |
 | --- | --- | --- |
 | `nuna` | NOO-nah | I saw it |
-| `odi` | OH-dee | I heard it |
+| `udito` | oo-DEE-toh | I heard it |
 | `padi` | PAH-dee | I worked it out |
 | `intu` | EEN-too | I feel it |
 
@@ -55,6 +55,8 @@ Everything around that foundation is free to grow, and most of what will matter 
 ## What we do not know
 
 Auma has 1,086 words, 84 days of lessons and very few speakers. Nobody has measured how fast people learn it or whether it helps with the next language. Those are things to find out together, and to report honestly.
+
+Auma is also not perfectly even. Many of its words, such as `komprende` and `merkato`, will feel familiar if you know Spanish or Italian. That helps hundreds of millions of people start faster. It gives everyone else a little more to learn. We would rather say so than call it neutral.
 
 ## How it begins
 

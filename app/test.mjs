@@ -439,7 +439,7 @@ test('clock expiration, visibility and audio cleanup survive navigation with sto
   assert.equal(closed,2)
 })
 
-test('progress saved in 19.0 survives the five spelling changes, and an old spelling still finds its word',t=>{
+test('progress saved in 19.0 survives the spelling changes, and an old spelling still finds its word',t=>{
   const old={day:5,done:[4],stars:['pika','auma'],seen:{pika:20990,suko:20991},reviews:{pika:{stage:1,day:21000}}}
   const ui=open(t,{saved:JSON.stringify(old)})
   ui.go('dictionary')

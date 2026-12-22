@@ -1278,9 +1278,9 @@ A friend tells you that the team uses this word. Relay that report as something 
 
 <details><summary>Possible replies</summary>
 
-odi, ekipo usa iti vorto. we pude verifi iti vorto. · odi, ekipo usa iti vorto. we pude verifi ita.
+udito, ekipo usa iti vorto. we pude verifi iti vorto. · udito, ekipo usa iti vorto. we pude verifi ita.
 
-Odi gives the source of the report. The pronoun we includes the listener in the check. Usage gives you a reason to look. A release decision needs its own evidence.
+Udito gives the source of the report. The pronoun we includes the listener in the check. Usage gives you a reason to look. A release decision needs its own evidence.
 
 </details>
 

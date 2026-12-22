@@ -16,6 +16,18 @@ A new language gets one chance at a first video. If the word for “small” mak
 
 The new spellings are easy to recognize. `mikro` is Greek and nearly worldwide. `lisana` follows *lisan*, tongue in Arabic, with cousins in Indonesian, Turkish, Urdu and Swahili. `juisi` is Swahili for juice. `naska` keeps the start of `nasita`, birth, and has no neighbor one letter away.
 
+### Three that sounded like another word
+
+These came from the second review. Nobody is insulted by them on paper. The trouble starts when someone hears them.
+
+| Before | Now | Meaning | Why it had to go |
+| --- | --- | --- | --- |
+| `odi` | **`udito`** | I know by hearing | Only the h kept it apart from `hodi`, today. Many French, Italian, Spanish and Portuguese speakers would say both the same way. “I only heard this” became a plain claim about today. |
+| `veka` | **`ansiano`** | ancient, elderly | If your v sounds like f, as it can for German, Dutch and Arabic speakers, you have called your grandmother `feka`. |
+| `bano` | **`toaleta`** | bathroom | Arabic has no p, so `bano` and `pano`, bread, can meet. It is also the word a traveler needs fastest, and *toilet* is known almost everywhere. |
+
+`udito` is Italian for hearing ([entry](https://www.larousse.com/en/dictionaries/italian-english/udito/42628)), and to a Portuguese ear it is close to *o dito*, what was said. `ansiano` follows Spanish *anciano* ([entry](https://kaikki.org/dictionary/Spanish/meaning/a/an/anciano.html)) and Italian *anziano*, the polite word for an older person ([note](https://dailyitalianwords.com/?p=21150)).
+
 Two first ideas failed the same test and were dropped. `tunga` is tongue in Swedish and Icelandic, but Cebuano *tungâ* is a euphemism for a woman’s body. `jusi` was too short and sat one letter from `nusi`.
 
 ## Waiting for the founder
@@ -42,11 +54,16 @@ These sound like something else somewhere. In a sentence the meaning is clear, o
 | `punta` | point | a vulgar word in Tamil |
 | `joka` | joke | a Korean curse, roughly |
 | `sala` | living room | Hindi *sālā*, a common insult |
+| `fota` | photograph | close to vulgar verbs in Italian and Portuguese |
+| `kama` | bed | Sanskrit *kāma*, desire |
+| `mesia` | media | *Messiah* in several languages |
+| `sita` | city | *Sita*, a Hindu goddess |
+| `alohi` | beloved | may sound like “my God” in Arabic or Hebrew |
 | `aya` | ouch | a verse of the Quran |
 | `kira` | consciousness | protected, never changes. *Killer* in Japanese pop culture |
 | `auma` | dawn, soul-together | protected. Also a girl’s name among the Luo of Kenya |
 
-French, Greek and the changed words above were looked up. The rest of this second table is from memory and may be wrong.
+French, Greek and the changed words in the first table were looked up. The five entries from `fota` to `alohi` come from the second review. The rest of this second table is from memory and may be wrong.
 
 ## Before a word joins
 

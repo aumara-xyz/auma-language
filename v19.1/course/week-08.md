@@ -493,24 +493,24 @@ Two speakers can make the same claim for different reasons. Listen for how each 
 
 _Preview. No recall expected yet._
 
-`nuna` I know by seeing · `odi` I know by hearing
+`nuna` I know by seeing · `udito` I know by hearing
 
-nuna, sielo esi blu · odi, sielo esi blu
+nuna, sielo esi blu · udito, sielo esi blu
 
 I see that the sky is blue · I hear that the sky is blue
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **intu** | EEN-too | I know by intuition | intu, ta esi bona<br>I sense (intuitively) that they are good |
-| **odi** | OH-dee | I know by hearing | odi, isla esi bona<br>I heard that the island is good |
+| **udito** | oo-DEE-toh | I know by hearing | udito, isla esi bona<br>I heard that the island is good |
 | **padi** | PAH-dee | I know by reasoning | padi, tu esi lasa porke tu kuri molta<br>I deduce that you are tired because you run a lot |
 | **nuna** | NOO-nah | I know by seeing | nuna, sielo esi blu<br>I see that the sky is blue |
 
 **The four ways of knowing**
 
-Keep the statement fixed. Choose nuna for sight, odi for hearing or a report, padi for reasoning and intu for intuition. Which would fit a message relayed by a friend?
+Keep the statement fixed. Choose nuna for sight, udito for hearing or a report, padi for reasoning and intu for intuition. Which would fit a message relayed by a friend?
 
-nuna, ta esi en parko · odi, ta esi en parko · padi, ta esi en parko · intu, ta esi en parko
+nuna, ta esi en parko · udito, ta esi en parko · padi, ta esi en parko · intu, ta esi en parko
 
 I see that they are in the park · I hear that they are in the park · I infer that they are in the park · I have a hunch that they are in the park
 
@@ -518,11 +518,11 @@ I see that they are in the park · I hear that they are in the park · I infer t
 
 - A. nuna, festa esi doma
 - B. padi, festa esi doma
-- C. odi, festa esi doma
+- C. udito, festa esi doma
 
 <details><summary>Check your answer</summary>
 
-**C. odi, festa esi doma**  odi for hearsay: odi, festa esi doma.
+**C. udito, festa esi doma**  udito for hearsay: udito, festa esi doma.
 
 </details>
 
@@ -572,31 +572,31 @@ I already found the island · I am still searching · I was in the forest · I a
 
 - A. nuna
 - B. padi
-- C. odi
+- C. udito
 
 <details><summary>Check your answer</summary>
 
-**C. odi**  Odi attributes the report. It leaves the underlying claim open to checking.
+**C. udito**  Udito attributes the report. It leaves the underlying claim open to checking.
 
 </details>
 
-**Today, or something you heard?**
+**Leave a little pause**
 
-Hodi means today. Odi means someone told you. If the h might get lost, use a longer line for the one you mean.
+Say your source first, then pause. The pause tells your friend that the source covers the whole sentence. In writing it is a comma. If the line is bad, say mi rongo ke instead.
 
-hodi, ta esi en tomo · odi, ta esi en tomo · mi rongo ke ta esi en tomo
+udito, ta esi en tomo · nuna, ta esi en tomo · mi rongo ke ta esi en tomo
 
-Today they are at home. · I hear they are at home. · I hear that they are at home.
+I hear they are at home. · I saw that they are at home. · I hear that they are at home.
 
-**A neighbor told you. Which line says so and does not depend on hearing an h?**
+**A neighbor told you, and you did not see it yourself. Which line is honest about that?**
 
-- A. hodi, ta esi en tomo
-- B. mi rongo ke ta esi en tomo
-- C. nuna, ta esi en tomo
+- A. nuna, ta esi en tomo
+- B. udito, ta esi en tomo
+- C. padi, ta esi en tomo
 
 <details><summary>Check your answer</summary>
 
-**B. mi rongo ke ta esi en tomo**  Mi rongo ke means I hear that. Hodi only says when. Nuna would claim you saw it yourself.
+**B. udito, ta esi en tomo**  Udito passes on what you heard. Nuna would claim you saw it. Padi would claim you worked it out.
 
 </details>
 
@@ -606,7 +606,7 @@ Pretend you either saw a train arrive or heard about it from a friend. State the
 
 <details><summary>One possible turn</summary>
 
-`odi, treno pasa arivada.`  I heard that the train arrived.
+`udito, treno pasa arivada.`  I heard that the train arrived.
 
 </details>
 
@@ -619,7 +619,7 @@ Pretend you either saw a train arrive or heard about it from a friend. State the
 A traveler has heard an arrival estimate from another passenger. Neither person has checked the timetable.
 
 **A**  kemo treno arivada?<br>
-**B**  odi, treno arivada en un hori.<br>
+**B**  udito, treno arivada en un hori.<br>
 **A**  ka tu vela horaro?<br>
 **B**  mi no vela horaro.<br>
 **A**  we pude verifi horaro.<br>
@@ -750,7 +750,7 @@ Try a conversation without prompts, then ask for feedback.
 
 Before reading, tell a friend about something you saw and something you heard. Let them guess which was which. Listen for the source word when you trade roles.
 
-nuna, pluva esi en sita · odi, pluva esi en sita
+nuna, pluva esi en sita · udito, pluva esi en sita
 
 I see rain in the city · I hear there is rain in the city
 
@@ -763,7 +763,7 @@ I see rain in the city · I hear there is rain in the city
 
 Read the speaker’s story. What did they see? What did they learn from someone else? Notice when the source changes.
 
-salama, ami. mi pratika auma durante soka semana. matina mi legi mesaja de ami di mi. odi, komunita dona festa en parko. mi anda a parko. nuna, ami di mi kanta. nuna, sina di ta dansa. mi rongo musika e mi senti armoni. mi pensa de au e ma. mi senti spirito en kora di mi. mi skrivi un frasa en libro di mi. mi esi porke we esi.
+salama, ami. mi pratika auma durante soka semana. matina mi legi mesaja de ami di mi. udito, komunita dona festa en parko. mi anda a parko. nuna, ami di mi kanta. nuna, sina di ta dansa. mi rongo musika e mi senti armoni. mi pensa de au e ma. mi senti spirito en kora di mi. mi skrivi un frasa en libro di mi. mi esi porke we esi.
 
 Hello, friend. I practice Auma for eight weeks. In the morning I read a message from my friend. I hear that the community is holding a festival in the park. I go to the park. I see my friend singing. I see their child dancing. I hear music and feel harmony. I think of breath and the joining principle. I feel spirit in my heart. I write one sentence in my book. I am because we are.
 
@@ -771,7 +771,7 @@ Hello, friend. I practice Auma for eight weeks. In the morning I read a message 
 
 Read the dialogue twice. The second time, change the destination in the first three answers and see whether the listener follows.
 
-A: ka tu anda a parko hodi?<br>B: mi no sabe. odi, festa esi en templo.<br>A: mi pensa ke festa esi en parko.<br>B: keno tu pensa ita?<br>A: mi legi mesaja de ami di mi.<br>B: ka tu pude legi ita a mi?<br>A: ya. “festa esi en templo hodi. doma we kanta en parko.”<br>B: gratao. enton, we anda a templo hodi.
+A: ka tu anda a parko hodi?<br>B: mi no sabe. udito, festa esi en templo.<br>A: mi pensa ke festa esi en parko.<br>B: keno tu pensa ita?<br>A: mi legi mesaja de ami di mi.<br>B: ka tu pude legi ita a mi?<br>A: ya. “festa esi en templo hodi. doma we kanta en parko.”<br>B: gratao. enton, we anda a templo hodi.
 
 A: Are you going to the park today?<br>B: I do not know. I heard the festival is at the temple.<br>A: I think the festival is in the park.<br>B: Why do you think that?<br>A: I read a message from my friend.<br>B: Can you read it to me?<br>A: Yes. “The festival is at the temple today. Tomorrow we sing in the park.”<br>B: Thanks. So we go to the temple today.
 
@@ -789,7 +789,7 @@ Tell a friend one thing you saw and another you heard. Use one short claim for e
 
 <details><summary>One possible turn</summary>
 
-`nuna, buso arivada. odi, treno pasa arivada.`  I see the bus arrive. I heard that the train arrived.
+`nuna, buso arivada. udito, treno pasa arivada.`  I see the bus arrive. I heard that the train arrived.
 
 </details>
 

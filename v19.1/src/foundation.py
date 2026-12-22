@@ -20,16 +20,17 @@ PROMISES = [
 # rule = what to do. examples = lines a learner can say. Every line is checked against the dictionary.
 RULES = [
     ('F01', 'One letter, one sound',
-     'Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. '
+     'Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. Said fast, one may slide into the other, and OW-mah for auma is an accent, not a mistake. '
      'Names of people and places keep their own spelling and a capital letter. Everything else is small.',
      [('nau', 'now, said NAH-oo'), ('noma di mi esi Nami', 'my name is Nami')]),
     ('F02', 'Lean on the next-to-last vowel',
-     'Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. '
+     'Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. No two words will ever differ only in the lean or in a slide. '
      'A name keeps the sound its owner gives it.',
      [('auma', 'ah-OO-mah'), ('salama', 'sah-LAH-mah'), ('konosia', 'koh-noh-SEE-ah')]),
     ('F03', 'Who, does, what',
-     'Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action.',
-     [('mi koka sopa', 'I cook soup'), ('beni, plisa', 'come, please'), ('no kuri', 'don’t run')]),
+     'Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action. '
+     'We includes the person you are talking to. Mili leaves them out. In a sign, a letter or a book, use we only when it is true of whoever reads it.',
+     [('mi koka sopa', 'I cook soup'), ('we kani', 'we eat, and you are with us'), ('mili kani', 'we eat, without you'), ('beni, plisa', 'come, please'), ('no kuri', 'don’t run')]),
     ('F04', 'Count and point before, describe after',
      'Numbers and pointing words come before the thing: un, iti, ita, tota, molta, poka, ambi, prima, fina, un-imo. Describing words come after it.',
      [('du tomo alta', 'two tall houses'), ('iti libro nova', 'this new book'), ('prima paso', 'the first step')]),
@@ -73,8 +74,8 @@ RULES = [
      'Plu is more, min is less, maks is most, minim is least. They go before the quality. Ke names what you compare with.',
      [('sanita esi plu importa ke moneta', 'health is more important than money'), ('maks alta', 'tallest')]),
     ('F15', 'Say how you know',
-     'If you want to, start with your source and a comma: nuna I saw it, odi I heard it, padi I worked it out, intu I feel it. It covers that one sentence. It tells people what to ask you next. It proves nothing.',
-     [('odi, ta esi en tomo', 'I hear they are at home')]),
+     'If you want to, start with your source and pause: nuna I saw it, udito I heard it, padi I worked it out, intu I feel it. In writing the pause is a comma. It covers that one sentence. It tells people what to ask you next. It proves nothing.',
+     [('udito, ta esi en tomo', 'I hear they are at home')]),
     ('F16', 'New words come last',
      'First say it with words everyone has. If that keeps failing, propose a word. It must be easy to hear, at least two letters away from every other word, and harmless in the big languages. It becomes Auma only in a numbered edition.',
      [('dolo en kapo', 'headache')]),
@@ -83,10 +84,11 @@ RULES = [
 # The long way round, for a bad line, a noisy room or a word that is easy to mishear.
 CLEAR_FORMS = [
     ('kemo / keno', 'when / why', 'en kosa tempo tu beni? · por kosa tu beni?', 'At what time are you coming? · What are you coming for?'),
-    ('hodi / odi', 'today / I heard', 'en iti dina · mi rongo ke ta beni', 'on this day · I hear that they are coming'),
+    ('nau / no', 'now / not', 'mi kani nau', 'I eat now (put nau at the end, where no never stands)'),
     ('we / mili', 'we with you / we without you', 'tu e mi · mi e ami di mi, no tu', 'you and me · me and my friend, not you'),
     ('tu / du', 'you / two', 'un, du', 'one, two (count up to it)'),
-    ('pano / bano', 'bread / bathroom', 'pano por kani', 'bread to eat'),
+    ('besa / pesa', 'kiss / fish', 'mi voli pesao', 'I want fish (pesao is fish on a plate)'),
+    ('amala / amara', 'unconditional love / romantic love', 'mi ama tu koma ami · mi voli besa tu', 'I love you as a friend · I want to kiss you'),
     ('ami / a mi', 'friend / to me', 'dona iti a mi', 'give this to me (lean on the last word)'),
     ('bilona', 'a thousand million', 'mila milona', 'a thousand million, for people whose billion is bigger'),
     ('any number', '', 'tri-des. tri, nula.', 'Thirty. Three, zero. (say it again digit by digit)'),

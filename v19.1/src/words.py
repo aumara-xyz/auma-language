@@ -13,6 +13,14 @@ CHANGES = [
          why='Said aloud in Brazil it is a vulgar word for penis.'),
     dict(old='linga', new='lisana', meaning='tongue',
          why='In Hindi it is a word for penis, and it names the sacred form of Shiva.'),
+    # The last three came from the second review. They are sound-alikes, not insults.
+    dict(old='odi', new='udito', meaning='I know by hearing',
+         why='Only an h kept it apart from hodi, today. French, Italian, Spanish and Portuguese speakers often drop an h, '
+             'so “I only heard this” turned into a plain claim about today.'),
+    dict(old='veka', new='ansiano', meaning='ancient / elderly',
+         why='German, Dutch and Arabic speakers may say v as f. That turns a word for grandparents into feka, a strong swear word.'),
+    dict(old='bano', new='toaleta', meaning='bathroom',
+         why='Arabic has no p, so bano and pano, bread, can come out the same. Toaleta is recognized in far more places.'),
 ]
 
 # Protected words move only on the founder's own word. Add an entry to CHANGES once it is given.

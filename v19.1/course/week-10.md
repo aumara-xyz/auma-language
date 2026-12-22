@@ -604,7 +604,7 @@ Invent a lake scene. Hear a dog or a frog without seeing the animal. Report what
 
 <details><summary>One possible set</summary>
 
-pola · tano · bano
+pola · tano · toaleta
 
 </details>
 
@@ -650,14 +650,14 @@ longa is long, kurta is short (length). larga is wide, streta is narrow. These d
 
 **Age, speed, and strength**
 
-Anti can describe an old object. Veka can mean ancient or elderly. Rapi means swift or agile. Fortao names strength, while forta describes someone as strong.
+Anti can describe an old object. Ansiano can mean ancient or elderly. Rapi means swift or agile. Fortao names strength, while forta describes someone as strong.
 
 ### Set 2 of 2
 
 | Auma | Sound guide | Meaning | In context |
 | --- | --- | --- | --- |
 | **anti** | AHN-tee | old (thing) | tomo di mi esi anti<br>my house is old |
-| **veka** | VEH-kah | ancient / elderly | arbo esi veka e granda<br>the tree is ancient and big |
+| **ansiano** | ahn-see-AH-noh | ancient / elderly | arbo esi ansiano e granda<br>the tree is ancient and big |
 | **rapi** | RAH-pee | swift / agile | delfina esi rapi en mara<br>the dolphin is swift in the sea |
 | **fortao** | fohr-TAH-oh | strength (noun) | fortao beni de pratika<br>strength comes from practice |
 
@@ -687,13 +687,13 @@ Anti can describe an old object. Veka can mean ancient or elderly. Rapi means sw
 
 **How do you say 'the tree is ancient and big'?**
 
-- A. arbo veka esi e granda
-- B. veka arbo esi granda e
-- C. arbo esi veka e granda
+- A. arbo ansiano esi e granda
+- B. ansiano arbo esi granda e
+- C. arbo esi ansiano e granda
 
 <details><summary>Check your answer</summary>
 
-**C. arbo esi veka e granda**  arbo esi (the tree is) + veka e granda (ancient and big).
+**C. arbo esi ansiano e granda**  arbo esi (the tree is) + ansiano e granda (ancient and big).
 
 </details>
 

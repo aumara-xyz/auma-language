@@ -4,16 +4,17 @@
 
 One question led this edition: *what will hurt the language later that is cheap to fix now?* Today a word can change in an afternoon. Once people teach each other, it cannot change at all.
 
-**Not done yet.** No learner, listener or native speaker has tested this. The second review, by Mythos, is still to come. The website is unchanged.
+**Not done yet.** No learner, listener or native speaker has tested this. The website is unchanged. Two AI reviewers attacked the language separately, and [where they disagree](WHAT-COULD-BREAK.md#where-the-two-reviews-disagree) is written down.
 
 ## What changed
 
 - **A foundation that stays put.** [One page](FOUNDATION.md) holds six promises and sixteen rules. Later editions may add to them. They may not reverse them.
-- **Five words that insult people elsewhere.** `nasi` → `naska`, `pika` → `mikro`, `linga` → `lisana`, `suko` → `juisi`, `sura` → `furiosa`. [Why](WORDS-ABROAD.md). These are the last spelling changes. A sixth, `kona`, is protected and waits for the founder.
+- **Five words that insult people elsewhere.** `nasi` → `naska`, `pika` → `mikro`, `linga` → `lisana`, `suko` → `juisi`, `sura` → `furiosa`. [Why](WORDS-ABROAD.md).
+- **Three words that were heard as another word.** `odi` → `udito`, `veka` → `ansiano`, `bano` → `toaleta`. These are the last spelling changes. One more, `kona`, is protected and waits for the founder.
 - **The holes in the grammar are closed.** What `no` denies. Questions inside sentences. Numbers past a hundred, decimals, clock times and dates. Each rule was checked against all the Auma in the course.
 - **Every word shows where to lean.** *sah-LAH-mah*. Always the next-to-last vowel. It never changes a meaning.
 - **Every word has a number for life.** Apps can store `A0001` and survive any spelling fix.
-- **A gate for new words.** `python3 v19.1/src/new_word.py yourword` compares it with all 1,086 words, as heard by speakers of eight languages.
+- **A gate for new words.** `python3 v19.1/src/new_word.py yourword` compares it with all 1,086 words, as heard by speakers of eight languages. It also refuses a word that only a glide keeps apart from an old one.
 
 The course has 19 new steps, nine of them quizzes, at the end of ten different days. Every older step keeps its day and place. [What could still break](WHAT-COULD-BREAK.md) lists the risks in order.
 

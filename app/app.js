@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s), view=$('#view'), modal=$('#modal')
 const D=JSON.parse($('#edition').textContent), P=D.practice, V=new Map(D.vocab.map(w=>[w.token,w]))
 const storageKey='auma.lingwa.v19.study'
-// Five words changed spelling in 19.1. Progress saved under an old spelling moves to the new one.
+// Eight words changed spelling in 19.1. Progress saved under an old spelling moves to the new one.
 const renamed=new Map(D.vocab.flatMap(w=>(w.formerly||[]).map(old=>[old,w.token])))
 const currentWord=t=>renamed.get(t)||t
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')

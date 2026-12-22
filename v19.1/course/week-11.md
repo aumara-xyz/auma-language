@@ -690,7 +690,7 @@ eroporta means a transport/delivery error. erovalida means invalid input. eroper
 
 **What is still unknown?**
 
-Nuna, odi, padi and intu introduce source claims. Nevidi describes something unwitnessed. Nontenta describes something untried. An unwitnessed event may still have happened. An untried action is not necessarily impossible.
+Nuna, udito, padi and intu introduce source claims. Nevidi describes something unwitnessed. Nontenta describes something untried. An unwitnessed event may still have happened. An untried action is not necessarily impossible.
 
 _Preview. No recall expected yet._
 
@@ -904,7 +904,7 @@ An imagined guest heard a festival was today. A second guest knows the date chan
 
 <details><summary>One possible turn</summary>
 
-`odi, festa esi hodi. ka iti esi akurata?`  I heard the festival is today. Is that accurate?
+`udito, festa esi hodi. ka iti esi akurata?`  I heard the festival is today. Is that accurate?
 
 </details>
 

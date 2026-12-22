@@ -47,7 +47,7 @@ Try each with a friend. Let your friend point to the people going. Swap roles. I
 
 **The language now has a [foundation](v19.1/FOUNDATION.md).** Six promises and sixteen rules on one page. Later editions may add to them and may not reverse them. The words you learn will keep their spelling and their meaning.
 
-Before making that promise we fixed what would have hurt later. Five words that insult or offend people in other languages [changed](v19.1/WORDS-ABROAD.md). The grammar now covers “you must not” and “you don’t have to”, questions inside sentences, large numbers, clock times and dates. Every word shows where to lean. [What could still break](v19.1/WHAT-COULD-BREAK.md) lists the remaining risks in order.
+Before making that promise we fixed what would have hurt later. Eight words [changed](v19.1/WORDS-ABROAD.md): five that insult or offend people in other languages, and three that were easily heard as a different word. The grammar now covers “you must not” and “you don’t have to”, questions inside sentences, large numbers, clock times and dates. Every word shows where to lean. [What could still break](v19.1/WHAT-COULD-BREAK.md) lists the remaining risks in order.
 
 The dictionary holds **1,086 entries**. The 84 days offer a partner exercise each day and 384 quizzes. On Day 82 learners may skip the section on strong language. Course completion alone cannot establish proficiency. No learner or native speaker has tested this edition.
 
@@ -61,11 +61,11 @@ The dictionary holds **1,086 entries**. The 84 days offer a partner exercise eac
 
 ## The vision
 
-AUMA is a constructed language for people to meet one another and to communicate with Auma, the AI teacher. The name evokes dawn and souls coming together. The roots `au` and `ma` carry the senses of spirit or breath, and unity or joining.
+AUMA is a constructed language for people to meet one another and to communicate with Auma, the AI teacher. The name evokes dawn and souls coming together. Inside Auma, the roots `au` and `ma` carry the senses of spirit or breath, and unity or joining. That reading belongs to Auma. It is not a claim about older languages.
 
 The original ambition was a shared language that no one would need to inherit by birth. The [project vision](VISION.md) carries that ambition into conversations between humans and artificial minds.
 
-One practice central to Auma is telling a listener how you came to a claim. A speaker can mark seeing with `nuna`, hearing or a report with `odi`, reasoning with `padi` and intuition with `intu`. A marker describes a claimed source. It cannot prove a fact, grant permission or authorize an action. The [experimental intent and evidence profile](v17.0/intent-evidence-profile-v0.1.md) remains a separate historical document.
+One practice central to Auma is telling a listener how you came to a claim. A speaker can mark seeing with `nuna`, hearing or a report with `udito`, reasoning with `padi` and intuition with `intu`. A marker describes a claimed source. It cannot prove a fact, grant permission or authorize an action. The [experimental intent and evidence profile](v17.0/intent-evidence-profile-v0.1.md) remains a separate historical document.
 
 The language is a shared commons. The seed core protects pronouns, particles, numbers, core grammar and sacred roots. The living canon contains accepted entries and lessons. The community garden is where speakers test new forms. Auma can help a contributor compare alternatives. People decide what enters a release.
 

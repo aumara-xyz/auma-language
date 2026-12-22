@@ -77,12 +77,12 @@ ADDED = {
              'Three thousands, then five hundreds. Han-mila-tri-sento is 5,300. Tri-sento-han-mila is 305,000.'),
     ],
     54: [
-        explain('Today, or something you heard?',
-                'Hodi means today. Odi means someone told you. If the h might get lost, use a longer line for the one you mean.',
-                'hodi, ta esi en tomo · odi, ta esi en tomo · mi rongo ke ta esi en tomo',
-                'Today they are at home. · I hear they are at home. · I hear that they are at home.'),
-        quiz('A neighbor told you. Which line says so and does not depend on hearing an h?', 'mi rongo ke ta esi en tomo', ['hodi, ta esi en tomo', 'nuna, ta esi en tomo'],
-             'Mi rongo ke means I hear that. Hodi only says when. Nuna would claim you saw it yourself.'),
+        explain('Leave a little pause',
+                'Say your source first, then pause. The pause tells your friend that the source covers the whole sentence. In writing it is a comma. If the line is bad, say mi rongo ke instead.',
+                'udito, ta esi en tomo · nuna, ta esi en tomo · mi rongo ke ta esi en tomo',
+                'I hear they are at home. · I saw that they are at home. · I hear that they are at home.'),
+        quiz('A neighbor told you, and you did not see it yourself. Which line is honest about that?', 'udito, ta esi en tomo', ['nuna, ta esi en tomo', 'padi, ta esi en tomo'],
+             'Udito passes on what you heard. Nuna would claim you saw it. Padi would claim you worked it out.'),
     ],
     83: [
         explain('Say the date',

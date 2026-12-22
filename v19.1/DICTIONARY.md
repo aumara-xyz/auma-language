@@ -60,6 +60,7 @@
 | **ankora** | ahn-KOH-rah | still / yet / again | 54 |
 | **ankro** | AHN-kroh | anchor / grounding point | 61 |
 | **ansi** | AHN-see | anxious / nervous | 72 |
+| **ansiano** | ahn-see-AH-noh | ancient / elderly | 69 |
 | **anstata** | ahn-STAH-tah | instead | 33 |
 | **ante** | AHN-teh | before | 9 |
 | **anti** | AHN-tee | old (thing) | 69 |
@@ -104,7 +105,6 @@
 | **bambu** | BAHM-boo | bamboo | 44 |
 | **banana** | bah-NAH-nah | banana | 59 |
 | **bankaro** | bahn-KAH-roh | bank / financial institution | 39 |
-| **bano** | BAH-noh | bathroom | 61 |
 | **basa** | BAH-sah | low / short (height) | 69 |
 | **basika** | bah-SEE-kah | basically | 62 |
 | **basta** | BAHS-tah | enough | 31 |
@@ -732,7 +732,6 @@
 | --- | --- | --- | --- |
 | **o** | oh | or | 11 |
 | **objeto**° | ohb-JEH-toh | thing / object | 11 |
-| **odi** | OH-dee | I know by hearing | 54 |
 | **ofero** | oh-FEH-roh | offering | 61 |
 | **ofisa** | oh-FEE-sah | office | 39 |
 | **ofta** | OHF-tah | often / frequently | 74 |
@@ -1091,6 +1090,7 @@
 | **tipo** | TEE-poh | like / sort of | 33 |
 | **tiro** | TEE-roh | there | 67 |
 | **tirsta** | TEERS-tah | thirsty | 5 |
+| **toaleta** | toh-ah-LEH-tah | bathroom | 61 |
 | **toka** | TOH-kah | touch | 10 |
 | **tomato**° | toh-MAH-toh | tomato | 46 |
 | **tomo** | TOH-moh | house / building | 8 |
@@ -1127,6 +1127,7 @@
 | Form | Sound guide | Meaning | Day |
 | --- | --- | --- | --- |
 | **ubuntu** | oo-BOON-too | I am because we are | 50 |
+| **udito** | oo-DEE-toh | I know by hearing | 54 |
 | **uf** | oof | ugh / sigh | 62 |
 | **un** | oon | one | 2 |
 | **un-imo** | oon EE-moh | first (ordinal) | 83 |
@@ -1147,7 +1148,6 @@
 | **vala** | VAH-lah | valley | 79 |
 | **valideso** | vah-lee-DEH-soh | validity / valid status | — |
 | **varma** | VAH-rmah | hot / warm | 18 |
-| **veka** | VEH-kah | ancient / elderly | 69 |
 | **vela** | VEH-lah | watch / see | 10 |
 | **ven** | vehn | about to / going to | 58 |
 | **venda** | VEHN-dah | sell | 34 |

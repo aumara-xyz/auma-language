@@ -1,8 +1,8 @@
 # What could break Auma later
 
-Written for edition 19.1 by Claude Opus 5.6 on 22 December 2026. Ranked by how expensive each problem becomes once people speak the language.
+Two AI reviewers answered the same question on 22 December 2026: what will hurt Auma later that is cheap to fix now? Claude Opus 5.6 wrote this list and built the edition. Mythos read version 19.0 alone, without seeing the list or the edition. Both put the same thing first.
 
-**The second review is still to come.** Mythos was asked the same question without seeing this list. Its findings, and where the two reviews disagree, will be added here.
+The list is ranked by how expensive each problem becomes once people speak the language. [Where the two disagree](#where-the-two-reviews-disagree) is at the end.
 
 **What this rests on.** Every Auma line in the course was read by machine. The other languages were checked in dictionaries, not with speakers. Nobody has yet been recorded or tested.
 
@@ -10,13 +10,13 @@ Written for edition 19.1 by Claude Opus 5.6 on 22 December 2026. Ranked by how e
 
 This has done more damage to invented languages than bad grammar has. Volapük’s inventor insisted on a veto over changes, and the movement broke up around 1889. Loglan’s institute claimed to own the words, so in the late 1980s its speakers rebuilt the vocabulary from nothing as Lojban. Esperanto did the opposite in 1905: its author gave up his rights and a small rulebook was frozen. It is still spoken.
 
-**In Auma:** twelve words were renamed in version 15 and nothing promised it would not happen again.
-**Fixed now:** [the Foundation](FOUNDATION.md), with six promises.
+**In Auma:** twelve words were renamed in version 15 and nothing promised it would not happen again. Mythos found something worse. Four spellings had been given a new meaning: `kira`, `feka`, `konsensa` and `menta`. Someone who learned `menta` as *mind* was suddenly saying *chin*.
+**Fixed now:** [the Foundation](FOUNDATION.md), with six promises. A retired spelling never comes back with a new meaning.
 **Still open:** who decides if Peter Viviani cannot. Only he can answer that.
 
 ## 2. A word that shames the language in its first viral clip
 
-**Fixed now:** five words. **Waiting:** `kona`. **Kept and watched:** thirteen. See [Words abroad](WORDS-ABROAD.md).
+**Fixed now:** five words. **Waiting:** `kona`. **Kept and watched:** eighteen. See [Words abroad](WORDS-ABROAD.md).
 **Still open:** a person who grew up with each big language should read the 100 most used words.
 
 ## 3. Holes that AI teachers fill by guessing
@@ -28,11 +28,12 @@ Most people will meet Auma through an AI. When a rule is missing, the AI invents
 
 ## 4. Short words that sound alike
 
-Of the 258 four-letter words that have cards, 232 are one letter away from another word. Some pairs vanish completely for some listeners: `pano` (bread) and `bano` (bathroom) for an Arabic speaker, `mala` (evil) and `mara` (sea) for a Japanese speaker, `amala` (unconditional love) and `amara` (romantic love) too.
+Of the 258 four-letter words that have cards, most are one letter away from another word. Changing hundreds of words would do more harm than good. Context rescues most of them, as it does in every language.
 
-Changing hundreds of words would do more harm than good. Context rescues most of them, as it does in every language.
+A few cannot be rescued by context, because both words fit the same place in the sentence.
 
-**Fixed now:** a longer way to say the risky ones, and a gate so that no new word makes it worse. New words need five letters or more and two letters of distance.
+**Fixed now:** three words. `odi`, I heard it, was one breath from `hodi`, today. `veka`, elderly, could come out as `feka`, a swear word. `bano`, bathroom, met `pano`, bread. They are now `udito`, `ansiano` and `toaleta`. Mythos made the case and it was right.
+**Also fixed:** a longer way to say the risky words that stay, and a gate so that no new word makes it worse. New words need five letters or more and two letters of distance.
 **Still open:** a real listening test. Ten people with five first languages, on a phone line, would teach more than any table.
 
 ## 5. No agreed beat
@@ -57,8 +58,26 @@ People may hesitate to write a song or sell a book if they are unsure who owns t
 
 The old vision said grammar can prevent lying, that Esperanto was learned by “millions” and that Auma had “~950 words”. Estimates of Esperanto speakers run from about a hundred thousand to two million, and a few go far higher. One wrong claim in a video hands critics the whole story.
 
-**Fixed now:** [the vision](../VISION.md) says only what holds up. The podcast keeps its old title.
+**Fixed now:** [the vision](../VISION.md) says only what holds up. The podcast keeps its old title. The vision now also says that many Auma words lean toward Spanish and Italian, so it is not perfectly neutral. Mythos asked for that.
 
 ## 9. Nobody has been measured
 
 The course says 84 days. No learner’s result is on record yet. Say “an 84-day course”, never “fluent in 84 days”, until there is one.
+
+## Where the two reviews disagree
+
+Both reviewers are AI models. Neither can hear, and neither has watched anyone learn. Where they differ, a person should be able to see it.
+
+| Question | Mythos | This edition | Who can settle it |
+| --- | --- | --- | --- |
+| The numbers six to nine, `sisa` `seti` `soka` `suna` | Change at least two. All four begin with s. | Keep them. Their strong vowels are all different: i, e, o, u. In a rough one-off machine test with six synthetic voices and phone noise, Auma digits were mixed up about as often as English ones (41% and 42%, then 53% and 54% with more noise). The worst pair was `suna` and `nula`, nine and zero, not the four s-words. A machine is not an ear. | Peter Viviani, since they are protected. A phone test with real people would show it. |
+| `nau`, now, and `no`, not | Give *now* a new form that cannot shrink to `no`. | Keep it. Say it last: `mi kani nau`. `No` never stands there. | Peter Viviani, since `nau` is protected. |
+| `amala` and `amara` | Change one. Many Japanese and Korean speakers have one sound for l and r. | Keep both. They belong to a family of four words for love. The Foundation gives a longer way to say each. | Peter Viviani, or the first Japanese learners. |
+| `kemo` and `keno`, `de` and `di`, `molta` and `morta`, `besa` and `pesa` | Change one of each pair. | Keep them. They are everyday words, or they sit in different places in a sentence. Two of the pairs have a longer way in the Foundation. | A listening test. |
+| Words like `amili`, family, that look like a plural | Make the ending fully regular, or give it up. | Give it up. Only seven words take `-li`, and the Foundation lists them. | Settled. |
+| “Sacred” words | Call them founding words. The languages they came from may object. | Left as it is. The name belongs to the founder’s idea of Auma. | Peter Viviani. |
+| The podcast title, *A Language Where Grammar Prevents Lying* | Change it. Critics will quote it. | Agreed that the claim is wrong. The title is his to change. | Peter Viviani. |
+| New words | At most once a year. | No limit is written down yet. | Peter Viviani. |
+| Native readers | At least twelve languages before anything is frozen. | Agreed, and not done. The edition says so on every page that depends on it. | People. |
+
+Mythos also pointed out that `we` has no form for a reader you cannot see. The third rule now covers signs, letters and books.

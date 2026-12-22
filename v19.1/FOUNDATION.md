@@ -19,7 +19,7 @@ If you know these and a few hundred words, you can say almost anything. If anoth
 
 ### 1. One letter, one sound
 
-Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. Names of people and places keep their own spelling and a capital letter. Everything else is small.
+Say every letter, always the same way. There are 23 letters and five vowels: a, e, i, o, u, as in ah, eh, ee, oh, oo. Two vowels together are two sounds. Said fast, one may slide into the other, and OW-mah for auma is an accent, not a mistake. Names of people and places keep their own spelling and a capital letter. Everything else is small.
 
 | Auma | English |
 | --- | --- |
@@ -28,7 +28,7 @@ Say every letter, always the same way. There are 23 letters and five vowels: a, 
 
 ### 2. Lean on the next-to-last vowel
 
-Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. A name keeps the sound its owner gives it.
+Every word leans on its next-to-last vowel. In a word with a hyphen, each part keeps its own lean. The lean never changes a meaning, so a wrong one is never a mistake. No two words will ever differ only in the lean or in a slide. A name keeps the sound its owner gives it.
 
 | Auma | English |
 | --- | --- |
@@ -38,11 +38,13 @@ Every word leans on its next-to-last vowel. In a word with a hyphen, each part k
 
 ### 3. Who, does, what
 
-Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action.
+Say who acts, then the action, then what it touches. The action word never changes. To ask someone to do something, start with the action. We includes the person you are talking to. Mili leaves them out. In a sign, a letter or a book, use we only when it is true of whoever reads it.
 
 | Auma | English |
 | --- | --- |
 | `mi koka sopa` | I cook soup |
+| `we kani` | we eat, and you are with us |
+| `mili kani` | we eat, without you |
 | `beni, plisa` | come, please |
 | `no kuri` | don’t run |
 
@@ -163,11 +165,11 @@ Plu is more, min is less, maks is most, minim is least. They go before the quali
 
 ### 15. Say how you know
 
-If you want to, start with your source and a comma: nuna I saw it, odi I heard it, padi I worked it out, intu I feel it. It covers that one sentence. It tells people what to ask you next. It proves nothing.
+If you want to, start with your source and pause: nuna I saw it, udito I heard it, padi I worked it out, intu I feel it. In writing the pause is a comma. It covers that one sentence. It tells people what to ask you next. It proves nothing.
 
 | Auma | English |
 | --- | --- |
-| `odi, ta esi en tomo` | I hear they are at home |
+| `udito, ta esi en tomo` | I hear they are at home |
 
 ### 16. New words come last
 
@@ -184,10 +186,11 @@ Some short words sit one sound apart. The dictionary will not change them, becau
 | Easy to mishear | They mean | Say this instead | In English |
 | --- | --- | --- | --- |
 | `kemo / keno` | when / why | `en kosa tempo tu beni? · por kosa tu beni?` | At what time are you coming? · What are you coming for? |
-| `hodi / odi` | today / I heard | `en iti dina · mi rongo ke ta beni` | on this day · I hear that they are coming |
+| `nau / no` | now / not | `mi kani nau` | I eat now (put nau at the end, where no never stands) |
 | `we / mili` | we with you / we without you | `tu e mi · mi e ami di mi, no tu` | you and me · me and my friend, not you |
 | `tu / du` | you / two | `un, du` | one, two (count up to it) |
-| `pano / bano` | bread / bathroom | `pano por kani` | bread to eat |
+| `besa / pesa` | kiss / fish | `mi voli pesao` | I want fish (pesao is fish on a plate) |
+| `amala / amara` | unconditional love / romantic love | `mi ama tu koma ami · mi voli besa tu` | I love you as a friend · I want to kiss you |
 | `ami / a mi` | friend / to me | `dona iti a mi` | give this to me (lean on the last word) |
 | `bilona` | a thousand million | `mila milona` | a thousand million, for people whose billion is bigger |
 | `any number` |  | `tri-des. tri, nula.` | Thirty. Three, zero. (say it again digit by digit) |
@@ -218,5 +221,8 @@ These are the last spelling changes. [Why each one moved](WORDS-ABROAD.md).
 | sura | **furiosa** | furious |
 | pika | **mikro** | small |
 | linga | **lisana** | tongue |
+| odi | **udito** | I know by hearing |
+| veka | **ansiano** | ancient / elderly |
+| bano | **toaleta** | bathroom |
 
 Waiting for the founder’s word, because it is protected: kona → konviva (know through experience).
