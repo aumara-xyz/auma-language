@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 
 const read=file=>readFileSync(new URL(file,import.meta.url),'utf8')
-const {vocab}=JSON.parse(read('../v19.0/auma-canon-v19.json'))
+const {vocab}=JSON.parse(read('../v19.1/auma-canon-v19.1.json'))
 const byWord=new Map(vocab.map(w=>[w.token,w]))
 const makeDeck=Function('"use strict";\n'+read('deck.js')+'\nreturn makeDeck')()
 const seeded=seed=>()=>((seed=(Math.imul(1664525,seed)+1013904223)>>>0)/2**32)

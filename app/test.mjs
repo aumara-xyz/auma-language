@@ -8,7 +8,7 @@ import {bundle} from './build.mjs'
 
 const {JSDOM, VirtualConsole}=createRequire(import.meta.url)('jsdom')
 const html=readFileSync(new URL('Auma-Lingwa.html',import.meta.url),'utf8')
-const canon=JSON.parse(readFileSync(new URL('../v19.0/auma-canon-v19.json',import.meta.url),'utf8'))
+const canon=JSON.parse(readFileSync(new URL('../v19.1/auma-canon-v19.1.json',import.meta.url),'utf8'))
 const key='auma.lingwa.v19.study'
 const dayID=d=>'day-'+String(d).padStart(2,'0')
 
@@ -56,7 +56,7 @@ function open(t, {saved,day=21000,blocked=false,hash='',url='https://lingwa.inva
     }finally{w.close()}
   })
   assert.deepEqual(errors,[])
-  assert.equal(w.Lingwa.edition,'canon-v19')
+  assert.equal(w.Lingwa.edition,'canon-v19.1')
   return {w,one,all,text,click,go,act,drill,input,raw,state}
 }
 
@@ -243,7 +243,7 @@ test('reading, conversations, Codex, Vision and external media are available on 
   }
   ui.go('phrases')
   assert.equal(ui.all('.drill article').length,14)
-  for(const [page,n] of [['codex',10],['vision',4]]){
+  for(const [page,n] of [['codex',11],['vision',4]]){
     ui.go(page)
     const chapters=ui.all('.chapters button').map(b=>b.dataset.go)
     assert.equal(chapters.length,n)
@@ -268,7 +268,7 @@ test('session-only lessons work when browser storage is unavailable',t=>{
   assert.match(ui.text('.peek .primary'),/resume/i)
 })
 
-test('all 1,630 steps reach their own partner exercise, including the opt-in material',t=>{
+test('all 1,649 steps reach their own partner exercise, including the opt-in material',t=>{
   const ui=open(t)
   let cards=0, quizzes=0, steps=0
   for (let d=1;d<=84;d++){
@@ -291,7 +291,7 @@ test('all 1,630 steps reach their own partner exercise, including the opt-in mat
     assert.ok(ui.text('main').includes(canon.practice_v19.partnerDays[d-1].model))
     ui.act('complete')
   }
-  assert.deepEqual({steps,cards,quizzes},{steps:1630,cards:985,quizzes:375})
+  assert.deepEqual({steps,cards,quizzes},{steps:1649,cards:985,quizzes:384})
   assert.equal(ui.state().done.length,84)
   assert.equal(Object.keys(ui.state().seen).length,984)
 })
@@ -437,4 +437,26 @@ test('clock expiration, visibility and audio cleanup survive navigation with sto
   assert.match(ui.text('.jg-ledger'),/1 round played/)
   ui.w.dispatchEvent(new ui.w.Event('pagehide'))
   assert.equal(closed,2)
+})
+
+test('progress saved in 19.0 survives the five spelling changes, and an old spelling still finds its word',t=>{
+  const old={day:5,done:[4],stars:['pika','auma'],seen:{pika:20990,suko:20991},reviews:{pika:{stage:1,day:21000}}}
+  const ui=open(t,{saved:JSON.stringify(old)})
+  ui.go('dictionary')
+  ui.input('#query','pika')
+  assert.equal(ui.text('.wordrow b'),'mikro')
+  ui.go('tutor')
+  ui.act('ask:auma')
+  ui.go('day-04')
+  ui.act('continue')
+  const {stars,seen,reviews}=ui.state()
+  assert.deepEqual(stars,['mikro','auma'])
+  assert.deepEqual([seen.mikro,seen.juisi,seen.pika],[20990,20991,undefined])
+  assert.deepEqual(reviews.mikro,{stage:1,day:21000})
+})
+
+test('the Codex opens with the sixteen rules from the edition',t=>{
+  const ui=open(t)
+  ui.go('codex-foundation')
+  for(const rule of canon.foundation.rules) assert.ok(ui.text('#view').includes(rule.title),rule.id)
 })

@@ -9,7 +9,7 @@ const read = name=>bytes(name).toString('utf8')
 const sha = buffer=>createHash('sha256').update(buffer).digest('hex')
 export function bundle(){
   const manifest=JSON.parse(read('../CURRENT.json'))
-  assert.equal(manifest.canonVersion,'canon-v19')
+  assert.equal(manifest.canonVersion,'canon-v19.1')
   assert.equal(manifest.status,'locked')
   const load=(path,digest)=>{
     const b=bytes('../'+path)
@@ -19,7 +19,15 @@ export function bundle(){
   const canon=load(manifest.canon,manifest.canonSha256)
   const {readers}=load(manifest.readers,manifest.readersSha256)
   const book=JSON.parse(read('content.json'))
-  const {journey,lessons,vocab,practice_v19:practice,grammarReference_v19:{cases}}=canon
+  const {journey,lessons,vocab,practice_v19:practice,grammarReference_v19:{cases},foundation}=canon
+  // The Codex opens with the Foundation, taken from the edition itself so the two can never differ.
+  book.codex.unshift({
+    id:'codex-foundation',title:'Sixteen rules that stay',subtitle:'The part of Auma that will not change.',
+    sections:[
+      ...foundation.rules.map((r,i)=>({title:`${i+1}. ${r.title}`,body:r.rule,examples:r.examples})),
+      ...foundation.promises.map(p=>({title:p.title,body:p.text}))
+    ]
+  })
   assert.equal(journey.length,84)
   assert.equal(practice.partnerDays.length,84)
   assert.equal(vocab.length,1086)

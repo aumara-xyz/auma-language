@@ -13,10 +13,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-      - name: Lint the active v19 canon
+      - name: Lint the active 19.1 canon
         run: bun tools/aumaCanonLint.ts
-      - name: Verify the v19 release and historical v16, v17 and v18 checks
-        run: sh v19.0/verify.sh
+      - name: Verify 19.1, then v19.0 and the historical v16, v17 and v18 checks
+        run: sh v19.1/verify.sh
       - name: Check the standalone app against the locked edition
         run: node app/build.mjs --check
       - name: Check arcade vocabulary, scoring and timing

@@ -59,7 +59,7 @@ function repaint(keep=false){
   view.innerHTML=page==='play'||gameIds.includes(page)?juga.render(page):page.startsWith('day-')?lesson():pages[page]?pages[page]():['codex','vision'].includes(page)?shelf(page):/^(codex|vision)-/.test(page)?chapter(page):drill.render(page)
   if(page==='dictionary')paintWords()
   if(page==='tutor'&&tutorQuery)askLocal(tutorQuery)
-  document.title='Auma Lingwa · '+(page.startsWith('day-')?'Day '+lessonDay+' · '+D.journey[lessonDay-1].title:page==='journey'?'V19':view.querySelector('h1')?.textContent||page)
+  document.title='Auma Lingwa · '+(page.startsWith('day-')?'Day '+lessonDay+' · '+D.journey[lessonDay-1].title:page==='journey'?'19.1':view.querySelector('h1')?.textContent||page)
   if(!keep){view.focus({preventScroll:true});window.scrollTo(0,0)}
   else window.scrollTo(0,y)
 }
@@ -126,5 +126,5 @@ window.addEventListener('popstate',fromAddress)
 window.Lingwa=Object.freeze({
   openRecord:id=>go(id),
   setActive(value){active=!!value;if(!active){juga.suspend();clearTimeout(noticeTimer);$('#notice').textContent=''}},
-  edition:'canon-v19'
+  edition:'canon-v19.1'
 })

@@ -73,7 +73,7 @@ function choice(s){
 }
 function present(s,d,i){
   if(s.type==='quiz')return choice(s)
-  if(s.type==='word')return `<div class="heading"><p class="eyebrow">Word card</p>${starButton(s.word)}</div><h1 class="bigword">${esc(s.word)}</h1><p class="phonetic">${esc(s.pronunciation)}</p>
+  if(s.type==='word')return `<div class="heading"><p class="eyebrow">Word card</p>${starButton(s.word)}</div><h1 class="bigword">${esc(s.word)}</h1><p class="phonetic">${esc(V.get(s.word).say)}</p>
   <p class="meaning">${esc(s.translation)}</p>${examples(s.sentence,s.sentenceTranslation)}`
   const preview=P.previews.find(p=>p.day===d&&p.index===i)
   return `<p class="eyebrow">In this lesson</p><h2>${esc(s.title)}</h2><p class="bodycopy">${esc(s.content)}</p>

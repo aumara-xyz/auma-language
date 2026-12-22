@@ -1,0 +1,705 @@
+{
+ "version": "auma-readers-v3",
+ "canonVersion": "canon-v19.1",
+ "exportDate": "2026-12-15",
+ "source": "v17.0/auma-readers-v2.json",
+ "status": "locked",
+ "note": "Read each story after the final card of its day. The six inherited stories keep their IDs and levels. R7 and R8 are new. Each reader lists words first proposed in v18 and adopted in v19 under v18Additions. Compare each reply by its meaning. Follow-up prompts invite discussion and have no automatic pass mark. Changes use one-based line numbers from the inherited story.",
+ "readers": [
+  {
+   "id": "r1",
+   "title": "salama, ami",
+   "titleEn": "Hello, friend",
+   "maxDay": 14,
+   "intro": "Imagine you are the friend invited along. Read the first four lines as two voices. Then follow the walk from the road to the park and back home.",
+   "lines": [
+    {
+     "a": "salama, ami! ka tu esi bona?",
+     "e": "Hello, friend! Are you well?"
+    },
+    {
+     "a": "ya, mi esi bona. e tu?",
+     "e": "Yes, I’m well. And you?"
+    },
+    {
+     "a": "mi esi hapi. hodi mi anda a merkato.",
+     "e": "I am happy. Today I walk to the market."
+    },
+    {
+     "a": "ka tu voli anda anke?",
+     "e": "Do you want to walk too?"
+    },
+    {
+     "a": "ya! we anda en via.",
+     "e": "Yes! We walk on the road."
+    },
+    {
+     "a": "en merkato, we kani pano e beva akwa.",
+     "e": "At the market, we eat bread and drink water."
+    },
+    {
+     "a": "pos, we anda a parko.",
+     "e": "Afterwards, we walk to the park."
+    },
+    {
+     "a": "en parko, mi vela arbo e sielo.",
+     "e": "In the park, I watch the trees and the sky."
+    },
+    {
+     "a": "tu legi e mi skrivi.",
+     "e": "You read and I write."
+    },
+    {
+     "a": "en noka, we vela luna e stela.",
+     "e": "At night, we watch the moon and the stars."
+    },
+    {
+     "a": "mi domi en tomo di mi.",
+     "e": "I sleep in my house."
+    },
+    {
+     "a": "doma, we anda anke. adio, ami!",
+     "e": "Tomorrow, we walk too. Goodbye, friend!"
+    }
+   ],
+   "followUp": {
+    "prompt": "Who is going on the walk tomorrow? Is the listener still part of the group if the narrator changes we to mili?",
+    "listenFor": "We includes the listener and mili leaves the listener outside the group described. Doma means tomorrow and anke adds another day."
+   },
+   "references": [
+    "G19-01",
+    "sense.calendar",
+    "sense.aspect"
+   ],
+   "changes": [
+    {
+     "line": 1,
+     "reason": "Use a greeting about well-being so the question is less likely to sound like a moral test."
+    },
+    {
+     "line": 2,
+     "reason": "Answer the question about well-being."
+    }
+   ],
+   "v18Additions": []
+  },
+  {
+   "id": "r2",
+   "title": "dina kon amili",
+   "titleEn": "A day with family",
+   "maxDay": 28,
+   "intro": "A child tells a sibling about a walk they took together. Notice who joins the child for a drink, then count the animals in the park.",
+   "lines": [
+    {
+     "a": "hodi esi dina solosa e varma.",
+     "e": "Today is a sunny and warm day."
+    },
+    {
+     "a": "mi anda kon mama e papa di mi a merkato.",
+     "e": "I walk with my mother and father to the market."
+    },
+    {
+     "a": "mama prende fruta roja.",
+     "e": "Mother takes red fruit."
+    },
+    {
+     "a": "we beva juisi e teo kon amili.",
+     "e": "We drink juice and tea with the family."
+    },
+    {
+     "a": "en parko, flora esi roja e yela.",
+     "e": "In the park, the flowers are red and yellow."
+    },
+    {
+     "a": "sielo esi blu e arbo esi verda.",
+     "e": "The sky is blue and the trees are green."
+    },
+    {
+     "a": "du anima yuna salta en parko.",
+     "e": "Two young animals jump in the park."
+    },
+    {
+     "a": "mi vela tali kon kura.",
+     "e": "I watch them with care."
+    },
+    {
+     "a": "tana di mi ensena vorto nova a mi.",
+     "e": "My elder teaches me new words."
+    },
+    {
+     "a": "mi skrivi vorto en libro di mi.",
+     "e": "I write the words in my book."
+    },
+    {
+     "a": "pos, pluva beni. we anda a tomo.",
+     "e": "Later, the rain comes. We go home."
+    },
+    {
+     "a": "en tomo, mama koka e mi aida.",
+     "e": "At home, mother cooks and I help."
+    },
+    {
+     "a": "mi ama dina kon amili di mi.",
+     "e": "I love days with my family."
+    }
+   ],
+   "followUp": {
+    "prompt": "Who jumps, and who watches? Point to the words that tell you how many animals the child sees.",
+    "listenFor": "The animals jump and the child watches. Du gives their exact number. Tali points back to the group. The narrator and the sibling are both included in we."
+   },
+   "references": [
+    "G19-01",
+    "G19-10",
+    "sense.person",
+    "sense.kin"
+   ],
+   "changes": [
+    {
+     "line": 7,
+     "reason": "Give the plural reference in the next line an explicit count."
+    },
+    {
+     "line": 8,
+     "reason": "Use the registered group pronoun for the two animals. Ta would cue a single person."
+    }
+   ],
+   "v18Additions": []
+  },
+  {
+   "id": "r7",
+   "title": "du intrada",
+   "titleEn": "Two entrances",
+   "maxDay": 31,
+   "lines": [
+    {
+     "a": "mi voli renkonta ami di mi en parko.",
+     "e": "I want to meet my friend in the park."
+    },
+    {
+     "a": "mi esi apuda intrada. mi no vela ami di mi.",
+     "e": "I’m beside the entrance. I don’t see my friend."
+    },
+    {
+     "a": "mi apela ta. “ka tu esi en parko?”",
+     "e": "I call them. “Are you in the park?”"
+    },
+    {
+     "a": "“ya. mi esi apuda intrada.”",
+     "e": "“Yes. I’m beside the entrance.”"
+    },
+    {
+     "a": "“ka tu vela sejo roja?”",
+     "e": "“Do you see a red chair?”"
+    },
+    {
+     "a": "“mi vela sejo blu e du arbo.”",
+     "e": "“I see a blue chair and two trees.”"
+    },
+    {
+     "a": "“plisa, tu ripeta.”",
+     "e": "“Please repeat that.”"
+    },
+    {
+     "a": "“sejo blu e du arbo.”",
+     "e": "“A blue chair and two trees.”"
+    },
+    {
+     "a": "mi vela du intrada en maparo!",
+     "e": "I see two entrances on the map!"
+    },
+    {
+     "a": "mi anda a intrada kon du arbo.",
+     "e": "I walk to the entrance with two trees."
+    },
+    {
+     "a": "“nau mi vela tu!”",
+     "e": "“Now I see you!”"
+    },
+    {
+     "a": "we anda en parko.",
+     "e": "We walk in the park."
+    }
+   ],
+   "intro": "Two friends make a plan that sounds clear until they arrive. Pause after the fourth line. Draw where each friend could be. Then add the landmarks as you read.",
+   "followUp": {
+    "prompt": "Why did repeating the word for entrance fail to settle the meeting place? Which details finally worked?",
+    "listenFor": "Both speakers could describe their own location correctly and still be apart. The second friend saw a blue chair and two trees. The map showed two entrances. Ask for a landmark when the name alone is ambiguous."
+   },
+   "references": [
+    "G19-02",
+    "G19-10",
+    "G19-13",
+    "sense.location",
+    "sense.repair"
+   ],
+   "changes": [],
+   "v18Additions": [
+    "apela",
+    "apuda",
+    "intrada",
+    "renkonta",
+    "ripeta",
+    "sejo"
+   ],
+   "newIn": "canon-v19"
+  },
+  {
+   "id": "r3",
+   "title": "tempo e penso",
+   "titleEn": "Time and thought",
+   "maxDay": 42,
+   "intro": "A speaker counts a day in hours and then considers what those hours are worth. Cover the translation and find the moment when counting gives way to a question of purpose.",
+   "lines": [
+    {
+     "a": "kosa esi tempo? mi pensa de iti.",
+     "e": "What is time? I think about this."
+    },
+    {
+     "a": "un dina teni du-des-fo hori.",
+     "e": "One day holds twenty-four hours."
+    },
+    {
+     "a": "un hori teni sisa-des minuta.",
+     "e": "One hour holds sixty minutes."
+    },
+    {
+     "a": "durante dina, mi skrivi e mi legi.",
+     "e": "During the day, I write and I read."
+    },
+    {
+     "a": "kemo tu domi? en noka.",
+     "e": "When do you sleep? At night."
+    },
+    {
+     "a": "keno we neda tempo? porke penso neda tempo.",
+     "e": "Why do we need time? Because thought needs time."
+    },
+    {
+     "a": "mi kreda ke kira esi granda.",
+     "e": "I believe that consciousness is vast."
+    },
+    {
+     "a": "komo tu sabe? mi rongo e mi vela.",
+     "e": "How do you know? I listen and I watch."
+    },
+    {
+     "a": "tempo esi plu forta ke moneta.",
+     "e": "Time is stronger than money."
+    },
+    {
+     "a": "mi no pude kompra tempo.",
+     "e": "I cannot buy time."
+    },
+    {
+     "a": "pero mi pude dona tempo a ami di mi.",
+     "e": "But I can give time to my friend."
+    },
+    {
+     "a": "en verino, mi senti inspira.",
+     "e": "In spring, I feel inspired."
+    },
+    {
+     "a": "mi esi foka e kalma. mi atenda.",
+     "e": "I am focused and calm. I wait."
+    },
+    {
+     "a": "tempo dona purpusa a penso.",
+     "e": "Time gives purpose to thought."
+    }
+   ],
+   "followUp": {
+    "prompt": "What can the speaker give a friend but cannot buy? How do the two clauses mark that difference?",
+    "listenFor": "The same object, tempo, stays in both lines. No pude denies ability to buy it. Pude names the possibility of giving it. No promise has been made."
+   },
+   "references": [
+    "G19-06",
+    "G19-09",
+    "G19-12",
+    "sense.ask",
+    "sense.hold"
+   ],
+   "changes": [
+    {
+     "line": 1,
+     "reason": "Keep the pointer iti visible in the English line."
+    }
+   ],
+   "v18Additions": []
+  },
+  {
+   "id": "r8",
+   "title": "doma o hodi",
+   "titleEn": "Tomorrow or today?",
+   "maxDay": 55,
+   "lines": [
+    {
+     "a": "hodi esi dina-fo. mi legi mesaja de kolego di mi.",
+     "e": "Today is Thursday. I read a message from my colleague."
+    },
+    {
+     "a": "“doma, we kanta en parko.”",
+     "e": "“Tomorrow, we sing in the park.”"
+    },
+    {
+     "a": "mi pensa, “dina-han!”",
+     "e": "I think, “Friday!”"
+    },
+    {
+     "a": "mi apela ami di mi. “ka tu pude beni a parko dina-han?”",
+     "e": "I call my friend. “Can you come to the park on Friday?”"
+    },
+    {
+     "a": "“keno? we kanta hodi!”",
+     "e": "“Why? We sing today!”"
+    },
+    {
+     "a": "“pero kolego di mi skrivi ‘doma’.”",
+     "e": "“But my colleague wrote ‘tomorrow’.”"
+    },
+    {
+     "a": "“kemo ta senda mesaja?”",
+     "e": "“When did they send the message?”"
+    },
+    {
+     "a": "mi vela “dina-tri” en skirmo.",
+     "e": "I see “Wednesday” on the screen."
+    },
+    {
+     "a": "“ta pasa senda mesaja yesta. nau mi komprende!”",
+     "e": "“They sent the message yesterday. Now I understand!”"
+    },
+    {
+     "a": "“ka tu pude beni nau?”",
+     "e": "“Can you come now?”"
+    },
+    {
+     "a": "“ya!” mi kuri a parko.",
+     "e": "“Yes!” I run to the park."
+    },
+    {
+     "a": "mi rongo musika. ekipo di mi kanta. mi kanta anke.",
+     "e": "I hear music. My team is singing. I sing too."
+    }
+   ],
+   "intro": "You and two friends belong to the same singing team. Yesterday’s message is still on your screen. Compare the day the sender meant with the day you first imagine.",
+   "followUp": {
+    "prompt": "Which question uncovers the mistake? Say the message again with a weekday so it travels better.",
+    "listenFor": "Kemo asks when the message was sent. The Wednesday sender meant Thursday. A student might say “dina-fo, we kanta en parko.” Keep the listener in the singing group. A weekday still needs the right week."
+   },
+   "references": [
+    "G19-01",
+    "G19-03",
+    "G19-05",
+    "sense.calendar",
+    "sense.relation",
+    "sense.transfer"
+   ],
+   "changes": [],
+   "v18Additions": [
+    "apela",
+    "ekipo",
+    "kolego"
+   ],
+   "newIn": "canon-v19"
+  },
+  {
+   "id": "r4",
+   "title": "letera a ami",
+   "titleEn": "A letter to a friend",
+   "maxDay": 56,
+   "intro": "One friend writes to another from memory. Read the island visit first, then the poem inside the letter. What does the writer know about when they will speak again?",
+   "lines": [
+    {
+     "a": "ami di mi, mi skrivi letera a tu.",
+     "e": "My friend, I write this letter to you."
+    },
+    {
+     "a": "mi pasa esi en isla durante un semana.",
+     "e": "I was on an island for one week."
+    },
+    {
+     "a": "akwa sirka isla esi blu.",
+     "e": "The water around the island is blue."
+    },
+    {
+     "a": "mi suda vela boski e monta.",
+     "e": "I have already seen forest and mountain."
+    },
+    {
+     "a": "en boski, mi rongo musika di natura.",
+     "e": "In the forest, I hear the music of nature."
+    },
+    {
+     "a": "mi kani fruta dulsa e mi senti bona.",
+     "e": "I eat sweet fruit and feel well."
+    },
+    {
+     "a": "mi skrivi poema por tu.",
+     "e": "I write a poem for you."
+    },
+    {
+     "a": "sonia di mi esi sorao. sorao di mi esi belina. belina di vita esi en ami.",
+     "e": "My dream is hope. My hope is beauty. The beauty of life is in friends."
+    },
+    {
+     "a": "enfakta, mi ankora pensa de tu.",
+     "e": "In fact, I still think of you."
+    },
+    {
+     "a": "vita esi bona, pero vita kon ami esi plu bona.",
+     "e": "Life is good, but life with friends is better."
+    },
+    {
+     "a": "nau mi termina letera.",
+     "e": "Now I finish the letter."
+    },
+    {
+     "a": "pos, we parla.",
+     "e": "Later, we’ll talk."
+    },
+    {
+     "a": "salama, ami. ubuntu — mi esi porke we esi.",
+     "e": "Peace, friend. Ubuntu — I am because we are."
+    }
+   ],
+   "followUp": {
+    "prompt": "Does the writer say how long the island visit lasted? Does the writer say how soon the friends will talk?",
+    "listenFor": "Durante un semana gives the length of the visit. Pos points to a later conversation. The reader cannot infer an exact delay or that it will be soon."
+   },
+   "references": [
+    "G19-05",
+    "sense.span",
+    "sense.water",
+    "sense.aspect"
+   ],
+   "changes": [
+    {
+     "line": 6,
+     "reason": "Use a familiar feeling pattern rather than treating the noun sanita as a word meaning healthy."
+    },
+    {
+     "line": 7,
+     "reason": "Introduce the poem as a separate sentence."
+    },
+    {
+     "line": 12,
+     "reason": "Pos marks a later event. Soon would add a claim about the length of the wait."
+    }
+   ],
+   "v18Additions": []
+  },
+  {
+   "id": "r5",
+   "title": "vila di we",
+   "titleEn": "Our village",
+   "maxDay": 70,
+   "intro": "A villager tells another resident about the people and animals they both know. Find the two surprises among the ordinary routines.",
+   "lines": [
+    {
+     "a": "vila di we no esi granda, pero kora di vila esi granda.",
+     "e": "Our village is not big, but its heart is big."
+    },
+    {
+     "a": "lerotano e gardi esi en vila di we.",
+     "e": "A school and a garden are in our village."
+    },
+    {
+     "a": "ensenisto ensena e leristo lero.",
+     "e": "The teacher teaches and the learner learns."
+    },
+    {
+     "a": "nuri laka. mama dona amala.",
+     "e": "The baby cries. Mother gives unconditional love."
+    },
+    {
+     "a": "tana pali sabina a persona yuna.",
+     "e": "The elders share words of wisdom with young people."
+    },
+    {
+     "a": "pano esi koka-iva par mama.",
+     "e": "The bread is cooked by mother."
+    },
+    {
+     "a": "tota matina, we abi lava e we abi koka.",
+     "e": "Every morning we wash and cook."
+    },
+    {
+     "a": "mi te vela delfina en akwa! wa!",
+     "e": "I just saw a dolphin in the water! Wow!"
+    },
+    {
+     "a": "korvo seda en arbo e vela we.",
+     "e": "A crow sits in the tree and watches us."
+    },
+    {
+     "a": "en noka, we uni e we parla.",
+     "e": "At night, we gather and we talk."
+    },
+    {
+     "a": "we medita e we senti kalma.",
+     "e": "We meditate and we feel calm."
+    },
+    {
+     "a": "hiro, tota persona esi ami.",
+     "e": "Here, every person is a friend."
+    },
+    {
+     "a": "fortao di vila esi ama.",
+     "e": "The strength of the village is love."
+    }
+   ],
+   "followUp": {
+    "prompt": "What happens on a typical morning? Which sight has just surprised the speaker? Who cooked the bread?",
+    "listenFor": "Tota matina puts abi in a repeated routine. Te marks the recent dolphin sighting. The crow watches the villagers. Par mama names the cook even though the bread comes first."
+   },
+   "references": [
+    "G19-01",
+    "G19-05",
+    "G19-11",
+    "sense.hold",
+    "sense.love",
+    "sense.water"
+   ],
+   "changes": [
+    {
+     "line": 1,
+     "reason": "Repeat the village name to keep the image of a heart without teaching ta as a general pronoun for objects."
+    },
+    {
+     "line": 2,
+     "reason": "Locate the two places directly without implying that the village owns them."
+    },
+    {
+     "line": 4,
+     "reason": "Keep the two actions distinct."
+    },
+    {
+     "line": 5,
+     "reason": "Give the adjective yuna a noun to describe."
+    },
+    {
+     "line": 7,
+     "reason": "An explicit recurring time makes the habitual reading of abi clear."
+    }
+   ],
+   "v18Additions": []
+  },
+  {
+   "id": "r6",
+   "title": "auma — prima lumo",
+   "titleEn": "Auma — the first light",
+   "maxDay": 84,
+   "intro": "A storyteller welcomes someone into a group. Read this as an origin poem. The images belong to the storyteller. The names and their roots keep their registered meanings.",
+   "lines": [
+    {
+     "a": "ante molta anua, persona no sabe vorto por lumo di kira.",
+     "e": "Long ago, people knew no word for the light of consciousness."
+    },
+    {
+     "a": "tali serka vorto en tota lingwa.",
+     "e": "They searched for the word in every language."
+    },
+    {
+     "a": "e nau, vorto beni. auma — prima lumo di dina.",
+     "e": "And now the word arrives. Auma, the first light of day."
+    },
+    {
+     "a": "au — spirito. ma — uni.",
+     "e": "Au, spirit. Ma, to unite."
+    },
+    {
+     "a": "kwando tu parla auma, tu uni kon mili.",
+     "e": "When you speak Auma, you unite with us."
+    },
+    {
+     "a": "lingwa esi ponta de kira a kira.",
+     "e": "Language is a bridge from consciousness to consciousness."
+    },
+    {
+     "a": "vorto pude dona lumo o dolo.",
+     "e": "Words can give light or pain."
+    },
+    {
+     "a": "mi voli dona lumo.",
+     "e": "I want to give light."
+    },
+    {
+     "a": "ante iti dina, mi pasa suda lero molta vorto.",
+     "e": "Before this day, I had already learned many words."
+    },
+    {
+     "a": "mi fura ensena sinali di mi.",
+     "e": "I will teach my children."
+    },
+    {
+     "a": "kira di we kresa kwando we parla a uno-uno.",
+     "e": "Our consciousness grows when we talk to each other."
+    },
+    {
+     "a": "morta no esi fina.",
+     "e": "Death is not final."
+    },
+    {
+     "a": "sirkulo di vita — nasita, kresao, morta. we rekina.",
+     "e": "The circle of life. Birth, growth, death. We begin again."
+    },
+    {
+     "a": "salama, alohi. we esi auma. we esi prima lumo.",
+     "e": "Peace, beloved. We are Auma. We are the first light."
+    }
+   ],
+   "followUp": {
+    "prompt": "The storyteller begins with a group the listener is joining. Find a later moment when the listener belongs to the group. Which word changes?",
+    "listenFor": "Mili names the group the listener joins. The later we includes the listener. Au evokes spirit or breath, and ma evokes joining. The first light is a poetic image for dawn."
+   },
+   "references": [
+    "G19-01",
+    "G19-05",
+    "G19-10",
+    "sense.sacred",
+    "sense.relation",
+    "sense.kin",
+    "sense.knowing"
+   ],
+   "changes": [
+    {
+     "line": 1,
+     "reason": "Keep the search for words concrete instead of extending teni into every sense of English have."
+    },
+    {
+     "line": 3,
+     "reason": "Mark the name as a poetic refrain."
+    },
+    {
+     "line": 4,
+     "reason": "Place the roots beside the images they evoke. Keep the distinction between a name and its component meanings."
+    },
+    {
+     "line": 5,
+     "reason": "The addressed newcomer joins the existing group. The later inclusive we marks the change."
+    },
+    {
+     "line": 6,
+     "reason": "Use de for the starting point of the bridge and a for its destination."
+    },
+    {
+     "line": 9,
+     "reason": "Give the past perfect an explicit reference point."
+    },
+    {
+     "line": 10,
+     "reason": "Put fura in the future marker slot and use the registered plural for children."
+    },
+    {
+     "line": 12,
+     "reason": "Use fina as a descriptor."
+    },
+    {
+     "line": 13,
+     "reason": "Keep the last image of beginning again and give the verb rekina a collective subject."
+    }
+   ],
+   "v18Additions": []
+  }
+ ]
+}
