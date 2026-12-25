@@ -1,57 +1,34 @@
-# Day seven: what comes next, and how sure are you?
+# Day seven: nothing new
 
 One friend, 15 minutes. **First, without looking:** how much from day one do you still know? Try it before you peek. That is the most important question of the week.
 
-## The lines
-
-| Say | Like this | It means |
-| --- | --- | --- |
-| **ta fura beni** | tah FOO-rah BEH-nee | they will come |
-| **padi, ta fura beni** | PAH-dee tah FOO-rah BEH-nee | I worked it out: they will come |
-| **padila, ta fura beni** | pah-DEE-lah tah FOO-rah BEH-nee | a rough guess: they will come |
-| **intu, ta fura beni** | EEN-too tah FOO-rah BEH-nee | I just feel it: they will come |
-| **mi haninira tu** | mee hah-nee-NEE-rah too | I miss you so much |
-| **mi e tu** | mee eh too | me and you |
-
-`fura` puts it in the future. `hanini` is missing somebody. The endings from day one work on it, and on `padi` and `intu` too.
-
-## The trick
-
-**Five words for how you know.** The sentence stays the same.
-
-| Start | Like this | It says |
-| --- | --- | --- |
-| **nuna** | NOO-nah | I was there |
-| **udito** | oo-DEE-toh | someone told me |
-| **padi** | PAH-dee | I worked it out |
-| **intu** | EEN-too | I just feel it |
-| **fabulo** | fah-BOO-loh | it never happened: a story, a joke, a made-up picture |
-
-`fabulo, mi pasa tabera suna-sento libro.` A story: I ate 900 books.
-
-**Be careful with `intu` about a person.** `intu, ta esi ikari`, I just feel they’re angry, is fine to say to a friend and cruel to post.
-
-## The game: tomorrow
-
-Each of you says three things that will happen tomorrow. Start each one with `padi`, `padila` or `intu`. Write them down. Look at them together tomorrow. There is no lesson then, only that. If you were wrong, you say it: `korigo.`
+No new words today. You have 63 words, ten pieces and every number to 999. See what they can do.
 
 ## A whole conversation
 
-You know every word in it.
+You know every word in it. Say it as two people. Then swap, and change three things.
 
 | | | |
 | --- | --- | --- |
 | A | **salama! ka tu esi sana?** | Hello! Are you well? |
 | B | **ya. mi esi lasala. e tu?** | Yes. A bit tired. And you? |
-| A | **mi esi hapi. Nami fura beni.** | I’m happy. Nami is coming. |
+| A | **mi esi hapi. Nami beni!** | I’m happy. Nami is coming! |
 | B | **de sapa?** | Who says? |
 | A | **udito de Nami.** | Nami told me. |
 | B | **ka we tabera?** | Are we eating, me too? |
 | A | **ya, we tabera!** | Yes, you too! |
 
+## The game: true, told, guessed or felt
+
+Each of you says four things about yesterday or today, one with each start: `nuna`, `udito de`, `padi` and `intu`. Mix in one that is wrong. The other asks `nuna?` and `de sapa?` until they find it. Caught? Say `korigo.`
+
+## Build a long one
+
+Take one word and add to it, one piece each, in turns: `lero`, `malero`, `malerari`. Stop when nobody can say what it means anymore. Then try `kalma` and `hapi`.
+
 ## The name
 
-`au` is spirit, breath. `ma` is together. **Auma,** said ah-OO-mah.
+**au** is spirit, breath. **ma** is together. **Auma,** said ah-OO-mah.
 
 **End like this:** say one true thing to your friend that you couldn’t say a week ago.
 
@@ -60,6 +37,6 @@ You know every word in it.
 1. **What do you still know from day one?**
 2. **Would you keep going?** A no is worth more than a polite yes.
 
-Next: [eight short stories](READERS.md), [the dictionary](DICTIONARY.md), and [how you can shape this language](GROW.md).
+Next: [small questions](QUESTIONS.md), like how to say your age and what time it is. Then [eight short stories](READERS.md), [the dictionary](DICTIONARY.md), and [how you can shape this language](GROW.md).
 
 *Nobody has tried this page yet, so what goes wrong is the useful part. [Tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml), and leave names out.*

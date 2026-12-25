@@ -17,6 +17,8 @@
 
 It is an open edition. No learner, native speaker or Deaf signer has tested it.
 
+**Revision 2, the same day:** rules on one page that had been cut too short are back, [small questions](v21.0/QUESTIONS.md) have answers, `clear.py` takes `udito de Nami.` as a whole answer, and day 7 has no new words. No word changed. [What was mended](v21.0/RELEASE-NOTES.md#mended-the-same-day)
+
 ## v20.0: A clean start
 
 25 December 2026 · [What changed](v20.0/RELEASE-NOTES.md) · [Edition](v20.0/README.md) · [The Foundation](v20.0/FOUNDATION.md) · [Migration notes](v20.0/MIGRATION.md) · [What could still break](v20.0/WHAT-COULD-BREAK.md)

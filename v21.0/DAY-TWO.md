@@ -9,6 +9,7 @@ One friend, 15 minutes. **First, without looking:** what do you both still know 
 | **ka tu voli akwa?** | kah too VOH-lee AHK-wah | do you want water? |
 | **ya** | yah | yes |
 | **no** | noh | no |
+| **e** | eh | and |
 | **iti esi komika!** | EE-tee EH-see koh-MEE-kah | this is funny! |
 | **iti esi ajabu** | EE-tee EH-see ah-JAH-boo | this is weird |
 | **mi amala iti musika** | mee ah-MAH-lah EE-tee moo-SEE-kah | I like this music |

@@ -23,7 +23,11 @@ MERGED = {'beta': 'buka', 'ruma': 'sonia'}
 # Spellings that went before version 20, for looking up. Version 20's own forty are read from its changes.json.
 EARLIER = dict(deja='suda', agon='ante', skirvi='skrivi', lingua='lingwa', despues='pos', siti='tirsta', justa='te', pasuna='pasa', nu='nau', todi='bado')
 SWEAR = ('tazga', 'damu', 'skata', 'skota')
-MEANING = {'-iva': 'done to: koka-iva, cooked', '-imo': 'first, second and so on: un-imo', '-li': 'more than one, on six words only',
+# What a built word says, where version 20's word for it was only a thing or only an action.
+BOTH = {'orisana': 'get well again, healing', 'maklara': 'explain, explanation', 'masuro': 'make sure, confirm', 'reusa': 'use again', 'finasa': 'an end, being over',
+        'malura': 'very bad, evil', 'ikarira': 'furious', 'amira': 'a dear friend', 'mavela': 'show', 'noforta': 'weak'}
+MEANING = {'teni': 'have, hold',
+           '-iva': 'done to: koka-iva, cooked', '-imo': 'first, second and so on: un-imo', '-li': 'more than one, on six words only',
            'ama': 'love, care', 'sana': 'healthy', 'kori': 'kind', 'brani': 'brave', 'amala': 'love ya, I like', 'amara': 'I love you deeply', 'amana': 'I am devoted to you',
            'fabulo': 'it never happened (a story, a joke, a made-up picture)', 'nuna': 'I was there', 'udito': 'someone told me', 'padi': 'I worked it out', 'intu': 'I just feel it',
            'korigo': 'I was wrong, a correction', 'moga': 'might. In front of a sentence, a wish: may', 'tazga': 'a burst of strong feeling, like fuck', 'fota': 'take a photo', 'mili': 'we, without you', 'we': 'we, and you are with us'}
@@ -92,7 +96,7 @@ def dictionary():
     have = {x['word'] for x in out}
     for w, x in table.items():
         if x['now'] not in have:
-            out.append(dict(word=x['now'], say=say(x['now']), meaning=C.WORDS[w], kind='built', parts=x['parts']))
+            out.append(dict(word=x['now'], say=say(x['now']), meaning=BOTH.get(x['now'], C.WORDS[w]), kind='built', parts=x['parts']))
             have.add(x['now'])
     return sorted(out, key=lambda x: x['word'].strip('-'))
 
@@ -128,7 +132,7 @@ def edition():
     spec = json.loads(json.dumps({k: v for k, v in S.SPEC.items() if k not in ('softCore', 'softToday')}))
     words = dictionary()
     kinds = {k: sum(x['kind'] == k for x in words) for k in ('word', 'number', 'joined', 'ending', 'built', 'older')}
-    return dict(version='canon-v21.0', date='2026-12-25', status='open edition', license='CC BY-SA 4.0',
+    return dict(version='canon-v21.0', revision=2, date='2026-12-25', status='open edition', license='CC BY-SA 4.0',
                 note='The pattern holds, the words are free to change with use. No learner, no native speaker and no Deaf signer has tried it yet.',
                 design=spec, count=kinds, words=words, retired=[dict(word=w, id=WAS[w]['id'], now=n) for w, n in {**RENAMED, **MERGED}.items()], retiredEarlier=dropped(words),
                 week=[dict(day=n, title=t, words=new.split(), pieces=more.split(), say=[dict(zip(('auma', 'english'), x.split('|'))) for x in lines]) for n, (t, new, more, lines) in enumerate(W.DAYS, 1)])

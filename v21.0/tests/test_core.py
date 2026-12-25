@@ -237,6 +237,21 @@ class ClearTalk(unittest.TestCase):
             with self.subTest(s):
                 self.assertIn('wrong place', clear.read(s)[0]['unclear'])
 
+    def test_a_start_alone_is_a_whole_answer(self):
+        said = clear.read('udito de Nami.')[0]
+        self.assertEqual((said['answers'], said['knows by'], said['from']), ('how they know', 'someone told me', 'Nami'))
+        for s in ('nuna.', 'padila!', 'intu', 'fabulo!', 'uditola.', 'udito de mama.', 'udito de persona.', 'udito de persona Vera.', 'udito de ami di mi.', 'fabulo de mi.', 'udito de Ravi, de Nami.'):
+            with self.subTest(s):
+                self.assertEqual(clear.read(s)[0]['answers'], 'how they know')
+                self.assertNotIn('unclear', clear.read(s)[0])
+        self.assertEqual(clear.read('udito de Ravi, de Nami.')[0]['and before that from'], 'Nami')
+        for s in ('uditora de tu.', 'uditora.', 'uditora de Lumi e Tavo.'):
+            self.assertIn('counts as uditola', clear.read(s)[0]['unclear'])
+        for s in ('ta esi hapi udito.', 'nuna de Nami.', 'udito de Nami ta pasa beni.', 'udito ta pasa beni.', 'udito nuna.', 'udito de.'):
+            with self.subTest(s):
+                self.assertIn('unclear', clear.read(s)[0])
+        self.assertEqual(clear.read('nuna?')[0]['asked or told'], 'asked')
+
     def test_pieces_and_questions(self):
         self.assertIn('the opposite', clear.read('mi esi nohapila')[0]['feeling'])
         self.assertEqual(clear.read('wakati tu beni?')[0]['asked or told'], 'asked')

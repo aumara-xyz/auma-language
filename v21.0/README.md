@@ -29,6 +29,7 @@ You can stop after any layer and already speak. The next one adds depth and chan
 - [The first week](WEEK-ONE.md): [1](DAY-ONE.md) · [2](DAY-TWO.md) · [3](DAY-THREE.md) · [4](DAY-FOUR.md) · [5](DAY-FIVE.md) · [6](DAY-SIX.md) · [7](DAY-SEVEN.md)
 - [READERS](READERS.md): eight short stories
 - [FOUNDATION](FOUNDATION.md): the rules on one page
+- [QUESTIONS](QUESTIONS.md): your age, tomorrow, how long, and other small things
 - [DICTIONARY](DICTIONARY.md)
 - [MACHINE](MACHINE.md): the ten pieces, how they join, and what goes wrong
 - [FEELINGS](FEELINGS.md): 31 feelings with three strengths each

@@ -2,9 +2,10 @@
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "Auma 21.0",
  "type": "object",
- "required": ["version", "date", "status", "license", "note", "design", "count", "words", "retired", "week"],
+ "required": ["version", "revision", "date", "status", "license", "note", "design", "count", "words", "retired", "week"],
  "properties": {
   "version": {"const": "canon-v21.0"},
+  "revision": {"type": "integer", "minimum": 1},
   "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
   "status": {"type": "string"},
   "license": {"type": "string"},

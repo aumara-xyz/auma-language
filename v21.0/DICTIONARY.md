@@ -1,6 +1,6 @@
 # The dictionary
 
-**919 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 67. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
+**919 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 63. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
 
 - Lean on the part in capitals. A wrong lean is never a mistake.
 - **Built** words come apart into pieces. They are here to show the pattern. You can build many more, and they count right away.
@@ -73,7 +73,7 @@
 | **ambulansa** | ahm-boo-LAHN-sah | ambulance |
 | **ami** | AH-mee | friend |
 | **amili** | ah-MEE-lee | family |
-| **amira** | ah-MEE-rah | dear friend. *Built:* ami + -ra. |
+| **amira** | ah-MEE-rah | a dear friend. *Built:* ami + -ra. |
 | **amora** | ah-MOH-rah | love (feeling). *Older. Now say* **ama**. |
 | **anda** | AHN-dah | walk / go |
 | **angla** | AHN-glah | English (language) |
@@ -314,7 +314,7 @@
 | **filma** | FEEL-mah | film / record video |
 | **fin** | feen | finally / at last |
 | **fina** | FEE-nah | final / last |
-| **finasa** | fee-NAH-sah | expiration / end-point. *Built:* fina + -sa. |
+| **finasa** | fee-NAH-sah | an end, being over. *Built:* fina + -sa. |
 | **findina** | feen-DEE-nah | weekend |
 | **fineso** | fee-NEH-soh | expiration / end-point. *Older. Now say* **finasa**. |
 | **fira** | FEE-rah | fire |
@@ -414,7 +414,7 @@
 | --- | --- | --- |
 | **idea** | ee-DEH-ah | idea |
 | **ikari** | ee-KAH-ree | angry |
-| **ikarira** | ee-kah-REE-rah | angry (sustained) / furious. *Built:* ikari + -ra. |
+| **ikarira** | ee-kah-REE-rah | furious. *Built:* ikari + -ra. |
 | **ikigai** | ee-kee-GAH-ee | life purpose |
 | **importa** | eem-POHR-tah | important |
 | **imposto** | eem-POHS-toh | tax |
@@ -656,7 +656,7 @@
 | **maizo** | mah-EE-zoh | corn / maize |
 | **makarona** | mah-kah-ROH-nah | noodles |
 | **makino** | mah-KEE-noh | machine |
-| **maklara** | mah-KLAH-rah | explanation. *Built:* ma- + klara. |
+| **maklara** | mah-KLAH-rah | explain, explanation. *Built:* ma- + klara. |
 | **maks** | mahks | most / -est |
 | **mala** | MAH-lah | evil / wicked. *Older. Now say* **malura**. |
 | **malerari** | mah-leh-RAH-ree | teacher. *Built:* ma- + lero + -ari. |
@@ -664,7 +664,7 @@
 | **malibre** | mah-LEE-breh | release / unwind / resolve. *Built:* ma- + libre. |
 | **malimpa** | mah-LEEM-pah | purify / cleanse. *Built:* ma- + limpa. |
 | **malu** | MAH-loo | bad / evil |
-| **malura** | mah-LOO-rah | evil / wicked. *Built:* malu + -ra. |
+| **malura** | mah-LOO-rah | very bad, evil. *Built:* malu + -ra. |
 | **mama** | MAH-mah | mother |
 | **manea** | mah-NEH-ah | stay / remain |
 | **mango** | MAHN-goh | mango |
@@ -679,7 +679,7 @@
 | **marito** | mah-REE-toh | husband |
 | **masanari** | mah-sah-NAH-ree | doctor (medical practitioner). *Built:* ma- + sana + -ari. |
 | **masekura** | mah-seh-KOO-rah | protect. *Built:* ma- + sekura. |
-| **masuro** | mah-SOO-roh | confirm. *Built:* ma- + suro. |
+| **masuro** | mah-SOO-roh | make sure, confirm. *Built:* ma- + suro. |
 | **matina** | mah-TEE-nah | morning |
 | **mavela** | mah-VEH-lah | show. *Built:* ma- + vela. |
 | **medi** | MEH-dee | half |
@@ -826,7 +826,7 @@
 | **orani** | oh-RAH-nee | orange (color) |
 | **ordenato** | ohr-deh-NAH-toh | computer |
 | **oreki** | oh-REH-kee | ear |
-| **orisana** | oh-ree-SAH-nah | cure / healing. *Built:* ori- + sana. |
+| **orisana** | oh-ree-SAH-nah | get well again, healing. *Built:* ori- + sana. |
 | **osi** | OH-see | bone |
 | **oska** | OHS-kah | dark / dim |
 | **otunio** | oh-too-NEE-oh | autumn |
@@ -976,7 +976,7 @@
 | **retiro** | reh-TEE-roh | withdraw / step back |
 | **retoka** | reh-TOH-kah | retouch / adjust |
 | **retorna** | reh-TOHR-nah | return / go back |
-| **reusa** | reh-OO-sah | replay / repeated-use attempt. *Built:* re- + usa. |
+| **reusa** | reh-OO-sah | use again. *Built:* re- + usa. |
 | **reusiko** | reh-oo-SEE-koh | replay / repeated-use attempt. *Older. Now say* **reusa**. |
 | **reviza** | reh-VEE-zah | revise / revision |
 | **rezerva** | reh-ZEHR-vah | reserve / book |
@@ -1164,7 +1164,7 @@
 | **templo** | TEHM-ploh | temple |
 | **tempo** | TEHM-poh | time |
 | **tempsigno** | tehm-PSEEG-noh | timestamp / time-sign |
-| **teni** | TEH-nee | hold |
+| **teni** | TEH-nee | have, hold |
 | **tensa** | TEHN-sah | tense / stressed |
 | **teo** | TEH-oh | tea |
 | **tera** | TEH-rah | earth / ground |

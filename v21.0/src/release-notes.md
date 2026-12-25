@@ -14,7 +14,7 @@ Auma began in December 2025. By January 2026 it had a few small pieces that go o
 - **-ari** someone who, **-sa** the quality of, **-tano** the place of.
 - **ma-** make it so, **re-** again, **no-** the opposite, **ori-** back to how it was.
 - **A word you build counts right away,** even if no list has it.
-- **How you know, in the first week:** nuna, udito, padi, intu, and now `fabulo` for what never happened. With rules for [passing it on](KNOWING.md).
+- **How you know, in the first week:** nuna, udito, padi, intu. A week later comes `fabulo`, new, for what never happened. With rules for [passing it on](KNOWING.md).
 - **would, even so, at last, right?, may you:** [five small things](BACK.md).
 
 ## What this turns around
@@ -44,6 +44,17 @@ Version 20 promised that rules can grow and never turn around. **We broke that, 
 Each has a word that does the job. Most of those you can build. The old ones are still understood and stay in the dictionary, marked *older*.
 
 <!-- OLDER -->
+
+## Mended the same day
+
+Writing the first lessons showed what was missing. No word, no meaning and nothing in the heart changed.
+
+- **The rules on one page** had lost things version 20 said: that time words can stay out when the time is clear, that `ketu` questions go both ways, what to do on a bad line, and more examples for `no`. They are back.
+- **[Small questions](QUESTIONS.md)** is new: your age, tomorrow, how long, in two minutes, first.
+- **The everyday reader** (`clear.py`) didn’t accept `udito de Nami.` as a whole answer. It does now.
+- **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
+- **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
+- **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
 
 ## What stays as it is
 

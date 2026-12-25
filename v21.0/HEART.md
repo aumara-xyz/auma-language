@@ -8,7 +8,7 @@
 4. **Build any word.** Learn a piece once, use it everywhere it makes sense. A built word is good Auma right away, even if no list has it.
 5. **The sound.** One consonant, one vowel. Only n, m or ng may close a beat. Tazga alone may break it.
 6. **Counting.** Twelve words, zero to 999, no exceptions, in the first week.
-7. **How you know.** nuna I was there, udito I was told, padi I worked it out, intu I feel it. And fabulo, it never happened. With the three strengths, first in the sentence, in the first week.
+7. **How you know.** nuna I was there, udito I was told, padi I worked it out, intu I feel it. With the three strengths, first in the sentence, in the first week. And fabulo, it never happened.
 8. **Where it came from.** de names who told you, one name at a time. Your nuna never passes on. -la and fabulo stick. What was only thought or felt goes to the bottom step. A claim never steps up.
 9. **Two kinds of we.** we has you in it, mili leaves you out.
 10. **ama.** amala love ya, and I like. amara I love you deeply, amana I am devoted to you.

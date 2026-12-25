@@ -16,7 +16,7 @@ Say every letter, always the same way. 23 letters, five vowels: a, e, i, o, u, a
 
 ### 3. Who, does, what
 
-The action word never changes. To ask someone to do something, start with the action. `we` has the person you talk to in it. `mili` leaves them out.
+The action word never changes. One word can be the action and the thing: `kanta` is sing and song, `orisana` is get well again and healing. To ask someone to do something, start with the action. `we` has the person you talk to in it. `mili` leaves them out.
 
 | Auma | English |
 | --- | --- |
@@ -31,6 +31,7 @@ The action word never changes. To ask someone to do something, start with the ac
 | --- | --- |
 | `du tomo alta` | two tall houses |
 | `iti libro nova` | this new book |
+| `prima paso` | the first step |
 
 ### 5. One or many
 
@@ -46,34 +47,43 @@ A bare word can mean one or many. If it matters, count, or say `molta`. Only six
 | --- | --- |
 | `mi sabe ke tu pude koka` | I know that you can cook |
 | `ami ke dona pano` | the friend who gives bread |
+| `tomo en ke mi habita` | the house that I live in |
 
 ### 8. Asking
 
-`ka` in front asks for a yes or a no. For anything else, put the question word in front. `no ka?` at the end asks you to agree.
+`ka` in front asks for a yes or a no. For anything else, put the question word in front. A question inside a longer sentence stays as it was. `no ka?` at the end asks you to agree.
 
 | Auma | English |
 | --- | --- |
 | `ka tu voli akwa?` | do you want water? |
 | `kemo tu beni?` | when do you come? |
+| `ketu esi libro?` `ketu libro esi?` | where is the book? Both are right |
+| `mi no sabe kemo tu beni` | I don’t know when you come |
 | `tu fura beni, no ka?` | you’re coming, right? |
 
 ### 9. no denies what comes right after it
+
+Say it once, right in front. So it stands after `pasa` and `fura`.
 
 | Auma | English |
 | --- | --- |
 | `tu no debe anda` | you don’t have to go |
 | `tu debe no anda` | you must not go |
+| `mi pasa no tabera` | I didn’t eat |
+| `mi fura no beni` | I won’t come |
+| `iti no esi bona` | this isn’t good |
 
 When safety depends on it, ask the speaker to say it a second way.
 
 ### 10. Time goes before the action
 
-`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `ven` about to. **New:** `tari`, would, if things were different.
+`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `ven` about to. If you use two, `pasa` or `fura` comes first. **Leave them out when the time is clear.** `hodi`, `doma`, `yesta` and `nau` stand first or last. **New:** `tari`, would, if things were different.
 
 | Auma | English |
 | --- | --- |
 | `mi pasa tabera` | I ate |
 | `mi no suda tabera` | I haven’t eaten yet |
+| `doma mi anda` `mi anda doma` | tomorrow I’ll go |
 | `si mi tari teni tempo, mi tari beni` | if I had time, I would come |
 
 ### 11. Turn it around with -iva
@@ -82,7 +92,7 @@ When safety depends on it, ask the speaker to say it a second way.
 
 ### 12. Numbers without an end
 
-Small in front of big multiplies. Small after big adds. Join with hyphens. Never put `un` in front of des, sento, mila or milona. For a decimal say `pointo`, then one digit at a time.
+Small in front of big multiplies. Small after big adds. Join with hyphens. Never put `un` in front of des, sento, mila or milona. `bilona` is a thousand million. For a decimal say `pointo`, then one digit at a time. Say phone numbers and codes one digit at a time.
 
 | Auma | English |
 | --- | --- |
@@ -92,18 +102,21 @@ Small in front of big multiplies. Small after big adds. Join with hyphens. Never
 
 ### 13. Clock and calendar
 
-A number after the word names it, a number before the word counts it. Use the 24-hour clock.
+**A number after the word names it, a number before the word counts it.** Use the 24-hour clock.
 
 | Auma | English |
 | --- | --- |
 | `dina-un` | Monday |
 | `un dina` | one day |
 | `horono-tri` | three o’clock |
+| `tri horono` | three hours |
+| `horono-des-han minuta-tri-des` | 15:30 |
 | `du-des-han-imo dina di mensa-des-du` | 25 December |
+| `anua-du-mila-du-des-heksa` | the year 2026 |
 
 ### 14. More and less
 
-`plu` more, `min` less, `maks` most, `minim` least, before the quality. `sanasa esi plu importa ke moneta` is health is more important than money.
+`plu` more, `min` less, `maks` most, `minim` least, before the quality. `ke` names what you compare with. `sanasa esi plu importa ke moneta` is health is more important than money, `maks alta` is tallest.
 
 ### 15. Say how you know
 
@@ -133,6 +146,20 @@ Learn a piece once, use it everywhere it makes sense. **A word you build is Auma
 If you can’t build it, say it with words you both have. If that keeps failing, bring a new word. It should have the soft sound: one consonant, one vowel, and only n, m or ng to close a beat. About 38 in 100 words don’t have it yet. [How a word gets in](GROW.md)
 
 **One word breaks the sound on purpose:** `tazga`, the swear word. It adds heat and no meaning. Put it right before the word it heats up, and before the no if there is one. `iti esi tazga bona`. Take it out and the sentence is still true.
+
+## When the line is bad
+
+Some short words are one sound apart. Say the long way when it matters.
+
+| Easy to mishear | Say this instead |
+| --- | --- |
+| `kemo` when, `keno` why | `en kosa tempo?` `por kosa?` |
+| `nau` now, `no` not | put `nau` at the end: `mi tabera nau` |
+| `we` with you, `mili` without you | `tu e mi` · `mi e ami di mi, no tu` |
+| `amala` I like, `amara` I love deeply | `mi ama tu koma ami`, I love you as a friend |
+| any number | say it again digit by digit: `tri-des. tri, nula.` |
+
+**Small questions,** like how to say your age or “in two minutes”, have [a page of their own](QUESTIONS.md).
 
 ## What you can count on
 

@@ -55,7 +55,7 @@ Three endings go on every feeling: **-la** light, **-ra** deep, **-na** lasting.
 | | |
 | --- | --- |
 | **Learn** | [The first week](v21.0/WEEK-ONE.md) · [Eight short stories](v21.0/READERS.md) |
-| **Look up** | [Dictionary](v21.0/DICTIONARY.md) · [The rules on one page](v21.0/FOUNDATION.md) · [Feelings, four strengths each](v21.0/FEELINGS.md) |
+| **Look up** | [Dictionary](v21.0/DICTIONARY.md) · [The rules on one page](v21.0/FOUNDATION.md) · [Small questions](v21.0/QUESTIONS.md) · [Feelings, four strengths each](v21.0/FEELINGS.md) |
 | **Understand** | [All of edition 21](v21.0/README.md) · [What changed](v21.0/RELEASE-NOTES.md) · [What is still open](v21.0/OPEN.md) · [The vision](VISION.md) |
 | **Contribute** | [How to](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

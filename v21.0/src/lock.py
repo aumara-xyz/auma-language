@@ -9,6 +9,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+REVISION = 2  # 1 was the release, commit 7f66619. What was mended since is at the end of RELEASE-NOTES.md.
 CANON, READERS = 'auma-canon-v21.0.json', 'readers-v21.0.json'
 
 
@@ -24,8 +25,8 @@ def expected(root=ROOT):
     files = {p.relative_to(root).as_posix(): digest(p.read_bytes()) for p in sorted(root.rglob('*'))
              if p.is_file() and '__pycache__' not in p.parts and p.name not in ('LOCK.json', '.DS_Store')}
     parent = json.loads((root/'previous-current.json').read_bytes())
-    shared = dict(version='21.0', status='locked', date='2026-12-25')
-    note = 'The files of 21.0 are locked. The language is not: it is an open edition, and words may change in the next one.'
+    shared = dict(version='21.0', revision=REVISION, status='locked', date='2026-12-25')
+    note = 'The files of 21.0 are locked. The language is not: it is an open edition, and words may change in the next one. A small repair that changes no word gets a new revision number.'
     lock = encode(dict(shared, note=note, sha256=files, parentCanonSha256=parent['canonSha256'], pathsRelativeTo='v21.0/'))
     current = encode(dict(shared, canonVersion='canon-v21.0', canon='v21.0/'+CANON, canonSha256=files[CANON],
                           readers='v21.0/'+READERS, readersSha256=files[READERS], lock='v21.0/LOCK.json', lockSha256=digest(lock)))

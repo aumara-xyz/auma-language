@@ -37,10 +37,35 @@ def known(word):
         bool(marker(word)) or bool(M.parse(word, {**count.WORDS, **FEEL}))
 
 
+WHO = r"(?:persona(?: [^\W\d_][\w’'-]*)?|[^\W\d_][\w’'-]*(?: di [^\W\d_][\w’'-]*)?)"
+
+
+def answer(body):
+    """Read a start that stands alone, the answer to nuna? or de sapa?: 'udito de Nami', 'padila'. None if it is not one."""
+    found = re.fullmatch(rf"([a-z]+)(?: de ({WHO}(?: (?:e|o) {WHO})*))?(?:, de ({WHO}))?", body)
+    if not found or not marker(found[1]) or found[3] and not found[2]:
+        return None
+    word, teller, before = found.groups()
+    base, how = marker(word)
+    if teller and base not in ('udito', 'fabulo') or any(w in TIME or w in MODAL or w == 'esi' for w in (teller or '').split()):
+        return None
+    out = {'answers': 'how they know', 'knows by': KNOW[base][how or 'plain'], 'asked or told': 'told'}
+    if teller:
+        out['from'] = teller
+    if before:
+        out['and before that from'] = before
+    if base == 'udito' and (source(teller) == 'several' or how == 'ra' and source(teller) in (None, 'us')):
+        out.update({'knows by': KNOW[base]['la'], 'unclear': f'{word} needs one name, so it counts as uditola'})
+    return out
+
+
 def one(text):
     asked = text.endswith('?')
     body = text.rstrip('.?!').strip()
     out, unclear = {'knows by': 'not said'}, []
+    alone = None if asked else answer(body)
+    if alone:
+        return alone
     agree = asked and re.fullmatch(r'(.+?),? no ka', body)
     if agree:
         # It makes a claim and asks you to agree, so it counts as told.

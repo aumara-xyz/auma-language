@@ -35,7 +35,7 @@ Yesterday you added to the end. Today you add to the front.
 | **tu mahapi mi** | too mah-HAH-pee mee | you make me happy |
 | **mi orikalma** | mee oh-ree-KAHL-mah | I’m calming down again |
 
-**One thing to know:** `nobona`, bad, and `no bona`, not good, sound the same. If it matters, say it another way.
+**Bad, or only not good?** `iti esi nobona`, this is bad. `iti no esi bona`, this isn’t good. Put `no` in front of `esi` and nobody mixes them up.
 
 ## The game: do it to me
 

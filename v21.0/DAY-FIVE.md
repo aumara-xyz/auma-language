@@ -4,7 +4,7 @@ One friend, 15 minutes. **First, without looking:** tell one small thing with `n
 
 Today you stop learning words and start making them.
 
-## Four new words
+## Five new words
 
 | Say | Like this | It means |
 | --- | --- | --- |
@@ -12,6 +12,7 @@ Today you stop learning words and start making them.
 | **koka** | KOH-kah | cook |
 | **kanta** | KAHN-tah | sing |
 | **libro** | LEE-broh | book |
+| **hanini** | hah-NEE-nee | miss somebody |
 
 ## The trick
 
@@ -20,6 +21,8 @@ Today you stop learning words and start making them.
 | **-ari** | someone who | kok**ari** a cook · kant**ari** a singer · ler**ari** a learner |
 | **-tano** | the place of | lero**tano** a school · libro**tano** a library |
 | **-sa** | the quality of | hapi**sa** happiness · komika**sa** what makes it funny |
+
+`hanini` is a feeling, so the endings from day one go on it: `mi haninira tu`, I miss you so much.
 
 `-ari` takes the place of the last vowel: `koka`, `kokari`. The other two are just added.
 

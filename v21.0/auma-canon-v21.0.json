@@ -1,5 +1,6 @@
 {
  "version": "canon-v21.0",
+ "revision": 2,
  "date": "2026-12-25",
  "status": "open edition",
  "license": "CC BY-SA 4.0",
@@ -605,7 +606,7 @@
   {
    "word": "amira",
    "say": "ah-MEE-rah",
-   "meaning": "dear friend",
+   "meaning": "a dear friend",
    "kind": "built",
    "parts": [
     "ami",
@@ -864,8 +865,7 @@
    "id": "A0758",
    "say": "AH-oo",
    "meaning": "spirit / breath",
-   "kind": "word",
-   "week1Day": 7
+   "kind": "word"
   },
   {
    "word": "audio",
@@ -1757,7 +1757,7 @@
    "say": "eh",
    "meaning": "and",
    "kind": "word",
-   "week1Day": 7
+   "week1Day": 2
   },
   {
    "word": "efektive",
@@ -2066,8 +2066,7 @@
    "new": true,
    "say": "fah-BOO-loh",
    "meaning": "it never happened (a story, a joke, a made-up picture)",
-   "kind": "word",
-   "week1Day": 7
+   "kind": "word"
   },
   {
    "word": "fakta",
@@ -2207,7 +2206,7 @@
   {
    "word": "finasa",
    "say": "fee-NAH-sah",
-   "meaning": "expiration / end-point",
+   "meaning": "an end, being over",
    "kind": "built",
    "parts": [
     "fina",
@@ -2448,8 +2447,7 @@
    "id": "A0530",
    "say": "FOO-rah",
    "meaning": "future / ahead",
-   "kind": "word",
-   "week1Day": 7
+   "kind": "word"
   },
   {
    "word": "furiosa",
@@ -2662,7 +2660,7 @@
    "say": "hah-NEE-nee",
    "meaning": "miss somebody",
    "kind": "word",
-   "week1Day": 7
+   "week1Day": 5
   },
   {
    "word": "hapi",
@@ -2835,7 +2833,7 @@
   {
    "word": "ikarira",
    "say": "ee-kah-REE-rah",
-   "meaning": "angry (sustained) / furious",
+   "meaning": "furious",
    "kind": "built",
    "parts": [
     "ikari",
@@ -2976,7 +2974,7 @@
    "say": "EEN-too",
    "meaning": "I just feel it",
    "kind": "word",
-   "week1Day": 7
+   "week1Day": 4
   },
   {
    "word": "inundo",
@@ -4467,8 +4465,7 @@
    "id": "A0759",
    "say": "mah",
    "meaning": "unite / joining principle",
-   "kind": "word",
-   "week1Day": 7
+   "kind": "word"
   },
   {
    "word": "maizo",
@@ -4494,7 +4491,7 @@
   {
    "word": "maklara",
    "say": "mah-KLAH-rah",
-   "meaning": "explanation",
+   "meaning": "explain, explanation",
    "kind": "built",
    "parts": [
     "ma",
@@ -4567,7 +4564,7 @@
   {
    "word": "malura",
    "say": "mah-LOO-rah",
-   "meaning": "evil / wicked",
+   "meaning": "very bad, evil",
    "kind": "built",
    "parts": [
     "malu",
@@ -4683,7 +4680,7 @@
   {
    "word": "masuro",
    "say": "mah-SOO-roh",
-   "meaning": "confirm",
+   "meaning": "make sure, confirm",
    "kind": "built",
    "parts": [
     "ma",
@@ -5720,7 +5717,7 @@
   {
    "word": "orisana",
    "say": "oh-ree-SAH-nah",
-   "meaning": "cure / healing",
+   "meaning": "get well again, healing",
    "kind": "built",
    "parts": [
     "ori",
@@ -5761,7 +5758,7 @@
    "say": "PAH-dee",
    "meaning": "I worked it out",
    "kind": "word",
-   "week1Day": 7
+   "week1Day": 4
   },
   {
    "word": "pagado",
@@ -6740,7 +6737,7 @@
   {
    "word": "reusa",
    "say": "reh-OO-sah",
-   "meaning": "replay / repeated-use attempt",
+   "meaning": "use again",
    "kind": "built",
    "parts": [
     "re",
@@ -8049,7 +8046,7 @@
    "word": "teni",
    "id": "A0686",
    "say": "TEH-nee",
-   "meaning": "hold",
+   "meaning": "have, hold",
    "kind": "word"
   },
   {
@@ -9026,6 +9023,7 @@
    "words": [
     "ka",
     "ya",
+    "e",
     "we",
     "mili",
     "voli",
@@ -9119,6 +9117,8 @@
    "words": [
     "nuna",
     "udito",
+    "padi",
+    "intu",
     "de",
     "sapa",
     "pali",
@@ -9134,6 +9134,14 @@
     {
      "auma": "udito de Nami, ta pasa beni.",
      "english": "Nami told me they came."
+    },
+    {
+     "auma": "padila, ta pasa beni.",
+     "english": "A rough guess: they came."
+    },
+    {
+     "auma": "intu, ta esi trisa.",
+     "english": "I just feel it: they’re sad."
     },
     {
      "auma": "nuna?",
@@ -9160,7 +9168,8 @@
     "lero",
     "koka",
     "kanta",
-    "libro"
+    "libro",
+    "hanini"
    ],
    "pieces": [
     "ari",
@@ -9191,6 +9200,10 @@
     {
      "auma": "librotano",
      "english": "a place of books"
+    },
+    {
+     "auma": "mi haninira tu.",
+     "english": "I miss you so much."
     }
    ]
   },
@@ -9239,42 +9252,25 @@
   },
   {
    "day": 7,
-   "title": "Later, and how sure you are",
-   "words": [
-    "fura",
-    "padi",
-    "intu",
-    "fabulo",
-    "e",
-    "hanini",
-    "au",
-    "ma"
-   ],
+   "title": "Nothing new. Look what you can do",
+   "words": [],
    "pieces": [],
    "say": [
     {
-     "auma": "ta fura beni.",
-     "english": "They will come."
+     "auma": "salama! ka tu esi sana?",
+     "english": "Hello! Are you well?"
     },
     {
-     "auma": "padila, ta fura beni.",
-     "english": "A rough guess: they will come."
+     "auma": "ya. mi esi lasala. e tu?",
+     "english": "Yes. A bit tired. And you?"
     },
     {
-     "auma": "intu, ta esi ikari.",
-     "english": "I just feel they’re angry."
+     "auma": "Nami pasa pali, ta voli beni.",
+     "english": "Nami said they want to come."
     },
     {
-     "auma": "fabulo, ta pasa tabera suna-sento libro.",
-     "english": "A story: they ate 900 books."
-    },
-    {
-     "auma": "mi haninira tu.",
-     "english": "I miss you so much."
-    },
-    {
-     "auma": "au e ma",
-     "english": "spirit and together: Auma"
+     "auma": "nuna, ta pasa kanta. iti pasa esi komikara!",
+     "english": "I was there, they sang. It was hilarious!"
     }
    ]
   }

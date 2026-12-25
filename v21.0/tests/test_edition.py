@@ -19,7 +19,7 @@ V20 = json.loads((REPO/'v20.0/auma-canon-v20.0.json').read_bytes())
 BY = {x['word']: x for x in ED['words']}
 OLDER = {x['word'] for x in ED['words'] if x['kind'] == 'older'}
 DAYS = ['DAY-ONE.md', 'DAY-TWO.md', 'DAY-THREE.md', 'DAY-FOUR.md', 'DAY-FIVE.md', 'DAY-SIX.md', 'DAY-SEVEN.md']
-LEARN = [REPO/'README.md', *(ROOT/f for f in (*DAYS, 'WEEK-ONE.md', 'FOUNDATION.md', 'READERS.md', 'LOOKING-FOR-SPEAKERS.md', 'GROW.md', 'BACK.md', 'FEELINGS.md'))]
+LEARN = [REPO/'README.md', *(ROOT/f for f in (*DAYS, 'WEEK-ONE.md', 'FOUNDATION.md', 'QUESTIONS.md', 'READERS.md', 'LOOKING-FOR-SPEAKERS.md', 'GROW.md', 'BACK.md', 'FEELINGS.md'))]
 FRONT = [REPO/'README.md', REPO/'CONTRIBUTING.md', REPO/'VISION.md', REPO/'docs/README.md', REPO/'app/README.md', *sorted(p for p in ROOT.rglob('*.md') if 'src' not in p.parts), *sorted((REPO/'v21-draft').rglob('*.md'))]
 
 
@@ -118,6 +118,19 @@ class Pages(unittest.TestCase):
                 with self.subTest(page=p.name, line=s):
                     self.assertEqual([w for w in twenty.unknown(s) if w not in ALLOWED], [])
                     self.assertFalse(OLDER & set(re.findall('[a-z]+', s)) - ALLOWED)
+
+    def test_the_rules_and_answers_can_be_read(self):
+        for name in ('FOUNDATION.md', 'QUESTIONS.md', *DAYS):
+            for s in re.findall('`([^`\n]+)`', (ROOT/name).read_text()):
+                if ' ' in s and '-,' not in s and s not in ('udito de', 'no ka?'):
+                    with self.subTest(page=name, line=s):
+                        self.assertEqual([r['unclear'] for r in clear.read(s) if 'unclear' in r], [])
+
+    def test_day_seven_brings_nothing_new(self):
+        self.assertEqual(week.DAYS[6][1:3], ('', ''))
+        have = {w for d in week.DAYS for w in d[1].split()}
+        self.assertLessEqual({'nuna', 'udito', 'padi', 'intu'}, have)
+        self.assertIn(f'You have {len(have)} words', (ROOT/'DAY-SEVEN.md').read_text())
 
     def test_links_lead_somewhere(self):
         for p in FRONT:

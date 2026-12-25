@@ -22,7 +22,19 @@ Somebody tells you a wild story. In Auma you ask one word: `nuna?` Were you ther
 
 **Your `nuna` stays with you.** If you were there, say `nuna`. When I pass your story on, I wasn’t there, so I say `udito de` and your name.
 
+**You weren’t there and nobody told you?** Two more starts.
+
+| Say | Like this | It means |
+| --- | --- | --- |
+| **padi, ta pasa beni** | PAH-dee tah PAH-sah BEH-nee | I worked it out: they came |
+| **padila, ta pasa beni** | pah-DEE-lah tah PAH-sah BEH-nee | a rough guess: they came |
+| **intu, ta esi trisa** | EEN-too tah EH-see TREE-sah | I just feel it: they’re sad |
+
+The endings from day one work here too. **Be careful with `intu` about a person.** `intu, ta esi ikari`, I just feel they’re angry, is fine to say to a friend and cruel to post.
+
 **It can’t catch a liar.** Anyone can say `nuna`. It only makes it normal to say where a story comes from, and quick to ask.
+
+**The start alone is a whole answer:** `nuna.` or `udito de Nami.` or `padila.`
 
 **And you never have to answer.** `mi no voli pali` is a whole answer. Nobody asks again.
 
