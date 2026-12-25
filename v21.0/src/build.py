@@ -26,7 +26,7 @@ SWEAR = ('tazga', 'damu', 'skata', 'skota')
 # What a built word says, where version 20's word for it was only a thing or only an action.
 BOTH = {'orisana': 'get well again, healing', 'maklara': 'explain, explanation', 'masuro': 'make sure, confirm', 'reusa': 'use again', 'finasa': 'an end, being over',
         'malura': 'very bad, evil', 'ikarira': 'furious', 'amira': 'a dear friend', 'mavela': 'show', 'noforta': 'weak'}
-MEANING = {'teni': 'have, hold',
+MEANING = {'teni': 'have, hold', 'klara': 'clear, in your head or in words',
            '-iva': 'done to: koka-iva, cooked', '-imo': 'first, second and so on: un-imo', '-li': 'more than one, on six words only',
            'ama': 'love, care', 'sana': 'healthy', 'kori': 'kind', 'brani': 'brave', 'amala': 'love ya, I like', 'amara': 'I love you deeply', 'amana': 'I am devoted to you',
            'fabulo': 'it never happened (a story, a joke, a made-up picture)', 'nuna': 'I was there', 'udito': 'someone told me', 'padi': 'I worked it out', 'intu': 'I just feel it',

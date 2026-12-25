@@ -30,6 +30,7 @@ The action word never changes. One word can be the action and the thing: `kanta`
 | Auma | English |
 | --- | --- |
 | `du tomo alta` | two tall houses |
+| `tri persona esi en tomo` | there are three people in the house |
 | `iti libro nova` | this new book |
 | `prima paso` | the first step |
 
@@ -77,7 +78,7 @@ When safety depends on it, ask the speaker to say it a second way.
 
 ### 10. Time goes before the action
 
-`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `ven` about to. If you use two, `pasa` or `fura` comes first. **Leave them out when the time is clear.** `hodi`, `doma`, `yesta` and `nau` stand first or last. **New:** `tari`, would, if things were different.
+`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `ven` about to. If you use two, `pasa` or `fura` comes first. **Leave them out when the time is clear.** `hodi`, `doma`, `yesta` and `nau` stand first or last. `neva`, `sempre` and `ankora` stand right before the action, or before `esi`. **New:** `tari`, would, if things were different.
 
 | Auma | English |
 | --- | --- |
@@ -159,7 +160,7 @@ Some short words are one sound apart. Say the long way when it matters.
 | `amala` I like, `amara` I love deeply | `mi ama tu koma ami`, I love you as a friend |
 | any number | say it again digit by digit: `tri-des. tri, nula.` |
 
-**Small questions,** like how to say your age or “in two minutes”, have [a page of their own](QUESTIONS.md).
+**Small questions,** like how to say your age, “there is” or “each other”, have [a page of their own](QUESTIONS.md).
 
 ## What you can count on
 
@@ -174,7 +175,7 @@ Some short words are one sound apart. Say the long way when it matters.
 
 - What exactly `solo`, only, picks out in a long sentence. Say the other half too.
 - Names for the letters. Fractions beyond `medi` and `kuarta`.
-- [Eight everyday words](LOOKING-FOR-SPEAKERS.md).
+- [Eleven everyday words](LOOKING-FOR-SPEAKERS.md).
 - Who decides if Peter no longer can. This needs his answer. [One idea](GROW.md)
 
 Harder cases, like when `no` is unclear, are in the [grammar notes of version 19](../v19.0/GRAMMAR.md). They still hold where this page says nothing else.

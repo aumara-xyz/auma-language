@@ -40,6 +40,11 @@ First in the sentence, then a pause. One start covers one sentence. On your own 
 
 **What was thought or felt goes to the bottom step.** Even `padira`. Ravi may have checked every step, but you haven’t, and `udito de Ravi` would sound as if somebody had seen it. If it matters, look at his steps and say your own padira.
 
+| Ravi says | You pass it on |
+| --- | --- |
+| `padi, ponta no esi sekura.` I worked it out: the bridge isn’t safe | `uditola de Ravi, ponta no esi sekura.` |
+| the same | `udito de Ravi, ta pensa ke ponta no esi sekura.` Ravi told me they think so. That is fair too: what Ravi thinks, Ravi does know |
+
 **intu about a person is still a claim about them.** `intuna, tu esi malu` is not made kinder by its start. Teach that on the same day as intu.
 
 **If what you worked out rests on something you were told, say that first,** as its own sentence: `uditola de Ravi, tali esi en kopitano. padi, tali esi novio.` Otherwise padi washes a rumour clean.

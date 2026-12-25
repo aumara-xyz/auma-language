@@ -495,7 +495,7 @@
 | **kilometro** | kee-loh-MEH-troh | kilometer |
 | **kina** | KEE-nah | move / stir |
 | **kira** | KEE-rah | consciousness / living knowledge / awareness-field |
-| **klara** | KLAH-rah | clear (emotionally) |
+| **klara** | KLAH-rah | clear, in your head or in words |
 | **klarao** | klah-RAH-oh | clarity (noun). *Older. Now say* **klarasa**. |
 | **klarasa** | klah-RAH-sah | clarity (noun). *Built:* klara + -sa. |
 | **klare** | KLAH-reh | clearly / plainly (adverb derived from klara). *Older. Now say* **klara**. |

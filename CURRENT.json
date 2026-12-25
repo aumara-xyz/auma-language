@@ -1,10 +1,10 @@
 {
   "canon": "v21.0/auma-canon-v21.0.json",
-  "canonSha256": "eeea763f8bc460490a10a38f6752009959c27b5d5865e3336804f1850fa664a6",
+  "canonSha256": "15de5c713bf215cd34c03d42434ff6ecc9abf4f165d6801362760aaa1cb3daf1",
   "canonVersion": "canon-v21.0",
   "date": "2026-12-25",
   "lock": "v21.0/LOCK.json",
-  "lockSha256": "afebf976786a79e334cb2d570c52f286f8422e8e3170bd401894cca51929a253",
+  "lockSha256": "498743ab989d3e9fa2bc2e9acb51b3e483dda4f26f491d3984d52a9204740772",
   "readers": "v21.0/readers-v21.0.json",
   "readersSha256": "79fbcc32d175229c2489ced0bf1086980eee3c0ae764c27a19835080cfb2675b",
   "revision": 2,

@@ -1,8 +1,8 @@
 # Words looking for speakers
 
-Eight things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
+Eleven things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
 
-Each candidate has the soft sound and is free. We looked up where they come from. No native speaker has been asked. If you are one, a single line from you is worth more than all of this.
+Each candidate that is there has the soft sound and is free. We looked up where they come from. No native speaker has been asked. If you are one, a single line from you is worth more than all of this.
 
 | You want to say | What works today | Candidates |
 | --- | --- | --- |
@@ -14,8 +14,13 @@ Each candidate has the soft sound and is free. We looked up where they come from
 | **jealous** | `mi anke voli iti` I want this too | **hasadi**, from Arabic ḥasad. That is envy, wanting what somebody has. Being afraid to lose somebody is something else, and has no candidate |
 | **tricked** | `ta pasa no pali vera a mi` they didn’t tell me the truth | **damasi**, from Japanese damasu, to deceive |
 | **lie down** | show it with your hand | **nekoro**, from Japanese nekorobu |
+| **birthday** | `hodi esi dina di naska di tu!` Today is the day of your birth! | no candidate yet. What do you say at home? |
+| **bowl** | `tasa granda` a big cup, or `tasa di sopa` | no candidate yet. What do you say at home? |
+| **floor**, the one you live on | `suloa-tri`, floor three. But `suloa` is first of all what you stand on, and people don’t agree if the street is floor one or nought | no candidate yet. What do you say at home? |
 
-Five of the nine come from Japanese. Better ones from other places are welcome, from languages with fewer speakers above all.
+The last three are holes that turned up while the first twelve weeks of lessons were written.
+
+Five of the nine candidates come from Japanese. Better ones from other places are welcome, from languages with fewer speakers above all.
 
 ## How one of these gets in
 

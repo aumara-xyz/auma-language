@@ -2,7 +2,7 @@
 
 Things a learner asks in the first weeks. Most of them the language already did in every sentence, and nobody had written it down. **No new words here.** The big rules are in [FOUNDATION](FOUNDATION.md).
 
-> Three answers are our reading and not old habit: your age, “within two minutes”, and `un-imo` for dates only. Nobody has tried them yet. If you’d say it another way, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
+> Five answers are our reading and not old habit: your age, “within two minutes”, `un-imo` for dates only, where `neva` stands when `pasa` is there, and roasting. Nobody has tried them yet. If you’d say it another way, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 
 ## One idea answers half of them
 
@@ -26,6 +26,26 @@ Things a learner asks in the first weeks. Most of them the language already did 
 | **Does `en du minuta` mean within two minutes?** | No, two minutes from now. Within is `en min ke du minuta`, in less than two minutes |
 | **15:30?** | `horono-des-han minuta-tri-des`. `horono-des-han e tri-des minuta` is right too |
 | **First?** | `prima`, before the thing: `prima dina`. Then count on: `du-imo dina`, `tri-imo dina`. For a date say `un-imo`: `un-imo dina di mensa-tri`, 1 March |
+
+## Where does it go?
+
+| You ask | You say |
+| --- | --- |
+| **`neva`, `sempre`, `ankora`, `suda`?** | Right before the action, and before `esi`: `mi sempre esi bona`, `mi ankora legi libro`. With `pasa` or `fura`, after them: `mi pasa suda tabera`, `mi pasa neva vela mara` |
+| **How many, and what it’s like?** | How many in front, what it’s like behind: `tri libro nova` |
+| **`pasa` and `fura` with `-iva`?** | In front of `esi`, like always: `aviono pasa esi kansela-iva`, the flight was cancelled |
+| **`moga`?** | In front of everything it’s a wish: `moga tu esi sana`, may you be well. After the person it’s might: `ta moga beni`, they might come |
+| **These and those?** | `iti` and `ita` point at one thing, or at one pile. For several, `itino` and `itali`: `itino esi flora`, these are flowers |
+
+## Things English has a word for
+
+| You want | You say |
+| --- | --- |
+| **There is, there are** | The thing, then `esi`, then where: `pluva esi en urbano`, `ka akwa esi hiro?` How many are there: `kwanto persona esi en tomo?` With no place, `esi` alone says that it exists: `sen lumo, ombra no esi`, without light there’s no shadow |
+| **Each other** | `uno-uno`, after the action: `we ama uno-uno`. With a small word if the action needs one: `we parla a uno-uno`, we talk to each other |
+| **Bake** | `koka` does it: `mi koka pano`. What you make says how. If it matters: `koka sen akwa e sen oleo`, cook without water and without oil |
+| **Clear** | In your head or in words, `klara`: `mente di mi esi klara nau`, `frasa di tu esi klara`. Water is `limpa`, clean: `akwa limpa`. For a window, say what you can do: `mi pude vela tra iti`, I can see through this |
+| **Costs nothing** | `sen moneta`, without money, or `tu no debe lipa`, you don’t have to pay. `brata` can be cheap too, so it isn’t enough alone. `libre` is free like a seat or a bird |
 
 ## Asking and answering
 

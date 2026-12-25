@@ -47,13 +47,15 @@ Each has a word that does the job. Most of those you can build. The old ones are
 
 ## Mended the same day
 
-Writing the first lessons showed what was missing. No word, no meaning and nothing in the heart changed.
+Writing the lessons showed what was missing. No word, no meaning and nothing in the heart changed.
 
 - **The rules on one page** had lost things version 20 said: that time words can stay out when the time is clear, that `ketu` questions go both ways, what to do on a bad line, and more examples for `no`. They are back.
-- **[Small questions](QUESTIONS.md)** is new: your age, tomorrow, how long, in two minutes, first.
+- **[Small questions](QUESTIONS.md)** is new: your age, tomorrow, how long, in two minutes, first. Also there is, each other, bake, clear and costs nothing, all said with words that were there.
 - **The everyday reader** (`clear.py`) didn’t accept `udito de Nami.` as a whole answer. It does now.
-- **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
+- **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
 - **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
+- **Passing on** what somebody worked out has an example in [KNOWING](KNOWING.md).
+- **Three more words are looking for speakers:** birthday, bowl, and the floor you live on. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
 - **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
 
 ## What stays as it is
