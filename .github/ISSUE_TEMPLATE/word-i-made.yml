@@ -1,0 +1,48 @@
+name: "A word I made"
+description: "You built or invented a word and used it. Tell us."
+title: "[word] "
+labels: ["a word I made"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. **Everything here is public.** Leave out names, ages, places and anything private, yours or your friend's.
+  - type: input
+    id: word
+    attributes:
+      label: The word
+      placeholder: "librotano"
+    validations:
+      required: true
+  - type: input
+    id: meaning
+    attributes:
+      label: What it means
+      placeholder: "a library"
+    validations:
+      required: true
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Use it in a sentence
+      description: "Auma and what it means. A mix with your own language is fine."
+    validations:
+      required: false
+  - type: dropdown
+    id: understood
+    attributes:
+      label: Did somebody understand it?
+      options:
+        - "Yes, right away"
+        - "Yes, after I explained it"
+        - "No"
+        - "I haven't tried it with anybody"
+    validations:
+      required: true
+  - type: input
+    id: sound
+    attributes:
+      label: Does it sound like something else in a language you know?
+      description: "Funny, rude or holy. Name the language."
+    validations:
+      required: false

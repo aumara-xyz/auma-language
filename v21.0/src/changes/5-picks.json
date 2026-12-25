@@ -1,0 +1,22 @@
+{
+ "why": "Six picks of ours that Peter said yes to on 25 December 2026.",
+ "words": {
+  "ikari": "angry",
+  "bosani": "bored",
+  "fiero": "proud",
+  "kori": "kind",
+  "fabulo": "it never happened (a story, a joke, a made-up picture)"
+ },
+ "retired": {
+  "ira": "ikari",
+  "bora": "bosani",
+  "proda": "fiero"
+ },
+ "from": {
+  "ikari": "Japanese ikari, anger",
+  "bosani": "Indonesian bosan, bored",
+  "fiero": "Italian fiero, proud",
+  "kori": "its January meaning. Italian cuore and French cœur, heart",
+  "fabulo": "Latin fabula, a story. Spanish fábula, English fable"
+ }
+}

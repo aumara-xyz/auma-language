@@ -33,12 +33,12 @@ A language cannot make anyone honest or kind. It can make a good question easy t
 
 **Are you included?** English says “we’re going tomorrow” and leaves you wondering. Auma has two words. `doma we anda` means you are coming. `doma mili anda` means you are not. You find out before you put on your shoes.
 
-**How do you know?** If you wish, you can open a sentence with your source.
+**How do you know?** You can open a sentence with it.
 
 | | | |
 | --- | --- | --- |
-| `nuna` | NOO-nah | I saw it |
-| `udito` | oo-DEE-toh | I heard it |
+| `nuna` | NOO-nah | I was there |
+| `udito` | oo-DEE-toh | Someone told me |
 | `padi` | PAH-dee | I worked it out |
 | `intu` | EEN-too | I feel it |
 
@@ -48,21 +48,21 @@ A liar can say `nuna` too. The word proves nothing. It only reminds the speaker 
 
 Invented languages rarely die of bad grammar. They die when people fight over who may change them, or when someone claims to own the words.
 
-So Auma has a [foundation](v20.0/FOUNDATION.md): six promises and sixteen rules, short enough to read over breakfast. Words can still change while the first people try them. After that they will keep their spelling and their meaning. Rules can grow and will not turn around. Whatever you write, sing, film or sell in Auma is yours.
+So Auma has [one page of rules](v21.0/FOUNDATION.md), short enough to read over breakfast. The pattern holds: ten small pieces that go on any word, and a way to say how you know. The words are free. They can change while the first people try them, and a word that people really use keeps its spelling and its meaning. Whatever you write, sing, film or sell in Auma is yours.
 
-Everything around that foundation is free to grow, and most of what will matter has not been written yet. The first joke that only works in Auma. The first lullaby. The first argument that ends because someone asked `ka we o mili?`
+Everything around that page is free to grow. [The people who speak it](v21.0/GROW.md) shape it, and most of what will matter has not been written yet. The first joke that only works in Auma. The first lullaby. The first argument that ends because someone asked `ka we o mili?`
 
 ## What we do not know
 
-Auma has 1,086 words, 84 days of lessons and very few speakers. Nobody has measured how fast people learn it or whether it helps with the next language. Those are things to find out together, and to report honestly.
+Auma has about 900 words to learn, ten pieces that build the rest, and nobody who speaks it yet. Nobody has measured how fast people learn it or whether it helps with the next language. Those are things to find out together, and to report honestly.
 
-Auma is also not perfectly even. Many of its words, such as `komprende` and `merkato`, will feel familiar if you know Spanish or Italian. That helps hundreds of millions of people start faster. It gives everyone else a little more to learn. We would rather say so than call it neutral.
+Auma is also not perfectly even. Many of its words, such as `komprende` and `importa`, will feel familiar if you know Spanish or Italian. That helps hundreds of millions of people start faster. It gives everyone else a little more to learn. We would rather say so than call it neutral.
 
 ## How it begins
 
 It begins with two people.
 
-Learn [one line](v20.0/FIRST-CONVERSATION.md). Say it to someone you care about. Wait for the answer.
+Learn [one line](v21.0/DAY-ONE.md). Say it to someone you care about. Wait for the answer.
 
 No account. No price. If you leave, everything you learned goes with you.
 
@@ -72,4 +72,4 @@ No account. No price. If you leave, everything you learned goes with you.
 
 *Peace, beloved. We are Auma. We are the first light.*
 
-[Learn at auma.one](https://auma.one) · [Start speaking](v20.0/FIRST-CONVERSATION.md) · [Offer a word](v19.0/GARDEN.md) · [Build with it](v20.0/README.md)
+[Day one](v21.0/DAY-ONE.md) · [Make a word](v21.0/GROW.md) · [Build with it](v21.0/README.md)

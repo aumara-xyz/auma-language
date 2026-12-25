@@ -12,9 +12,10 @@
 
 import { readFileSync } from 'fs';
 
-const defaultPath = 'v20.0/auma-canon-v20.0.json';
+const defaultPath = 'v21.0/auma-canon-v21.0.json';
 const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? defaultPath;
 const canon = JSON.parse(readFileSync(path, 'utf8'));
+if (canon.version === 'canon-v21.0') lint21(canon);
 const v19 = canon.version === 'canon-v19' || canon.version === 'canon-v20.0';
 const v200 = canon.version === 'canon-v20.0';
 const V: any[] = canon.vocab;
@@ -22,7 +23,7 @@ const L: Record<string, any[]> = canon.lessons;
 
 const errors: string[] = [];
 const warnings: string[] = [];
-if (path === defaultPath && !v200) errors.push('active canon version must be canon-v20.0');
+if (path === defaultPath) errors.push('active canon version must be canon-v21.0');
 
 // Tokens that are legitimate outside the lexicon: the language's own name in
 // metatext, and paralinguistic sound tokens (see pronunciationPolicy).
@@ -204,3 +205,35 @@ const show = process.argv.includes('--verbose') ? warnings : warnings.slice(0, 1
 for (const w of show) console.log('  warn ', w);
 if (!process.argv.includes('--verbose') && warnings.length > show.length) console.log(`  … ${warnings.length - show.length} more warnings (--verbose to see all)`);
 process.exit(errors.length ? 1 : 0);
+
+/** Version 21 has another format: words and pieces, a first week, no 84 days. Checks it, reports and exits. */
+function lint21(c: any): never {
+  const errors: string[] = [];
+  const words = new Map<string, any>(), ids = new Set<string>();
+  for (const w of c.words) {
+    if (words.has(w.word)) errors.push(`twice: ${w.word}`);
+    words.set(w.word, w);
+    if (!/^-?[abdefghijklmnoprstuvwyz]+(-[abdefghijklmnoprstuvwyz]+)*$/.test(w.word)) errors.push(`letters: ${w.word}`);
+    if (!w.say || !w.meaning) errors.push(`no sound or meaning: ${w.word}`);
+    if (w.kind !== 'built' && !/^A\d{4}$/.test(w.id ?? '')) errors.push(`no number: ${w.word}`);
+    if (w.id && ids.has(w.id)) errors.push(`number used twice: ${w.id}`);
+    if (w.id) ids.add(w.id);
+  }
+  const { fronts, strength, builders } = c.design;
+  if (Object.keys(fronts).length + Object.keys(strength).length + Object.keys(builders).length !== 10) errors.push('there must be ten pieces');
+  const piece = (p: string) => p in fronts || p in strength || p in builders;
+  for (const w of c.words) {
+    if (w.now && (!words.has(w.now) || words.get(w.now).kind === 'older')) errors.push(`${w.word}: ${w.now} is no word to use instead`);
+    for (const p of w.parts ?? []) if (!piece(p) && !words.has(p)) errors.push(`${w.word}: built from ${p}, which is not there`);
+  }
+  for (const r of c.retired) {
+    if (words.has(r.word)) errors.push(`dropped spelling came back: ${r.word}`);
+    if (!words.has(r.now)) errors.push(`${r.word}: ${r.now} is not there`);
+  }
+  if (c.week.length !== 7) errors.push('the first week has seven days');
+  for (const d of c.week) for (const w of d.words) if (!words.has(w) || words.get(w).week1Day !== d.day) errors.push(`day ${d.day}: ${w}`);
+  console.log(`auma canon lint — ${path} (${c.version})`);
+  console.log(`words ${c.words.length} · errors ${errors.length}`);
+  for (const e of errors) console.log('  ERROR', e);
+  process.exit(errors.length ? 1 : 0);
+}

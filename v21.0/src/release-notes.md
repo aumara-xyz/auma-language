@@ -1,0 +1,54 @@
+# Auma 21.0: what changed
+
+25 December 2026. Every change since [20.0](../v20.0/README.md), in plain words.
+
+> **Nobody has tried it yet.** No learner, no native speaker and no Deaf signer. It is an open edition: the pattern holds, the words are free to change with use. The [hand signs](HANDS.md) are not to be taught yet.
+
+<!-- COUNTS -->
+
+## What came back
+
+Auma began in December 2025. By January 2026 it had a few small pieces that go on any word. By March they had fallen out of the rules, and no file says why. They are back, and they are the centre now.
+
+- **-la light, -ra deep, -na lasting,** on every feeling. `hapila` pleased, `hapira` overjoyed, `hapina` content for good.
+- **-ari** someone who, **-sa** the quality of, **-tano** the place of.
+- **ma-** make it so, **re-** again, **no-** the opposite, **ori-** back to how it was.
+- **A word you build counts right away,** even if no list has it.
+- **How you know, in the first week:** nuna, udito, padi, intu, and now `fabulo` for what never happened. With rules for [passing it on](KNOWING.md).
+- **would, even so, at last, right?, may you:** [five small things](BACK.md).
+
+## What this turns around
+
+Version 20 promised that rules can grow and never turn around. **We broke that, on the same day.** Better now, before anyone uses it, than later.
+
+- **Rule 16 of version 20** said a word is only Auma when an edition lists it. Now a built word counts right away.
+- **Its third promise** said that an old spelling never comes back with a new meaning. It was about dropped words, and we keep it for those. But {MEANINGS} words that were in use mean something else now, most of them what they meant in January.
+- **The quality ending** was -ao in version 20 and -ina in January. It is `-sa` now, because -ina fell together with -na.
+
+## Spelled another way
+
+<!-- SPELLING -->
+
+## Mean something else
+
+<!-- MEANING -->
+
+`nuna` and `udito` got a little wider. nuna was “I saw it” and is now “I was there”, with any of your senses. udito was “I heard it” and is now “someone told me”.
+
+## New words
+
+<!-- NEW -->
+
+## Words you no longer need to learn
+
+Each has a word that does the job. Most of those you can build. The old ones are still understood and stay in the dictionary, marked *older*.
+
+<!-- OLDER -->
+
+## What stays as it is
+
+- **The 84 lessons, the app and auma.one are not version 21.** The [lessons](../v20.0/README.md) and the [app](../app/README.md) teach version 20. The website still teaches 19. {LESSONS} of the 84 lessons use a word from this list, so they will be written again and not patched. For 21 there is a [first week](WEEK-ONE.md).
+- **Voice recordings** and the trained model use older words.
+- **Version 20 is still here,** byte for byte. A text written in it stays readable with it.
+
+Moving an app or a text over? See [MIGRATION](MIGRATION.md).

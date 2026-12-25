@@ -8,7 +8,8 @@ const bytes = name=>readFileSync(new URL(name,import.meta.url))
 const read = name=>bytes(name).toString('utf8')
 const sha = buffer=>createHash('sha256').update(buffer).digest('hex')
 export function bundle(){
-  const manifest=JSON.parse(read('../CURRENT.json'))
+  // The app teaches version 20. This is the release record version 20 shipped with, not today's CURRENT.json.
+  const manifest=JSON.parse(read('../v21.0/previous-current.json'))
   assert.equal(manifest.canonVersion,'canon-v20.0')
   assert.equal(manifest.status,'locked')
   const load=(path,digest)=>{

@@ -2,6 +2,21 @@
 
 ---
 
+## v21.0: The pieces are back
+
+25 December 2026 · [Edition](v21.0/README.md) · [What changed](v21.0/RELEASE-NOTES.md) · [The rules](v21.0/FOUNDATION.md) · [First week](v21.0/WEEK-ONE.md) · [What is still open](v21.0/OPEN.md)
+
+- Bring back the ten pieces from January: -la, -ra, -na, -ari, -sa, -tano, ma-, re-, no-, ori-. A word you build counts right away.
+- Say how you know from the first week on, with rules for passing a claim on. New: `fabulo`, it never happened.
+- Spell 7 words another way, give 11 another meaning, add 12, and mark 120 as no longer needed. [The whole list](v21.0/RELEASE-NOTES.md).
+- Add a first week, seven pages to try with a friend.
+- Add a check that goes red when a core part of the language is dropped or changed.
+- Overturn rule 16 of version 20, on the same day it was published.
+- `tazga` is the swear word. No word carries an age.
+- The 84 lessons, the app and the website are not version 21.
+
+It is an open edition. No learner, native speaker or Deaf signer has tested it.
+
 ## v20.0: A clean start
 
 25 December 2026 · [What changed](v20.0/RELEASE-NOTES.md) · [Edition](v20.0/README.md) · [The Foundation](v20.0/FOUNDATION.md) · [Migration notes](v20.0/MIGRATION.md) · [What could still break](v20.0/WHAT-COULD-BREAK.md)

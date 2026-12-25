@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Governance questions
-    url: https://github.com/aumara-xyz/auma-language/blob/main/docs/GOVERNANCE.md
-    about: "How words enter and leave the canon — the three rings, promotion gates, and authority order."
+  - name: How Auma grows
+    url: https://github.com/aumara-xyz/auma-language/blob/main/v21.0/GROW.md
+    about: "How a word gets in, changes and fades."

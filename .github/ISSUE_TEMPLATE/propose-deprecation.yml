@@ -1,37 +1,28 @@
-name: "Propose a deprecation"
-description: "Ask for a word to leave the canon. Deprecations are serious — antibodies, training data, and curriculum all follow."
-title: "[deprecate] "
+name: "A word should go"
+description: "A word hurts, confuses, or has a better one beside it."
+title: "[should go] "
 labels: ["proposal: deprecation"]
 body:
   - type: markdown
     attributes:
       value: |
-        A deprecated word is not AUMA even if a model says it. Every accepted deprecation becomes
-        an **antibody** (see the table in [GOVERNANCE](https://github.com/aumara-xyz/auma-language/blob/main/docs/GOVERNANCE.md)) so teachers —
-        human or model — correct it gently. Do not propose lightly.
+        Nothing is erased in Auma. A word that goes is marked "older" and stays in the dictionary, and its spelling never comes back with another meaning. See [GROW](https://github.com/aumara-xyz/auma-language/blob/main/v21.0/GROW.md). Everything here is public, so leave out names and private things.
   - type: input
     id: token
     attributes:
-      label: Token to deprecate
+      label: The word
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
       label: Why
-      description: "Meaning collision, phonetic confusion (name the one-edit neighbours), cultural harm, or superseded by a better word."
+      description: "Does it hurt somebody, get mixed up with another word, or is there a better one?"
     validations:
       required: true
   - type: input
     id: replacement
     attributes:
-      label: Proposed replacement token (if any)
+      label: What to say instead, if you know
     validations:
       required: false
-  - type: textarea
-    id: migration
-    attributes:
-      label: Migration note
-      description: "What existing speakers, texts, and models should do. Which lesson days and readers are affected?"
-    validations:
-      required: true

@@ -1,0 +1,42 @@
+name: "This went wrong when I tried it"
+description: "You got stuck, laughed at the wrong moment, or a word sounds bad in your language. This helps the most."
+title: "[went wrong] "
+labels: ["went wrong"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. This is worth more than a compliment. **Everything here is public.** Leave out names, ages, places and anything private, yours or your friend's.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: "Which line or word, and where did it stop working?"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you?
+      options:
+        - "Front page"
+        - "Day 1"
+        - "Day 2 to 7"
+        - "A word sounds bad in a language I know"
+        - "The dictionary, a story or a rule"
+        - "Somewhere else"
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Which languages do you know well?
+      description: "Only if you want to say. It tells us whose ears heard it."
+    validations:
+      required: false
+  - type: textarea
+    id: instead
+    attributes:
+      label: What would have worked better?
+    validations:
+      required: false

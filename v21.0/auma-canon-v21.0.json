@@ -1,0 +1,9282 @@
+{
+ "version": "canon-v21.0",
+ "date": "2026-12-25",
+ "status": "open edition",
+ "license": "CC BY-SA 4.0",
+ "note": "The pattern holds, the words are free to change with use. No learner, no native speaker and no Deaf signer has tried it yet.",
+ "design": {
+  "version": "21.0",
+  "status": "Open edition. The pattern holds, the words are free to change with use. Nobody has tried it yet.",
+  "strength": {
+   "la": "light",
+   "ra": "deep",
+   "na": "lasting"
+  },
+  "builders": {
+   "ari": "someone who",
+   "sa": "the quality of",
+   "tano": "the place of"
+  },
+  "fronts": {
+   "ma": "make it so",
+   "re": "again",
+   "no": "the opposite",
+   "ori": "back to how it was"
+  },
+  "order": [
+   "front",
+   "word",
+   "strength",
+   "builder"
+  ],
+  "noGoesOn": "words that describe, never actions, and never a feeling that is also an action: ama, konfida, respeta, spera",
+  "oriGoesOn": "only where there is a natural state to go back to",
+  "buildLaw": "Learn the piece once, use it on every word where it makes sense. A built word is good Auma even if no list has it.",
+  "feelings": {
+   "ama": {
+    "plain": "love, care",
+    "la": "love ya, I like",
+    "ra": "I love you deeply",
+    "na": "I am devoted to you"
+   },
+   "hapi": {
+    "plain": "happy",
+    "la": "pleased",
+    "ra": "overjoyed",
+    "na": "content for good"
+   },
+   "trisa": {
+    "plain": "sad",
+    "la": "a bit down",
+    "ra": "grieving",
+    "na": "a sadness that stays"
+   },
+   "sereni": {
+    "plain": "at peace",
+    "la": "settling down",
+    "ra": "deep peace",
+    "na": "unshakeable peace"
+   },
+   "ikari": {
+    "plain": "angry",
+    "la": "annoyed",
+    "ra": "furious",
+    "na": "holding a grudge"
+   },
+   "timio": {
+    "plain": "fear",
+    "la": "nervous",
+    "ra": "terrified",
+    "na": "always on edge"
+   },
+   "lasa": {
+    "plain": "tired",
+    "la": "a bit tired",
+    "ra": "exhausted",
+    "na": "burnt out"
+   },
+   "grata": {
+    "plain": "grateful",
+    "la": "thankful",
+    "ra": "moved",
+    "na": "grateful for life"
+   },
+   "sori": {
+    "plain": "sorry",
+    "la": "my bad",
+    "ra": "deeply sorry",
+    "na": "I will always regret it"
+   },
+   "kalma": {
+    "plain": "calm",
+    "la": "calming down",
+    "ra": "completely calm",
+    "na": "never shaken"
+   },
+   "konfu": {
+    "plain": "confused",
+    "la": "puzzled",
+    "ra": "totally lost",
+    "na": "never quite getting it"
+   },
+   "enti": {
+    "plain": "excited",
+    "la": "keen",
+    "ra": "thrilled",
+    "na": "always full of energy"
+   },
+   "spera": {
+    "plain": "hope",
+    "la": "a small hope",
+    "ra": "a burning hope",
+    "na": "never giving up hope"
+   },
+   "sola": {
+    "plain": "alone, lonely",
+    "la": "a bit lonely",
+    "ra": "painfully lonely",
+    "na": "a loneliness that stays"
+   },
+   "kontenta": {
+    "plain": "satisfied",
+    "la": "fine with it",
+    "ra": "fully satisfied",
+    "na": "satisfied with life"
+   },
+   "frustra": {
+    "plain": "frustrated",
+    "la": "a bit stuck",
+    "ra": "at the end of my rope",
+    "na": "worn down by it"
+   },
+   "honta": {
+    "plain": "shame",
+    "la": "embarrassed",
+    "ra": "deeply ashamed",
+    "na": "living with shame"
+   },
+   "kulpa": {
+    "plain": "guilt",
+    "la": "a bit guilty",
+    "ra": "heavy guilt",
+    "na": "guilt that stays"
+   },
+   "huga": {
+    "plain": "cosy together",
+    "la": "snug",
+    "ra": "the warmest evening",
+    "na": "a home that is always warm"
+   },
+   "kori": {
+    "plain": "kind",
+    "la": "friendly",
+    "ra": "kind when it costs you",
+    "na": "kind to everyone, always"
+   },
+   "brani": {
+    "plain": "brave",
+    "la": "daring to try",
+    "ra": "fearless",
+    "na": "brave every day"
+   },
+   "konfida": {
+    "plain": "trust",
+    "la": "giving it a chance",
+    "ra": "trusting you with everything",
+    "na": "trust that has held"
+   },
+   "kompato": {
+    "plain": "compassion",
+    "la": "feeling for you",
+    "ra": "aching for you",
+    "na": "kind by nature"
+   },
+   "respeta": {
+    "plain": "respect",
+    "la": "polite respect",
+    "ra": "deep respect",
+    "na": "lasting respect"
+   },
+   "kuidao": {
+    "plain": "care",
+    "la": "looking out for",
+    "ra": "caring deeply",
+    "na": "always there for"
+   },
+   "tensa": {
+    "plain": "stressed",
+    "la": "a bit tense",
+    "ra": "stressed out",
+    "na": "always under stress"
+   },
+   "libre": {
+    "plain": "free",
+    "la": "loosened up",
+    "ra": "truly free",
+    "na": "free for good"
+   },
+   "fiero": {
+    "plain": "proud",
+    "la": "a bit proud",
+    "ra": "very proud",
+    "na": "quietly proud for good"
+   },
+   "bosani": {
+    "plain": "bored",
+    "la": "a bit bored",
+    "ra": "bored stiff",
+    "na": "a boredom that stays"
+   },
+   "foka": {
+    "plain": "focused",
+    "la": "half focused",
+    "ra": "locked in",
+    "na": "focused by habit"
+   },
+   "inspira": {
+    "plain": "inspired",
+    "la": "a spark",
+    "ra": "on fire",
+    "na": "always inspired"
+   }
+  },
+  "knowing": {
+   "nuna": {
+    "plain": "I was there",
+    "la": "I caught a little of it",
+    "ra": "I caught all of it",
+    "na": "I was there again and again"
+   },
+   "udito": {
+    "plain": "someone told me",
+    "la": "it is going around",
+    "ra": "someone who was there told me",
+    "na": "I keep hearing it"
+   },
+   "padi": {
+    "plain": "I worked it out",
+    "la": "it is a rough guess",
+    "ra": "I checked each step and can show you",
+    "na": "I get the same answer every time"
+   },
+   "intu": {
+    "plain": "I feel it",
+    "la": "a faint feeling",
+    "ra": "a strong feeling",
+    "na": "a feeling that will not go away"
+   }
+  },
+  "knowingPlace": "First in the sentence, then a pause. It is optional. To ask: nuna? and de sapa? A whole answer is: mi no voli pali.",
+  "knowingWeek": 1,
+  "fabulo": {
+   "plain": "it never happened: a story, a joke, a staged clip, an invented picture",
+   "na": "a make-believe that goes on"
+  },
+  "teller": {
+   "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami. One name each time, never two or a crowd.",
+   "always": "uditora always names someone, or says de persona to protect them. Without that it counts as uditola."
+  },
+  "passingOn": {
+   "nuna": "Your nuna stays with you. Whoever repeats it says udito, never nuna.",
+   "sticks": "-la and fabulo stay on when a claim is passed on.",
+   "thought": "What somebody worked out or felt goes to the bottom step when you repeat it: uditola de and their name. To say more, look at their steps yourself.",
+   "stairs": [
+    "nuna",
+    "uditora",
+    "udito",
+    "uditola"
+   ],
+   "direction": "A claim that is passed on steps down or stays. It never steps up.",
+   "often": "uditona says how often, not how sure. It stands on the bottom step with uditola."
+  },
+  "unmarked": "A sentence without a start says nothing about how you know. On your own words a start is free. When you pass on what somebody told you, say so.",
+  "passingOnThinking": "If what you worked out rests on something you were told, say that first, as a sentence of its own.",
+  "we": {
+   "we": "we, and you are with us",
+   "mili": "we, without you"
+  },
+  "auma": {
+   "au": "spirit, breath",
+   "ma": "together",
+   "auma": "souls together"
+  },
+  "sound": {
+   "rule": "At most one consonant, then a vowel. A syllable may close with n, m or ng.",
+   "mayBreak": [
+    "tazga"
+   ]
+  },
+  "counting": {
+   "words": [
+    "nula",
+    "un",
+    "du",
+    "tri",
+    "kuatro",
+    "han",
+    "heksa",
+    "seti",
+    "soka",
+    "suna",
+    "des",
+    "sento"
+   ],
+   "rule": "Small before big multiplies. Small after big adds.",
+   "upTo": 999,
+   "week": 1
+  }
+ },
+ "count": {
+  "word": 919,
+  "number": 31,
+  "joined": 17,
+  "ending": 3,
+  "built": 69,
+  "older": 120
+ },
+ "words": [
+  {
+   "word": "a",
+   "id": "A0610",
+   "say": "ah",
+   "meaning": "to (direction)",
+   "kind": "word"
+  },
+  {
+   "word": "abelo",
+   "id": "A1055",
+   "say": "ah-BEH-loh",
+   "meaning": "bee",
+   "kind": "word"
+  },
+  {
+   "word": "abi",
+   "id": "A0285",
+   "say": "AH-bee",
+   "meaning": "habitually / have been",
+   "kind": "word"
+  },
+  {
+   "word": "aborti",
+   "id": "A0606",
+   "say": "ah-BOHR-tee",
+   "meaning": "abort / cancel operation",
+   "kind": "word"
+  },
+  {
+   "word": "abraso",
+   "id": "A0138",
+   "say": "ah-BRAH-soh",
+   "meaning": "hug / embrace",
+   "kind": "word"
+  },
+  {
+   "word": "ademas",
+   "id": "A0248",
+   "say": "ah-DEH-mahs",
+   "meaning": "furthermore / besides",
+   "kind": "word"
+  },
+  {
+   "word": "adilu",
+   "id": "A1094",
+   "new": true,
+   "say": "ah-DEE-loo",
+   "meaning": "fair",
+   "kind": "word",
+   "week1Day": 6
+  },
+  {
+   "word": "adio",
+   "id": "A0057",
+   "say": "ah-DEE-oh",
+   "meaning": "goodbye",
+   "kind": "word"
+  },
+  {
+   "word": "adita",
+   "id": "A0552",
+   "say": "ah-DEE-tah",
+   "meaning": "add / addition",
+   "kind": "word"
+  },
+  {
+   "word": "adreso",
+   "id": "A0861",
+   "say": "ah-DREH-soh",
+   "meaning": "address",
+   "kind": "word"
+  },
+  {
+   "word": "agordo",
+   "id": "A0810",
+   "say": "ah-GOHR-doh",
+   "meaning": "setting / configuration",
+   "kind": "word"
+  },
+  {
+   "word": "aida",
+   "id": "A0801",
+   "say": "ah-EE-dah",
+   "meaning": "help / aid",
+   "kind": "word"
+  },
+  {
+   "word": "ajabu",
+   "id": "A1093",
+   "new": true,
+   "say": "ah-JAH-boo",
+   "meaning": "strange, weird",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "akorda",
+   "id": "A1054",
+   "say": "ah-KOHR-dah",
+   "meaning": "agree",
+   "kind": "word"
+  },
+  {
+   "word": "aksepta",
+   "id": "A0836",
+   "say": "ahk-SEHP-tah",
+   "meaning": "accept / acceptance",
+   "kind": "word"
+  },
+  {
+   "word": "aksidento",
+   "id": "A0970",
+   "say": "ahk-see-DEHN-toh",
+   "meaning": "accident",
+   "kind": "word"
+  },
+  {
+   "word": "aktua",
+   "id": "A0119",
+   "say": "ahk-TOO-ah",
+   "meaning": "actually",
+   "kind": "word"
+  },
+  {
+   "word": "aku",
+   "id": "A0557",
+   "say": "AH-koo",
+   "meaning": "that one (distant)",
+   "kind": "word"
+  },
+  {
+   "word": "akuli",
+   "id": "A0558",
+   "say": "ah-KOO-lee",
+   "meaning": "those ones (distant)",
+   "kind": "word"
+  },
+  {
+   "word": "akurata",
+   "id": "A1024",
+   "say": "ah-koo-RAH-tah",
+   "meaning": "correct / accurate",
+   "kind": "word"
+  },
+  {
+   "word": "akwa",
+   "id": "A0040",
+   "say": "AHK-wah",
+   "meaning": "water",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "aleria",
+   "id": "A0517",
+   "say": "ah-leh-REE-ah",
+   "meaning": "allergy / reaction",
+   "kind": "word"
+  },
+  {
+   "word": "alkolo",
+   "id": "A1012",
+   "say": "ahl-KOH-loh",
+   "meaning": "alcoholic drink",
+   "kind": "word"
+  },
+  {
+   "word": "alma",
+   "id": "A0722",
+   "say": "AHL-mah",
+   "meaning": "soul",
+   "kind": "word"
+  },
+  {
+   "word": "almena",
+   "id": "A0894",
+   "say": "ahl-MEH-nah",
+   "meaning": "at least / minimally",
+   "kind": "word"
+  },
+  {
+   "word": "alohi",
+   "id": "A0272",
+   "say": "ah-LOH-hee",
+   "meaning": "beloved / darling",
+   "kind": "word"
+  },
+  {
+   "word": "alta",
+   "id": "A0398",
+   "say": "AHL-tah",
+   "meaning": "tall / high",
+   "kind": "word"
+  },
+  {
+   "word": "altaro",
+   "id": "A0874",
+   "say": "ahl-TAH-roh",
+   "meaning": "altar",
+   "kind": "word"
+  },
+  {
+   "word": "altera",
+   "id": "A1028",
+   "say": "ahl-TEH-rah",
+   "meaning": "other",
+   "kind": "word"
+  },
+  {
+   "word": "altramente",
+   "id": "A0252",
+   "say": "ahl-trah-MEHN-teh",
+   "meaning": "otherwise",
+   "kind": "word"
+  },
+  {
+   "word": "ama",
+   "id": "A0059",
+   "say": "AH-mah",
+   "meaning": "love, care",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "amala",
+   "id": "A0278",
+   "say": "ah-MAH-lah",
+   "meaning": "love ya, I like",
+   "kind": "built",
+   "parts": [
+    "ama",
+    "la"
+   ],
+   "meantInVersion20": "unconditional love"
+  },
+  {
+   "word": "amana",
+   "id": "A0280",
+   "say": "ah-MAH-nah",
+   "meaning": "I am devoted to you",
+   "kind": "built",
+   "parts": [
+    "ama",
+    "na"
+   ],
+   "meantInVersion20": "communal love"
+  },
+  {
+   "word": "amara",
+   "id": "A0279",
+   "say": "ah-MAH-rah",
+   "meaning": "I love you deeply",
+   "kind": "built",
+   "parts": [
+    "ama",
+    "ra"
+   ],
+   "meantInVersion20": "romantic love"
+  },
+  {
+   "word": "ambi",
+   "id": "A0288",
+   "say": "AHM-bee",
+   "meaning": "both",
+   "kind": "word"
+  },
+  {
+   "word": "ambulansa",
+   "id": "A0962",
+   "say": "ahm-boo-LAHN-sah",
+   "meaning": "ambulance",
+   "kind": "word"
+  },
+  {
+   "word": "ami",
+   "id": "A0058",
+   "say": "AH-mee",
+   "meaning": "friend",
+   "kind": "word"
+  },
+  {
+   "word": "amili",
+   "id": "A0664",
+   "say": "ah-MEE-lee",
+   "meaning": "family",
+   "kind": "word"
+  },
+  {
+   "word": "amira",
+   "say": "ah-MEE-rah",
+   "meaning": "dear friend",
+   "kind": "built",
+   "parts": [
+    "ami",
+    "ra"
+   ]
+  },
+  {
+   "word": "amora",
+   "id": "A0688",
+   "say": "ah-MOH-rah",
+   "meaning": "love (feeling)",
+   "kind": "older",
+   "now": "ama"
+  },
+  {
+   "word": "anda",
+   "id": "A0617",
+   "say": "AHN-dah",
+   "meaning": "walk / go",
+   "kind": "word"
+  },
+  {
+   "word": "angla",
+   "id": "A0223",
+   "say": "AHN-glah",
+   "meaning": "English (language)",
+   "kind": "word"
+  },
+  {
+   "word": "angulo",
+   "id": "A0984",
+   "say": "ahn-GOO-loh",
+   "meaning": "corner / angle",
+   "kind": "word"
+  },
+  {
+   "word": "anima",
+   "id": "A0700",
+   "say": "ah-NEE-mah",
+   "meaning": "animal",
+   "kind": "word"
+  },
+  {
+   "word": "anke",
+   "id": "A0631",
+   "say": "AHN-keh",
+   "meaning": "also / too",
+   "kind": "word"
+  },
+  {
+   "word": "ankora",
+   "id": "A0455",
+   "say": "ahn-KOH-rah",
+   "meaning": "still / yet / again",
+   "kind": "word"
+  },
+  {
+   "word": "ankro",
+   "id": "A0891",
+   "say": "AHN-kroh",
+   "meaning": "anchor / grounding point",
+   "kind": "word"
+  },
+  {
+   "word": "ansi",
+   "id": "A0427",
+   "say": "AHN-see",
+   "meaning": "anxious / nervous",
+   "kind": "older",
+   "now": "timiola"
+  },
+  {
+   "word": "ansiano",
+   "id": "A0405",
+   "say": "ahn-see-AH-noh",
+   "meaning": "ancient / elderly",
+   "kind": "word"
+  },
+  {
+   "word": "anstata",
+   "id": "A0896",
+   "say": "ahn-STAH-tah",
+   "meaning": "instead",
+   "kind": "word"
+  },
+  {
+   "word": "ante",
+   "id": "A0073",
+   "say": "AHN-teh",
+   "meaning": "before",
+   "kind": "word"
+  },
+  {
+   "word": "anti",
+   "id": "A0404",
+   "say": "AHN-tee",
+   "meaning": "old (thing)",
+   "kind": "word"
+  },
+  {
+   "word": "anua",
+   "id": "A0107",
+   "say": "ah-NOO-ah",
+   "meaning": "year",
+   "kind": "word"
+  },
+  {
+   "word": "aparte",
+   "id": "A0897",
+   "say": "ah-PAHR-teh",
+   "meaning": "especially / in particular",
+   "kind": "word"
+  },
+  {
+   "word": "apego",
+   "id": "A0829",
+   "say": "ah-PEH-goh",
+   "meaning": "attachment / clinging",
+   "kind": "word"
+  },
+  {
+   "word": "apela",
+   "id": "A0973",
+   "say": "ah-PEH-lah",
+   "meaning": "call (by telephone or voice)",
+   "kind": "word"
+  },
+  {
+   "word": "aplika",
+   "id": "A0370",
+   "say": "ah-PLEE-kah",
+   "meaning": "app / application",
+   "kind": "word"
+  },
+  {
+   "word": "aproksime",
+   "id": "A0893",
+   "say": "ah-prohk-SEE-meh",
+   "meaning": "roughly / approximately",
+   "kind": "word"
+  },
+  {
+   "word": "apruva",
+   "id": "A0781",
+   "say": "ah-PROO-vah",
+   "meaning": "approve / approval",
+   "kind": "word"
+  },
+  {
+   "word": "apuda",
+   "id": "A0986",
+   "say": "ah-POO-dah",
+   "meaning": "beside / next to",
+   "kind": "word"
+  },
+  {
+   "word": "apunto",
+   "id": "A0867",
+   "say": "ah-POON-toh",
+   "meaning": "appointment",
+   "kind": "word"
+  },
+  {
+   "word": "araneo",
+   "id": "A1056",
+   "say": "ah-rah-NEH-oh",
+   "meaning": "spider",
+   "kind": "word"
+  },
+  {
+   "word": "arbo",
+   "id": "A0636",
+   "say": "AHR-boh",
+   "meaning": "tree",
+   "kind": "word"
+  },
+  {
+   "word": "arivada",
+   "id": "A0995",
+   "say": "ah-ree-VAH-dah",
+   "meaning": "arrive",
+   "kind": "word"
+  },
+  {
+   "word": "arkiva",
+   "id": "A0791",
+   "say": "ahr-KEE-vah",
+   "meaning": "archive",
+   "kind": "word"
+  },
+  {
+   "word": "arkoiris",
+   "id": "A0508",
+   "say": "ahr-koh-EE-rees",
+   "meaning": "rainbow",
+   "kind": "word"
+  },
+  {
+   "word": "armeo",
+   "id": "A1079",
+   "say": "ahr-MEH-oh",
+   "meaning": "army",
+   "kind": "word"
+  },
+  {
+   "word": "armoni",
+   "id": "A0743",
+   "say": "ahr-MOH-nee",
+   "meaning": "harmony",
+   "kind": "word"
+  },
+  {
+   "word": "arto",
+   "id": "A0219",
+   "say": "AHR-toh",
+   "meaning": "art",
+   "kind": "word"
+  },
+  {
+   "word": "asekuro",
+   "id": "A0869",
+   "say": "ah-seh-KOO-roh",
+   "meaning": "insurance",
+   "kind": "word"
+  },
+  {
+   "word": "asido",
+   "id": "A1016",
+   "say": "ah-SEE-doh",
+   "meaning": "sour / acidic (taste)",
+   "kind": "word"
+  },
+  {
+   "word": "asta",
+   "id": "A0290",
+   "say": "AHS-tah",
+   "meaning": "until",
+   "kind": "word"
+  },
+  {
+   "word": "ataka",
+   "id": "A0972",
+   "say": "ah-TAH-kah",
+   "meaning": "attack physically",
+   "kind": "word"
+  },
+  {
+   "word": "atenda",
+   "id": "A0794",
+   "say": "ah-TEHN-dah",
+   "meaning": "wait / pause / hold",
+   "kind": "word"
+  },
+  {
+   "word": "au",
+   "id": "A0758",
+   "say": "AH-oo",
+   "meaning": "spirit / breath",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "audio",
+   "id": "A0371",
+   "say": "ah-oo-DEE-oh",
+   "meaning": "audio / sound file",
+   "kind": "word"
+  },
+  {
+   "word": "audita",
+   "id": "A0608",
+   "say": "ah-oo-DEE-tah",
+   "meaning": "audit / review",
+   "kind": "word"
+  },
+  {
+   "word": "auma",
+   "id": "A0230",
+   "say": "ah-OO-mah",
+   "meaning": "dawn / soul-together",
+   "kind": "word"
+  },
+  {
+   "word": "autsi",
+   "id": "A0332",
+   "say": "ah-OOT-see",
+   "meaning": "ouch / pain",
+   "kind": "word"
+  },
+  {
+   "word": "avanti",
+   "id": "A0985",
+   "say": "ah-VAHN-tee",
+   "meaning": "in front of (spatially)",
+   "kind": "word"
+  },
+  {
+   "word": "avi",
+   "id": "A0699",
+   "say": "AH-vee",
+   "meaning": "bird",
+   "kind": "word"
+  },
+  {
+   "word": "aviono",
+   "id": "A0992",
+   "say": "ah-vee-OH-noh",
+   "meaning": "airplane",
+   "kind": "word"
+  },
+  {
+   "word": "avizo",
+   "id": "A0807",
+   "say": "ah-VEE-zoh",
+   "meaning": "notice / alert / notification",
+   "kind": "word"
+  },
+  {
+   "word": "bado",
+   "id": "A1097",
+   "new": true,
+   "say": "BAH-doh",
+   "meaning": "even so, still",
+   "kind": "word"
+  },
+  {
+   "word": "bagajo",
+   "id": "A0997",
+   "say": "bah-GAH-joh",
+   "meaning": "luggage / baggage",
+   "kind": "word"
+  },
+  {
+   "word": "balansa",
+   "id": "A0178",
+   "say": "bah-LAHN-sah",
+   "meaning": "balance",
+   "kind": "word"
+  },
+  {
+   "word": "bambu",
+   "id": "A0190",
+   "say": "BAHM-boo",
+   "meaning": "bamboo",
+   "kind": "word"
+  },
+  {
+   "word": "banana",
+   "id": "A0297",
+   "say": "bah-NAH-nah",
+   "meaning": "banana",
+   "kind": "word"
+  },
+  {
+   "word": "bankaro",
+   "id": "A0864",
+   "say": "bahn-KAH-roh",
+   "meaning": "bank / financial institution",
+   "kind": "word"
+  },
+  {
+   "word": "basa",
+   "id": "A0399",
+   "say": "BAH-sah",
+   "meaning": "low / short (height)",
+   "kind": "older",
+   "now": "noalta"
+  },
+  {
+   "word": "basika",
+   "id": "A0340",
+   "say": "bah-SEE-kah",
+   "meaning": "basically",
+   "kind": "word"
+  },
+  {
+   "word": "basta",
+   "id": "A0102",
+   "say": "BAHS-tah",
+   "meaning": "enough",
+   "kind": "word"
+  },
+  {
+   "word": "bastono",
+   "id": "A1059",
+   "say": "bahs-TOH-noh",
+   "meaning": "stick / rod",
+   "kind": "word"
+  },
+  {
+   "word": "bateria",
+   "id": "A0372",
+   "say": "bah-teh-REE-ah",
+   "meaning": "battery",
+   "kind": "word"
+  },
+  {
+   "word": "belami",
+   "id": "A0460",
+   "say": "beh-LAH-mee",
+   "meaning": "dear friend",
+   "kind": "older",
+   "now": "amira"
+  },
+  {
+   "word": "belao",
+   "id": "A0440",
+   "say": "beh-LAH-oh",
+   "meaning": "beautiful (quality)",
+   "kind": "word"
+  },
+  {
+   "word": "belaosa",
+   "say": "beh-lah-OH-sah",
+   "meaning": "beauty",
+   "kind": "built",
+   "parts": [
+    "belao",
+    "sa"
+   ]
+  },
+  {
+   "word": "belina",
+   "id": "A0226",
+   "say": "beh-LEE-nah",
+   "meaning": "beauty",
+   "kind": "older",
+   "now": "belaosa"
+  },
+  {
+   "word": "beni",
+   "id": "A0060",
+   "say": "BEH-nee",
+   "meaning": "welcome / come",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "beno",
+   "id": "A0113",
+   "say": "BEH-noh",
+   "meaning": "well (filler)",
+   "kind": "word"
+  },
+  {
+   "word": "benzina",
+   "id": "A0996",
+   "say": "behn-ZEE-nah",
+   "meaning": "petrol / gasoline",
+   "kind": "word"
+  },
+  {
+   "word": "besa",
+   "id": "A0139",
+   "say": "BEH-sah",
+   "meaning": "kiss",
+   "kind": "word"
+  },
+  {
+   "word": "beva",
+   "id": "A0042",
+   "say": "BEH-vah",
+   "meaning": "drink",
+   "kind": "word"
+  },
+  {
+   "word": "bileto",
+   "id": "A0856",
+   "say": "bee-LEH-toh",
+   "meaning": "ticket",
+   "kind": "word"
+  },
+  {
+   "word": "bilona",
+   "id": "A0570",
+   "say": "bee-LOH-nah",
+   "meaning": "billion",
+   "kind": "word"
+  },
+  {
+   "word": "bisiklo",
+   "id": "A0993",
+   "say": "bee-SEE-kloh",
+   "meaning": "bicycle",
+   "kind": "word"
+  },
+  {
+   "word": "bitera",
+   "id": "A1015",
+   "say": "bee-TEH-rah",
+   "meaning": "bitter (taste)",
+   "kind": "word"
+  },
+  {
+   "word": "blanka",
+   "id": "A0659",
+   "say": "BLAHN-kah",
+   "meaning": "white",
+   "kind": "word"
+  },
+  {
+   "word": "blanketo",
+   "id": "A1001",
+   "say": "blahn-KEH-toh",
+   "meaning": "blanket",
+   "kind": "word"
+  },
+  {
+   "word": "bloka",
+   "id": "A0382",
+   "say": "BLOH-kah",
+   "meaning": "block (action)",
+   "kind": "word"
+  },
+  {
+   "word": "bloko",
+   "id": "A0383",
+   "say": "BLOH-koh",
+   "meaning": "block (noun)",
+   "kind": "older",
+   "now": "bloka"
+  },
+  {
+   "word": "blu",
+   "id": "A0657",
+   "say": "bloo",
+   "meaning": "blue",
+   "kind": "word"
+  },
+  {
+   "word": "boka",
+   "id": "A0645",
+   "say": "BOH-kah",
+   "meaning": "mouth",
+   "kind": "word"
+  },
+  {
+   "word": "bona",
+   "id": "A0005",
+   "say": "BOH-nah",
+   "meaning": "good",
+   "kind": "word",
+   "week1Day": 6
+  },
+  {
+   "word": "bonasa",
+   "say": "boh-NAH-sah",
+   "meaning": "goodness",
+   "kind": "built",
+   "parts": [
+    "bona",
+    "sa"
+   ]
+  },
+  {
+   "word": "bonina",
+   "id": "A0225",
+   "say": "boh-NEE-nah",
+   "meaning": "goodness",
+   "kind": "older",
+   "now": "bonasa"
+  },
+  {
+   "word": "bosani",
+   "id": "A0428",
+   "was": "bora",
+   "say": "boh-SAH-nee",
+   "meaning": "bored",
+   "kind": "word"
+  },
+  {
+   "word": "boski",
+   "id": "A0186",
+   "say": "BOHS-kee",
+   "meaning": "forest",
+   "kind": "word"
+  },
+  {
+   "word": "bovino",
+   "id": "A1031",
+   "say": "boh-VEE-noh",
+   "meaning": "cow",
+   "kind": "word"
+  },
+  {
+   "word": "brani",
+   "id": "A0419",
+   "say": "BRAH-nee",
+   "meaning": "brave",
+   "kind": "word"
+  },
+  {
+   "word": "branisa",
+   "say": "brah-NEE-sah",
+   "meaning": "courage",
+   "kind": "built",
+   "parts": [
+    "brani",
+    "sa"
+   ]
+  },
+  {
+   "word": "brasa",
+   "id": "A0518",
+   "say": "BRAH-sah",
+   "meaning": "arm",
+   "kind": "word"
+  },
+  {
+   "word": "brata",
+   "id": "A0492",
+   "say": "BRAH-tah",
+   "meaning": "cheap / free of cost",
+   "kind": "word"
+  },
+  {
+   "word": "breva",
+   "id": "A0446",
+   "say": "BREH-vah",
+   "meaning": "brief / short (time)",
+   "kind": "older",
+   "now": "nolonga"
+  },
+  {
+   "word": "bruluro",
+   "id": "A0965",
+   "say": "broo-LOO-roh",
+   "meaning": "burn injury",
+   "kind": "word"
+  },
+  {
+   "word": "bruna",
+   "id": "A0523",
+   "say": "BROO-nah",
+   "meaning": "brown",
+   "kind": "word"
+  },
+  {
+   "word": "buka",
+   "id": "A0946",
+   "was": "abri",
+   "say": "BOO-kah",
+   "meaning": "open",
+   "kind": "word"
+  },
+  {
+   "word": "bulira",
+   "id": "A1013",
+   "say": "boo-LEE-rah",
+   "meaning": "boil (a liquid, intransitive)",
+   "kind": "word"
+  },
+  {
+   "word": "buso",
+   "id": "A0989",
+   "say": "BOO-soh",
+   "meaning": "bus",
+   "kind": "word"
+  },
+  {
+   "word": "bweno",
+   "id": "A0117",
+   "say": "BWEH-noh",
+   "meaning": "alright / okay",
+   "kind": "older",
+   "now": "beno"
+  },
+  {
+   "word": "dadisi",
+   "id": "A1090",
+   "new": true,
+   "say": "dah-DEE-see",
+   "meaning": "curious",
+   "kind": "word"
+  },
+  {
+   "word": "damu",
+   "id": "A0547",
+   "say": "DAH-moo",
+   "meaning": "damn / damn it / frustration",
+   "kind": "word",
+   "swearWord": true
+  },
+  {
+   "word": "dansa",
+   "id": "A0739",
+   "say": "DAHN-sah",
+   "meaning": "dance",
+   "kind": "word"
+  },
+  {
+   "word": "datos",
+   "id": "A0373",
+   "say": "DAH-tohs",
+   "meaning": "data",
+   "kind": "word"
+  },
+  {
+   "word": "de",
+   "id": "A0289",
+   "say": "deh",
+   "meaning": "from / of (origin)",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "debe",
+   "id": "A0089",
+   "say": "DEH-beh",
+   "meaning": "must / have to",
+   "kind": "word"
+  },
+  {
+   "word": "debi",
+   "id": "A0472",
+   "say": "DEH-bee",
+   "meaning": "weak (emotionally)",
+   "kind": "older",
+   "now": "noforta"
+  },
+  {
+   "word": "debio",
+   "id": "A0262",
+   "say": "deh-BEE-oh",
+   "meaning": "weak",
+   "kind": "older",
+   "now": "noforta"
+  },
+  {
+   "word": "defekto",
+   "id": "A0808",
+   "say": "deh-FEHK-toh",
+   "meaning": "software defect / bug",
+   "kind": "word"
+  },
+  {
+   "word": "defensa",
+   "id": "A0820",
+   "say": "deh-FEHN-sah",
+   "meaning": "defense / defensive pattern",
+   "kind": "word"
+  },
+  {
+   "word": "defino",
+   "id": "A0770",
+   "say": "deh-FEE-noh",
+   "meaning": "define / definition",
+   "kind": "word"
+  },
+  {
+   "word": "degreo",
+   "id": "A0246",
+   "say": "deh-GREH-oh",
+   "meaning": "degree",
+   "kind": "word"
+  },
+  {
+   "word": "dekreso",
+   "id": "A0919",
+   "say": "deh-KREH-soh",
+   "meaning": "decrease / decay",
+   "kind": "word"
+  },
+  {
+   "word": "dele",
+   "id": "A0487",
+   "say": "DEH-leh",
+   "meaning": "erase / destroy",
+   "kind": "word"
+  },
+  {
+   "word": "delega",
+   "id": "A0607",
+   "say": "deh-LEH-gah",
+   "meaning": "delegate / assign",
+   "kind": "word"
+  },
+  {
+   "word": "delfina",
+   "id": "A0384",
+   "say": "dehl-FEE-nah",
+   "meaning": "dolphin",
+   "kind": "word"
+  },
+  {
+   "word": "delibera",
+   "id": "A0793",
+   "say": "deh-lee-BEH-rah",
+   "meaning": "deliberate / formal consideration",
+   "kind": "word"
+  },
+  {
+   "word": "demanda",
+   "id": "A0735",
+   "say": "deh-MAHN-dah",
+   "meaning": "ask / question",
+   "kind": "word"
+  },
+  {
+   "word": "denta",
+   "id": "A0590",
+   "say": "DEHN-tah",
+   "meaning": "inside / within",
+   "kind": "word"
+  },
+  {
+   "word": "denti",
+   "id": "A0312",
+   "say": "DEHN-tee",
+   "meaning": "teeth",
+   "kind": "word"
+  },
+  {
+   "word": "derma",
+   "id": "A0967",
+   "say": "DEHR-mah",
+   "meaning": "skin",
+   "kind": "word"
+  },
+  {
+   "word": "des",
+   "id": "A0019",
+   "say": "dehs",
+   "meaning": "ten",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "des-imo",
+   "id": "A0574",
+   "say": "dehs EE-moh",
+   "meaning": "tenth (ordinal)",
+   "kind": "number"
+  },
+  {
+   "word": "deside",
+   "id": "A0120",
+   "say": "deh-SEE-deh",
+   "meaning": "decide",
+   "kind": "word"
+  },
+  {
+   "word": "despa",
+   "id": "A0429",
+   "say": "DEHS-pah",
+   "meaning": "desperate / in despair",
+   "kind": "word"
+  },
+  {
+   "word": "destina",
+   "id": "A0130",
+   "say": "dehs-TEE-nah",
+   "meaning": "destiny",
+   "kind": "word"
+  },
+  {
+   "word": "destra",
+   "id": "A0945",
+   "say": "DEHS-trah",
+   "meaning": "right (direction)",
+   "kind": "word"
+  },
+  {
+   "word": "devoto",
+   "id": "A0847",
+   "say": "deh-VOH-toh",
+   "meaning": "commitment / devotion",
+   "kind": "older",
+   "now": "amana"
+  },
+  {
+   "word": "devri",
+   "id": "A0090",
+   "say": "DEHV-ree",
+   "meaning": "should",
+   "kind": "word"
+  },
+  {
+   "word": "dezerto",
+   "id": "A1042",
+   "say": "deh-ZEHR-toh",
+   "meaning": "desert",
+   "kind": "older",
+   "now": "nomodatano"
+  },
+  {
+   "word": "di",
+   "id": "A0025",
+   "say": "dee",
+   "meaning": "of / possessive",
+   "kind": "word"
+  },
+  {
+   "word": "diarea",
+   "id": "A0964",
+   "say": "dee-ah-REH-ah",
+   "meaning": "diarrhea",
+   "kind": "word"
+  },
+  {
+   "word": "difa",
+   "id": "A0263",
+   "say": "DEE-fah",
+   "meaning": "different",
+   "kind": "older",
+   "now": "nosama"
+  },
+  {
+   "word": "difisa",
+   "id": "A0438",
+   "say": "dee-FEE-sah",
+   "meaning": "difficult",
+   "kind": "older",
+   "now": "nofasila"
+  },
+  {
+   "word": "dimensio",
+   "id": "A1072",
+   "say": "dee-mehn-SEE-oh",
+   "meaning": "size / dimensions",
+   "kind": "word"
+  },
+  {
+   "word": "dina",
+   "id": "A0045",
+   "say": "DEE-nah",
+   "meaning": "day",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "dina-du",
+   "id": "A0051",
+   "say": "DEE-nah doo",
+   "meaning": "Tuesday (day two)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-han",
+   "id": "A0054",
+   "say": "DEE-nah hahn",
+   "meaning": "Friday (day five)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-heksa",
+   "id": "A0055",
+   "say": "DEE-nah HEHK-sah",
+   "meaning": "Saturday (day six)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-kuatro",
+   "id": "A0053",
+   "say": "DEE-nah koo-AH-troh",
+   "meaning": "Thursday (day four)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-seti",
+   "id": "A0056",
+   "say": "DEE-nah SEH-tee",
+   "meaning": "Sunday (day seven)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-tri",
+   "id": "A0052",
+   "say": "DEE-nah tree",
+   "meaning": "Wednesday (day three)",
+   "kind": "number"
+  },
+  {
+   "word": "dina-un",
+   "id": "A0050",
+   "say": "DEE-nah oon",
+   "meaning": "Monday (day one)",
+   "kind": "number"
+  },
+  {
+   "word": "diskonto",
+   "id": "A0155",
+   "say": "dees-KOHN-toh",
+   "meaning": "discount",
+   "kind": "word"
+  },
+  {
+   "word": "distra",
+   "id": "A0173",
+   "say": "DEES-trah",
+   "meaning": "distracted",
+   "kind": "word"
+  },
+  {
+   "word": "dita",
+   "id": "A0306",
+   "say": "DEE-tah",
+   "meaning": "finger / toe / digit",
+   "kind": "word"
+  },
+  {
+   "word": "divida",
+   "id": "A0555",
+   "say": "dee-VEE-dah",
+   "meaning": "divide / division",
+   "kind": "word"
+  },
+  {
+   "word": "doktoro",
+   "id": "A0950",
+   "say": "dohk-TOH-roh",
+   "meaning": "doctor (medical practitioner)",
+   "kind": "older",
+   "now": "masanari"
+  },
+  {
+   "word": "dokumento",
+   "id": "A0870",
+   "say": "doh-koo-MEHN-toh",
+   "meaning": "document",
+   "kind": "word"
+  },
+  {
+   "word": "dolo",
+   "id": "A0646",
+   "say": "DOH-loh",
+   "meaning": "pain / ache",
+   "kind": "word"
+  },
+  {
+   "word": "doma",
+   "id": "A0047",
+   "say": "DOH-mah",
+   "meaning": "tomorrow",
+   "kind": "word"
+  },
+  {
+   "word": "domi",
+   "id": "A0618",
+   "say": "DOH-mee",
+   "meaning": "sleep",
+   "kind": "word"
+  },
+  {
+   "word": "dona",
+   "id": "A0038",
+   "say": "DOH-nah",
+   "meaning": "give",
+   "kind": "word"
+  },
+  {
+   "word": "dono",
+   "id": "A0254",
+   "say": "DOH-noh",
+   "meaning": "so / therefore",
+   "kind": "older",
+   "now": "enton"
+  },
+  {
+   "word": "dora",
+   "id": "A0661",
+   "say": "DOH-rah",
+   "meaning": "golden",
+   "kind": "word"
+  },
+  {
+   "word": "dorso",
+   "id": "A0309",
+   "say": "DOHR-soh",
+   "meaning": "back (body)",
+   "kind": "word"
+  },
+  {
+   "word": "dosio",
+   "id": "A0806",
+   "say": "doh-SEE-oh",
+   "meaning": "file",
+   "kind": "word"
+  },
+  {
+   "word": "du",
+   "id": "A0011",
+   "say": "doo",
+   "meaning": "two",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "du-des",
+   "id": "A0575",
+   "say": "doo dehs",
+   "meaning": "twenty",
+   "kind": "number"
+  },
+  {
+   "word": "du-imo",
+   "id": "A0573",
+   "say": "doo EE-moh",
+   "meaning": "second (ordinal)",
+   "kind": "number"
+  },
+  {
+   "word": "duba",
+   "id": "A0124",
+   "say": "DOO-bah",
+   "meaning": "doubt",
+   "kind": "word"
+  },
+  {
+   "word": "dubi",
+   "id": "A0424",
+   "say": "DOO-bee",
+   "meaning": "doubtful / uncertain",
+   "kind": "older",
+   "now": "duba"
+  },
+  {
+   "word": "dubio",
+   "id": "A0411",
+   "say": "doo-BEE-oh",
+   "meaning": "doubt (noun)",
+   "kind": "older",
+   "now": "duba"
+  },
+  {
+   "word": "dulsa",
+   "id": "A0204",
+   "say": "DOOL-sah",
+   "meaning": "sugar / sweet",
+   "kind": "word"
+  },
+  {
+   "word": "dum",
+   "id": "A0255",
+   "say": "doom",
+   "meaning": "while / during",
+   "kind": "word"
+  },
+  {
+   "word": "durante",
+   "id": "A0947",
+   "say": "doo-RAHN-teh",
+   "meaning": "for / during (a span of time)",
+   "kind": "word"
+  },
+  {
+   "word": "e",
+   "id": "A0625",
+   "say": "eh",
+   "meaning": "and",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "efektive",
+   "id": "A0900",
+   "say": "eh-fehk-TEE-veh",
+   "meaning": "effectively / in practical effect",
+   "kind": "word"
+  },
+  {
+   "word": "efiko",
+   "id": "A0795",
+   "say": "eh-FEE-koh",
+   "meaning": "effect / impact",
+   "kind": "word"
+  },
+  {
+   "word": "egala",
+   "id": "A0556",
+   "say": "eh-GAH-lah",
+   "meaning": "equals / is equal to",
+   "kind": "word"
+  },
+  {
+   "word": "ekipo",
+   "id": "A1061",
+   "say": "eh-KEE-poh",
+   "meaning": "team",
+   "kind": "word"
+  },
+  {
+   "word": "ekso",
+   "id": "A0276",
+   "say": "EHK-soh",
+   "meaning": "ex-partner",
+   "kind": "word"
+  },
+  {
+   "word": "eksta",
+   "id": "A0591",
+   "say": "EHK-stah",
+   "meaning": "outside / beyond",
+   "kind": "word"
+  },
+  {
+   "word": "elefanto",
+   "id": "A1058",
+   "say": "eh-leh-FAHN-toh",
+   "meaning": "elephant",
+   "kind": "word"
+  },
+  {
+   "word": "elekta",
+   "id": "A1052",
+   "say": "eh-LEHK-tah",
+   "meaning": "choose",
+   "kind": "word"
+  },
+  {
+   "word": "elektro",
+   "id": "A1004",
+   "say": "eh-LEHK-troh",
+   "meaning": "electricity",
+   "kind": "word"
+  },
+  {
+   "word": "emerjensa",
+   "id": "A0961",
+   "say": "eh-mehr-JEHN-sah",
+   "meaning": "emergency",
+   "kind": "word"
+  },
+  {
+   "word": "emosio",
+   "id": "A0755",
+   "say": "eh-moh-SEE-oh",
+   "meaning": "emotion",
+   "kind": "word"
+  },
+  {
+   "word": "empura",
+   "id": "A1020",
+   "say": "ehm-POO-rah",
+   "meaning": "push",
+   "kind": "word"
+  },
+  {
+   "word": "en",
+   "id": "A0609",
+   "say": "ehn",
+   "meaning": "in / at",
+   "kind": "word"
+  },
+  {
+   "word": "eneria",
+   "id": "A0180",
+   "say": "eh-neh-REE-ah",
+   "meaning": "energy",
+   "kind": "word"
+  },
+  {
+   "word": "eneriao",
+   "id": "A0514",
+   "say": "eh-neh-ree-AH-oh",
+   "meaning": "energy (abstract)",
+   "kind": "older",
+   "now": "eneria"
+  },
+  {
+   "word": "enfakta",
+   "id": "A0249",
+   "say": "ehn-FAHK-tah",
+   "meaning": "in fact",
+   "kind": "older",
+   "now": "aktua"
+  },
+  {
+   "word": "enferma",
+   "id": "A0953",
+   "say": "ehn-FEHR-mah",
+   "meaning": "sick / ill",
+   "kind": "older",
+   "now": "nosana"
+  },
+  {
+   "word": "eniro",
+   "id": "A0906",
+   "say": "eh-NEE-roh",
+   "meaning": "entry / record",
+   "kind": "word"
+  },
+  {
+   "word": "enreta",
+   "id": "A0812",
+   "say": "ehn-REH-tah",
+   "meaning": "online",
+   "kind": "word"
+  },
+  {
+   "word": "ensaluta",
+   "id": "A0811",
+   "say": "ehn-sah-LOO-tah",
+   "meaning": "log in / sign in",
+   "kind": "word"
+  },
+  {
+   "word": "ensena",
+   "id": "A0932",
+   "say": "ehn-SEH-nah",
+   "meaning": "teach",
+   "kind": "older",
+   "now": "malero"
+  },
+  {
+   "word": "ensenisto",
+   "id": "A0933",
+   "say": "ehn-seh-NEES-toh",
+   "meaning": "teacher",
+   "kind": "older",
+   "now": "malerari"
+  },
+  {
+   "word": "enti",
+   "id": "A0420",
+   "say": "EHN-tee",
+   "meaning": "excited / enthusiastic",
+   "kind": "word"
+  },
+  {
+   "word": "enton",
+   "id": "A0114",
+   "say": "EHN-tohn",
+   "meaning": "so / then",
+   "kind": "word"
+  },
+  {
+   "word": "enverda",
+   "id": "A0341",
+   "say": "ehn-VEHR-dah",
+   "meaning": "truly / in truth",
+   "kind": "older",
+   "now": "vera"
+  },
+  {
+   "word": "erointu",
+   "id": "A0473",
+   "say": "eh-roh-EEN-too",
+   "meaning": "error: intuition wrong",
+   "kind": "word"
+  },
+  {
+   "word": "erokatena",
+   "id": "A0474",
+   "say": "eh-roh-kah-TEH-nah",
+   "meaning": "error: broken chain",
+   "kind": "word"
+  },
+  {
+   "word": "eropermisa",
+   "id": "A0475",
+   "say": "eh-roh-pehr-MEE-sah",
+   "meaning": "error: permission denied",
+   "kind": "word"
+  },
+  {
+   "word": "eroporta",
+   "id": "A0476",
+   "say": "eh-roh-POHR-tah",
+   "meaning": "error: delivery failed",
+   "kind": "word"
+  },
+  {
+   "word": "erosalama",
+   "id": "A0477",
+   "say": "eh-roh-sah-LAH-mah",
+   "meaning": "error: safety violation",
+   "kind": "word"
+  },
+  {
+   "word": "erospeka",
+   "id": "A0478",
+   "say": "eh-rohs-PEH-kah",
+   "meaning": "error: wrong expectation",
+   "kind": "word"
+  },
+  {
+   "word": "erovalida",
+   "id": "A0479",
+   "say": "eh-roh-vah-LEE-dah",
+   "meaning": "error: invalid",
+   "kind": "word"
+  },
+  {
+   "word": "esepte",
+   "id": "A0895",
+   "say": "eh-SEHP-teh",
+   "meaning": "except / unless",
+   "kind": "word"
+  },
+  {
+   "word": "esi",
+   "id": "A0004",
+   "say": "EH-see",
+   "meaning": "am / is / are",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "eskalti",
+   "id": "A0605",
+   "say": "ehs-KAHL-tee",
+   "meaning": "escalate",
+   "kind": "word"
+  },
+  {
+   "word": "eskapa",
+   "id": "A0975",
+   "say": "ehs-KAH-pah",
+   "meaning": "escape / flee",
+   "kind": "word"
+  },
+  {
+   "word": "eskondi",
+   "id": "A0232",
+   "say": "ehs-KOHN-dee",
+   "meaning": "hide",
+   "kind": "word"
+  },
+  {
+   "word": "espaso",
+   "id": "A0841",
+   "say": "ehs-PAH-soh",
+   "meaning": "personal space",
+   "kind": "word"
+  },
+  {
+   "word": "esposa",
+   "id": "A0669",
+   "say": "ehs-POH-sah",
+   "meaning": "wife",
+   "kind": "word"
+  },
+  {
+   "word": "esti",
+   "id": "A0706",
+   "say": "EHS-tee",
+   "meaning": "east",
+   "kind": "word"
+  },
+  {
+   "word": "estino",
+   "id": "A0161",
+   "say": "ehs-TEE-noh",
+   "meaning": "summer",
+   "kind": "word"
+  },
+  {
+   "word": "evada",
+   "id": "A0819",
+   "say": "eh-VAH-dah",
+   "meaning": "avoid / avoidance",
+   "kind": "word"
+  },
+  {
+   "word": "fabulo",
+   "id": "A1098",
+   "new": true,
+   "say": "fah-BOO-loh",
+   "meaning": "it never happened (a story, a joke, a made-up picture)",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "fakta",
+   "id": "A0221",
+   "say": "FAHK-tah",
+   "meaning": "fact",
+   "kind": "word"
+  },
+  {
+   "word": "fakturo",
+   "id": "A0863",
+   "say": "fahk-TOO-roh",
+   "meaning": "bill / invoice",
+   "kind": "word"
+  },
+  {
+   "word": "falsa",
+   "id": "A0213",
+   "say": "FAHL-sah",
+   "meaning": "false / fake",
+   "kind": "word"
+  },
+  {
+   "word": "farmasia",
+   "id": "A0960",
+   "say": "fahr-mah-SEE-ah",
+   "meaning": "pharmacy",
+   "kind": "older",
+   "now": "medikatano"
+  },
+  {
+   "word": "faruno",
+   "id": "A1047",
+   "say": "fah-ROO-noh",
+   "meaning": "flour",
+   "kind": "word"
+  },
+  {
+   "word": "fasila",
+   "id": "A0437",
+   "say": "fah-SEE-lah",
+   "meaning": "easy",
+   "kind": "word"
+  },
+  {
+   "word": "fazolo",
+   "id": "A1044",
+   "say": "fah-ZOH-loh",
+   "meaning": "bean",
+   "kind": "word"
+  },
+  {
+   "word": "febro",
+   "id": "A0956",
+   "say": "FEH-broh",
+   "meaning": "fever",
+   "kind": "word"
+  },
+  {
+   "word": "feli",
+   "id": "A0385",
+   "say": "FEH-lee",
+   "meaning": "cat",
+   "kind": "word"
+  },
+  {
+   "word": "femina",
+   "id": "A0930",
+   "say": "feh-MEE-nah",
+   "meaning": "woman",
+   "kind": "word"
+  },
+  {
+   "word": "fena",
+   "id": "A0583",
+   "say": "FEH-nah",
+   "meaning": "window",
+   "kind": "word"
+  },
+  {
+   "word": "ferumo",
+   "id": "A1084",
+   "say": "feh-ROO-moh",
+   "meaning": "iron (metal)",
+   "kind": "word"
+  },
+  {
+   "word": "festa",
+   "id": "A0738",
+   "say": "FEHS-tah",
+   "meaning": "festival / celebration",
+   "kind": "word"
+  },
+  {
+   "word": "fida",
+   "id": "A0725",
+   "say": "FEE-dah",
+   "meaning": "faith / trust",
+   "kind": "word"
+  },
+  {
+   "word": "fidela",
+   "id": "A0854",
+   "say": "fee-DEH-lah",
+   "meaning": "loyal / faithful",
+   "kind": "word"
+  },
+  {
+   "word": "fiero",
+   "id": "A0423",
+   "was": "proda",
+   "say": "fee-EH-roh",
+   "meaning": "proud",
+   "kind": "word"
+  },
+  {
+   "word": "filma",
+   "id": "A0343",
+   "say": "FEEL-mah",
+   "meaning": "film / record video",
+   "kind": "word"
+  },
+  {
+   "word": "fin",
+   "id": "A0282",
+   "say": "feen",
+   "meaning": "finally / at last",
+   "kind": "word"
+  },
+  {
+   "word": "fina",
+   "id": "A0448",
+   "say": "FEE-nah",
+   "meaning": "final / last",
+   "kind": "word"
+  },
+  {
+   "word": "finasa",
+   "say": "fee-NAH-sah",
+   "meaning": "expiration / end-point",
+   "kind": "built",
+   "parts": [
+    "fina",
+    "sa"
+   ]
+  },
+  {
+   "word": "findina",
+   "id": "A0529",
+   "say": "feen-DEE-nah",
+   "meaning": "weekend",
+   "kind": "joined"
+  },
+  {
+   "word": "fineso",
+   "id": "A0924",
+   "say": "fee-NEH-soh",
+   "meaning": "expiration / end-point",
+   "kind": "older",
+   "now": "finasa"
+  },
+  {
+   "word": "fira",
+   "id": "A0498",
+   "say": "FEE-rah",
+   "meaning": "fire",
+   "kind": "word"
+  },
+  {
+   "word": "flora",
+   "id": "A0696",
+   "say": "FLOH-rah",
+   "meaning": "flower",
+   "kind": "word"
+  },
+  {
+   "word": "floratano",
+   "say": "floh-rah-TAH-noh",
+   "meaning": "garden",
+   "kind": "built",
+   "parts": [
+    "flora",
+    "tano"
+   ]
+  },
+  {
+   "word": "flua",
+   "id": "A1022",
+   "say": "FLOO-ah",
+   "meaning": "flow",
+   "kind": "word"
+  },
+  {
+   "word": "flugi",
+   "id": "A0683",
+   "say": "FLOO-ghee",
+   "meaning": "fly",
+   "kind": "word"
+  },
+  {
+   "word": "foka",
+   "id": "A0172",
+   "say": "FOH-kah",
+   "meaning": "focused",
+   "kind": "word"
+  },
+  {
+   "word": "fola",
+   "id": "A0394",
+   "say": "FOH-lah",
+   "meaning": "leaf",
+   "kind": "word"
+  },
+  {
+   "word": "foliano",
+   "id": "A0379",
+   "say": "foh-lee-AH-noh",
+   "meaning": "page / webpage",
+   "kind": "word"
+  },
+  {
+   "word": "fonto",
+   "id": "A0905",
+   "say": "FOHN-toh",
+   "meaning": "source / origin",
+   "kind": "word"
+  },
+  {
+   "word": "forglisa",
+   "id": "A0823",
+   "say": "fohr-GLEE-sah",
+   "meaning": "mentally slip away / dissociate-like spacing out",
+   "kind": "word"
+  },
+  {
+   "word": "forlaso",
+   "id": "A0830",
+   "say": "fohr-LAH-soh",
+   "meaning": "abandonment / being left",
+   "kind": "word"
+  },
+  {
+   "word": "forma",
+   "id": "A0747",
+   "say": "FOHR-mah",
+   "meaning": "form / shape",
+   "kind": "word"
+  },
+  {
+   "word": "formiko",
+   "id": "A1057",
+   "say": "fohr-MEE-koh",
+   "meaning": "ant",
+   "kind": "word"
+  },
+  {
+   "word": "forsa",
+   "id": "A0131",
+   "say": "FOHR-sah",
+   "meaning": "force / power",
+   "kind": "word"
+  },
+  {
+   "word": "forsi",
+   "id": "A0287",
+   "say": "FOHR-see",
+   "meaning": "perhaps / maybe",
+   "kind": "word"
+  },
+  {
+   "word": "forta",
+   "id": "A0068",
+   "say": "FOHR-tah",
+   "meaning": "strong (emotionally)",
+   "kind": "word"
+  },
+  {
+   "word": "fortao",
+   "id": "A0407",
+   "say": "fohr-TAH-oh",
+   "meaning": "strength (noun)",
+   "kind": "older",
+   "now": "fortasa"
+  },
+  {
+   "word": "fortasa",
+   "say": "fohr-TAH-sah",
+   "meaning": "strength (noun)",
+   "kind": "built",
+   "parts": [
+    "forta",
+    "sa"
+   ]
+  },
+  {
+   "word": "fortia",
+   "id": "A0181",
+   "say": "fohr-TEE-ah",
+   "meaning": "strength",
+   "kind": "older",
+   "now": "fortasa"
+  },
+  {
+   "word": "fota",
+   "id": "A0344",
+   "say": "FOH-tah",
+   "meaning": "take a photo",
+   "kind": "older",
+   "now": "foto"
+  },
+  {
+   "word": "foto",
+   "id": "A0377",
+   "say": "FOH-toh",
+   "meaning": "photo / image",
+   "kind": "word"
+  },
+  {
+   "word": "frasa",
+   "id": "A0729",
+   "say": "FRAH-sah",
+   "meaning": "phrase / sentence",
+   "kind": "word"
+  },
+  {
+   "word": "frida",
+   "id": "A0677",
+   "say": "FREE-dah",
+   "meaning": "cold",
+   "kind": "word"
+  },
+  {
+   "word": "frosta",
+   "id": "A1023",
+   "say": "FROHS-tah",
+   "meaning": "freeze",
+   "kind": "word"
+  },
+  {
+   "word": "frustra",
+   "id": "A0691",
+   "say": "FROOS-trah",
+   "meaning": "frustrated",
+   "kind": "word"
+  },
+  {
+   "word": "fruta",
+   "id": "A0652",
+   "say": "FROO-tah",
+   "meaning": "fruit",
+   "kind": "word"
+  },
+  {
+   "word": "frutao",
+   "id": "A0300",
+   "say": "froo-TAH-oh",
+   "meaning": "fruit (general)",
+   "kind": "older",
+   "now": "fruta"
+  },
+  {
+   "word": "fuata",
+   "id": "A1091",
+   "new": true,
+   "say": "foo-AH-tah",
+   "meaning": "follow",
+   "kind": "word"
+  },
+  {
+   "word": "fulmo",
+   "id": "A1009",
+   "say": "FOOL-moh",
+   "meaning": "lightning",
+   "kind": "word"
+  },
+  {
+   "word": "fura",
+   "id": "A0530",
+   "say": "FOO-rah",
+   "meaning": "future / ahead",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "furiosa",
+   "id": "A0470",
+   "say": "foo-ree-OH-sah",
+   "meaning": "angry (sustained) / furious",
+   "kind": "older",
+   "now": "ikarira"
+  },
+  {
+   "word": "furora",
+   "id": "A0826",
+   "say": "foo-ROH-rah",
+   "meaning": "fury / raw rage",
+   "kind": "older",
+   "now": "ikarira"
+  },
+  {
+   "word": "furti",
+   "id": "A0971",
+   "say": "FOOR-tee",
+   "meaning": "steal",
+   "kind": "word"
+  },
+  {
+   "word": "galino",
+   "id": "A1032",
+   "say": "gah-LEE-noh",
+   "meaning": "chicken / hen",
+   "kind": "word"
+  },
+  {
+   "word": "gamba",
+   "id": "A0316",
+   "say": "GAHM-bah",
+   "meaning": "leg",
+   "kind": "word"
+  },
+  {
+   "word": "gana",
+   "id": "A0345",
+   "say": "GAH-nah",
+   "meaning": "win / earn",
+   "kind": "word"
+  },
+  {
+   "word": "gardi",
+   "id": "A0325",
+   "say": "GAHR-dee",
+   "meaning": "garden",
+   "kind": "older",
+   "now": "floratano"
+  },
+  {
+   "word": "gazeto",
+   "id": "A1068",
+   "say": "gah-ZEH-toh",
+   "meaning": "newspaper",
+   "kind": "word"
+  },
+  {
+   "word": "gelo",
+   "id": "A1008",
+   "say": "GHEH-loh",
+   "meaning": "ice",
+   "kind": "word"
+  },
+  {
+   "word": "gemelo",
+   "id": "A1077",
+   "say": "gheh-MEH-loh",
+   "meaning": "twin",
+   "kind": "word"
+  },
+  {
+   "word": "gida",
+   "id": "A0346",
+   "say": "GHEE-dah",
+   "meaning": "guide / lead",
+   "kind": "word"
+  },
+  {
+   "word": "gidari",
+   "say": "ghee-DAH-ree",
+   "meaning": "leader / guide",
+   "kind": "built",
+   "parts": [
+    "gida",
+    "ari"
+   ]
+  },
+  {
+   "word": "gidisto",
+   "id": "A1060",
+   "say": "ghee-DEES-toh",
+   "meaning": "leader / guide",
+   "kind": "older",
+   "now": "gidari"
+  },
+  {
+   "word": "goldo",
+   "id": "A1082",
+   "say": "GOHL-doh",
+   "meaning": "gold (metal)",
+   "kind": "word"
+  },
+  {
+   "word": "gotong",
+   "id": "A0464",
+   "say": "GOH-tohng",
+   "meaning": "mutual cooperation",
+   "kind": "word"
+  },
+  {
+   "word": "governo",
+   "id": "A1034",
+   "say": "goh-VEHR-noh",
+   "meaning": "government",
+   "kind": "word"
+  },
+  {
+   "word": "gramaro",
+   "id": "A0762",
+   "say": "grah-MAH-roh",
+   "meaning": "grammar system",
+   "kind": "word"
+  },
+  {
+   "word": "gramo",
+   "id": "A0244",
+   "say": "GRAH-moh",
+   "meaning": "gram",
+   "kind": "word"
+  },
+  {
+   "word": "granda",
+   "id": "A0066",
+   "say": "GRAHN-dah",
+   "meaning": "big / large",
+   "kind": "word"
+  },
+  {
+   "word": "grata",
+   "id": "A0425",
+   "say": "GRAH-tah",
+   "meaning": "grateful",
+   "kind": "word"
+  },
+  {
+   "word": "gratao",
+   "id": "A0044",
+   "say": "grah-TAH-oh",
+   "meaning": "thank you",
+   "kind": "word"
+  },
+  {
+   "word": "gravida",
+   "id": "A0963",
+   "say": "grah-VEE-dah",
+   "meaning": "pregnant",
+   "kind": "word"
+  },
+  {
+   "word": "gri",
+   "id": "A0524",
+   "say": "gree",
+   "meaning": "gray",
+   "kind": "word"
+  },
+  {
+   "word": "habita",
+   "id": "A1019",
+   "say": "hah-BEE-tah",
+   "meaning": "live / dwell",
+   "kind": "word"
+  },
+  {
+   "word": "hambre",
+   "id": "A0207",
+   "say": "HAHM-breh",
+   "meaning": "hungry / hunger",
+   "kind": "word"
+  },
+  {
+   "word": "han",
+   "id": "A0014",
+   "say": "hahn",
+   "meaning": "five",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "han-des",
+   "id": "A0578",
+   "say": "hahn dehs",
+   "meaning": "fifty",
+   "kind": "number"
+  },
+  {
+   "word": "hana",
+   "id": "A0484",
+   "say": "HAH-nah",
+   "meaning": "do / make / act",
+   "kind": "word"
+  },
+  {
+   "word": "hanini",
+   "id": "A1095",
+   "new": true,
+   "say": "hah-NEE-nee",
+   "meaning": "miss somebody",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "hapi",
+   "id": "A0029",
+   "say": "HAH-pee",
+   "meaning": "happy",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "he",
+   "id": "A0336",
+   "say": "heh",
+   "meaning": "hey / attention",
+   "kind": "word"
+  },
+  {
+   "word": "heksa",
+   "id": "A0015",
+   "say": "HEHK-sah",
+   "meaning": "six",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "heksa-des",
+   "id": "A0579",
+   "say": "HEHK-sah dehs",
+   "meaning": "sixty",
+   "kind": "number"
+  },
+  {
+   "word": "herba",
+   "id": "A0395",
+   "say": "HEHR-bah",
+   "meaning": "grass / herb",
+   "kind": "word"
+  },
+  {
+   "word": "hipnoso",
+   "id": "A0889",
+   "say": "heep-NOH-soh",
+   "meaning": "trance",
+   "kind": "word"
+  },
+  {
+   "word": "hiro",
+   "id": "A0594",
+   "say": "HEE-roh",
+   "meaning": "here",
+   "kind": "word"
+  },
+  {
+   "word": "hiverno",
+   "id": "A0163",
+   "say": "hee-VEHR-noh",
+   "meaning": "winter",
+   "kind": "word"
+  },
+  {
+   "word": "hm",
+   "id": "A0338",
+   "say": "hmm",
+   "meaning": "hmm / thinking",
+   "kind": "word"
+  },
+  {
+   "word": "hodi",
+   "id": "A0046",
+   "say": "HOH-dee",
+   "meaning": "today",
+   "kind": "word"
+  },
+  {
+   "word": "honesta",
+   "id": "A0342",
+   "say": "hoh-NEHS-tah",
+   "meaning": "honestly",
+   "kind": "word"
+  },
+  {
+   "word": "honta",
+   "id": "A0814",
+   "say": "HOHN-tah",
+   "meaning": "shame",
+   "kind": "word"
+  },
+  {
+   "word": "horaro",
+   "id": "A0862",
+   "say": "hoh-RAH-roh",
+   "meaning": "schedule / timetable",
+   "kind": "word"
+  },
+  {
+   "word": "horlojo",
+   "id": "A1029",
+   "say": "hohr-LOH-joh",
+   "meaning": "clock / watch",
+   "kind": "word"
+  },
+  {
+   "word": "horono",
+   "id": "A0108",
+   "say": "hoh-ROH-noh",
+   "meaning": "hour",
+   "kind": "word"
+  },
+  {
+   "word": "hospitalo",
+   "id": "A0952",
+   "say": "hohs-pee-TAH-loh",
+   "meaning": "hospital",
+   "kind": "older",
+   "now": "sanatano"
+  },
+  {
+   "word": "hotelo",
+   "id": "A0858",
+   "say": "hoh-TEH-loh",
+   "meaning": "hotel",
+   "kind": "word"
+  },
+  {
+   "word": "huga",
+   "id": "A0171",
+   "say": "HOO-gah",
+   "meaning": "cozy / warm togetherness",
+   "kind": "word",
+   "note": "In Bangladesh a rude word is one vowel away. We are looking for a Bengali speaker who can tell us how it sounds."
+  },
+  {
+   "word": "humi",
+   "id": "A0421",
+   "say": "HOO-mee",
+   "meaning": "humble",
+   "kind": "word"
+  },
+  {
+   "word": "humida",
+   "id": "A0509",
+   "say": "hoo-MEE-dah",
+   "meaning": "humid",
+   "kind": "older",
+   "now": "moda"
+  },
+  {
+   "word": "hundo",
+   "id": "A0386",
+   "say": "HOON-doh",
+   "meaning": "dog",
+   "kind": "word"
+  },
+  {
+   "word": "idea",
+   "id": "A0128",
+   "say": "ee-DEH-ah",
+   "meaning": "idea",
+   "kind": "word"
+  },
+  {
+   "word": "ikari",
+   "id": "A0032",
+   "was": "ira",
+   "say": "ee-KAH-ree",
+   "meaning": "angry",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "ikarira",
+   "say": "ee-kah-REE-rah",
+   "meaning": "angry (sustained) / furious",
+   "kind": "built",
+   "parts": [
+    "ikari",
+    "ra"
+   ]
+  },
+  {
+   "word": "ikigai",
+   "id": "A0412",
+   "say": "ee-kee-GAH-ee",
+   "meaning": "life purpose",
+   "kind": "word"
+  },
+  {
+   "word": "-imo",
+   "id": "A0071",
+   "say": "EE-moh",
+   "meaning": "first, second and so on: un-imo",
+   "kind": "ending"
+  },
+  {
+   "word": "importa",
+   "id": "A0746",
+   "say": "eem-POHR-tah",
+   "meaning": "important",
+   "kind": "word"
+  },
+  {
+   "word": "imposto",
+   "id": "A1040",
+   "say": "eem-POHS-toh",
+   "meaning": "tax",
+   "kind": "word"
+  },
+  {
+   "word": "imuta",
+   "id": "A0913",
+   "say": "ee-MOO-tah",
+   "meaning": "immutable / unchangeable",
+   "kind": "word"
+  },
+  {
+   "word": "infra",
+   "id": "A0593",
+   "say": "EEN-frah",
+   "meaning": "below / underneath",
+   "kind": "older",
+   "now": "sub"
+  },
+  {
+   "word": "ingawa",
+   "id": "A1088",
+   "new": true,
+   "say": "een-GAH-wah",
+   "meaning": "although",
+   "kind": "word"
+  },
+  {
+   "word": "inisa",
+   "id": "A0939",
+   "say": "ee-NEE-sah",
+   "meaning": "begin / start",
+   "kind": "word"
+  },
+  {
+   "word": "insekto",
+   "id": "A0387",
+   "say": "een-SEHK-toh",
+   "meaning": "insect / bug",
+   "kind": "word"
+  },
+  {
+   "word": "insenso",
+   "id": "A0881",
+   "say": "een-SEHN-soh",
+   "meaning": "incense",
+   "kind": "word"
+  },
+  {
+   "word": "inspira",
+   "id": "A0168",
+   "say": "een-SPEE-rah",
+   "meaning": "inspired",
+   "kind": "word"
+  },
+  {
+   "word": "instruo",
+   "id": "A0797",
+   "say": "een-STROO-oh",
+   "meaning": "instruction / system request (used when discussing what is sent to an AI)",
+   "kind": "word"
+  },
+  {
+   "word": "integra",
+   "id": "A0831",
+   "say": "een-TEH-grah",
+   "meaning": "integrate / integration",
+   "kind": "word"
+  },
+  {
+   "word": "inter",
+   "id": "A0710",
+   "say": "EEN-tehr",
+   "meaning": "between",
+   "kind": "word"
+  },
+  {
+   "word": "interfida",
+   "id": "A0846",
+   "say": "een-tehr-FEE-dah",
+   "meaning": "reciprocal trust",
+   "kind": "joined"
+  },
+  {
+   "word": "intertempe",
+   "id": "A0903",
+   "say": "een-tehr-TEHM-peh",
+   "meaning": "meanwhile",
+   "kind": "word"
+  },
+  {
+   "word": "intima",
+   "id": "A0840",
+   "say": "een-TEE-mah",
+   "meaning": "intimacy / intimate",
+   "kind": "word"
+  },
+  {
+   "word": "intrada",
+   "id": "A0987",
+   "say": "een-TRAH-dah",
+   "meaning": "entrance / way in",
+   "kind": "word"
+  },
+  {
+   "word": "intu",
+   "id": "A0256",
+   "say": "EEN-too",
+   "meaning": "I just feel it",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "inundo",
+   "id": "A0978",
+   "say": "ee-NOON-doh",
+   "meaning": "flood",
+   "kind": "word"
+  },
+  {
+   "word": "invita",
+   "id": "A0849",
+   "say": "een-VEE-tah",
+   "meaning": "invite / invitation",
+   "kind": "word"
+  },
+  {
+   "word": "invoka",
+   "id": "A0877",
+   "say": "een-VOH-kah",
+   "meaning": "invoke / invocation",
+   "kind": "word"
+  },
+  {
+   "word": "isla",
+   "id": "A0185",
+   "say": "EES-lah",
+   "meaning": "island",
+   "kind": "word"
+  },
+  {
+   "word": "ita",
+   "id": "A0065",
+   "say": "EE-tah",
+   "meaning": "that",
+   "kind": "word"
+  },
+  {
+   "word": "itali",
+   "id": "A0559",
+   "say": "ee-TAH-lee",
+   "meaning": "those (plural)",
+   "kind": "word"
+  },
+  {
+   "word": "iti",
+   "id": "A0064",
+   "say": "EE-tee",
+   "meaning": "this",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "itino",
+   "id": "A0560",
+   "say": "ee-TEE-noh",
+   "meaning": "these (plural)",
+   "kind": "word"
+  },
+  {
+   "word": "-iva",
+   "id": "A0070",
+   "say": "EE-vah",
+   "meaning": "done to: koka-iva, cooked",
+   "kind": "ending"
+  },
+  {
+   "word": "jetao",
+   "id": "A1021",
+   "say": "jeh-TAH-oh",
+   "meaning": "throw",
+   "kind": "word"
+  },
+  {
+   "word": "joka",
+   "id": "A0136",
+   "say": "JOH-kah",
+   "meaning": "joke / jest",
+   "kind": "word"
+  },
+  {
+   "word": "juga",
+   "id": "A0239",
+   "say": "JOO-gah",
+   "meaning": "play / game",
+   "kind": "word"
+  },
+  {
+   "word": "juisi",
+   "id": "A0650",
+   "say": "joo-EE-see",
+   "meaning": "juice",
+   "kind": "word"
+  },
+  {
+   "word": "justia",
+   "id": "A0515",
+   "say": "joos-TEE-ah",
+   "meaning": "justice",
+   "kind": "word"
+  },
+  {
+   "word": "justiatano",
+   "say": "joos-tee-ah-TAH-noh",
+   "meaning": "court (legal institution)",
+   "kind": "built",
+   "parts": [
+    "justia",
+    "tano"
+   ]
+  },
+  {
+   "word": "ka",
+   "id": "A0006",
+   "say": "kah",
+   "meaning": "question particle",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "kabesa",
+   "id": "A0641",
+   "say": "kah-BEH-sah",
+   "meaning": "head",
+   "kind": "word"
+  },
+  {
+   "word": "kafe",
+   "id": "A0615",
+   "say": "KAH-feh",
+   "meaning": "cafe",
+   "kind": "older",
+   "now": "kopitano"
+  },
+  {
+   "word": "kalma",
+   "id": "A0036",
+   "say": "KAHL-mah",
+   "meaning": "calm",
+   "kind": "word",
+   "week1Day": 6
+  },
+  {
+   "word": "kama",
+   "id": "A0327",
+   "say": "KAH-mah",
+   "meaning": "bed / bedroom",
+   "kind": "word"
+  },
+  {
+   "word": "kambio",
+   "id": "A0408",
+   "say": "kahm-BEE-oh",
+   "meaning": "change / transformation",
+   "kind": "word"
+  },
+  {
+   "word": "kamero",
+   "id": "A1066",
+   "say": "kah-MEH-roh",
+   "meaning": "camera",
+   "kind": "word"
+  },
+  {
+   "word": "kampo",
+   "id": "A0321",
+   "say": "KAHM-poh",
+   "meaning": "field / countryside",
+   "kind": "word"
+  },
+  {
+   "word": "kandela",
+   "id": "A0880",
+   "say": "kahn-DEH-lah",
+   "meaning": "candle",
+   "kind": "word"
+  },
+  {
+   "word": "kandida",
+   "id": "A0780",
+   "say": "kahn-DEE-dah",
+   "meaning": "candidate",
+   "kind": "word"
+  },
+  {
+   "word": "kanon",
+   "id": "A0760",
+   "say": "KAH-nohn",
+   "meaning": "canon / official source of the language",
+   "kind": "word"
+  },
+  {
+   "word": "kanonduba",
+   "id": "A0766",
+   "say": "kah-nohn-DOO-bah",
+   "meaning": "canon doubt / uncertain whether a word is canon",
+   "kind": "joined"
+  },
+  {
+   "word": "kansela",
+   "id": "A0156",
+   "say": "kahn-SEH-lah",
+   "meaning": "cancel",
+   "kind": "word"
+  },
+  {
+   "word": "kanta",
+   "id": "A0741",
+   "say": "KAHN-tah",
+   "meaning": "sing",
+   "kind": "word",
+   "week1Day": 5
+  },
+  {
+   "word": "kanto",
+   "id": "A0222",
+   "say": "KAHN-toh",
+   "meaning": "song (noun)",
+   "kind": "older",
+   "now": "kanta"
+  },
+  {
+   "word": "kanuni",
+   "id": "A1035",
+   "say": "kah-NOO-nee",
+   "meaning": "law / legal rule",
+   "kind": "word"
+  },
+  {
+   "word": "kapelo",
+   "id": "A0305",
+   "say": "kah-PEH-loh",
+   "meaning": "hair / fur",
+   "kind": "word"
+  },
+  {
+   "word": "karga",
+   "id": "A0159",
+   "say": "KAHR-gah",
+   "meaning": "charge / load",
+   "kind": "word"
+  },
+  {
+   "word": "kargador",
+   "id": "A0376",
+   "say": "kahr-GAH-dohr",
+   "meaning": "charger",
+   "kind": "word"
+  },
+  {
+   "word": "karni",
+   "id": "A0653",
+   "say": "KAHR-nee",
+   "meaning": "meat",
+   "kind": "word"
+  },
+  {
+   "word": "kasi",
+   "id": "A0103",
+   "say": "KAH-see",
+   "meaning": "almost",
+   "kind": "word"
+  },
+  {
+   "word": "katena",
+   "id": "A0911",
+   "say": "kah-TEH-nah",
+   "meaning": "chain / link into sequence",
+   "kind": "word"
+  },
+  {
+   "word": "kateno",
+   "id": "A0908",
+   "say": "kah-TEH-noh",
+   "meaning": "chain / linked sequence",
+   "kind": "older",
+   "now": "katena"
+  },
+  {
+   "word": "kati",
+   "id": "A0422",
+   "say": "KAH-tee",
+   "meaning": "sharp / keen / intense",
+   "kind": "word"
+  },
+  {
+   "word": "kauzo",
+   "id": "A1065",
+   "say": "kah-OO-zoh",
+   "meaning": "reason / cause",
+   "kind": "word"
+  },
+  {
+   "word": "kavalo",
+   "id": "A1030",
+   "say": "kah-VAH-loh",
+   "meaning": "horse",
+   "kind": "word"
+  },
+  {
+   "word": "kaverno",
+   "id": "A1073",
+   "say": "kah-VEHR-noh",
+   "meaning": "cave",
+   "kind": "word"
+  },
+  {
+   "word": "ke",
+   "id": "A0630",
+   "say": "keh",
+   "meaning": "that (connector / relative pronoun)",
+   "kind": "word"
+  },
+  {
+   "word": "kelka",
+   "id": "A1027",
+   "say": "KEHL-kah",
+   "meaning": "some (unspecified quantity)",
+   "kind": "word"
+  },
+  {
+   "word": "kemo",
+   "id": "A0083",
+   "say": "KEH-moh",
+   "meaning": "when (question)",
+   "kind": "word"
+  },
+  {
+   "word": "keno",
+   "id": "A0084",
+   "say": "KEH-noh",
+   "meaning": "why",
+   "kind": "word"
+  },
+  {
+   "word": "kesi",
+   "id": "A0347",
+   "say": "KEH-see",
+   "meaning": "stop / cease",
+   "kind": "word"
+  },
+  {
+   "word": "keso",
+   "id": "A0206",
+   "say": "KEH-soh",
+   "meaning": "cheese",
+   "kind": "word"
+  },
+  {
+   "word": "ketu",
+   "id": "A0082",
+   "say": "KEH-too",
+   "meaning": "where",
+   "kind": "word"
+  },
+  {
+   "word": "kilogramo",
+   "id": "A0243",
+   "say": "kee-loh-GRAH-moh",
+   "meaning": "kilogram",
+   "kind": "word"
+  },
+  {
+   "word": "kilometro",
+   "id": "A0242",
+   "say": "kee-loh-MEH-troh",
+   "meaning": "kilometer",
+   "kind": "word"
+  },
+  {
+   "word": "kina",
+   "id": "A0348",
+   "say": "KEE-nah",
+   "meaning": "move / stir",
+   "kind": "word"
+  },
+  {
+   "word": "kira",
+   "id": "A0133",
+   "say": "KEE-rah",
+   "meaning": "consciousness / living knowledge / awareness-field",
+   "kind": "word"
+  },
+  {
+   "word": "klara",
+   "id": "A0430",
+   "say": "KLAH-rah",
+   "meaning": "clear (emotionally)",
+   "kind": "word"
+  },
+  {
+   "word": "klarao",
+   "id": "A0442",
+   "say": "klah-RAH-oh",
+   "meaning": "clarity (noun)",
+   "kind": "older",
+   "now": "klarasa"
+  },
+  {
+   "word": "klarasa",
+   "say": "klah-RAH-sah",
+   "meaning": "clarity (noun)",
+   "kind": "built",
+   "parts": [
+    "klara",
+    "sa"
+   ]
+  },
+  {
+   "word": "klare",
+   "id": "A0901",
+   "say": "KLAH-reh",
+   "meaning": "clearly / plainly (adverb derived from klara)",
+   "kind": "older",
+   "now": "klara"
+  },
+  {
+   "word": "klarigo",
+   "id": "A0765",
+   "say": "klah-REE-goh",
+   "meaning": "explanation",
+   "kind": "older",
+   "now": "maklara"
+  },
+  {
+   "word": "klaro",
+   "id": "A0112",
+   "say": "KLAH-roh",
+   "meaning": "clearly / of course",
+   "kind": "older",
+   "now": "klara"
+  },
+  {
+   "word": "klefa",
+   "id": "A0998",
+   "say": "KLEH-fah",
+   "meaning": "key (for a physical lock)",
+   "kind": "word"
+  },
+  {
+   "word": "klereso",
+   "id": "A0926",
+   "say": "kleh-REH-soh",
+   "meaning": "clearance / explicit release",
+   "kind": "word"
+  },
+  {
+   "word": "kliento",
+   "id": "A0804",
+   "say": "klee-EHN-toh",
+   "meaning": "client",
+   "kind": "older",
+   "now": "komprari"
+  },
+  {
+   "word": "klika",
+   "id": "A0149",
+   "say": "KLEE-kah",
+   "meaning": "click",
+   "kind": "word"
+  },
+  {
+   "word": "klima",
+   "id": "A0675",
+   "say": "KLEE-mah",
+   "meaning": "climate / weather",
+   "kind": "word"
+  },
+  {
+   "word": "kliniko",
+   "id": "A0866",
+   "say": "klee-NEE-koh",
+   "meaning": "clinic",
+   "kind": "older",
+   "now": "sanatano"
+  },
+  {
+   "word": "klosa",
+   "id": "A0483",
+   "say": "KLOH-sah",
+   "meaning": "close / shut",
+   "kind": "word"
+  },
+  {
+   "word": "koka",
+   "id": "A0620",
+   "say": "KOH-kah",
+   "meaning": "cook",
+   "kind": "word",
+   "week1Day": 5
+  },
+  {
+   "word": "kokatano",
+   "say": "koh-kah-TAH-noh",
+   "meaning": "kitchen",
+   "kind": "built",
+   "parts": [
+    "koka",
+    "tano"
+   ]
+  },
+  {
+   "word": "koko",
+   "id": "A0191",
+   "say": "KOH-koh",
+   "meaning": "coconut",
+   "kind": "word"
+  },
+  {
+   "word": "kokoa",
+   "id": "A0293",
+   "say": "koh-KOH-ah",
+   "meaning": "cocoa / chocolate",
+   "kind": "word"
+  },
+  {
+   "word": "kolapsa",
+   "id": "A0834",
+   "say": "koh-LAHP-sah",
+   "meaning": "collapse / shutdown response",
+   "kind": "word"
+  },
+  {
+   "word": "kolego",
+   "id": "A1049",
+   "say": "koh-LEH-goh",
+   "meaning": "colleague",
+   "kind": "word"
+  },
+  {
+   "word": "kolori",
+   "id": "A0522",
+   "say": "koh-LOH-ree",
+   "meaning": "color (general)",
+   "kind": "word"
+  },
+  {
+   "word": "koma",
+   "id": "A0292",
+   "say": "KOH-mah",
+   "meaning": "like / as",
+   "kind": "word"
+  },
+  {
+   "word": "komika",
+   "id": "A1092",
+   "new": true,
+   "say": "koh-MEE-kah",
+   "meaning": "funny",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "komo",
+   "id": "A0085",
+   "say": "KOH-moh",
+   "meaning": "how",
+   "kind": "word"
+  },
+  {
+   "word": "kompato",
+   "id": "A0837",
+   "say": "kohm-PAH-toh",
+   "meaning": "compassion",
+   "kind": "word"
+  },
+  {
+   "word": "kompla",
+   "id": "A0264",
+   "say": "KOHM-plah",
+   "meaning": "complex",
+   "kind": "older",
+   "now": "nosimpla"
+  },
+  {
+   "word": "kompra",
+   "id": "A0942",
+   "say": "KOHM-prah",
+   "meaning": "buy",
+   "kind": "word"
+  },
+  {
+   "word": "komprari",
+   "say": "kohm-PRAH-ree",
+   "meaning": "client",
+   "kind": "built",
+   "parts": [
+    "kompra",
+    "ari"
+   ]
+  },
+  {
+   "word": "kompratano",
+   "say": "kohm-prah-TAH-noh",
+   "meaning": "market / store",
+   "kind": "built",
+   "parts": [
+    "kompra",
+    "tano"
+   ]
+  },
+  {
+   "word": "komprende",
+   "id": "A0935",
+   "say": "kohm-PREHN-deh",
+   "meaning": "understand",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "komunita",
+   "id": "A0736",
+   "say": "koh-moo-NEE-tah",
+   "meaning": "community",
+   "kind": "word"
+  },
+  {
+   "word": "kon",
+   "id": "A0711",
+   "say": "kohn",
+   "meaning": "with",
+   "kind": "word"
+  },
+  {
+   "word": "kondisio",
+   "id": "A0756",
+   "say": "kohn-dee-SEE-oh",
+   "meaning": "condition",
+   "kind": "word"
+  },
+  {
+   "word": "konduka",
+   "id": "A0994",
+   "say": "kohn-DOO-kah",
+   "meaning": "drive a vehicle",
+   "kind": "word"
+  },
+  {
+   "word": "konekta",
+   "id": "A0265",
+   "say": "koh-NEHK-tah",
+   "meaning": "connected",
+   "kind": "word"
+  },
+  {
+   "word": "konfida",
+   "id": "A0142",
+   "say": "kohn-FEE-dah",
+   "meaning": "confide / trust",
+   "kind": "word"
+  },
+  {
+   "word": "konfidenso",
+   "id": "A0848",
+   "say": "kohn-fee-DEHN-soh",
+   "meaning": "confidentiality",
+   "kind": "word"
+  },
+  {
+   "word": "konfido",
+   "id": "A0916",
+   "say": "kohn-FEE-doh",
+   "meaning": "confidence / confidence score",
+   "kind": "word"
+  },
+  {
+   "word": "konfirma",
+   "id": "A0233",
+   "say": "kohn-FEER-mah",
+   "meaning": "confirm",
+   "kind": "older",
+   "now": "masuro"
+  },
+  {
+   "word": "konflikto",
+   "id": "A0843",
+   "say": "kohn-FLEEK-toh",
+   "meaning": "conflict",
+   "kind": "word"
+  },
+  {
+   "word": "konfu",
+   "id": "A0431",
+   "say": "KOHN-foo",
+   "meaning": "confused",
+   "kind": "word"
+  },
+  {
+   "word": "konklusio",
+   "id": "A0250",
+   "say": "kohn-kloo-SEE-oh",
+   "meaning": "in conclusion",
+   "kind": "word"
+  },
+  {
+   "word": "konosia",
+   "id": "A0228",
+   "say": "koh-noh-SEE-ah",
+   "meaning": "knowledge (facts / stored knowledge)",
+   "kind": "older",
+   "now": "sabe"
+  },
+  {
+   "word": "konsekra",
+   "id": "A0876",
+   "say": "kohn-SEH-krah",
+   "meaning": "consecrate / make sacred",
+   "kind": "word"
+  },
+  {
+   "word": "konsensa",
+   "id": "A0745",
+   "say": "kohn-SEHN-sah",
+   "meaning": "consensus / shared agreement (not consciousness)",
+   "kind": "word"
+  },
+  {
+   "word": "konsento",
+   "id": "A0838",
+   "say": "kohn-SEHN-toh",
+   "meaning": "consent",
+   "kind": "word"
+  },
+  {
+   "word": "konsilio",
+   "id": "A0784",
+   "say": "kohn-see-LEE-oh",
+   "meaning": "council",
+   "kind": "word"
+  },
+  {
+   "word": "konsono",
+   "id": "A0772",
+   "say": "kohn-SOH-noh",
+   "meaning": "consonant",
+   "kind": "word"
+  },
+  {
+   "word": "konstrui",
+   "id": "A0712",
+   "say": "kohn-STROO-ee",
+   "meaning": "build",
+   "kind": "word"
+  },
+  {
+   "word": "konta",
+   "id": "A0485",
+   "say": "KOHN-tah",
+   "meaning": "count / tell",
+   "kind": "word"
+  },
+  {
+   "word": "kontanto",
+   "id": "A1005",
+   "say": "kohn-TAHN-toh",
+   "meaning": "cash",
+   "kind": "word"
+  },
+  {
+   "word": "kontenta",
+   "id": "A0690",
+   "say": "kohn-TEHN-tah",
+   "meaning": "content / satisfied",
+   "kind": "word"
+  },
+  {
+   "word": "konto",
+   "id": "A0158",
+   "say": "KOHN-toh",
+   "meaning": "account",
+   "kind": "word"
+  },
+  {
+   "word": "kontra",
+   "id": "A0192",
+   "say": "KOHN-trah",
+   "meaning": "against",
+   "kind": "word"
+  },
+  {
+   "word": "kontrato",
+   "id": "A0154",
+   "say": "kohn-TRAH-toh",
+   "meaning": "contract",
+   "kind": "word"
+  },
+  {
+   "word": "kontrolo",
+   "id": "A0809",
+   "say": "kohn-TROH-loh",
+   "meaning": "system control / settings toggle (UI/tech surface only, NOT control of a person)",
+   "kind": "word"
+  },
+  {
+   "word": "konviva",
+   "id": "A0349",
+   "say": "kohn-VEE-vah",
+   "meaning": "know by lived experience",
+   "kind": "word"
+  },
+  {
+   "word": "kopi",
+   "id": "A0648",
+   "say": "KOH-pee",
+   "meaning": "coffee",
+   "kind": "word"
+  },
+  {
+   "word": "kopitano",
+   "say": "koh-pee-TAH-noh",
+   "meaning": "cafe",
+   "kind": "built",
+   "parts": [
+    "kopi",
+    "tano"
+   ]
+  },
+  {
+   "word": "kora",
+   "id": "A0642",
+   "say": "KOH-rah",
+   "meaning": "heart",
+   "kind": "word"
+  },
+  {
+   "word": "korali",
+   "id": "A0184",
+   "say": "koh-RAH-lee",
+   "meaning": "coral",
+   "kind": "word"
+  },
+  {
+   "word": "kori",
+   "id": "A0169",
+   "say": "KOH-ree",
+   "meaning": "kind",
+   "kind": "word",
+   "meantInVersion20": "courageous / brave-hearted"
+  },
+  {
+   "word": "korigo",
+   "id": "A0767",
+   "say": "koh-REE-goh",
+   "meaning": "I was wrong, a correction",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "korpo",
+   "id": "A0640",
+   "say": "KOHR-poh",
+   "meaning": "body",
+   "kind": "word"
+  },
+  {
+   "word": "kortea",
+   "id": "A0363",
+   "say": "kohr-TEH-ah",
+   "meaning": "cut / slice",
+   "kind": "word"
+  },
+  {
+   "word": "korvo",
+   "id": "A0391",
+   "say": "KOHR-voh",
+   "meaning": "crow / raven",
+   "kind": "word"
+  },
+  {
+   "word": "kosa",
+   "id": "A0081",
+   "say": "KOH-sah",
+   "meaning": "what",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "kosina",
+   "id": "A0328",
+   "say": "koh-SEE-nah",
+   "meaning": "kitchen",
+   "kind": "older",
+   "now": "kokatano"
+  },
+  {
+   "word": "kosta",
+   "id": "A0507",
+   "say": "KOHS-tah",
+   "meaning": "coast / shore",
+   "kind": "word"
+  },
+  {
+   "word": "kovrado",
+   "id": "A0922",
+   "say": "kohv-RAH-doh",
+   "meaning": "coverage / how much was covered",
+   "kind": "word"
+  },
+  {
+   "word": "kreati",
+   "id": "A0170",
+   "say": "kreh-AH-tee",
+   "meaning": "creative",
+   "kind": "word"
+  },
+  {
+   "word": "kreda",
+   "id": "A0121",
+   "say": "KREH-dah",
+   "meaning": "believe",
+   "kind": "word"
+  },
+  {
+   "word": "kredo",
+   "id": "A0726",
+   "say": "KREH-doh",
+   "meaning": "belief",
+   "kind": "older",
+   "now": "kreda"
+  },
+  {
+   "word": "kresa",
+   "id": "A0714",
+   "say": "KREH-sah",
+   "meaning": "grow",
+   "kind": "word"
+  },
+  {
+   "word": "kresao",
+   "id": "A0415",
+   "say": "kreh-SAH-oh",
+   "meaning": "growth",
+   "kind": "older",
+   "now": "kresa"
+  },
+  {
+   "word": "kruda",
+   "id": "A0546",
+   "say": "KROO-dah",
+   "meaning": "raw / unrefined / crude",
+   "kind": "word"
+  },
+  {
+   "word": "kuarta",
+   "id": "A0566",
+   "say": "koo-AHR-tah",
+   "meaning": "quarter / fourth",
+   "kind": "word"
+  },
+  {
+   "word": "kuatro",
+   "id": "A0013",
+   "say": "koo-AH-troh",
+   "meaning": "four",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "kuatro-des",
+   "id": "A0577",
+   "say": "koo-AH-troh dehs",
+   "meaning": "forty",
+   "kind": "number"
+  },
+  {
+   "word": "kuelo",
+   "id": "A0314",
+   "say": "koo-EH-loh",
+   "meaning": "neck",
+   "kind": "word"
+  },
+  {
+   "word": "kuidao",
+   "id": "A0693",
+   "say": "koo-ee-DAH-oh",
+   "meaning": "care / caring",
+   "kind": "word"
+  },
+  {
+   "word": "kulpa",
+   "id": "A0815",
+   "say": "KOOL-pah",
+   "meaning": "guilt / guilty",
+   "kind": "word"
+  },
+  {
+   "word": "kultura",
+   "id": "A0462",
+   "say": "kool-TOO-rah",
+   "meaning": "culture",
+   "kind": "word"
+  },
+  {
+   "word": "kuniklo",
+   "id": "A1078",
+   "say": "koo-NEE-kloh",
+   "meaning": "rabbit",
+   "kind": "word"
+  },
+  {
+   "word": "kunparla",
+   "id": "A0842",
+   "say": "koon-PAHR-lah",
+   "meaning": "negotiate / talk it through together",
+   "kind": "joined"
+  },
+  {
+   "word": "kunvoto",
+   "id": "A0783",
+   "say": "koon-VOH-toh",
+   "meaning": "community vote / collective vote",
+   "kind": "word"
+  },
+  {
+   "word": "kuraji",
+   "id": "A0724",
+   "say": "koo-RAH-jee",
+   "meaning": "courage",
+   "kind": "older",
+   "now": "branisa"
+  },
+  {
+   "word": "kuri",
+   "id": "A0680",
+   "say": "KOO-ree",
+   "meaning": "run",
+   "kind": "word"
+  },
+  {
+   "word": "kurita",
+   "id": "A0182",
+   "say": "koo-REE-tah",
+   "meaning": "cure / healing",
+   "kind": "older",
+   "now": "orisana"
+  },
+  {
+   "word": "kurta",
+   "id": "A0400",
+   "say": "KOOR-tah",
+   "meaning": "short (length)",
+   "kind": "word"
+  },
+  {
+   "word": "kutime",
+   "id": "A0899",
+   "say": "koo-TEE-meh",
+   "meaning": "usually",
+   "kind": "word"
+  },
+  {
+   "word": "kvadrato",
+   "id": "A1069",
+   "say": "kvah-DRAH-toh",
+   "meaning": "square (shape)",
+   "kind": "word"
+  },
+  {
+   "word": "kvitanso",
+   "id": "A1041",
+   "say": "kvee-TAHN-soh",
+   "meaning": "receipt (proof of payment)",
+   "kind": "word"
+  },
+  {
+   "word": "kwando",
+   "id": "A0087",
+   "say": "KWAHN-doh",
+   "meaning": "when (conjunction)",
+   "kind": "word"
+  },
+  {
+   "word": "kwanto",
+   "id": "A0086",
+   "say": "KWAHN-toh",
+   "meaning": "how much / how many",
+   "kind": "word"
+  },
+  {
+   "word": "laborari",
+   "say": "lah-boh-RAH-ree",
+   "meaning": "worker",
+   "kind": "built",
+   "parts": [
+    "labori",
+    "ari"
+   ]
+  },
+  {
+   "word": "labori",
+   "id": "A1007",
+   "say": "lah-BOH-ree",
+   "meaning": "work (activity) / job",
+   "kind": "word"
+  },
+  {
+   "word": "laborina",
+   "id": "A0531",
+   "say": "lah-boh-REE-nah",
+   "meaning": "workday",
+   "kind": "word"
+  },
+  {
+   "word": "laboristo",
+   "id": "A1039",
+   "say": "lah-boh-REES-toh",
+   "meaning": "worker",
+   "kind": "older",
+   "now": "laborari"
+  },
+  {
+   "word": "laboritano",
+   "say": "lah-boh-ree-TAH-noh",
+   "meaning": "office",
+   "kind": "built",
+   "parts": [
+    "labori",
+    "tano"
+   ]
+  },
+  {
+   "word": "laka",
+   "id": "A0354",
+   "say": "LAH-kah",
+   "meaning": "cry / weep",
+   "kind": "word"
+  },
+  {
+   "word": "lako",
+   "id": "A0397",
+   "say": "LAH-koh",
+   "meaning": "lake",
+   "kind": "word"
+  },
+  {
+   "word": "lakto",
+   "id": "A0651",
+   "say": "LAHK-toh",
+   "meaning": "milk",
+   "kind": "word"
+  },
+  {
+   "word": "lamenta",
+   "id": "A0827",
+   "say": "lah-MEHN-tah",
+   "meaning": "lament / mourning",
+   "kind": "word"
+  },
+  {
+   "word": "lampada",
+   "id": "A1000",
+   "say": "lahm-PAH-dah",
+   "meaning": "lamp",
+   "kind": "word"
+  },
+  {
+   "word": "lando",
+   "id": "A0988",
+   "say": "LAHN-doh",
+   "meaning": "country (territory)",
+   "kind": "word"
+  },
+  {
+   "word": "lani",
+   "id": "A0094",
+   "say": "LAH-nee",
+   "meaning": "soar / ascend",
+   "kind": "word"
+  },
+  {
+   "word": "larga",
+   "id": "A0401",
+   "say": "LAHR-gah",
+   "meaning": "wide / broad",
+   "kind": "word"
+  },
+  {
+   "word": "lasa",
+   "id": "A0033",
+   "say": "LAH-sah",
+   "meaning": "tired",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "lava",
+   "id": "A0619",
+   "say": "LAH-vah",
+   "meaning": "wash",
+   "kind": "word"
+  },
+  {
+   "word": "lavatano",
+   "say": "lah-vah-TAH-noh",
+   "meaning": "bathroom",
+   "kind": "built",
+   "parts": [
+    "lava",
+    "tano"
+   ]
+  },
+  {
+   "word": "legi",
+   "id": "A0622",
+   "say": "LEH-ghee",
+   "meaning": "read",
+   "kind": "word",
+   "week1Day": 6
+  },
+  {
+   "word": "legu",
+   "id": "A0299",
+   "say": "LEH-goo",
+   "meaning": "vegetables",
+   "kind": "word"
+  },
+  {
+   "word": "leksiko",
+   "id": "A0761",
+   "say": "lehk-SEE-koh",
+   "meaning": "lexicon / vocabulary set",
+   "kind": "word"
+  },
+  {
+   "word": "lenta",
+   "id": "A0167",
+   "say": "LEHN-tah",
+   "meaning": "slow",
+   "kind": "word"
+  },
+  {
+   "word": "lerari",
+   "say": "leh-RAH-ree",
+   "meaning": "learner / student",
+   "kind": "built",
+   "parts": [
+    "lero",
+    "ari"
+   ]
+  },
+  {
+   "word": "leristo",
+   "id": "A0934",
+   "say": "leh-REES-toh",
+   "meaning": "learner / student",
+   "kind": "older",
+   "now": "lerari"
+  },
+  {
+   "word": "lero",
+   "id": "A0350",
+   "say": "LEH-roh",
+   "meaning": "learn / study",
+   "kind": "word",
+   "week1Day": 5
+  },
+  {
+   "word": "lerotano",
+   "id": "A0320",
+   "say": "leh-roh-TAH-noh",
+   "meaning": "school / learning place",
+   "kind": "built",
+   "parts": [
+    "lero",
+    "tano"
+   ]
+  },
+  {
+   "word": "lesiona",
+   "id": "A0955",
+   "say": "leh-see-OH-nah",
+   "meaning": "physical wound / injury",
+   "kind": "word"
+  },
+  {
+   "word": "lesono",
+   "id": "A0764",
+   "say": "leh-SOH-noh",
+   "meaning": "lesson / learning unit",
+   "kind": "word"
+  },
+  {
+   "word": "letera",
+   "id": "A0732",
+   "say": "leh-TEH-rah",
+   "meaning": "letter",
+   "kind": "word"
+  },
+  {
+   "word": "levi",
+   "id": "A0269",
+   "say": "LEH-vee",
+   "meaning": "light (weight)",
+   "kind": "older",
+   "now": "nopesada"
+  },
+  {
+   "word": "-li",
+   "id": "A0744",
+   "say": "lee",
+   "meaning": "more than one, on six words only",
+   "kind": "ending"
+  },
+  {
+   "word": "libra",
+   "id": "A0723",
+   "say": "LEE-brah",
+   "meaning": "freedom",
+   "kind": "older",
+   "now": "libresa"
+  },
+  {
+   "word": "libre",
+   "id": "A0692",
+   "say": "LEE-breh",
+   "meaning": "free",
+   "kind": "word"
+  },
+  {
+   "word": "libresa",
+   "say": "lee-BREH-sah",
+   "meaning": "freedom",
+   "kind": "built",
+   "parts": [
+    "libre",
+    "sa"
+   ]
+  },
+  {
+   "word": "libro",
+   "id": "A0731",
+   "say": "LEE-broh",
+   "meaning": "book",
+   "kind": "word",
+   "week1Day": 5
+  },
+  {
+   "word": "limina",
+   "id": "A0839",
+   "say": "lee-MEE-nah",
+   "meaning": "boundary / limit",
+   "kind": "word"
+  },
+  {
+   "word": "limo",
+   "id": "A0917",
+   "say": "LEE-moh",
+   "meaning": "limit / boundary",
+   "kind": "older",
+   "now": "limina"
+  },
+  {
+   "word": "limono",
+   "id": "A1076",
+   "say": "lee-MOH-noh",
+   "meaning": "lemon",
+   "kind": "word"
+  },
+  {
+   "word": "limpa",
+   "id": "A0432",
+   "say": "LEEM-pah",
+   "meaning": "clean / pure",
+   "kind": "word"
+  },
+  {
+   "word": "lingwa",
+   "id": "A0730",
+   "say": "LEEN-gwah",
+   "meaning": "language",
+   "kind": "word"
+  },
+  {
+   "word": "linio",
+   "id": "A1071",
+   "say": "lee-NEE-oh",
+   "meaning": "line (geometric)",
+   "kind": "word"
+  },
+  {
+   "word": "linka",
+   "id": "A0378",
+   "say": "LEEN-kah",
+   "meaning": "link / URL",
+   "kind": "word"
+  },
+  {
+   "word": "lipa",
+   "id": "A0125",
+   "say": "LEE-pah",
+   "meaning": "pay",
+   "kind": "word"
+  },
+  {
+   "word": "lisana",
+   "id": "A0315",
+   "say": "lee-SAH-nah",
+   "meaning": "tongue",
+   "kind": "word"
+  },
+  {
+   "word": "lisenso",
+   "id": "A0871",
+   "say": "lee-SEHN-soh",
+   "meaning": "license / permit",
+   "kind": "older",
+   "now": "permisa"
+  },
+  {
+   "word": "litro",
+   "id": "A0245",
+   "say": "LEE-troh",
+   "meaning": "liter",
+   "kind": "word"
+  },
+  {
+   "word": "logio",
+   "id": "A0909",
+   "say": "loh-GHEE-oh",
+   "meaning": "log / append-only log",
+   "kind": "word"
+  },
+  {
+   "word": "lokala",
+   "id": "A0813",
+   "say": "loh-KAH-lah",
+   "meaning": "local / on-device",
+   "kind": "word"
+  },
+  {
+   "word": "lomi",
+   "id": "A0355",
+   "say": "LOH-mee",
+   "meaning": "massage / knead",
+   "kind": "word"
+  },
+  {
+   "word": "longa",
+   "id": "A0403",
+   "say": "LOHN-gah",
+   "meaning": "long",
+   "kind": "word"
+  },
+  {
+   "word": "longo",
+   "id": "A0447",
+   "say": "LOHN-goh",
+   "meaning": "long (duration)",
+   "kind": "older",
+   "now": "longa"
+  },
+  {
+   "word": "lonta",
+   "id": "A0193",
+   "say": "LOHN-tah",
+   "meaning": "far from",
+   "kind": "word"
+  },
+  {
+   "word": "loto",
+   "id": "A0189",
+   "say": "LOH-toh",
+   "meaning": "lotus",
+   "kind": "word"
+  },
+  {
+   "word": "luma",
+   "id": "A0277",
+   "say": "LOO-mah",
+   "meaning": "partner / companion",
+   "kind": "word"
+  },
+  {
+   "word": "lumo",
+   "id": "A0928",
+   "say": "LOO-moh",
+   "meaning": "light / luminance",
+   "kind": "word"
+  },
+  {
+   "word": "luna",
+   "id": "A0634",
+   "say": "LOO-nah",
+   "meaning": "moon",
+   "kind": "word"
+  },
+  {
+   "word": "ma",
+   "id": "A0759",
+   "say": "mah",
+   "meaning": "unite / joining principle",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "maizo",
+   "id": "A1045",
+   "say": "mah-EE-zoh",
+   "meaning": "corn / maize",
+   "kind": "word"
+  },
+  {
+   "word": "makarona",
+   "id": "A0294",
+   "say": "mah-kah-ROH-nah",
+   "meaning": "noodles",
+   "kind": "word"
+  },
+  {
+   "word": "makino",
+   "id": "A1063",
+   "say": "mah-KEE-noh",
+   "meaning": "machine",
+   "kind": "word"
+  },
+  {
+   "word": "maklara",
+   "say": "mah-KLAH-rah",
+   "meaning": "explanation",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "klara"
+   ]
+  },
+  {
+   "word": "maks",
+   "id": "A0097",
+   "say": "mahks",
+   "meaning": "most / -est",
+   "kind": "word"
+  },
+  {
+   "word": "mala",
+   "id": "A0465",
+   "say": "MAH-lah",
+   "meaning": "evil / wicked",
+   "kind": "older",
+   "now": "malura"
+  },
+  {
+   "word": "malerari",
+   "say": "mah-leh-RAH-ree",
+   "meaning": "teacher",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "lero",
+    "ari"
+   ]
+  },
+  {
+   "word": "malero",
+   "say": "mah-LEH-roh",
+   "meaning": "teach",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "lero"
+   ]
+  },
+  {
+   "word": "malibre",
+   "say": "mah-LEE-breh",
+   "meaning": "release / unwind / resolve",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "libre"
+   ]
+  },
+  {
+   "word": "malimpa",
+   "say": "mah-LEEM-pah",
+   "meaning": "purify / cleanse",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "limpa"
+   ]
+  },
+  {
+   "word": "malu",
+   "id": "A0215",
+   "say": "MAH-loo",
+   "meaning": "bad / evil",
+   "kind": "word"
+  },
+  {
+   "word": "malura",
+   "say": "mah-LOO-rah",
+   "meaning": "evil / wicked",
+   "kind": "built",
+   "parts": [
+    "malu",
+    "ra"
+   ]
+  },
+  {
+   "word": "mama",
+   "id": "A0666",
+   "say": "MAH-mah",
+   "meaning": "mother",
+   "kind": "word"
+  },
+  {
+   "word": "manea",
+   "id": "A0937",
+   "say": "mah-NEH-ah",
+   "meaning": "stay / remain",
+   "kind": "word"
+  },
+  {
+   "word": "mango",
+   "id": "A0302",
+   "say": "MAHN-goh",
+   "meaning": "mango",
+   "kind": "word"
+  },
+  {
+   "word": "manja",
+   "id": "A0200",
+   "say": "MAHN-jah",
+   "meaning": "food / nourishment",
+   "kind": "older",
+   "now": "tabera"
+  },
+  {
+   "word": "manka",
+   "id": "A0907",
+   "say": "MAHN-kah",
+   "meaning": "missing / absent",
+   "kind": "word"
+  },
+  {
+   "word": "mano",
+   "id": "A0643",
+   "say": "MAH-noh",
+   "meaning": "hand",
+   "kind": "word"
+  },
+  {
+   "word": "mansigno",
+   "id": "A0890",
+   "say": "mahn-SEEG-noh",
+   "meaning": "hand sign / ritual gesture",
+   "kind": "joined"
+  },
+  {
+   "word": "mantega",
+   "id": "A0301",
+   "say": "mahn-TEH-gah",
+   "meaning": "butter",
+   "kind": "word"
+  },
+  {
+   "word": "maparo",
+   "id": "A0860",
+   "say": "mah-PAH-roh",
+   "meaning": "map / map set",
+   "kind": "word"
+  },
+  {
+   "word": "mara",
+   "id": "A0637",
+   "say": "MAH-rah",
+   "meaning": "sea / ocean",
+   "kind": "word"
+  },
+  {
+   "word": "maripi",
+   "id": "A0187",
+   "say": "mah-REE-pee",
+   "meaning": "butterfly",
+   "kind": "word"
+  },
+  {
+   "word": "marito",
+   "id": "A0670",
+   "say": "mah-REE-toh",
+   "meaning": "husband",
+   "kind": "word"
+  },
+  {
+   "word": "masanari",
+   "say": "mah-sah-NAH-ree",
+   "meaning": "doctor (medical practitioner)",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "sana",
+    "ari"
+   ]
+  },
+  {
+   "word": "masekura",
+   "say": "mah-seh-KOO-rah",
+   "meaning": "protect",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "sekura"
+   ]
+  },
+  {
+   "word": "masuro",
+   "say": "mah-SOO-roh",
+   "meaning": "confirm",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "suro"
+   ]
+  },
+  {
+   "word": "matina",
+   "id": "A0048",
+   "say": "mah-TEE-nah",
+   "meaning": "morning",
+   "kind": "word"
+  },
+  {
+   "word": "mavela",
+   "say": "mah-VEH-lah",
+   "meaning": "show",
+   "kind": "built",
+   "parts": [
+    "ma",
+    "vela"
+   ]
+  },
+  {
+   "word": "medi",
+   "id": "A0565",
+   "say": "MEH-dee",
+   "meaning": "half",
+   "kind": "word"
+  },
+  {
+   "word": "mediao",
+   "id": "A0600",
+   "say": "meh-dee-AH-oh",
+   "meaning": "media",
+   "kind": "word"
+  },
+  {
+   "word": "medidina",
+   "id": "A0532",
+   "say": "meh-dee-DEE-nah",
+   "meaning": "midday / noon",
+   "kind": "joined"
+  },
+  {
+   "word": "medika",
+   "id": "A0176",
+   "say": "meh-DEE-kah",
+   "meaning": "medicine / medical",
+   "kind": "word"
+  },
+  {
+   "word": "medikatano",
+   "say": "meh-dee-kah-TAH-noh",
+   "meaning": "pharmacy",
+   "kind": "built",
+   "parts": [
+    "medika",
+    "tano"
+   ]
+  },
+  {
+   "word": "medita",
+   "id": "A0361",
+   "say": "meh-DEE-tah",
+   "meaning": "meditate",
+   "kind": "word"
+  },
+  {
+   "word": "memo",
+   "id": "A0135",
+   "say": "MEH-moh",
+   "meaning": "memory",
+   "kind": "word"
+  },
+  {
+   "word": "memoria",
+   "id": "A0754",
+   "say": "meh-moh-REE-ah",
+   "meaning": "memory / stored memory",
+   "kind": "older",
+   "now": "memo"
+  },
+  {
+   "word": "mensa",
+   "id": "A0106",
+   "say": "MEHN-sah",
+   "meaning": "month",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "mensa-des",
+   "id": "A0543",
+   "say": "MEHN-sah dehs",
+   "meaning": "October",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-des-du",
+   "id": "A0545",
+   "say": "MEHN-sah dehs doo",
+   "meaning": "December",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-des-un",
+   "id": "A0544",
+   "say": "MEHN-sah dehs oon",
+   "meaning": "November",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-du",
+   "id": "A0535",
+   "say": "MEHN-sah doo",
+   "meaning": "February",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-han",
+   "id": "A0538",
+   "say": "MEHN-sah hahn",
+   "meaning": "May",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-heksa",
+   "id": "A0539",
+   "say": "MEHN-sah HEHK-sah",
+   "meaning": "June",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-kuatro",
+   "id": "A0537",
+   "say": "MEHN-sah koo-AH-troh",
+   "meaning": "April",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-seti",
+   "id": "A0540",
+   "say": "MEHN-sah SEH-tee",
+   "meaning": "July",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-soka",
+   "id": "A0541",
+   "say": "MEHN-sah SOH-kah",
+   "meaning": "August",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-suna",
+   "id": "A0542",
+   "say": "MEHN-sah SOO-nah",
+   "meaning": "September",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-tri",
+   "id": "A0536",
+   "say": "MEHN-sah tree",
+   "meaning": "March",
+   "kind": "number"
+  },
+  {
+   "word": "mensa-un",
+   "id": "A0534",
+   "say": "MEHN-sah oon",
+   "meaning": "January",
+   "kind": "number"
+  },
+  {
+   "word": "menta",
+   "id": "A0519",
+   "say": "MEHN-tah",
+   "meaning": "chin",
+   "kind": "word"
+  },
+  {
+   "word": "mente",
+   "id": "A0409",
+   "say": "MEHN-teh",
+   "meaning": "mind / intellect",
+   "kind": "word"
+  },
+  {
+   "word": "merkato",
+   "id": "A0612",
+   "say": "mehr-KAH-toh",
+   "meaning": "market / store",
+   "kind": "older",
+   "now": "kompratano"
+  },
+  {
+   "word": "mesaja",
+   "id": "A0733",
+   "say": "meh-SAH-jah",
+   "meaning": "message",
+   "kind": "word"
+  },
+  {
+   "word": "metalo",
+   "id": "A1083",
+   "say": "meh-TAH-loh",
+   "meaning": "metal",
+   "kind": "word"
+  },
+  {
+   "word": "metro",
+   "id": "A0240",
+   "say": "MEH-troh",
+   "meaning": "meter",
+   "kind": "word"
+  },
+  {
+   "word": "mi",
+   "id": "A0001",
+   "say": "mee",
+   "meaning": "I / me",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "mianzi",
+   "id": "A0143",
+   "say": "mee-AHN-zee",
+   "meaning": "face / dignity",
+   "kind": "word"
+  },
+  {
+   "word": "miela",
+   "id": "A0201",
+   "say": "mee-EH-lah",
+   "meaning": "honey",
+   "kind": "word"
+  },
+  {
+   "word": "mikro",
+   "id": "A0067",
+   "say": "MEE-kroh",
+   "meaning": "small / little",
+   "kind": "word"
+  },
+  {
+   "word": "miksa",
+   "id": "A0356",
+   "say": "MEEK-sah",
+   "meaning": "mix / blend",
+   "kind": "word"
+  },
+  {
+   "word": "mila",
+   "id": "A0568",
+   "say": "MEE-lah",
+   "meaning": "thousand",
+   "kind": "word"
+  },
+  {
+   "word": "mili",
+   "id": "A0021",
+   "say": "MEE-lee",
+   "meaning": "we, without you",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "milona",
+   "id": "A0569",
+   "say": "mee-LOH-nah",
+   "meaning": "million",
+   "kind": "word"
+  },
+  {
+   "word": "min",
+   "id": "A0098",
+   "say": "meen",
+   "meaning": "less",
+   "kind": "word"
+  },
+  {
+   "word": "minim",
+   "id": "A0099",
+   "say": "MEE-neem",
+   "meaning": "least",
+   "kind": "word"
+  },
+  {
+   "word": "minu",
+   "id": "A0486",
+   "say": "MEE-noo",
+   "meaning": "reduce / diminish",
+   "kind": "word"
+  },
+  {
+   "word": "minuta",
+   "id": "A0109",
+   "say": "mee-NOO-tah",
+   "meaning": "minute",
+   "kind": "word"
+  },
+  {
+   "word": "mira",
+   "id": "A0116",
+   "say": "MEE-rah",
+   "meaning": "look / see (discourse)",
+   "kind": "older",
+   "now": "vela"
+  },
+  {
+   "word": "moda",
+   "id": "A0443",
+   "say": "MOH-dah",
+   "meaning": "wet / moist",
+   "kind": "word"
+  },
+  {
+   "word": "modelo",
+   "id": "A0796",
+   "say": "moh-DEH-loh",
+   "meaning": "AI model / model",
+   "kind": "word"
+  },
+  {
+   "word": "moga",
+   "id": "A0091",
+   "say": "MOH-gah",
+   "meaning": "might. In front of a sentence, a wish: may",
+   "kind": "word"
+  },
+  {
+   "word": "mola",
+   "id": "A0433",
+   "say": "MOH-lah",
+   "meaning": "soft / gentle",
+   "kind": "older",
+   "now": "norigida"
+  },
+  {
+   "word": "molakora",
+   "id": "A0855",
+   "say": "moh-lah-KOH-rah",
+   "meaning": "tender / soft-hearted",
+   "kind": "joined"
+  },
+  {
+   "word": "molta",
+   "id": "A0497",
+   "say": "MOHL-tah",
+   "meaning": "many / much / a lot",
+   "kind": "word"
+  },
+  {
+   "word": "monero",
+   "id": "A1006",
+   "say": "moh-NEH-roh",
+   "meaning": "coin",
+   "kind": "word"
+  },
+  {
+   "word": "moneta",
+   "id": "A0936",
+   "say": "moh-NEH-tah",
+   "meaning": "money",
+   "kind": "word"
+  },
+  {
+   "word": "monta",
+   "id": "A0639",
+   "say": "MOHN-tah",
+   "meaning": "mountain",
+   "kind": "word"
+  },
+  {
+   "word": "monteto",
+   "id": "A0393",
+   "say": "mohn-TEH-toh",
+   "meaning": "hill",
+   "kind": "word"
+  },
+  {
+   "word": "mori",
+   "id": "A0360",
+   "say": "MOH-ree",
+   "meaning": "die / pass away",
+   "kind": "word"
+  },
+  {
+   "word": "morta",
+   "id": "A0416",
+   "say": "MOHR-tah",
+   "meaning": "death",
+   "kind": "word"
+  },
+  {
+   "word": "moskito",
+   "id": "A1033",
+   "say": "mohs-KEE-toh",
+   "meaning": "mosquito",
+   "kind": "word"
+  },
+  {
+   "word": "mostra",
+   "id": "A0718",
+   "say": "MOHS-trah",
+   "meaning": "show",
+   "kind": "older",
+   "now": "mavela"
+  },
+  {
+   "word": "movila",
+   "id": "A0684",
+   "say": "moh-VEE-lah",
+   "meaning": "move",
+   "kind": "older",
+   "now": "kina"
+  },
+  {
+   "word": "multa",
+   "id": "A0554",
+   "say": "MOOL-tah",
+   "meaning": "multiply / multiplication",
+   "kind": "word"
+  },
+  {
+   "word": "muro",
+   "id": "A0584",
+   "say": "MOO-roh",
+   "meaning": "wall",
+   "kind": "word"
+  },
+  {
+   "word": "musika",
+   "id": "A0740",
+   "say": "moo-SEE-kah",
+   "meaning": "music",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "nada",
+   "id": "A0681",
+   "say": "NAH-dah",
+   "meaning": "swim",
+   "kind": "word"
+  },
+  {
+   "word": "nasita",
+   "id": "A0417",
+   "say": "nah-SEE-tah",
+   "meaning": "birth",
+   "kind": "older",
+   "now": "naska"
+  },
+  {
+   "word": "naska",
+   "id": "A0357",
+   "say": "NAHS-kah",
+   "meaning": "be born",
+   "kind": "word"
+  },
+  {
+   "word": "naso",
+   "id": "A0307",
+   "say": "NAH-soh",
+   "meaning": "nose",
+   "kind": "word"
+  },
+  {
+   "word": "natura",
+   "id": "A0721",
+   "say": "nah-TOO-rah",
+   "meaning": "nature",
+   "kind": "word"
+  },
+  {
+   "word": "nau",
+   "id": "A0072",
+   "say": "NAH-oo",
+   "meaning": "now",
+   "kind": "word"
+  },
+  {
+   "word": "navisa",
+   "id": "A0991",
+   "say": "nah-VEE-sah",
+   "meaning": "boat / ship",
+   "kind": "word"
+  },
+  {
+   "word": "neado",
+   "id": "A0821",
+   "say": "neh-AH-doh",
+   "meaning": "denial / refusal-to-see (as inner-work state)",
+   "kind": "word"
+  },
+  {
+   "word": "nebla",
+   "id": "A0510",
+   "say": "NEH-blah",
+   "meaning": "fog / mist",
+   "kind": "word"
+  },
+  {
+   "word": "neda",
+   "id": "A0092",
+   "say": "NEH-dah",
+   "meaning": "need",
+   "kind": "word"
+  },
+  {
+   "word": "nekanon",
+   "id": "A0768",
+   "say": "neh-KAH-nohn",
+   "meaning": "non-canon / not in the official canon",
+   "kind": "older",
+   "now": "nokanon"
+  },
+  {
+   "word": "nera",
+   "id": "A0660",
+   "say": "NEH-rah",
+   "meaning": "black",
+   "kind": "word"
+  },
+  {
+   "word": "neva",
+   "id": "A0078",
+   "say": "NEH-vah",
+   "meaning": "never",
+   "kind": "word"
+  },
+  {
+   "word": "nevidi",
+   "id": "A0480",
+   "say": "neh-VEE-dee",
+   "meaning": "not witnessed / unseen",
+   "kind": "word"
+  },
+  {
+   "word": "nido",
+   "id": "A0392",
+   "say": "NEE-doh",
+   "meaning": "nest",
+   "kind": "word"
+  },
+  {
+   "word": "no",
+   "id": "A0007",
+   "say": "noh",
+   "meaning": "not",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "noalta",
+   "say": "noh-AHL-tah",
+   "meaning": "low / short (height)",
+   "kind": "built",
+   "parts": [
+    "no",
+    "alta"
+   ]
+  },
+  {
+   "word": "nofasila",
+   "say": "noh-fah-SEE-lah",
+   "meaning": "difficult",
+   "kind": "built",
+   "parts": [
+    "no",
+    "fasila"
+   ]
+  },
+  {
+   "word": "noforta",
+   "say": "noh-FOHR-tah",
+   "meaning": "weak",
+   "kind": "built",
+   "parts": [
+    "no",
+    "forta"
+   ]
+  },
+  {
+   "word": "noka",
+   "id": "A0076",
+   "say": "NOH-kah",
+   "meaning": "night",
+   "kind": "word"
+  },
+  {
+   "word": "nokanon",
+   "say": "noh-KAH-nohn",
+   "meaning": "non-canon / not in the official canon",
+   "kind": "built",
+   "parts": [
+    "no",
+    "kanon"
+   ]
+  },
+  {
+   "word": "nokemo",
+   "id": "A0208",
+   "say": "noh-KEH-moh",
+   "meaning": "never (at no time)",
+   "kind": "word"
+  },
+  {
+   "word": "nokeno",
+   "id": "A0209",
+   "say": "noh-KEH-noh",
+   "meaning": "for no reason",
+   "kind": "word"
+  },
+  {
+   "word": "nolarga",
+   "say": "noh-LAHR-gah",
+   "meaning": "narrow / tight",
+   "kind": "built",
+   "parts": [
+    "no",
+    "larga"
+   ]
+  },
+  {
+   "word": "nolonga",
+   "say": "noh-LOHN-gah",
+   "meaning": "brief / short (time)",
+   "kind": "built",
+   "parts": [
+    "no",
+    "longa"
+   ]
+  },
+  {
+   "word": "noma",
+   "id": "A0026",
+   "say": "NOH-mah",
+   "meaning": "name",
+   "kind": "word"
+  },
+  {
+   "word": "nomoda",
+   "say": "noh-MOH-dah",
+   "meaning": "dry / not wet",
+   "kind": "built",
+   "parts": [
+    "no",
+    "moda"
+   ]
+  },
+  {
+   "word": "nomodatano",
+   "say": "noh-moh-dah-TAH-noh",
+   "meaning": "desert",
+   "kind": "built",
+   "parts": [
+    "no",
+    "moda",
+    "tano"
+   ]
+  },
+  {
+   "word": "nomodo",
+   "id": "A0210",
+   "say": "noh-MOH-doh",
+   "meaning": "in no way",
+   "kind": "word"
+  },
+  {
+   "word": "nomvorto",
+   "id": "A0776",
+   "say": "nohm-VOHR-toh",
+   "meaning": "noun",
+   "kind": "joined"
+  },
+  {
+   "word": "nontenta",
+   "id": "A0481",
+   "say": "nohn-TEHN-tah",
+   "meaning": "not attempted / untried",
+   "kind": "word"
+  },
+  {
+   "word": "nopesada",
+   "say": "noh-peh-SAH-dah",
+   "meaning": "light (weight)",
+   "kind": "built",
+   "parts": [
+    "no",
+    "pesada"
+   ]
+  },
+  {
+   "word": "noplena",
+   "say": "noh-PLEH-nah",
+   "meaning": "empty / void",
+   "kind": "built",
+   "parts": [
+    "no",
+    "plena"
+   ]
+  },
+  {
+   "word": "nopublika",
+   "say": "noh-poo-BLEE-kah",
+   "meaning": "private",
+   "kind": "built",
+   "parts": [
+    "no",
+    "publika"
+   ]
+  },
+  {
+   "word": "nori",
+   "id": "A0704",
+   "say": "NOH-ree",
+   "meaning": "north",
+   "kind": "word"
+  },
+  {
+   "word": "noriesti",
+   "id": "A0596",
+   "say": "noh-ree-EHS-tee",
+   "meaning": "northeast",
+   "kind": "joined"
+  },
+  {
+   "word": "norigida",
+   "say": "noh-ree-GHEE-dah",
+   "meaning": "soft / gentle",
+   "kind": "built",
+   "parts": [
+    "no",
+    "rigida"
+   ]
+  },
+  {
+   "word": "noriko",
+   "say": "noh-REE-koh",
+   "meaning": "poor",
+   "kind": "built",
+   "parts": [
+    "no",
+    "riko"
+   ]
+  },
+  {
+   "word": "noriwesti",
+   "id": "A0597",
+   "say": "noh-ree-WEHS-tee",
+   "meaning": "northwest",
+   "kind": "joined"
+  },
+  {
+   "word": "nosama",
+   "say": "noh-SAH-mah",
+   "meaning": "different",
+   "kind": "built",
+   "parts": [
+    "no",
+    "sama"
+   ]
+  },
+  {
+   "word": "nosana",
+   "say": "noh-SAH-nah",
+   "meaning": "sick / ill",
+   "kind": "built",
+   "parts": [
+    "no",
+    "sana"
+   ]
+  },
+  {
+   "word": "nosapa",
+   "id": "A0211",
+   "say": "noh-SAH-pah",
+   "meaning": "no one / nobody",
+   "kind": "word"
+  },
+  {
+   "word": "nosekurasa",
+   "say": "noh-seh-koo-RAH-sah",
+   "meaning": "danger",
+   "kind": "built",
+   "parts": [
+    "no",
+    "sekura",
+    "sa"
+   ]
+  },
+  {
+   "word": "nosela",
+   "id": "A0295",
+   "say": "noh-SEH-lah",
+   "meaning": "nuts",
+   "kind": "word"
+  },
+  {
+   "word": "nosimpla",
+   "say": "noh-SEEM-plah",
+   "meaning": "complex",
+   "kind": "built",
+   "parts": [
+    "no",
+    "simpla"
+   ]
+  },
+  {
+   "word": "noto",
+   "id": "A0789",
+   "say": "NOH-toh",
+   "meaning": "note / comment / written annotation",
+   "kind": "word"
+  },
+  {
+   "word": "nova",
+   "id": "A0027",
+   "say": "NOH-vah",
+   "meaning": "new",
+   "kind": "word"
+  },
+  {
+   "word": "novio",
+   "id": "A0270",
+   "say": "noh-VEE-oh",
+   "meaning": "boyfriend / girlfriend / partner",
+   "kind": "word"
+  },
+  {
+   "word": "nuba",
+   "id": "A0501",
+   "say": "NOO-bah",
+   "meaning": "cloud",
+   "kind": "word"
+  },
+  {
+   "word": "nubosa",
+   "id": "A0676",
+   "say": "noo-BOH-sah",
+   "meaning": "cloudy",
+   "kind": "word"
+  },
+  {
+   "word": "nula",
+   "id": "A0009",
+   "say": "NOO-lah",
+   "meaning": "zero",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "nulao",
+   "id": "A0212",
+   "say": "noo-LAH-oh",
+   "meaning": "nothing / nil",
+   "kind": "word"
+  },
+  {
+   "word": "nulo",
+   "id": "A0601",
+   "say": "NOO-loh",
+   "meaning": "null / empty value",
+   "kind": "word"
+  },
+  {
+   "word": "numero",
+   "id": "A1036",
+   "say": "noo-MEH-roh",
+   "meaning": "number (label, e.g. phone or room number)",
+   "kind": "word"
+  },
+  {
+   "word": "nuna",
+   "id": "A0259",
+   "say": "NOO-nah",
+   "meaning": "I was there",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "nuri",
+   "id": "A0271",
+   "say": "NOO-ree",
+   "meaning": "baby / infant",
+   "kind": "word"
+  },
+  {
+   "word": "nursa",
+   "id": "A0951",
+   "say": "NOOR-sah",
+   "meaning": "nurse (health professional)",
+   "kind": "word"
+  },
+  {
+   "word": "o",
+   "id": "A0626",
+   "say": "oh",
+   "meaning": "or",
+   "kind": "word"
+  },
+  {
+   "word": "objeto",
+   "id": "A0949",
+   "say": "ohb-JEH-toh",
+   "meaning": "thing / object",
+   "kind": "word"
+  },
+  {
+   "word": "ofero",
+   "id": "A0875",
+   "say": "oh-FEH-roh",
+   "meaning": "offering",
+   "kind": "word"
+  },
+  {
+   "word": "ofisa",
+   "id": "A0157",
+   "say": "oh-FEE-sah",
+   "meaning": "office",
+   "kind": "older",
+   "now": "laboritano"
+  },
+  {
+   "word": "ofta",
+   "id": "A0450",
+   "say": "OHF-tah",
+   "meaning": "often / frequently",
+   "kind": "word"
+  },
+  {
+   "word": "oki",
+   "id": "A0644",
+   "say": "OH-kee",
+   "meaning": "eye",
+   "kind": "word"
+  },
+  {
+   "word": "oleo",
+   "id": "A1046",
+   "say": "oh-LEH-oh",
+   "meaning": "oil",
+   "kind": "word"
+  },
+  {
+   "word": "olvida",
+   "id": "A1051",
+   "say": "ohl-VEE-dah",
+   "meaning": "forget",
+   "kind": "word"
+  },
+  {
+   "word": "ombra",
+   "id": "A0816",
+   "say": "OHM-brah",
+   "meaning": "shadow / hidden inner material",
+   "kind": "word"
+  },
+  {
+   "word": "onda",
+   "id": "A0701",
+   "say": "OHN-dah",
+   "meaning": "wave",
+   "kind": "word"
+  },
+  {
+   "word": "oniono",
+   "id": "A1074",
+   "say": "oh-nee-OH-noh",
+   "meaning": "onion",
+   "kind": "word"
+  },
+  {
+   "word": "onora",
+   "id": "A0063",
+   "say": "oh-NOH-rah",
+   "meaning": "honor",
+   "kind": "word"
+  },
+  {
+   "word": "opa",
+   "id": "A0333",
+   "say": "OH-pah",
+   "meaning": "oops / careful",
+   "kind": "word"
+  },
+  {
+   "word": "opina",
+   "id": "A0216",
+   "say": "oh-PEE-nah",
+   "meaning": "opinion",
+   "kind": "word"
+  },
+  {
+   "word": "opte",
+   "id": "A0892",
+   "say": "OHP-teh",
+   "meaning": "optionally / as an option",
+   "kind": "word"
+  },
+  {
+   "word": "orakla",
+   "id": "A0884",
+   "say": "oh-RAH-klah",
+   "meaning": "oracle / oracular guidance",
+   "kind": "word"
+  },
+  {
+   "word": "orani",
+   "id": "A0525",
+   "say": "oh-RAH-nee",
+   "meaning": "orange (color)",
+   "kind": "word"
+  },
+  {
+   "word": "ordenato",
+   "id": "A0144",
+   "say": "ohr-deh-NAH-toh",
+   "meaning": "computer",
+   "kind": "word"
+  },
+  {
+   "word": "oreki",
+   "id": "A0311",
+   "say": "oh-REH-kee",
+   "meaning": "ear",
+   "kind": "word"
+  },
+  {
+   "word": "orisana",
+   "say": "oh-ree-SAH-nah",
+   "meaning": "cure / healing",
+   "kind": "built",
+   "parts": [
+    "ori",
+    "sana"
+   ]
+  },
+  {
+   "word": "osi",
+   "id": "A0520",
+   "say": "OH-see",
+   "meaning": "bone",
+   "kind": "word"
+  },
+  {
+   "word": "oska",
+   "id": "A0434",
+   "say": "OHS-kah",
+   "meaning": "dark / dim",
+   "kind": "word"
+  },
+  {
+   "word": "otunio",
+   "id": "A0162",
+   "say": "oh-too-NEE-oh",
+   "meaning": "autumn",
+   "kind": "word"
+  },
+  {
+   "word": "ovo",
+   "id": "A0654",
+   "say": "OH-voh",
+   "meaning": "egg",
+   "kind": "word"
+  },
+  {
+   "word": "padi",
+   "id": "A0258",
+   "say": "PAH-dee",
+   "meaning": "I worked it out",
+   "kind": "word",
+   "week1Day": 7
+  },
+  {
+   "word": "pagado",
+   "id": "A0865",
+   "say": "pah-GAH-doh",
+   "meaning": "payment",
+   "kind": "word"
+  },
+  {
+   "word": "paketo",
+   "id": "A0868",
+   "say": "pah-KEH-toh",
+   "meaning": "package / parcel",
+   "kind": "word"
+  },
+  {
+   "word": "pali",
+   "id": "A0359",
+   "say": "PAH-lee",
+   "meaning": "say / tell (report words)",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "palma",
+   "id": "A0188",
+   "say": "PAHL-mah",
+   "meaning": "palm tree",
+   "kind": "word"
+  },
+  {
+   "word": "panika",
+   "id": "A0824",
+   "say": "pah-NEE-kah",
+   "meaning": "panic",
+   "kind": "older",
+   "now": "timiora"
+  },
+  {
+   "word": "pano",
+   "id": "A0043",
+   "say": "PAH-noh",
+   "meaning": "bread",
+   "kind": "word"
+  },
+  {
+   "word": "papa",
+   "id": "A0667",
+   "say": "PAH-pah",
+   "meaning": "father",
+   "kind": "word"
+  },
+  {
+   "word": "papaya",
+   "id": "A0296",
+   "say": "pah-PAH-yah",
+   "meaning": "papaya",
+   "kind": "word"
+  },
+  {
+   "word": "papero",
+   "id": "A1086",
+   "say": "pah-PEH-roh",
+   "meaning": "paper",
+   "kind": "word"
+  },
+  {
+   "word": "par",
+   "id": "A0948",
+   "say": "pahr",
+   "meaning": "by (agent of a passive)",
+   "kind": "word"
+  },
+  {
+   "word": "pardona",
+   "id": "A0845",
+   "say": "pahr-DOH-nah",
+   "meaning": "forgive / forgiveness",
+   "kind": "word"
+  },
+  {
+   "word": "parko",
+   "id": "A0613",
+   "say": "PAHR-koh",
+   "meaning": "park",
+   "kind": "word"
+  },
+  {
+   "word": "parla",
+   "id": "A0061",
+   "say": "PAHR-lah",
+   "meaning": "speak / talk (the activity)",
+   "kind": "word"
+  },
+  {
+   "word": "parta",
+   "id": "A0602",
+   "say": "PAHR-tah",
+   "meaning": "share / portion",
+   "kind": "word"
+  },
+  {
+   "word": "parti",
+   "id": "A0358",
+   "say": "PAHR-tee",
+   "meaning": "leave / depart",
+   "kind": "word"
+  },
+  {
+   "word": "pasa",
+   "id": "A0453",
+   "say": "PAH-sah",
+   "meaning": "past / ago",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "pasajero",
+   "id": "A1038",
+   "say": "pah-sah-JEH-roh",
+   "meaning": "passenger",
+   "kind": "word"
+  },
+  {
+   "word": "pasi",
+   "id": "A0410",
+   "say": "PAH-see",
+   "meaning": "passion / suffering",
+   "kind": "word"
+  },
+  {
+   "word": "paso",
+   "id": "A0461",
+   "say": "PAH-soh",
+   "meaning": "step / pace",
+   "kind": "word"
+  },
+  {
+   "word": "pasporto",
+   "id": "A0857",
+   "say": "pahs-POHR-toh",
+   "meaning": "passport",
+   "kind": "word"
+  },
+  {
+   "word": "pasvordo",
+   "id": "A0603",
+   "say": "pahs-VOHR-doh",
+   "meaning": "password",
+   "kind": "word"
+  },
+  {
+   "word": "patato",
+   "id": "A1043",
+   "say": "pah-TAH-toh",
+   "meaning": "potato",
+   "kind": "word"
+  },
+  {
+   "word": "peligro",
+   "id": "A0749",
+   "say": "peh-LEE-groh",
+   "meaning": "danger",
+   "kind": "older",
+   "now": "nosekurasa"
+  },
+  {
+   "word": "peno",
+   "id": "A0466",
+   "say": "PEH-noh",
+   "meaning": "sorrow / grief",
+   "kind": "older",
+   "now": "trisara"
+  },
+  {
+   "word": "pensa",
+   "id": "A0687",
+   "say": "PEHN-sah",
+   "meaning": "think",
+   "kind": "word"
+  },
+  {
+   "word": "penso",
+   "id": "A0134",
+   "say": "PEHN-soh",
+   "meaning": "thought",
+   "kind": "older",
+   "now": "pensa"
+  },
+  {
+   "word": "perda",
+   "id": "A0489",
+   "say": "PEHR-dah",
+   "meaning": "lose / misplace",
+   "kind": "word"
+  },
+  {
+   "word": "perdita",
+   "id": "A0267",
+   "say": "pehr-DEE-tah",
+   "meaning": "lost",
+   "kind": "word"
+  },
+  {
+   "word": "permeso",
+   "id": "A0925",
+   "say": "pehr-MEH-soh",
+   "meaning": "permission artifact / grant",
+   "kind": "older",
+   "now": "permisa"
+  },
+  {
+   "word": "permisa",
+   "id": "A0753",
+   "say": "pehr-MEE-sah",
+   "meaning": "permission",
+   "kind": "word"
+  },
+  {
+   "word": "pero",
+   "id": "A0627",
+   "say": "PEH-roh",
+   "meaning": "but",
+   "kind": "word"
+  },
+  {
+   "word": "persona",
+   "id": "A0929",
+   "say": "pehr-SOH-nah",
+   "meaning": "person / human",
+   "kind": "word"
+  },
+  {
+   "word": "pesa",
+   "id": "A0698",
+   "say": "PEH-sah",
+   "meaning": "fish",
+   "kind": "word"
+  },
+  {
+   "word": "pesada",
+   "id": "A0268",
+   "say": "peh-SAH-dah",
+   "meaning": "heavy",
+   "kind": "word"
+  },
+  {
+   "word": "pesao",
+   "id": "A0303",
+   "say": "peh-SAH-oh",
+   "meaning": "fish (food)",
+   "kind": "word"
+  },
+  {
+   "word": "pesta",
+   "id": "A0549",
+   "say": "PEHS-tah",
+   "meaning": "plague / pest / curse",
+   "kind": "word"
+  },
+  {
+   "word": "petra",
+   "id": "A0702",
+   "say": "PEH-trah",
+   "meaning": "rock / stone",
+   "kind": "word"
+  },
+  {
+   "word": "pikanta",
+   "id": "A1014",
+   "say": "pee-KAHN-tah",
+   "meaning": "spicy / hot-tasting",
+   "kind": "word"
+  },
+  {
+   "word": "pilula",
+   "id": "A0959",
+   "say": "pee-LOO-lah",
+   "meaning": "pill / medicinal tablet",
+   "kind": "word"
+  },
+  {
+   "word": "pinta",
+   "id": "A0713",
+   "say": "PEEN-tah",
+   "meaning": "paint",
+   "kind": "word"
+  },
+  {
+   "word": "plafono",
+   "id": "A0918",
+   "say": "plah-FOH-noh",
+   "meaning": "ceiling / upper limit",
+   "kind": "word"
+  },
+  {
+   "word": "plasa",
+   "id": "A0585",
+   "say": "PLAH-sah",
+   "meaning": "plaza / square",
+   "kind": "word"
+  },
+  {
+   "word": "plastiko",
+   "id": "A1085",
+   "say": "plahs-TEE-koh",
+   "meaning": "plastic (material)",
+   "kind": "word"
+  },
+  {
+   "word": "playa",
+   "id": "A0322",
+   "say": "PLAH-yah",
+   "meaning": "beach",
+   "kind": "word"
+  },
+  {
+   "word": "plena",
+   "id": "A0444",
+   "say": "PLEH-nah",
+   "meaning": "full / complete",
+   "kind": "word"
+  },
+  {
+   "word": "plisa",
+   "id": "A0039",
+   "say": "PLEE-sah",
+   "meaning": "please",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "plu",
+   "id": "A0096",
+   "say": "ploo",
+   "meaning": "more / -er",
+   "kind": "word"
+  },
+  {
+   "word": "pluva",
+   "id": "A0673",
+   "say": "PLOO-vah",
+   "meaning": "rain",
+   "kind": "word"
+  },
+  {
+   "word": "pluvino",
+   "id": "A0165",
+   "say": "ploo-VEE-noh",
+   "meaning": "rainy season",
+   "kind": "word"
+  },
+  {
+   "word": "podia",
+   "id": "A0317",
+   "say": "poh-DEE-ah",
+   "meaning": "foot",
+   "kind": "word"
+  },
+  {
+   "word": "poema",
+   "id": "A0217",
+   "say": "poh-EH-mah",
+   "meaning": "poem",
+   "kind": "word"
+  },
+  {
+   "word": "pointo",
+   "id": "A0567",
+   "say": "poh-EEN-toh",
+   "meaning": "point / dot / decimal",
+   "kind": "word"
+  },
+  {
+   "word": "poka",
+   "id": "A0445",
+   "say": "POH-kah",
+   "meaning": "few / little / scarce",
+   "kind": "word"
+  },
+  {
+   "word": "pola",
+   "id": "A0324",
+   "say": "POH-lah",
+   "meaning": "town / small city",
+   "kind": "word"
+  },
+  {
+   "word": "polisi",
+   "id": "A0968",
+   "say": "poh-LEE-see",
+   "meaning": "police (institution)",
+   "kind": "word"
+  },
+  {
+   "word": "polvera",
+   "id": "A1011",
+   "say": "pohl-VEH-rah",
+   "meaning": "dust",
+   "kind": "word"
+  },
+  {
+   "word": "pompiero",
+   "id": "A0969",
+   "say": "pohm-pee-EH-roh",
+   "meaning": "firefighter",
+   "kind": "word"
+  },
+  {
+   "word": "pona",
+   "id": "A0351",
+   "say": "POH-nah",
+   "meaning": "put / place",
+   "kind": "word"
+  },
+  {
+   "word": "ponta",
+   "id": "A0586",
+   "say": "POHN-tah",
+   "meaning": "bridge",
+   "kind": "word"
+  },
+  {
+   "word": "por",
+   "id": "A0198",
+   "say": "pohr",
+   "meaning": "for / because of",
+   "kind": "word"
+  },
+  {
+   "word": "pora",
+   "id": "A0587",
+   "say": "POH-rah",
+   "meaning": "door / gate",
+   "kind": "word"
+  },
+  {
+   "word": "porekzemplo",
+   "id": "A0253",
+   "say": "poh-rehk-ZEHM-ploh",
+   "meaning": "for example",
+   "kind": "word"
+  },
+  {
+   "word": "porke",
+   "id": "A0628",
+   "say": "POHR-keh",
+   "meaning": "because",
+   "kind": "word"
+  },
+  {
+   "word": "porta",
+   "id": "A0685",
+   "say": "POHR-tah",
+   "meaning": "carry",
+   "kind": "word"
+  },
+  {
+   "word": "pos",
+   "id": "A0074",
+   "say": "pohs",
+   "meaning": "after / later",
+   "kind": "word"
+  },
+  {
+   "word": "poseda",
+   "id": "A1017",
+   "say": "poh-SEH-dah",
+   "meaning": "own / possess",
+   "kind": "word"
+  },
+  {
+   "word": "posibla",
+   "id": "A1025",
+   "say": "poh-SEE-blah",
+   "meaning": "possible",
+   "kind": "word"
+  },
+  {
+   "word": "posmedi",
+   "id": "A0533",
+   "say": "pohs-MEH-dee",
+   "meaning": "afternoon",
+   "kind": "joined"
+  },
+  {
+   "word": "pova",
+   "id": "A0490",
+   "say": "POH-vah",
+   "meaning": "poor",
+   "kind": "older",
+   "now": "noriko"
+  },
+  {
+   "word": "pratika",
+   "id": "A0238",
+   "say": "prah-TEE-kah",
+   "meaning": "practice",
+   "kind": "word"
+  },
+  {
+   "word": "prefera",
+   "id": "A1053",
+   "say": "preh-FEH-rah",
+   "meaning": "prefer",
+   "kind": "word"
+  },
+  {
+   "word": "preka",
+   "id": "A0152",
+   "say": "PREH-kah",
+   "meaning": "price",
+   "kind": "word"
+  },
+  {
+   "word": "prende",
+   "id": "A0938",
+   "say": "PREHN-deh",
+   "meaning": "take",
+   "kind": "word"
+  },
+  {
+   "word": "presioso",
+   "id": "A0441",
+   "say": "preh-see-OH-soh",
+   "meaning": "dear / expensive / precious",
+   "kind": "word"
+  },
+  {
+   "word": "prima",
+   "id": "A0449",
+   "say": "PREE-mah",
+   "meaning": "first",
+   "kind": "word"
+  },
+  {
+   "word": "priora",
+   "id": "A0910",
+   "say": "pree-OH-rah",
+   "meaning": "prior / previous",
+   "kind": "word"
+  },
+  {
+   "word": "priskribo",
+   "id": "A0777",
+   "say": "prees-KREE-boh",
+   "meaning": "descriptor / describing word",
+   "kind": "word"
+  },
+  {
+   "word": "privata",
+   "id": "A0788",
+   "say": "pree-VAH-tah",
+   "meaning": "private",
+   "kind": "older",
+   "now": "nopublika"
+  },
+  {
+   "word": "proba",
+   "id": "A0719",
+   "say": "PROH-bah",
+   "meaning": "try",
+   "kind": "word"
+  },
+  {
+   "word": "probabla",
+   "id": "A0898",
+   "say": "proh-BAH-blah",
+   "meaning": "probably",
+   "kind": "word"
+  },
+  {
+   "word": "problemo",
+   "id": "A1064",
+   "say": "proh-BLEH-moh",
+   "meaning": "problem",
+   "kind": "word"
+  },
+  {
+   "word": "profilo",
+   "id": "A0800",
+   "say": "proh-FEE-loh",
+   "meaning": "profile",
+   "kind": "word"
+  },
+  {
+   "word": "profunda",
+   "id": "A0751",
+   "say": "proh-FOON-dah",
+   "meaning": "deep / profound",
+   "kind": "word"
+  },
+  {
+   "word": "projekto",
+   "id": "A1062",
+   "say": "proh-JEHK-toh",
+   "meaning": "project",
+   "kind": "word"
+  },
+  {
+   "word": "projeta",
+   "id": "A0822",
+   "say": "proh-JEH-tah",
+   "meaning": "projection",
+   "kind": "word"
+  },
+  {
+   "word": "proksima",
+   "id": "A0196",
+   "say": "prohk-SEE-mah",
+   "meaning": "near / close to",
+   "kind": "older",
+   "now": "apuda"
+  },
+  {
+   "word": "promeso",
+   "id": "A0887",
+   "say": "proh-MEH-soh",
+   "meaning": "vow / oath / solemn promise",
+   "kind": "older",
+   "now": "promisa"
+  },
+  {
+   "word": "promisa",
+   "id": "A0140",
+   "say": "proh-MEE-sah",
+   "meaning": "promise",
+   "kind": "word"
+  },
+  {
+   "word": "promota",
+   "id": "A0792",
+   "say": "proh-MOH-tah",
+   "meaning": "promote / elevate to higher status",
+   "kind": "word"
+  },
+  {
+   "word": "pronoma",
+   "id": "A0774",
+   "say": "proh-NOH-mah",
+   "meaning": "pronoun",
+   "kind": "word"
+  },
+  {
+   "word": "pronta",
+   "id": "A0695",
+   "say": "PROHN-tah",
+   "meaning": "ready",
+   "kind": "older",
+   "now": "yari"
+  },
+  {
+   "word": "pronto",
+   "id": "A0454",
+   "say": "PROHN-toh",
+   "meaning": "soon / shortly",
+   "kind": "word"
+  },
+  {
+   "word": "propono",
+   "id": "A0779",
+   "say": "proh-POH-noh",
+   "meaning": "proposal",
+   "kind": "word"
+  },
+  {
+   "word": "prosa",
+   "id": "A0604",
+   "say": "PROH-sah",
+   "meaning": "process",
+   "kind": "word"
+  },
+  {
+   "word": "prosento",
+   "id": "A0247",
+   "say": "proh-SEHN-toh",
+   "meaning": "percent",
+   "kind": "word"
+  },
+  {
+   "word": "protekta",
+   "id": "A0748",
+   "say": "proh-TEHK-tah",
+   "meaning": "protect",
+   "kind": "older",
+   "now": "masekura"
+  },
+  {
+   "word": "prova",
+   "id": "A0122",
+   "say": "PROH-vah",
+   "meaning": "prove",
+   "kind": "word"
+  },
+  {
+   "word": "prudenta",
+   "id": "A0974",
+   "say": "proo-DEHN-tah",
+   "meaning": "careful / cautious",
+   "kind": "word"
+  },
+  {
+   "word": "pruvo",
+   "id": "A0904",
+   "say": "PROO-voh",
+   "meaning": "proof / evidence object",
+   "kind": "older",
+   "now": "prova"
+  },
+  {
+   "word": "publika",
+   "id": "A0787",
+   "say": "poo-BLEE-kah",
+   "meaning": "public",
+   "kind": "word"
+  },
+  {
+   "word": "pude",
+   "id": "A0088",
+   "say": "POO-deh",
+   "meaning": "can / able to",
+   "kind": "word"
+  },
+  {
+   "word": "purifika",
+   "id": "A0886",
+   "say": "poo-ree-FEE-kah",
+   "meaning": "purify / cleanse",
+   "kind": "older",
+   "now": "malimpa"
+  },
+  {
+   "word": "purpura",
+   "id": "A0662",
+   "say": "poor-POO-rah",
+   "meaning": "purple",
+   "kind": "word"
+  },
+  {
+   "word": "purpusa",
+   "id": "A0129",
+   "say": "poor-POO-sah",
+   "meaning": "purpose",
+   "kind": "word"
+  },
+  {
+   "word": "radi",
+   "id": "A0502",
+   "say": "RAH-dee",
+   "meaning": "root",
+   "kind": "word"
+  },
+  {
+   "word": "rana",
+   "id": "A0390",
+   "say": "RAH-nah",
+   "meaning": "frog",
+   "kind": "word"
+  },
+  {
+   "word": "rapi",
+   "id": "A0406",
+   "say": "RAH-pee",
+   "meaning": "swift / agile",
+   "kind": "older",
+   "now": "rapidara"
+  },
+  {
+   "word": "rapida",
+   "id": "A0166",
+   "say": "rah-PEE-dah",
+   "meaning": "fast / quick",
+   "kind": "word"
+  },
+  {
+   "word": "rapidara",
+   "say": "rah-pee-DAH-rah",
+   "meaning": "swift / agile",
+   "kind": "built",
+   "parts": [
+    "rapida",
+    "ra"
+   ]
+  },
+  {
+   "word": "raporto",
+   "id": "A0790",
+   "say": "rah-POHR-toh",
+   "meaning": "report",
+   "kind": "word"
+  },
+  {
+   "word": "rara",
+   "id": "A0451",
+   "say": "RAH-rah",
+   "meaning": "rarely / seldom",
+   "kind": "word"
+  },
+  {
+   "word": "reakta",
+   "id": "A0818",
+   "say": "reh-AHK-tah",
+   "meaning": "post-stressor activation state",
+   "kind": "word"
+  },
+  {
+   "word": "refujio",
+   "id": "A0979",
+   "say": "reh-foo-JEE-oh",
+   "meaning": "shelter / refuge",
+   "kind": "older",
+   "now": "sekuratano"
+  },
+  {
+   "word": "regulo",
+   "id": "A0763",
+   "say": "reh-GOO-loh",
+   "meaning": "rule",
+   "kind": "word"
+  },
+  {
+   "word": "reinisa",
+   "say": "reh-ee-NEE-sah",
+   "meaning": "restart / begin again",
+   "kind": "built",
+   "parts": [
+    "re",
+    "inisa"
+   ]
+  },
+  {
+   "word": "rejekta",
+   "id": "A0782",
+   "say": "reh-JEHK-tah",
+   "meaning": "reject / rejection",
+   "kind": "word"
+  },
+  {
+   "word": "rekina",
+   "id": "A0235",
+   "say": "reh-KEE-nah",
+   "meaning": "restart / begin again",
+   "kind": "older",
+   "now": "reinisa"
+  },
+  {
+   "word": "rekonekta",
+   "id": "A0844",
+   "say": "reh-koh-NEHK-tah",
+   "meaning": "reconnect / repair connection",
+   "kind": "built",
+   "parts": [
+    "re",
+    "konekta"
+   ]
+  },
+  {
+   "word": "rekorda",
+   "id": "A1050",
+   "say": "reh-KOHR-dah",
+   "meaning": "remember",
+   "kind": "older",
+   "now": "rememo"
+  },
+  {
+   "word": "relasa",
+   "id": "A0835",
+   "say": "reh-LAH-sah",
+   "meaning": "release / unwind / resolve",
+   "kind": "older",
+   "now": "malibre"
+  },
+  {
+   "word": "rememo",
+   "say": "reh-MEH-moh",
+   "meaning": "remember",
+   "kind": "built",
+   "parts": [
+    "re",
+    "memo"
+   ]
+  },
+  {
+   "word": "renkonta",
+   "id": "A1018",
+   "say": "rehn-KOHN-tah",
+   "meaning": "meet",
+   "kind": "word"
+  },
+  {
+   "word": "repari",
+   "id": "A0715",
+   "say": "reh-PAH-ree",
+   "meaning": "fix / repair",
+   "kind": "word"
+  },
+  {
+   "word": "reposa",
+   "id": "A0179",
+   "say": "reh-POH-sah",
+   "meaning": "rest / repose",
+   "kind": "word"
+  },
+  {
+   "word": "resiva",
+   "id": "A0151",
+   "say": "reh-SEE-vah",
+   "meaning": "receive",
+   "kind": "word"
+  },
+  {
+   "word": "respeta",
+   "id": "A0062",
+   "say": "rehs-PEH-tah",
+   "meaning": "respect",
+   "kind": "word"
+  },
+  {
+   "word": "respira",
+   "id": "A0237",
+   "say": "rehs-PEE-rah",
+   "meaning": "breathe",
+   "kind": "word"
+  },
+  {
+   "word": "responda",
+   "id": "A0734",
+   "say": "rehs-POHN-dah",
+   "meaning": "answer / respond",
+   "kind": "word"
+  },
+  {
+   "word": "respondo",
+   "id": "A0778",
+   "say": "rehs-POHN-doh",
+   "meaning": "response / feedback",
+   "kind": "older",
+   "now": "responda"
+  },
+  {
+   "word": "resta",
+   "id": "A0588",
+   "say": "REHS-tah",
+   "meaning": "restaurant",
+   "kind": "older",
+   "now": "taberatano"
+  },
+  {
+   "word": "reta",
+   "id": "A0146",
+   "say": "REH-tah",
+   "meaning": "network / internet",
+   "kind": "word"
+  },
+  {
+   "word": "retiro",
+   "id": "A0851",
+   "say": "reh-TEE-roh",
+   "meaning": "withdraw / step back",
+   "kind": "word"
+  },
+  {
+   "word": "retoka",
+   "id": "A0353",
+   "say": "reh-TOH-kah",
+   "meaning": "retouch / adjust",
+   "kind": "word"
+  },
+  {
+   "word": "retorna",
+   "id": "A0941",
+   "say": "reh-TOHR-nah",
+   "meaning": "return / go back",
+   "kind": "word"
+  },
+  {
+   "word": "reusa",
+   "say": "reh-OO-sah",
+   "meaning": "replay / repeated-use attempt",
+   "kind": "built",
+   "parts": [
+    "re",
+    "usa"
+   ]
+  },
+  {
+   "word": "reusiko",
+   "id": "A0927",
+   "say": "reh-oo-SEE-koh",
+   "meaning": "replay / repeated-use attempt",
+   "kind": "older",
+   "now": "reusa"
+  },
+  {
+   "word": "reviza",
+   "id": "A0786",
+   "say": "reh-VEE-zah",
+   "meaning": "revise / revision",
+   "kind": "word"
+  },
+  {
+   "word": "rezerva",
+   "id": "A0153",
+   "say": "reh-ZEHR-vah",
+   "meaning": "reserve / book",
+   "kind": "word"
+  },
+  {
+   "word": "rezervo",
+   "id": "A0872",
+   "say": "reh-ZEHR-voh",
+   "meaning": "reservation / reserve",
+   "kind": "older",
+   "now": "rezerva"
+  },
+  {
+   "word": "rifuza",
+   "id": "A0850",
+   "say": "ree-FOO-zah",
+   "meaning": "refuse / refusal",
+   "kind": "word"
+  },
+  {
+   "word": "rigida",
+   "id": "A0439",
+   "say": "ree-GHEE-dah",
+   "meaning": "hard / tough",
+   "kind": "word"
+  },
+  {
+   "word": "rika",
+   "id": "A0752",
+   "say": "REE-kah",
+   "meaning": "rich / abundant",
+   "kind": "older",
+   "now": "riko"
+  },
+  {
+   "word": "riko",
+   "id": "A0491",
+   "say": "REE-koh",
+   "meaning": "rich / wealthy",
+   "kind": "word"
+  },
+  {
+   "word": "ripeta",
+   "id": "A1037",
+   "say": "ree-PEH-tah",
+   "meaning": "repeat",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "risa",
+   "id": "A0503",
+   "say": "REE-sah",
+   "meaning": "laughter (noun)",
+   "kind": "older",
+   "now": "riso"
+  },
+  {
+   "word": "risao",
+   "id": "A0298",
+   "say": "ree-SAH-oh",
+   "meaning": "rice",
+   "kind": "word"
+  },
+  {
+   "word": "riska",
+   "id": "A0467",
+   "say": "REES-kah",
+   "meaning": "risky / daring",
+   "kind": "word"
+  },
+  {
+   "word": "riso",
+   "id": "A0137",
+   "say": "REE-soh",
+   "meaning": "laugh",
+   "kind": "word"
+  },
+  {
+   "word": "ritovorto",
+   "id": "A0879",
+   "say": "ree-toh-VOHR-toh",
+   "meaning": "ritual phrase / repeated sacred word",
+   "kind": "joined"
+  },
+  {
+   "word": "ritua",
+   "id": "A0742",
+   "say": "ree-TOO-ah",
+   "meaning": "ritual",
+   "kind": "word"
+  },
+  {
+   "word": "rivo",
+   "id": "A0638",
+   "say": "REE-voh",
+   "meaning": "river",
+   "kind": "word"
+  },
+  {
+   "word": "roja",
+   "id": "A0656",
+   "say": "ROH-jah",
+   "meaning": "red",
+   "kind": "word"
+  },
+  {
+   "word": "rompi",
+   "id": "A0352",
+   "say": "ROHM-pee",
+   "meaning": "break / shatter",
+   "kind": "word"
+  },
+  {
+   "word": "rongo",
+   "id": "A0095",
+   "say": "ROHN-goh",
+   "meaning": "hear / listen",
+   "kind": "word"
+  },
+  {
+   "word": "rotunda",
+   "id": "A1026",
+   "say": "roh-TOON-dah",
+   "meaning": "round (shape)",
+   "kind": "word"
+  },
+  {
+   "word": "roza",
+   "id": "A0526",
+   "say": "ROH-zah",
+   "meaning": "pink / rose",
+   "kind": "word"
+  },
+  {
+   "word": "sabar",
+   "id": "A0175",
+   "say": "SAH-bahr",
+   "meaning": "patient / patience",
+   "kind": "word"
+  },
+  {
+   "word": "sabe",
+   "id": "A0123",
+   "say": "SAH-beh",
+   "meaning": "know",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "sabesa",
+   "say": "sah-BEH-sah",
+   "meaning": "wisdom",
+   "kind": "built",
+   "parts": [
+    "sabe",
+    "sa"
+   ]
+  },
+  {
+   "word": "sabina",
+   "id": "A0227",
+   "say": "sah-BEE-nah",
+   "meaning": "wisdom",
+   "kind": "older",
+   "now": "sabesa"
+  },
+  {
+   "word": "sabora",
+   "id": "A0202",
+   "say": "sah-BOH-rah",
+   "meaning": "flavor / taste",
+   "kind": "word"
+  },
+  {
+   "word": "salada",
+   "id": "A0304",
+   "say": "sah-LAH-dah",
+   "meaning": "salad",
+   "kind": "word"
+  },
+  {
+   "word": "salama",
+   "id": "A0008",
+   "say": "sah-LAH-mah",
+   "meaning": "hello / peace",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "salero",
+   "id": "A0205",
+   "say": "sah-LEH-roh",
+   "meaning": "salt",
+   "kind": "word"
+  },
+  {
+   "word": "salono",
+   "id": "A0329",
+   "say": "sah-LOH-noh",
+   "meaning": "living room / hall",
+   "kind": "word"
+  },
+  {
+   "word": "salta",
+   "id": "A0682",
+   "say": "SAHL-tah",
+   "meaning": "jump",
+   "kind": "word"
+  },
+  {
+   "word": "salvara",
+   "id": "A0976",
+   "say": "sahl-VAH-rah",
+   "meaning": "rescue / save from physical danger",
+   "kind": "word"
+  },
+  {
+   "word": "sama",
+   "id": "A0493",
+   "say": "SAH-mah",
+   "meaning": "same / equal",
+   "kind": "word"
+  },
+  {
+   "word": "samtempo",
+   "id": "A0805",
+   "say": "sahm-TEHM-poh",
+   "meaning": "sync / same-time alignment",
+   "kind": "joined"
+  },
+  {
+   "word": "sana",
+   "id": "A0647",
+   "say": "SAH-nah",
+   "meaning": "healthy",
+   "kind": "word",
+   "meantInVersion20": "heal",
+   "week1Day": 6
+  },
+  {
+   "word": "sanasa",
+   "say": "sah-NAH-sah",
+   "meaning": "health / wellness",
+   "kind": "built",
+   "parts": [
+    "sana",
+    "sa"
+   ]
+  },
+  {
+   "word": "sanatano",
+   "id": "A0319",
+   "say": "sah-nah-TAH-noh",
+   "meaning": "hospital",
+   "kind": "built",
+   "parts": [
+    "sana",
+    "tano"
+   ],
+   "meantInVersion20": "shrine / sanctuary"
+  },
+  {
+   "word": "sanda",
+   "id": "A0504",
+   "say": "SAHN-dah",
+   "meaning": "sand",
+   "kind": "word"
+  },
+  {
+   "word": "sanga",
+   "id": "A0521",
+   "say": "SAHN-gah",
+   "meaning": "blood",
+   "kind": "word"
+  },
+  {
+   "word": "sanita",
+   "id": "A0177",
+   "say": "sah-NEE-tah",
+   "meaning": "health / wellness",
+   "kind": "older",
+   "now": "sanasa"
+  },
+  {
+   "word": "santa",
+   "id": "A0468",
+   "say": "SAHN-tah",
+   "meaning": "sacred / holy",
+   "kind": "word"
+  },
+  {
+   "word": "sapa",
+   "id": "A0080",
+   "say": "SAH-pah",
+   "meaning": "who",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "sapone",
+   "id": "A0980",
+   "say": "sah-POH-neh",
+   "meaning": "soap",
+   "kind": "word"
+  },
+  {
+   "word": "sauso",
+   "id": "A1048",
+   "say": "sah-OO-soh",
+   "meaning": "sauce",
+   "kind": "word"
+  },
+  {
+   "word": "seda",
+   "id": "A0362",
+   "say": "SEH-dah",
+   "meaning": "sit / be seated",
+   "kind": "word"
+  },
+  {
+   "word": "sejo",
+   "id": "A1002",
+   "say": "SEH-joh",
+   "meaning": "chair / seat",
+   "kind": "word"
+  },
+  {
+   "word": "seka",
+   "id": "A0679",
+   "say": "SEH-kah",
+   "meaning": "dry / not wet",
+   "kind": "older",
+   "now": "nomoda"
+  },
+  {
+   "word": "sekino",
+   "id": "A0164",
+   "say": "seh-KEE-noh",
+   "meaning": "dry season",
+   "kind": "word"
+  },
+  {
+   "word": "sekreta",
+   "id": "A0141",
+   "say": "seh-KREH-tah",
+   "meaning": "secret",
+   "kind": "word"
+  },
+  {
+   "word": "sekunda",
+   "id": "A0110",
+   "say": "seh-KOON-dah",
+   "meaning": "second",
+   "kind": "word"
+  },
+  {
+   "word": "sekura",
+   "id": "A0802",
+   "say": "seh-KOO-rah",
+   "meaning": "secure / safe",
+   "kind": "word"
+  },
+  {
+   "word": "sekuratano",
+   "say": "seh-koo-rah-TAH-noh",
+   "meaning": "shelter / refuge",
+   "kind": "built",
+   "parts": [
+    "sekura",
+    "tano"
+   ]
+  },
+  {
+   "word": "selebra",
+   "id": "A0236",
+   "say": "seh-LEH-brah",
+   "meaning": "celebrate",
+   "kind": "word"
+  },
+  {
+   "word": "sema",
+   "id": "A0697",
+   "say": "SEH-mah",
+   "meaning": "seed",
+   "kind": "word"
+  },
+  {
+   "word": "semana",
+   "id": "A0105",
+   "say": "seh-MAH-nah",
+   "meaning": "week",
+   "kind": "word"
+  },
+  {
+   "word": "sembla",
+   "id": "A0093",
+   "say": "SEHM-blah",
+   "meaning": "seem / appear",
+   "kind": "word"
+  },
+  {
+   "word": "sempre",
+   "id": "A0077",
+   "say": "SEHM-preh",
+   "meaning": "always",
+   "kind": "word"
+  },
+  {
+   "word": "sen",
+   "id": "A0197",
+   "say": "sehn",
+   "meaning": "without",
+   "kind": "word"
+  },
+  {
+   "word": "senda",
+   "id": "A0150",
+   "say": "SEHN-dah",
+   "meaning": "send",
+   "kind": "word"
+  },
+  {
+   "word": "sensado",
+   "id": "A0833",
+   "say": "sehn-SAH-doh",
+   "meaning": "felt sensation / body-sense",
+   "kind": "older",
+   "now": "senti"
+  },
+  {
+   "word": "senta",
+   "id": "A0592",
+   "say": "SEHN-tah",
+   "meaning": "center / middle",
+   "kind": "word"
+  },
+  {
+   "word": "senti",
+   "id": "A0035",
+   "say": "SEHN-tee",
+   "meaning": "feel",
+   "kind": "word"
+  },
+  {
+   "word": "sentimetro",
+   "id": "A0241",
+   "say": "sehn-tee-MEH-troh",
+   "meaning": "centimeter",
+   "kind": "joined"
+  },
+  {
+   "word": "sento",
+   "id": "A0020",
+   "say": "SEHN-toh",
+   "meaning": "one hundred",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "separi",
+   "id": "A0364",
+   "say": "seh-PAH-ree",
+   "meaning": "separate / divide",
+   "kind": "word"
+  },
+  {
+   "word": "sera",
+   "id": "A0049",
+   "say": "SEH-rah",
+   "meaning": "evening",
+   "kind": "word"
+  },
+  {
+   "word": "seremoni",
+   "id": "A0885",
+   "say": "seh-reh-MOH-nee",
+   "meaning": "ceremony",
+   "kind": "word"
+  },
+  {
+   "word": "sereni",
+   "id": "A0031",
+   "say": "seh-REH-nee",
+   "meaning": "serene / at peace",
+   "kind": "word"
+  },
+  {
+   "word": "serio",
+   "id": "A0115",
+   "say": "seh-REE-oh",
+   "meaning": "seriously",
+   "kind": "word"
+  },
+  {
+   "word": "serka",
+   "id": "A0717",
+   "say": "SEHR-kah",
+   "meaning": "search / look for",
+   "kind": "word"
+  },
+  {
+   "word": "serkado",
+   "id": "A0920",
+   "say": "sehr-KAH-doh",
+   "meaning": "search / act of looking",
+   "kind": "older",
+   "now": "serka"
+  },
+  {
+   "word": "serpa",
+   "id": "A0389",
+   "say": "SEHR-pah",
+   "meaning": "snake / serpent",
+   "kind": "word"
+  },
+  {
+   "word": "seruro",
+   "id": "A0999",
+   "say": "seh-ROO-roh",
+   "meaning": "lock (physical fastening device)",
+   "kind": "word"
+  },
+  {
+   "word": "servilo",
+   "id": "A0803",
+   "say": "sehr-VEE-loh",
+   "meaning": "server",
+   "kind": "word"
+  },
+  {
+   "word": "sesiono",
+   "id": "A0798",
+   "say": "seh-see-OH-noh",
+   "meaning": "session",
+   "kind": "word"
+  },
+  {
+   "word": "seti",
+   "id": "A0016",
+   "say": "SEH-tee",
+   "meaning": "seven",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "seti-des",
+   "id": "A0580",
+   "say": "SEH-tee dehs",
+   "meaning": "seventy",
+   "kind": "number"
+  },
+  {
+   "word": "sezoni",
+   "id": "A0111",
+   "say": "seh-ZOH-nee",
+   "meaning": "season",
+   "kind": "word"
+  },
+  {
+   "word": "sh",
+   "id": "A0339",
+   "say": "shh",
+   "meaning": "shh / quiet",
+   "kind": "word"
+  },
+  {
+   "word": "si",
+   "id": "A0629",
+   "say": "see",
+   "meaning": "if",
+   "kind": "word"
+  },
+  {
+   "word": "sibra",
+   "id": "A0668",
+   "say": "SEE-brah",
+   "meaning": "sibling / brother / sister",
+   "kind": "word"
+  },
+  {
+   "word": "sielo",
+   "id": "A0633",
+   "say": "see-EH-loh",
+   "meaning": "sky",
+   "kind": "word"
+  },
+  {
+   "word": "sigilo",
+   "id": "A0915",
+   "say": "see-GHEE-loh",
+   "meaning": "seal / signature marker",
+   "kind": "word"
+  },
+  {
+   "word": "signalo",
+   "id": "A1081",
+   "say": "seeg-NAH-loh",
+   "meaning": "signal",
+   "kind": "word"
+  },
+  {
+   "word": "signifa",
+   "id": "A0132",
+   "say": "seeg-NEE-fah",
+   "meaning": "meaning / significance",
+   "kind": "word"
+  },
+  {
+   "word": "signo",
+   "id": "A0218",
+   "say": "SEEG-noh",
+   "meaning": "sign / symbol",
+   "kind": "word"
+  },
+  {
+   "word": "silaba",
+   "id": "A0773",
+   "say": "see-LAH-bah",
+   "meaning": "syllable",
+   "kind": "word"
+  },
+  {
+   "word": "silenso",
+   "id": "A0878",
+   "say": "see-LEHN-soh",
+   "meaning": "silence",
+   "kind": "word"
+  },
+  {
+   "word": "silva",
+   "id": "A0527",
+   "say": "SEEL-vah",
+   "meaning": "silver",
+   "kind": "word"
+  },
+  {
+   "word": "simpla",
+   "id": "A0436",
+   "say": "SEEM-plah",
+   "meaning": "simple",
+   "kind": "word"
+  },
+  {
+   "word": "sina",
+   "id": "A0665",
+   "say": "SEE-nah",
+   "meaning": "child / son / daughter",
+   "kind": "word"
+  },
+  {
+   "word": "sinali",
+   "id": "A0274",
+   "say": "see-NAH-lee",
+   "meaning": "children / child group (regular plural of sina + -li)",
+   "kind": "word"
+  },
+  {
+   "word": "sinembargo",
+   "id": "A0251",
+   "say": "see-nehm-BAHR-goh",
+   "meaning": "however / nevertheless",
+   "kind": "word"
+  },
+  {
+   "word": "sinistra",
+   "id": "A0944",
+   "say": "see-NEES-trah",
+   "meaning": "left",
+   "kind": "word"
+  },
+  {
+   "word": "sintoniza",
+   "id": "A0853",
+   "say": "seen-toh-NEE-zah",
+   "meaning": "attune / tune in to another",
+   "kind": "word"
+  },
+  {
+   "word": "siri",
+   "id": "A0561",
+   "say": "SEE-ree",
+   "meaning": "self / reflexive",
+   "kind": "word"
+  },
+  {
+   "word": "sirka",
+   "id": "A0194",
+   "say": "SEER-kah",
+   "meaning": "around",
+   "kind": "word"
+  },
+  {
+   "word": "sirkulo",
+   "id": "A0414",
+   "say": "seer-KOO-loh",
+   "meaning": "circle / cycle",
+   "kind": "word"
+  },
+  {
+   "word": "sismo",
+   "id": "A0977",
+   "say": "SEES-moh",
+   "meaning": "earthquake",
+   "kind": "word"
+  },
+  {
+   "word": "skata",
+   "id": "A0550",
+   "say": "SKAH-tah",
+   "meaning": "shit / crap / filthy mess",
+   "kind": "word",
+   "swearWord": true
+  },
+  {
+   "word": "skirmo",
+   "id": "A0147",
+   "say": "SKEER-moh",
+   "meaning": "screen",
+   "kind": "word"
+  },
+  {
+   "word": "skopo",
+   "id": "A0921",
+   "say": "SKOH-poh",
+   "meaning": "scope / search extent",
+   "kind": "word"
+  },
+  {
+   "word": "skota",
+   "id": "A0551",
+   "say": "SKOH-tah",
+   "meaning": "burn / sting (expletive)",
+   "kind": "word",
+   "swearWord": true
+  },
+  {
+   "word": "skrivi",
+   "id": "A0621",
+   "say": "SKREE-vee",
+   "meaning": "write",
+   "kind": "word"
+  },
+  {
+   "word": "snova",
+   "id": "A0511",
+   "say": "SNOH-vah",
+   "meaning": "snow",
+   "kind": "word"
+  },
+  {
+   "word": "soka",
+   "id": "A0017",
+   "say": "SOH-kah",
+   "meaning": "eight",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "soka-des",
+   "id": "A0581",
+   "say": "SOH-kah dehs",
+   "meaning": "eighty",
+   "kind": "number"
+  },
+  {
+   "word": "sola",
+   "id": "A0694",
+   "say": "SOH-lah",
+   "meaning": "alone / lonely",
+   "kind": "word"
+  },
+  {
+   "word": "solao",
+   "id": "A0494",
+   "say": "soh-LAH-oh",
+   "meaning": "alone / solo (quality)",
+   "kind": "older",
+   "now": "solasa"
+  },
+  {
+   "word": "solar",
+   "id": "A0500",
+   "say": "SOH-lahr",
+   "meaning": "sun / solar",
+   "kind": "word"
+  },
+  {
+   "word": "solasa",
+   "say": "soh-LAH-sah",
+   "meaning": "alone / solo (quality)",
+   "kind": "built",
+   "parts": [
+    "sola",
+    "sa"
+   ]
+  },
+  {
+   "word": "solo",
+   "id": "A0281",
+   "say": "SOH-loh",
+   "meaning": "only / just",
+   "kind": "word"
+  },
+  {
+   "word": "solosa",
+   "id": "A0674",
+   "say": "soh-LOH-sah",
+   "meaning": "sunny",
+   "kind": "word"
+  },
+  {
+   "word": "sona",
+   "id": "A0456",
+   "say": "SOH-nah",
+   "meaning": "sleep / slumber (noun)",
+   "kind": "older",
+   "now": "domi"
+  },
+  {
+   "word": "sonia",
+   "id": "A0229",
+   "say": "soh-NEE-ah",
+   "meaning": "dream",
+   "kind": "word"
+  },
+  {
+   "word": "sonilo",
+   "id": "A0882",
+   "say": "soh-NEE-loh",
+   "meaning": "bell / sounding instrument",
+   "kind": "word"
+  },
+  {
+   "word": "sopa",
+   "id": "A0655",
+   "say": "SOH-pah",
+   "meaning": "soup",
+   "kind": "word"
+  },
+  {
+   "word": "sora",
+   "id": "A0367",
+   "say": "SOH-rah",
+   "meaning": "sound / ring",
+   "kind": "word"
+  },
+  {
+   "word": "sorao",
+   "id": "A0224",
+   "say": "soh-RAH-oh",
+   "meaning": "hope (abstract noun)",
+   "kind": "older",
+   "now": "spera"
+  },
+  {
+   "word": "sori",
+   "id": "A0034",
+   "say": "SOH-ree",
+   "meaning": "sorry",
+   "kind": "word"
+  },
+  {
+   "word": "sorio",
+   "id": "A0459",
+   "say": "soh-REE-oh",
+   "meaning": "smile (noun)",
+   "kind": "word"
+  },
+  {
+   "word": "sorta",
+   "id": "A0418",
+   "say": "SOHR-tah",
+   "meaning": "luck / chance",
+   "kind": "word",
+   "meantInVersion20": "fate / destiny"
+  },
+  {
+   "word": "sosia",
+   "id": "A0380",
+   "say": "soh-SEE-ah",
+   "meaning": "social media",
+   "kind": "word"
+  },
+  {
+   "word": "sote",
+   "id": "A1089",
+   "new": true,
+   "say": "SOH-teh",
+   "meaning": "all of us, everyone alive",
+   "kind": "word"
+  },
+  {
+   "word": "spala",
+   "id": "A0310",
+   "say": "SPAH-lah",
+   "meaning": "shoulder",
+   "kind": "word"
+  },
+  {
+   "word": "spera",
+   "id": "A0689",
+   "say": "SPEH-rah",
+   "meaning": "hope",
+   "kind": "word"
+  },
+  {
+   "word": "spirita",
+   "id": "A0516",
+   "say": "spee-REE-tah",
+   "meaning": "spiritual",
+   "kind": "older",
+   "now": "spirito"
+  },
+  {
+   "word": "spirito",
+   "id": "A0720",
+   "say": "spee-REE-toh",
+   "meaning": "spirit",
+   "kind": "word"
+  },
+  {
+   "word": "spisa",
+   "id": "A0505",
+   "say": "SPEE-sah",
+   "meaning": "spice (plant)",
+   "kind": "word"
+  },
+  {
+   "word": "spisao",
+   "id": "A0203",
+   "say": "spee-SAH-oh",
+   "meaning": "spice",
+   "kind": "older",
+   "now": "spisa"
+  },
+  {
+   "word": "sposo",
+   "id": "A0275",
+   "say": "SPOH-soh",
+   "meaning": "spouse",
+   "kind": "word"
+  },
+  {
+   "word": "spuro",
+   "id": "A0912",
+   "say": "SPOO-roh",
+   "meaning": "trace / audit trail",
+   "kind": "word"
+  },
+  {
+   "word": "sta",
+   "id": "A0283",
+   "say": "stah",
+   "meaning": "currently / right now",
+   "kind": "word"
+  },
+  {
+   "word": "standi",
+   "id": "A0127",
+   "say": "STAHN-dee",
+   "meaning": "stand",
+   "kind": "word"
+  },
+  {
+   "word": "stela",
+   "id": "A0635",
+   "say": "STEH-lah",
+   "meaning": "star",
+   "kind": "word"
+  },
+  {
+   "word": "stoma",
+   "id": "A0308",
+   "say": "STOH-mah",
+   "meaning": "stomach",
+   "kind": "word"
+  },
+  {
+   "word": "storia",
+   "id": "A0220",
+   "say": "stoh-REE-ah",
+   "meaning": "story / history",
+   "kind": "word"
+  },
+  {
+   "word": "streta",
+   "id": "A0402",
+   "say": "STREH-tah",
+   "meaning": "narrow / tight",
+   "kind": "older",
+   "now": "nolarga"
+  },
+  {
+   "word": "strikte",
+   "id": "A0902",
+   "say": "STREEK-teh",
+   "meaning": "strictly",
+   "kind": "word"
+  },
+  {
+   "word": "sub",
+   "id": "A0708",
+   "say": "soob",
+   "meaning": "under / below",
+   "kind": "word"
+  },
+  {
+   "word": "suba",
+   "id": "A0199",
+   "say": "SOO-bah",
+   "meaning": "about / concerning",
+   "kind": "word",
+   "meantInVersion20": "under (movement)"
+  },
+  {
+   "word": "subi",
+   "id": "A0381",
+   "say": "SOO-bee",
+   "meaning": "download / upload",
+   "kind": "word"
+  },
+  {
+   "word": "subtena",
+   "id": "A0852",
+   "say": "soob-TEH-nah",
+   "meaning": "support",
+   "kind": "word"
+  },
+  {
+   "word": "subtra",
+   "id": "A0553",
+   "say": "SOOB-trah",
+   "meaning": "subtract / subtraction",
+   "kind": "word"
+  },
+  {
+   "word": "suda",
+   "id": "A0261",
+   "say": "SOO-dah",
+   "meaning": "completed / already done",
+   "kind": "word"
+  },
+  {
+   "word": "sudi",
+   "id": "A0705",
+   "say": "SOO-dee",
+   "meaning": "south",
+   "kind": "word"
+  },
+  {
+   "word": "sudiesti",
+   "id": "A0598",
+   "say": "soo-dee-EHS-tee",
+   "meaning": "southeast",
+   "kind": "joined"
+  },
+  {
+   "word": "sudiwesti",
+   "id": "A0599",
+   "say": "soo-dee-WEHS-tee",
+   "meaning": "southwest",
+   "kind": "joined"
+  },
+  {
+   "word": "sulo",
+   "id": "A0703",
+   "say": "SOO-loh",
+   "meaning": "soil / ground",
+   "kind": "older",
+   "now": "tera"
+  },
+  {
+   "word": "suloa",
+   "id": "A0589",
+   "say": "soo-LOH-ah",
+   "meaning": "floor / ground level",
+   "kind": "word"
+  },
+  {
+   "word": "suna",
+   "id": "A0018",
+   "say": "SOO-nah",
+   "meaning": "nine",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "suna-des",
+   "id": "A0582",
+   "say": "SOO-nah dehs",
+   "meaning": "ninety",
+   "kind": "number"
+  },
+  {
+   "word": "supero",
+   "id": "A0100",
+   "say": "soo-PEH-roh",
+   "meaning": "very",
+   "kind": "word"
+  },
+  {
+   "word": "supi",
+   "id": "A0365",
+   "say": "SOO-pee",
+   "meaning": "suck / absorb",
+   "kind": "word"
+  },
+  {
+   "word": "supra",
+   "id": "A0709",
+   "say": "SOO-prah",
+   "meaning": "above / over",
+   "kind": "word"
+  },
+  {
+   "word": "suro",
+   "id": "A0458",
+   "say": "SOO-roh",
+   "meaning": "sure / certain",
+   "kind": "word"
+  },
+  {
+   "word": "susa",
+   "id": "A0495",
+   "say": "SOO-sah",
+   "meaning": "dirty",
+   "kind": "word",
+   "meantInVersion20": "arid / dried-out"
+  },
+  {
+   "word": "ta",
+   "id": "A0003",
+   "say": "tah",
+   "meaning": "they / that person",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "tabera",
+   "id": "A0041",
+   "say": "tah-BEH-rah",
+   "meaning": "eat",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "taberatano",
+   "say": "tah-beh-rah-TAH-noh",
+   "meaning": "restaurant",
+   "kind": "built",
+   "parts": [
+    "tabera",
+    "tano"
+   ]
+  },
+  {
+   "word": "tablo",
+   "id": "A1003",
+   "say": "TAH-bloh",
+   "meaning": "table (furniture)",
+   "kind": "word"
+  },
+  {
+   "word": "taksi",
+   "id": "A0859",
+   "say": "TAHK-see",
+   "meaning": "taxi",
+   "kind": "word"
+  },
+  {
+   "word": "tala",
+   "id": "A0291",
+   "say": "TAH-lah",
+   "meaning": "such / so that",
+   "kind": "word"
+  },
+  {
+   "word": "tali",
+   "id": "A0024",
+   "say": "TAH-lee",
+   "meaning": "they (plural)",
+   "kind": "word"
+  },
+  {
+   "word": "tamburo",
+   "id": "A0883",
+   "say": "tahm-BOO-roh",
+   "meaning": "drum",
+   "kind": "word"
+  },
+  {
+   "word": "tana",
+   "id": "A0671",
+   "say": "TAH-nah",
+   "meaning": "elder / ancestor",
+   "kind": "word"
+  },
+  {
+   "word": "tano",
+   "id": "A0330",
+   "say": "TAH-noh",
+   "meaning": "place",
+   "kind": "word",
+   "meantInVersion20": "land / ground"
+  },
+  {
+   "word": "tari",
+   "id": "A1096",
+   "new": true,
+   "say": "TAH-ree",
+   "meaning": "would, if things were different",
+   "kind": "word"
+  },
+  {
+   "word": "tasa",
+   "id": "A0750",
+   "say": "TAH-sah",
+   "meaning": "cup / small vessel",
+   "kind": "word"
+  },
+  {
+   "word": "tazga",
+   "id": "A0548",
+   "was": "feka",
+   "say": "TAHZ-gah",
+   "meaning": "a burst of strong feeling, like fuck",
+   "kind": "word",
+   "swearWord": true,
+   "note": "It adds heat and no meaning. Put it right before the word it heats up, and before the no if there is one."
+  },
+  {
+   "word": "te",
+   "id": "A0284",
+   "say": "teh",
+   "meaning": "just (past) / recently",
+   "kind": "word"
+  },
+  {
+   "word": "tekla",
+   "id": "A0148",
+   "say": "TEH-klah",
+   "meaning": "keyboard / type",
+   "kind": "word"
+  },
+  {
+   "word": "telefona",
+   "id": "A0145",
+   "say": "teh-leh-FOH-nah",
+   "meaning": "phone",
+   "kind": "word"
+  },
+  {
+   "word": "televido",
+   "id": "A1067",
+   "say": "teh-leh-VEE-doh",
+   "meaning": "television",
+   "kind": "word"
+  },
+  {
+   "word": "templo",
+   "id": "A0616",
+   "say": "TEHM-ploh",
+   "meaning": "temple",
+   "kind": "word"
+  },
+  {
+   "word": "tempo",
+   "id": "A0104",
+   "say": "TEHM-poh",
+   "meaning": "time",
+   "kind": "word"
+  },
+  {
+   "word": "tempsigno",
+   "id": "A0914",
+   "say": "tehm-PSEEG-noh",
+   "meaning": "timestamp / time-sign",
+   "kind": "joined"
+  },
+  {
+   "word": "teni",
+   "id": "A0686",
+   "say": "TEH-nee",
+   "meaning": "hold",
+   "kind": "word"
+  },
+  {
+   "word": "tensa",
+   "id": "A0174",
+   "say": "TEHN-sah",
+   "meaning": "tense / stressed",
+   "kind": "word"
+  },
+  {
+   "word": "teo",
+   "id": "A0649",
+   "say": "TEH-oh",
+   "meaning": "tea",
+   "kind": "word"
+  },
+  {
+   "word": "tera",
+   "id": "A0632",
+   "say": "TEH-rah",
+   "meaning": "earth / ground",
+   "kind": "word"
+  },
+  {
+   "word": "termina",
+   "id": "A0940",
+   "say": "tehr-MEE-nah",
+   "meaning": "finish / end (verb)",
+   "kind": "word"
+  },
+  {
+   "word": "terora",
+   "id": "A0825",
+   "say": "teh-ROH-rah",
+   "meaning": "dread / terror",
+   "kind": "older",
+   "now": "timiora"
+  },
+  {
+   "word": "teto",
+   "id": "A0331",
+   "say": "TEH-toh",
+   "meaning": "roof / ceiling",
+   "kind": "word"
+  },
+  {
+   "word": "timi",
+   "id": "A0366",
+   "say": "TEE-mee",
+   "meaning": "fear / be afraid of",
+   "kind": "word",
+   "meantInVersion20": "time / measure duration"
+  },
+  {
+   "word": "timio",
+   "id": "A0513",
+   "say": "tee-MEE-oh",
+   "meaning": "fear / timidity",
+   "kind": "word"
+  },
+  {
+   "word": "timiola",
+   "say": "tee-mee-OH-lah",
+   "meaning": "anxious / nervous",
+   "kind": "built",
+   "parts": [
+    "timio",
+    "la"
+   ]
+  },
+  {
+   "word": "timiora",
+   "say": "tee-mee-OH-rah",
+   "meaning": "dread / terror",
+   "kind": "built",
+   "parts": [
+    "timio",
+    "ra"
+   ]
+  },
+  {
+   "word": "tipo",
+   "id": "A0118",
+   "say": "TEE-poh",
+   "meaning": "like / sort of",
+   "kind": "word"
+  },
+  {
+   "word": "tiro",
+   "id": "A0595",
+   "say": "TEE-roh",
+   "meaning": "there",
+   "kind": "word"
+  },
+  {
+   "word": "tirsta",
+   "id": "A0469",
+   "say": "TEER-stah",
+   "meaning": "thirsty",
+   "kind": "word"
+  },
+  {
+   "word": "toaleta",
+   "id": "A0326",
+   "say": "toh-ah-LEH-tah",
+   "meaning": "bathroom",
+   "kind": "older",
+   "now": "lavatano"
+  },
+  {
+   "word": "toka",
+   "id": "A0623",
+   "say": "TOH-kah",
+   "meaning": "touch",
+   "kind": "word"
+  },
+  {
+   "word": "tomato",
+   "id": "A1075",
+   "say": "toh-MAH-toh",
+   "meaning": "tomato",
+   "kind": "word"
+  },
+  {
+   "word": "tomo",
+   "id": "A0611",
+   "say": "TOH-moh",
+   "meaning": "house / building",
+   "kind": "word"
+  },
+  {
+   "word": "tondro",
+   "id": "A1010",
+   "say": "TOHN-droh",
+   "meaning": "thunder",
+   "kind": "word"
+  },
+  {
+   "word": "torako",
+   "id": "A0318",
+   "say": "toh-RAH-koh",
+   "meaning": "chest",
+   "kind": "word"
+  },
+  {
+   "word": "torma",
+   "id": "A0512",
+   "say": "TOHR-mah",
+   "meaning": "storm",
+   "kind": "word"
+  },
+  {
+   "word": "tortu",
+   "id": "A0388",
+   "say": "TOHR-too",
+   "meaning": "turtle / tortoise",
+   "kind": "word"
+  },
+  {
+   "word": "tota",
+   "id": "A0496",
+   "say": "TOH-tah",
+   "meaning": "every / all / total",
+   "kind": "word"
+  },
+  {
+   "word": "tra",
+   "id": "A0195",
+   "say": "trah",
+   "meaning": "through",
+   "kind": "word"
+  },
+  {
+   "word": "tradisa",
+   "id": "A0463",
+   "say": "trah-DEE-sah",
+   "meaning": "tradition",
+   "kind": "word"
+  },
+  {
+   "word": "traduka",
+   "id": "A0769",
+   "say": "trah-DOO-kah",
+   "meaning": "translate / translation",
+   "kind": "word"
+  },
+  {
+   "word": "transporto",
+   "id": "A0873",
+   "say": "trahn-SPOHR-toh",
+   "meaning": "transport",
+   "kind": "word"
+  },
+  {
+   "word": "trauma",
+   "id": "A0817",
+   "say": "trah-OO-mah",
+   "meaning": "trauma",
+   "kind": "word"
+  },
+  {
+   "word": "treno",
+   "id": "A0990",
+   "say": "TREH-noh",
+   "meaning": "train",
+   "kind": "word"
+  },
+  {
+   "word": "tri",
+   "id": "A0012",
+   "say": "tree",
+   "meaning": "three",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "tri-des",
+   "id": "A0576",
+   "say": "tree dehs",
+   "meaning": "thirty",
+   "kind": "number"
+  },
+  {
+   "word": "triangulo",
+   "id": "A1070",
+   "say": "tree-ahn-GOO-loh",
+   "meaning": "triangle",
+   "kind": "word"
+  },
+  {
+   "word": "tribunalo",
+   "id": "A1080",
+   "say": "tree-boo-NAH-loh",
+   "meaning": "court (legal institution)",
+   "kind": "older",
+   "now": "justiatano"
+  },
+  {
+   "word": "trilona",
+   "id": "A0571",
+   "say": "tree-LOH-nah",
+   "meaning": "trillion",
+   "kind": "word"
+  },
+  {
+   "word": "trisa",
+   "id": "A0030",
+   "say": "TREE-sah",
+   "meaning": "sad",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "trisara",
+   "say": "tree-SAH-rah",
+   "meaning": "sorrow / grief",
+   "kind": "built",
+   "parts": [
+    "trisa",
+    "ra"
+   ]
+  },
+  {
+   "word": "tro",
+   "id": "A0101",
+   "say": "troh",
+   "meaning": "too (much)",
+   "kind": "word"
+  },
+  {
+   "word": "trogarda",
+   "id": "A0832",
+   "say": "troh-GAHR-dah",
+   "meaning": "over-guarded / hypervigilant-like guardedness",
+   "kind": "word"
+  },
+  {
+   "word": "trova",
+   "id": "A0716",
+   "say": "TROH-vah",
+   "meaning": "find",
+   "kind": "word"
+  },
+  {
+   "word": "tu",
+   "id": "A0002",
+   "say": "too",
+   "meaning": "you",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "tualo",
+   "id": "A0981",
+   "say": "too-AH-loh",
+   "meaning": "towel",
+   "kind": "word"
+  },
+  {
+   "word": "tuli",
+   "id": "A0023",
+   "say": "TOO-lee",
+   "meaning": "you all",
+   "kind": "word"
+  },
+  {
+   "word": "tupa",
+   "id": "A0488",
+   "say": "TOO-pah",
+   "meaning": "hit / strike / knock",
+   "kind": "word"
+  },
+  {
+   "word": "turki",
+   "id": "A0528",
+   "say": "TOOR-kee",
+   "meaning": "turquoise / teal",
+   "kind": "word"
+  },
+  {
+   "word": "turna",
+   "id": "A0983",
+   "say": "TOOR-nah",
+   "meaning": "turn (change direction)",
+   "kind": "word"
+  },
+  {
+   "word": "tuse",
+   "id": "A0957",
+   "say": "TOO-seh",
+   "meaning": "cough",
+   "kind": "word"
+  },
+  {
+   "word": "ubuntu",
+   "id": "A0231",
+   "say": "oo-BOON-too",
+   "meaning": "I am because we are",
+   "kind": "word"
+  },
+  {
+   "word": "udito",
+   "id": "A0257",
+   "say": "oo-DEE-toh",
+   "meaning": "someone told me",
+   "kind": "word",
+   "week1Day": 4
+  },
+  {
+   "word": "uf",
+   "id": "A0337",
+   "say": "oof",
+   "meaning": "ugh / sigh",
+   "kind": "word"
+  },
+  {
+   "word": "un",
+   "id": "A0010",
+   "say": "oon",
+   "meaning": "one",
+   "kind": "word",
+   "week1Day": 3
+  },
+  {
+   "word": "un-imo",
+   "id": "A0572",
+   "say": "oon EE-moh",
+   "meaning": "first (ordinal)",
+   "kind": "number"
+  },
+  {
+   "word": "uni",
+   "id": "A0368",
+   "say": "OO-nee",
+   "meaning": "unite / join",
+   "kind": "word"
+  },
+  {
+   "word": "unita",
+   "id": "A0737",
+   "say": "oo-NEE-tah",
+   "meaning": "unity",
+   "kind": "older",
+   "now": "uni"
+  },
+  {
+   "word": "uno",
+   "id": "A0564",
+   "say": "OO-noh",
+   "meaning": "one (standalone)",
+   "kind": "older",
+   "now": "un"
+  },
+  {
+   "word": "uno-uno",
+   "id": "A0562",
+   "say": "OO-noh OO-noh",
+   "meaning": "each other",
+   "kind": "number"
+  },
+  {
+   "word": "urbano",
+   "id": "A0069",
+   "say": "oor-BAH-noh",
+   "meaning": "city",
+   "kind": "word"
+  },
+  {
+   "word": "urjenta",
+   "id": "A0266",
+   "say": "oor-JEHN-tah",
+   "meaning": "urgent",
+   "kind": "word"
+  },
+  {
+   "word": "usa",
+   "id": "A0757",
+   "say": "OO-sah",
+   "meaning": "use",
+   "kind": "word"
+  },
+  {
+   "word": "usari",
+   "say": "oo-SAH-ree",
+   "meaning": "user",
+   "kind": "built",
+   "parts": [
+    "usa",
+    "ari"
+   ]
+  },
+  {
+   "word": "uyana",
+   "id": "A1087",
+   "new": true,
+   "say": "oo-YAH-nah",
+   "meaning": "wake up",
+   "kind": "word"
+  },
+  {
+   "word": "uzanto",
+   "id": "A0799",
+   "say": "oo-ZAHN-toh",
+   "meaning": "user",
+   "kind": "older",
+   "now": "usari"
+  },
+  {
+   "word": "vako",
+   "id": "A0426",
+   "say": "VAH-koh",
+   "meaning": "empty (emotionally)",
+   "kind": "older",
+   "now": "noplena"
+  },
+  {
+   "word": "vakua",
+   "id": "A0214",
+   "say": "vah-KOO-ah",
+   "meaning": "empty / void",
+   "kind": "older",
+   "now": "noplena"
+  },
+  {
+   "word": "vala",
+   "id": "A0506",
+   "say": "VAH-lah",
+   "meaning": "valley",
+   "kind": "word"
+  },
+  {
+   "word": "valideso",
+   "id": "A0923",
+   "say": "vah-lee-DEH-soh",
+   "meaning": "validity / valid status",
+   "kind": "word"
+  },
+  {
+   "word": "varma",
+   "id": "A0678",
+   "say": "VAHR-mah",
+   "meaning": "hot / warm",
+   "kind": "word"
+  },
+  {
+   "word": "vela",
+   "id": "A0624",
+   "say": "VEH-lah",
+   "meaning": "watch / see",
+   "kind": "word"
+  },
+  {
+   "word": "ven",
+   "id": "A0286",
+   "say": "vehn",
+   "meaning": "about to / going to",
+   "kind": "word"
+  },
+  {
+   "word": "venda",
+   "id": "A0943",
+   "say": "VEHN-dah",
+   "meaning": "sell",
+   "kind": "word"
+  },
+  {
+   "word": "ventosa",
+   "id": "A0672",
+   "say": "vehn-TOH-sah",
+   "meaning": "windy",
+   "kind": "word"
+  },
+  {
+   "word": "vera",
+   "id": "A0435",
+   "say": "VEH-rah",
+   "meaning": "true / real",
+   "kind": "word"
+  },
+  {
+   "word": "verao",
+   "id": "A0727",
+   "say": "veh-RAH-oh",
+   "meaning": "truth (lived / spiritual truth)",
+   "kind": "older",
+   "now": "verasa"
+  },
+  {
+   "word": "verasa",
+   "say": "veh-RAH-sah",
+   "meaning": "truthfulness / factual truth",
+   "kind": "built",
+   "parts": [
+    "vera",
+    "sa"
+   ]
+  },
+  {
+   "word": "verda",
+   "id": "A0658",
+   "say": "VEHR-dah",
+   "meaning": "green",
+   "kind": "word"
+  },
+  {
+   "word": "verifi",
+   "id": "A0234",
+   "say": "veh-REE-fee",
+   "meaning": "verify",
+   "kind": "word"
+  },
+  {
+   "word": "verino",
+   "id": "A0160",
+   "say": "veh-REE-noh",
+   "meaning": "spring",
+   "kind": "word"
+  },
+  {
+   "word": "verita",
+   "id": "A0457",
+   "say": "veh-REE-tah",
+   "meaning": "truthfulness / factual truth",
+   "kind": "older",
+   "now": "verasa"
+  },
+  {
+   "word": "versio",
+   "id": "A0785",
+   "say": "vehr-SEE-oh",
+   "meaning": "version",
+   "kind": "word"
+  },
+  {
+   "word": "vertiga",
+   "id": "A0966",
+   "say": "vehr-TEE-gah",
+   "meaning": "dizzy",
+   "kind": "word"
+  },
+  {
+   "word": "vervorto",
+   "id": "A0775",
+   "say": "vehr-VOHR-toh",
+   "meaning": "verb",
+   "kind": "word"
+  },
+  {
+   "word": "vesa",
+   "id": "A0452",
+   "say": "VEH-sah",
+   "meaning": "sometimes",
+   "kind": "word"
+  },
+  {
+   "word": "vesti",
+   "id": "A0369",
+   "say": "VEHS-tee",
+   "meaning": "dress / wear",
+   "kind": "word"
+  },
+  {
+   "word": "via",
+   "id": "A0614",
+   "say": "VEE-ah",
+   "meaning": "road / way",
+   "kind": "word"
+  },
+  {
+   "word": "video",
+   "id": "A0374",
+   "say": "vee-DEH-oh",
+   "meaning": "video",
+   "kind": "word"
+  },
+  {
+   "word": "viduo",
+   "id": "A0273",
+   "say": "vee-DOO-oh",
+   "meaning": "widow / widower",
+   "kind": "word"
+  },
+  {
+   "word": "vigilo",
+   "id": "A0888",
+   "say": "vee-GHEE-loh",
+   "meaning": "vigil / watchful sacred waiting",
+   "kind": "word"
+  },
+  {
+   "word": "vila",
+   "id": "A0323",
+   "say": "VEE-lah",
+   "meaning": "village",
+   "kind": "word"
+  },
+  {
+   "word": "vindelo",
+   "id": "A0982",
+   "say": "veen-DEH-loh",
+   "meaning": "diaper / nappy",
+   "kind": "word"
+  },
+  {
+   "word": "viro",
+   "id": "A0931",
+   "say": "VEE-roh",
+   "meaning": "man",
+   "kind": "word"
+  },
+  {
+   "word": "visajo",
+   "id": "A0313",
+   "say": "vee-SAH-joh",
+   "meaning": "face",
+   "kind": "word"
+  },
+  {
+   "word": "vita",
+   "id": "A0183",
+   "say": "VEE-tah",
+   "meaning": "life",
+   "kind": "word"
+  },
+  {
+   "word": "viva",
+   "id": "A0471",
+   "say": "VEE-vah",
+   "meaning": "alive / vibrant",
+   "kind": "word"
+  },
+  {
+   "word": "vokalo",
+   "id": "A0771",
+   "say": "voh-KAH-loh",
+   "meaning": "vowel",
+   "kind": "word"
+  },
+  {
+   "word": "voli",
+   "id": "A0037",
+   "say": "VOH-lee",
+   "meaning": "want / wish",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "vomita",
+   "id": "A0958",
+   "say": "voh-MEE-tah",
+   "meaning": "vomit",
+   "kind": "word"
+  },
+  {
+   "word": "vorto",
+   "id": "A0728",
+   "say": "VOHR-toh",
+   "meaning": "word",
+   "kind": "word",
+   "week1Day": 1
+  },
+  {
+   "word": "vulnera",
+   "id": "A0954",
+   "say": "vool-NEH-rah",
+   "meaning": "injure physically",
+   "kind": "word"
+  },
+  {
+   "word": "vulno",
+   "id": "A0828",
+   "say": "VOOL-noh",
+   "meaning": "wound / emotional wound",
+   "kind": "word"
+  },
+  {
+   "word": "wa",
+   "id": "A0334",
+   "say": "wah",
+   "meaning": "wow / amazing",
+   "kind": "word"
+  },
+  {
+   "word": "wabi",
+   "id": "A0413",
+   "say": "WAH-bee",
+   "meaning": "beauty of imperfection",
+   "kind": "word"
+  },
+  {
+   "word": "wata",
+   "id": "A0396",
+   "say": "WAH-tah",
+   "meaning": "water (element)",
+   "kind": "older",
+   "now": "akwa"
+  },
+  {
+   "word": "we",
+   "id": "A0022",
+   "say": "weh",
+   "meaning": "we, and you are with us",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "wenta",
+   "id": "A0499",
+   "say": "WEHN-tah",
+   "meaning": "wind",
+   "kind": "word"
+  },
+  {
+   "word": "westi",
+   "id": "A0707",
+   "say": "WEHS-tee",
+   "meaning": "west",
+   "kind": "word"
+  },
+  {
+   "word": "weto",
+   "id": "A0563",
+   "say": "WEH-toh",
+   "meaning": "together (pronoun)",
+   "kind": "word"
+  },
+  {
+   "word": "wifai",
+   "id": "A0375",
+   "say": "wee-FAH-ee",
+   "meaning": "WiFi",
+   "kind": "word"
+  },
+  {
+   "word": "ya",
+   "id": "A0079",
+   "say": "yah",
+   "meaning": "yes",
+   "kind": "word",
+   "week1Day": 2
+  },
+  {
+   "word": "yari",
+   "id": "A0260",
+   "say": "YAH-ree",
+   "meaning": "ready / willing",
+   "kind": "word"
+  },
+  {
+   "word": "yei",
+   "id": "A0335",
+   "say": "YEH-ee",
+   "meaning": "yay / hooray",
+   "kind": "word"
+  },
+  {
+   "word": "yela",
+   "id": "A0663",
+   "say": "YEH-lah",
+   "meaning": "yellow",
+   "kind": "word"
+  },
+  {
+   "word": "yesta",
+   "id": "A0075",
+   "say": "YEHS-tah",
+   "meaning": "yesterday",
+   "kind": "word"
+  },
+  {
+   "word": "yuna",
+   "id": "A0028",
+   "say": "YOO-nah",
+   "meaning": "young",
+   "kind": "word"
+  }
+ ],
+ "retired": [
+  {
+   "word": "ira",
+   "id": "A0032",
+   "now": "ikari"
+  },
+  {
+   "word": "bora",
+   "id": "A0428",
+   "now": "bosani"
+  },
+  {
+   "word": "proda",
+   "id": "A0423",
+   "now": "fiero"
+  },
+  {
+   "word": "feka",
+   "id": "A0548",
+   "now": "tazga"
+  },
+  {
+   "word": "abri",
+   "id": "A0946",
+   "now": "buka"
+  },
+  {
+   "word": "beta",
+   "id": "A0482",
+   "now": "buka"
+  },
+  {
+   "word": "ruma",
+   "id": "A0126",
+   "now": "sonia"
+  }
+ ],
+ "retiredEarlier": {
+  "deja": "suda",
+  "agon": "ante",
+  "skirvi": "skrivi",
+  "lingua": "lingwa",
+  "despues": "pos",
+  "siti": "tirsta",
+  "justa": "te",
+  "pasuna": "pasa",
+  "nu": "nau",
+  "todi": "bado",
+  "nasi": "naska",
+  "suko": "juisi",
+  "sura": "ikarira",
+  "pika": "mikro",
+  "linga": "lisana",
+  "odi": "udito",
+  "veka": "ansiano",
+  "bano": "lavatano",
+  "sisa": "heksa",
+  "fo": "kuatro",
+  "kona": "konviva",
+  "kani": "tabera",
+  "kapo": "kabesa",
+  "kura": "kuidao",
+  "mui": "supero",
+  "itili": "itino",
+  "hori": "horono",
+  "nudi": "makarona",
+  "peli": "kapelo",
+  "seki": "kortea",
+  "peto": "torako",
+  "peda": "podia",
+  "komputa": "ordenato",
+  "pajina": "foliano",
+  "nusi": "nosela",
+  "kolo": "kuelo",
+  "koli": "monteto",
+  "salo": "salero",
+  "fasa": "visajo",
+  "kara": "presioso",
+  "mota": "kina",
+  "buta": "mantega",
+  "transo": "hipnoso",
+  "sala": "salono",
+  "punta": "pointo",
+  "lanza": "jetao",
+  "dura": "rigida",
+  "sita": "urbano",
+  "mesia": "mediao",
+  "aya": "autsi",
+  "dina-fo": "dina-kuatro",
+  "dina-sisa": "dina-heksa",
+  "mensa-fo": "mensa-kuatro",
+  "mensa-sisa": "mensa-heksa",
+  "fo-des": "kuatro-des",
+  "sisa-des": "heksa-des"
+ },
+ "week": [
+  {
+   "day": 1,
+   "title": "Say how you feel, and get help",
+   "words": [
+    "salama",
+    "mi",
+    "tu",
+    "ta",
+    "ama",
+    "esi",
+    "hapi",
+    "trisa",
+    "ikari",
+    "lasa",
+    "no",
+    "komprende",
+    "ripeta",
+    "plisa",
+    "kosa",
+    "vorto"
+   ],
+   "pieces": [
+    "la",
+    "ra",
+    "na"
+   ],
+   "say": [
+    {
+     "auma": "mi ama tu.",
+     "english": "I love you."
+    },
+    {
+     "auma": "mi amara tu.",
+     "english": "I love you deeply."
+    },
+    {
+     "auma": "mi esi hapila.",
+     "english": "I’m pleased."
+    },
+    {
+     "auma": "ta esi trisara.",
+     "english": "They’re grieving."
+    },
+    {
+     "auma": "mi no komprende.",
+     "english": "I don’t understand."
+    },
+    {
+     "auma": "ripeta, plisa.",
+     "english": "Say it again, please."
+    },
+    {
+     "auma": "kosa vorto?",
+     "english": "Which word?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Ask, and know if you’re invited",
+   "words": [
+    "ka",
+    "ya",
+    "we",
+    "mili",
+    "voli",
+    "sabe",
+    "beni",
+    "tabera",
+    "akwa",
+    "iti",
+    "musika",
+    "komika",
+    "ajabu"
+   ],
+   "pieces": [],
+   "say": [
+    {
+     "auma": "ka tu voli akwa?",
+     "english": "Do you want water?"
+    },
+    {
+     "auma": "we tabera.",
+     "english": "We’re eating, you too."
+    },
+    {
+     "auma": "mili tabera.",
+     "english": "We’re eating, without you."
+    },
+    {
+     "auma": "mi amala iti musika.",
+     "english": "I like this music."
+    },
+    {
+     "auma": "iti esi komika!",
+     "english": "This is funny!"
+    },
+    {
+     "auma": "iti esi ajabu.",
+     "english": "This is weird."
+    },
+    {
+     "auma": "mi no sabe.",
+     "english": "I don’t know."
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Count everything with twelve words",
+   "words": [
+    "nula",
+    "un",
+    "du",
+    "tri",
+    "kuatro",
+    "han",
+    "heksa",
+    "seti",
+    "soka",
+    "suna",
+    "des",
+    "sento",
+    "dina",
+    "mensa"
+   ],
+   "pieces": [],
+   "say": [
+    {
+     "auma": "des-seti",
+     "english": "17"
+    },
+    {
+     "auma": "kuatro-des-heksa",
+     "english": "46"
+    },
+    {
+     "auma": "suna-sento-suna-des-suna",
+     "english": "999"
+    },
+    {
+     "auma": "iti esi dina-tri.",
+     "english": "It’s Wednesday."
+    },
+    {
+     "auma": "mensa-des-du",
+     "english": "December"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Were you there?",
+   "words": [
+    "nuna",
+    "udito",
+    "de",
+    "sapa",
+    "pali",
+    "pasa",
+    "korigo"
+   ],
+   "pieces": [],
+   "say": [
+    {
+     "auma": "nuna, ta pasa beni.",
+     "english": "I was there, they came."
+    },
+    {
+     "auma": "udito de Nami, ta pasa beni.",
+     "english": "Nami told me they came."
+    },
+    {
+     "auma": "nuna?",
+     "english": "Were you there?"
+    },
+    {
+     "auma": "de sapa?",
+     "english": "From whom?"
+    },
+    {
+     "auma": "mi no voli pali.",
+     "english": "I don’t want to say."
+    },
+    {
+     "auma": "korigo.",
+     "english": "I was wrong."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "A guessing game: build a word, let a friend guess it",
+   "words": [
+    "lero",
+    "koka",
+    "kanta",
+    "libro"
+   ],
+   "pieces": [
+    "ari",
+    "tano",
+    "sa"
+   ],
+   "say": [
+    {
+     "auma": "hapisa",
+     "english": "happiness"
+    },
+    {
+     "auma": "kokari",
+     "english": "someone who cooks"
+    },
+    {
+     "auma": "kantari",
+     "english": "someone who sings"
+    },
+    {
+     "auma": "lerari",
+     "english": "someone who learns"
+    },
+    {
+     "auma": "lerotano",
+     "english": "a place to learn"
+    },
+    {
+     "auma": "librotano",
+     "english": "a place of books"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Turn a word around",
+   "words": [
+    "sana",
+    "kalma",
+    "legi",
+    "bona",
+    "adilu"
+   ],
+   "pieces": [
+    "ma",
+    "re",
+    "no",
+    "ori"
+   ],
+   "say": [
+    {
+     "auma": "iti esi noadilu!",
+     "english": "This isn’t fair!"
+    },
+    {
+     "auma": "mi esi nosana.",
+     "english": "I’m ill."
+    },
+    {
+     "auma": "relegi iti, plisa.",
+     "english": "Read this again, please."
+    },
+    {
+     "auma": "mi malero tu.",
+     "english": "I teach you."
+    },
+    {
+     "auma": "mi orikalma.",
+     "english": "I’m calming down again."
+    },
+    {
+     "auma": "iti esi nobona.",
+     "english": "This is bad."
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Later, and how sure you are",
+   "words": [
+    "fura",
+    "padi",
+    "intu",
+    "fabulo",
+    "e",
+    "hanini",
+    "au",
+    "ma"
+   ],
+   "pieces": [],
+   "say": [
+    {
+     "auma": "ta fura beni.",
+     "english": "They will come."
+    },
+    {
+     "auma": "padila, ta fura beni.",
+     "english": "A rough guess: they will come."
+    },
+    {
+     "auma": "intu, ta esi ikari.",
+     "english": "I just feel they’re angry."
+    },
+    {
+     "auma": "fabulo, ta pasa tabera suna-sento libro.",
+     "english": "A story: they ate 900 books."
+    },
+    {
+     "auma": "mi haninira tu.",
+     "english": "I miss you so much."
+    },
+    {
+     "auma": "au e ma",
+     "english": "spirit and together: Auma"
+    }
+   ]
+  }
+ ]
+}

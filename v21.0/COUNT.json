@@ -1,0 +1,2079 @@
+{
+ "report": {
+  "words": 1086,
+  "alreadyFromNumbersAndPlural": 37,
+  "madeWithPieces": 78,
+  "twins": 48,
+  "joinedFromTwoWords": 17,
+  "leftToLearn": 916,
+  "grammarEndings": 3
+ },
+ "pieces": {
+  "amala": {
+   "kind": "pieces",
+   "parts": [
+    "ama",
+    "la"
+   ],
+   "now": "amala",
+   "meaning": "love ya, I like"
+  },
+  "amara": {
+   "kind": "pieces",
+   "parts": [
+    "ama",
+    "ra"
+   ],
+   "now": "amara",
+   "meaning": "I love you deeply"
+  },
+  "amana": {
+   "kind": "pieces",
+   "parts": [
+    "ama",
+    "na"
+   ],
+   "now": "amana",
+   "meaning": "I am devoted to you"
+  },
+  "furiosa": {
+   "kind": "pieces",
+   "parts": [
+    "ikari",
+    "ra"
+   ],
+   "now": "ikarira",
+   "meaning": "angry (sustained) / furious"
+  },
+  "furora": {
+   "kind": "pieces",
+   "parts": [
+    "ikari",
+    "ra"
+   ],
+   "now": "ikarira",
+   "meaning": "fury / raw rage"
+  },
+  "terora": {
+   "kind": "pieces",
+   "parts": [
+    "timio",
+    "ra"
+   ],
+   "now": "timiora",
+   "meaning": "dread / terror"
+  },
+  "panika": {
+   "kind": "pieces",
+   "parts": [
+    "timio",
+    "ra"
+   ],
+   "now": "timiora",
+   "meaning": "panic"
+  },
+  "ansi": {
+   "kind": "pieces",
+   "parts": [
+    "timio",
+    "la"
+   ],
+   "now": "timiola",
+   "meaning": "anxious / nervous"
+  },
+  "devoto": {
+   "kind": "pieces",
+   "parts": [
+    "ama",
+    "na"
+   ],
+   "now": "amana",
+   "meaning": "commitment / devotion"
+  },
+  "peno": {
+   "kind": "pieces",
+   "parts": [
+    "trisa",
+    "ra"
+   ],
+   "now": "trisara",
+   "meaning": "sorrow / grief"
+  },
+  "rapi": {
+   "kind": "pieces",
+   "parts": [
+    "rapida",
+    "ra"
+   ],
+   "now": "rapidara",
+   "meaning": "swift / agile"
+  },
+  "belami": {
+   "kind": "pieces",
+   "parts": [
+    "ami",
+    "ra"
+   ],
+   "now": "amira",
+   "meaning": "dear friend"
+  },
+  "kuraji": {
+   "kind": "pieces",
+   "parts": [
+    "brani",
+    "sa"
+   ],
+   "now": "branisa",
+   "meaning": "courage"
+  },
+  "sabina": {
+   "kind": "pieces",
+   "parts": [
+    "sabe",
+    "sa"
+   ],
+   "now": "sabesa",
+   "meaning": "wisdom"
+  },
+  "ensena": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "lero"
+   ],
+   "now": "malero",
+   "meaning": "teach"
+  },
+  "ensenisto": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "lero",
+    "ari"
+   ],
+   "now": "malerari",
+   "meaning": "teacher"
+  },
+  "leristo": {
+   "kind": "pieces",
+   "parts": [
+    "lero",
+    "ari"
+   ],
+   "now": "lerari",
+   "meaning": "learner / student"
+  },
+  "laboristo": {
+   "kind": "pieces",
+   "parts": [
+    "labori",
+    "ari"
+   ],
+   "now": "laborari",
+   "meaning": "worker"
+  },
+  "gidisto": {
+   "kind": "pieces",
+   "parts": [
+    "gida",
+    "ari"
+   ],
+   "now": "gidari",
+   "meaning": "leader / guide"
+  },
+  "uzanto": {
+   "kind": "pieces",
+   "parts": [
+    "usa",
+    "ari"
+   ],
+   "now": "usari",
+   "meaning": "user"
+  },
+  "doktoro": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "sana",
+    "ari"
+   ],
+   "now": "masanari",
+   "meaning": "doctor (medical practitioner)"
+  },
+  "kliento": {
+   "kind": "pieces",
+   "parts": [
+    "kompra",
+    "ari"
+   ],
+   "now": "komprari",
+   "meaning": "client"
+  },
+  "fortao": {
+   "kind": "pieces",
+   "parts": [
+    "forta",
+    "sa"
+   ],
+   "now": "fortasa",
+   "meaning": "strength (noun)"
+  },
+  "fortia": {
+   "kind": "pieces",
+   "parts": [
+    "forta",
+    "sa"
+   ],
+   "now": "fortasa",
+   "meaning": "strength"
+  },
+  "bonina": {
+   "kind": "pieces",
+   "parts": [
+    "bona",
+    "sa"
+   ],
+   "now": "bonasa",
+   "meaning": "goodness"
+  },
+  "belina": {
+   "kind": "pieces",
+   "parts": [
+    "belao",
+    "sa"
+   ],
+   "now": "belaosa",
+   "meaning": "beauty"
+  },
+  "klarao": {
+   "kind": "pieces",
+   "parts": [
+    "klara",
+    "sa"
+   ],
+   "now": "klarasa",
+   "meaning": "clarity (noun)"
+  },
+  "libra": {
+   "kind": "pieces",
+   "parts": [
+    "libre",
+    "sa"
+   ],
+   "now": "libresa",
+   "meaning": "freedom"
+  },
+  "verita": {
+   "kind": "pieces",
+   "parts": [
+    "vera",
+    "sa"
+   ],
+   "now": "verasa",
+   "meaning": "truthfulness / factual truth"
+  },
+  "verao": {
+   "kind": "pieces",
+   "parts": [
+    "vera",
+    "sa"
+   ],
+   "now": "verasa",
+   "meaning": "truth (lived / spiritual truth)"
+  },
+  "solao": {
+   "kind": "pieces",
+   "parts": [
+    "sola",
+    "sa"
+   ],
+   "now": "solasa",
+   "meaning": "alone / solo (quality)"
+  },
+  "sanita": {
+   "kind": "pieces",
+   "parts": [
+    "sana",
+    "sa"
+   ],
+   "now": "sanasa",
+   "meaning": "health / wellness"
+  },
+  "fineso": {
+   "kind": "pieces",
+   "parts": [
+    "fina",
+    "sa"
+   ],
+   "now": "finasa",
+   "meaning": "expiration / end-point"
+  },
+  "debio": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "forta"
+   ],
+   "now": "noforta",
+   "meaning": "weak"
+  },
+  "debi": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "forta"
+   ],
+   "now": "noforta",
+   "meaning": "weak (emotionally)"
+  },
+  "enferma": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "sana"
+   ],
+   "now": "nosana",
+   "meaning": "sick / ill"
+  },
+  "difisa": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "fasila"
+   ],
+   "now": "nofasila",
+   "meaning": "difficult"
+  },
+  "kompla": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "simpla"
+   ],
+   "now": "nosimpla",
+   "meaning": "complex"
+  },
+  "pova": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "riko"
+   ],
+   "now": "noriko",
+   "meaning": "poor"
+  },
+  "basa": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "alta"
+   ],
+   "now": "noalta",
+   "meaning": "low / short (height)"
+  },
+  "streta": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "larga"
+   ],
+   "now": "nolarga",
+   "meaning": "narrow / tight"
+  },
+  "levi": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "pesada"
+   ],
+   "now": "nopesada",
+   "meaning": "light (weight)"
+  },
+  "seka": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "moda"
+   ],
+   "now": "nomoda",
+   "meaning": "dry / not wet"
+  },
+  "mola": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "rigida"
+   ],
+   "now": "norigida",
+   "meaning": "soft / gentle"
+  },
+  "mala": {
+   "kind": "pieces",
+   "parts": [
+    "malu",
+    "ra"
+   ],
+   "now": "malura",
+   "meaning": "evil / wicked"
+  },
+  "breva": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "longa"
+   ],
+   "now": "nolonga",
+   "meaning": "brief / short (time)"
+  },
+  "privata": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "publika"
+   ],
+   "now": "nopublika",
+   "meaning": "private"
+  },
+  "vakua": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "plena"
+   ],
+   "now": "noplena",
+   "meaning": "empty / void"
+  },
+  "vako": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "plena"
+   ],
+   "now": "noplena",
+   "meaning": "empty (emotionally)"
+  },
+  "difa": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "sama"
+   ],
+   "now": "nosama",
+   "meaning": "different"
+  },
+  "peligro": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "sekura",
+    "sa"
+   ],
+   "now": "nosekurasa",
+   "meaning": "danger"
+  },
+  "nekanon": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "kanon"
+   ],
+   "now": "nokanon",
+   "meaning": "non-canon / not in the official canon"
+  },
+  "kurita": {
+   "kind": "pieces",
+   "parts": [
+    "ori",
+    "sana"
+   ],
+   "now": "orisana",
+   "meaning": "cure / healing"
+  },
+  "mostra": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "vela"
+   ],
+   "now": "mavela",
+   "meaning": "show"
+  },
+  "purifika": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "limpa"
+   ],
+   "now": "malimpa",
+   "meaning": "purify / cleanse"
+  },
+  "klarigo": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "klara"
+   ],
+   "now": "maklara",
+   "meaning": "explanation"
+  },
+  "konfirma": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "suro"
+   ],
+   "now": "masuro",
+   "meaning": "confirm"
+  },
+  "protekta": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "sekura"
+   ],
+   "now": "masekura",
+   "meaning": "protect"
+  },
+  "relasa": {
+   "kind": "pieces",
+   "parts": [
+    "ma",
+    "libre"
+   ],
+   "now": "malibre",
+   "meaning": "release / unwind / resolve"
+  },
+  "rekina": {
+   "kind": "pieces",
+   "parts": [
+    "re",
+    "inisa"
+   ],
+   "now": "reinisa",
+   "meaning": "restart / begin again"
+  },
+  "rekonekta": {
+   "kind": "pieces",
+   "parts": [
+    "re",
+    "konekta"
+   ],
+   "now": "rekonekta",
+   "meaning": "reconnect / repair connection"
+  },
+  "reusiko": {
+   "kind": "pieces",
+   "parts": [
+    "re",
+    "usa"
+   ],
+   "now": "reusa",
+   "meaning": "replay / repeated-use attempt"
+  },
+  "rekorda": {
+   "kind": "pieces",
+   "parts": [
+    "re",
+    "memo"
+   ],
+   "now": "rememo",
+   "meaning": "remember"
+  },
+  "lerotano": {
+   "kind": "pieces",
+   "parts": [
+    "lero",
+    "tano"
+   ],
+   "now": "lerotano",
+   "meaning": "school / learning place"
+  },
+  "sanatano": {
+   "kind": "pieces",
+   "parts": [
+    "sana",
+    "tano"
+   ],
+   "now": "sanatano",
+   "meaning": "hospital"
+  },
+  "hospitalo": {
+   "kind": "pieces",
+   "parts": [
+    "sana",
+    "tano"
+   ],
+   "now": "sanatano",
+   "meaning": "hospital"
+  },
+  "kliniko": {
+   "kind": "pieces",
+   "parts": [
+    "sana",
+    "tano"
+   ],
+   "now": "sanatano",
+   "meaning": "clinic"
+  },
+  "kosina": {
+   "kind": "pieces",
+   "parts": [
+    "koka",
+    "tano"
+   ],
+   "now": "kokatano",
+   "meaning": "kitchen"
+  },
+  "merkato": {
+   "kind": "pieces",
+   "parts": [
+    "kompra",
+    "tano"
+   ],
+   "now": "kompratano",
+   "meaning": "market / store"
+  },
+  "resta": {
+   "kind": "pieces",
+   "parts": [
+    "tabera",
+    "tano"
+   ],
+   "now": "taberatano",
+   "meaning": "restaurant"
+  },
+  "ofisa": {
+   "kind": "pieces",
+   "parts": [
+    "labori",
+    "tano"
+   ],
+   "now": "laboritano",
+   "meaning": "office"
+  },
+  "farmasia": {
+   "kind": "pieces",
+   "parts": [
+    "medika",
+    "tano"
+   ],
+   "now": "medikatano",
+   "meaning": "pharmacy"
+  },
+  "gardi": {
+   "kind": "pieces",
+   "parts": [
+    "flora",
+    "tano"
+   ],
+   "now": "floratano",
+   "meaning": "garden"
+  },
+  "refujio": {
+   "kind": "pieces",
+   "parts": [
+    "sekura",
+    "tano"
+   ],
+   "now": "sekuratano",
+   "meaning": "shelter / refuge"
+  },
+  "tribunalo": {
+   "kind": "pieces",
+   "parts": [
+    "justia",
+    "tano"
+   ],
+   "now": "justiatano",
+   "meaning": "court (legal institution)"
+  },
+  "dezerto": {
+   "kind": "pieces",
+   "parts": [
+    "no",
+    "moda",
+    "tano"
+   ],
+   "now": "nomodatano",
+   "meaning": "desert"
+  },
+  "kafe": {
+   "kind": "pieces",
+   "parts": [
+    "kopi",
+    "tano"
+   ],
+   "now": "kopitano",
+   "meaning": "cafe"
+  },
+  "toaleta": {
+   "kind": "pieces",
+   "parts": [
+    "lava",
+    "tano"
+   ],
+   "now": "lavatano",
+   "meaning": "bathroom"
+  },
+  "amora": {
+   "kind": "twins",
+   "parts": [
+    "ama"
+   ],
+   "now": "ama",
+   "meaning": "love (feeling)"
+  },
+  "sorao": {
+   "kind": "twins",
+   "parts": [
+    "spera"
+   ],
+   "now": "spera",
+   "meaning": "hope (abstract noun)"
+  },
+  "dubio": {
+   "kind": "twins",
+   "parts": [
+    "duba"
+   ],
+   "now": "duba",
+   "meaning": "doubt (noun)"
+  },
+  "dubi": {
+   "kind": "twins",
+   "parts": [
+    "duba"
+   ],
+   "now": "duba",
+   "meaning": "doubtful / uncertain"
+  },
+  "kredo": {
+   "kind": "twins",
+   "parts": [
+    "kreda"
+   ],
+   "now": "kreda",
+   "meaning": "belief"
+  },
+  "penso": {
+   "kind": "twins",
+   "parts": [
+    "pensa"
+   ],
+   "now": "pensa",
+   "meaning": "thought"
+  },
+  "memoria": {
+   "kind": "twins",
+   "parts": [
+    "memo"
+   ],
+   "now": "memo",
+   "meaning": "memory / stored memory"
+  },
+  "kanto": {
+   "kind": "twins",
+   "parts": [
+    "kanta"
+   ],
+   "now": "kanta",
+   "meaning": "song (noun)"
+  },
+  "sona": {
+   "kind": "twins",
+   "parts": [
+    "domi"
+   ],
+   "now": "domi",
+   "meaning": "sleep / slumber (noun)"
+  },
+  "risa": {
+   "kind": "twins",
+   "parts": [
+    "riso"
+   ],
+   "now": "riso",
+   "meaning": "laughter (noun)"
+  },
+  "respondo": {
+   "kind": "twins",
+   "parts": [
+    "responda"
+   ],
+   "now": "responda",
+   "meaning": "response / feedback"
+  },
+  "eneriao": {
+   "kind": "twins",
+   "parts": [
+    "eneria"
+   ],
+   "now": "eneria",
+   "meaning": "energy (abstract)"
+  },
+  "spirita": {
+   "kind": "twins",
+   "parts": [
+    "spirito"
+   ],
+   "now": "spirito",
+   "meaning": "spiritual"
+  },
+  "nasita": {
+   "kind": "twins",
+   "parts": [
+    "naska"
+   ],
+   "now": "naska",
+   "meaning": "birth"
+  },
+  "kresao": {
+   "kind": "twins",
+   "parts": [
+    "kresa"
+   ],
+   "now": "kresa",
+   "meaning": "growth"
+  },
+  "bloko": {
+   "kind": "twins",
+   "parts": [
+    "bloka"
+   ],
+   "now": "bloka",
+   "meaning": "block (noun)"
+  },
+  "kateno": {
+   "kind": "twins",
+   "parts": [
+    "katena"
+   ],
+   "now": "katena",
+   "meaning": "chain / linked sequence"
+  },
+  "fota": {
+   "kind": "twins",
+   "parts": [
+    "foto"
+   ],
+   "now": "foto",
+   "meaning": "photograph"
+  },
+  "spisao": {
+   "kind": "twins",
+   "parts": [
+    "spisa"
+   ],
+   "now": "spisa",
+   "meaning": "spice"
+  },
+  "frutao": {
+   "kind": "twins",
+   "parts": [
+    "fruta"
+   ],
+   "now": "fruta",
+   "meaning": "fruit (general)"
+  },
+  "wata": {
+   "kind": "twins",
+   "parts": [
+    "akwa"
+   ],
+   "now": "akwa",
+   "meaning": "water (element)"
+  },
+  "pruvo": {
+   "kind": "twins",
+   "parts": [
+    "prova"
+   ],
+   "now": "prova",
+   "meaning": "proof / evidence object"
+  },
+  "permeso": {
+   "kind": "twins",
+   "parts": [
+    "permisa"
+   ],
+   "now": "permisa",
+   "meaning": "permission artifact / grant"
+  },
+  "promeso": {
+   "kind": "twins",
+   "parts": [
+    "promisa"
+   ],
+   "now": "promisa",
+   "meaning": "vow / oath / solemn promise"
+  },
+  "rezervo": {
+   "kind": "twins",
+   "parts": [
+    "rezerva"
+   ],
+   "now": "rezerva",
+   "meaning": "reservation / reserve"
+  },
+  "serkado": {
+   "kind": "twins",
+   "parts": [
+    "serka"
+   ],
+   "now": "serka",
+   "meaning": "search / act of looking"
+  },
+  "rika": {
+   "kind": "twins",
+   "parts": [
+    "riko"
+   ],
+   "now": "riko",
+   "meaning": "rich / abundant"
+  },
+  "limo": {
+   "kind": "twins",
+   "parts": [
+    "limina"
+   ],
+   "now": "limina",
+   "meaning": "limit / boundary"
+  },
+  "mira": {
+   "kind": "twins",
+   "parts": [
+    "vela"
+   ],
+   "now": "vela",
+   "meaning": "look / see (discourse)"
+  },
+  "movila": {
+   "kind": "twins",
+   "parts": [
+    "kina"
+   ],
+   "now": "kina",
+   "meaning": "move"
+  },
+  "pronta": {
+   "kind": "twins",
+   "parts": [
+    "yari"
+   ],
+   "now": "yari",
+   "meaning": "ready"
+  },
+  "bweno": {
+   "kind": "twins",
+   "parts": [
+    "beno"
+   ],
+   "now": "beno",
+   "meaning": "alright / okay"
+  },
+  "dono": {
+   "kind": "twins",
+   "parts": [
+    "enton"
+   ],
+   "now": "enton",
+   "meaning": "so / therefore"
+  },
+  "humida": {
+   "kind": "twins",
+   "parts": [
+    "moda"
+   ],
+   "now": "moda",
+   "meaning": "humid"
+  },
+  "sulo": {
+   "kind": "twins",
+   "parts": [
+    "tera"
+   ],
+   "now": "tera",
+   "meaning": "soil / ground"
+  },
+  "klaro": {
+   "kind": "twins",
+   "parts": [
+    "klara"
+   ],
+   "now": "klara",
+   "meaning": "clearly / of course"
+  },
+  "klare": {
+   "kind": "twins",
+   "parts": [
+    "klara"
+   ],
+   "now": "klara",
+   "meaning": "clearly / plainly (adverb derived from klara)"
+  },
+  "enverda": {
+   "kind": "twins",
+   "parts": [
+    "vera"
+   ],
+   "now": "vera",
+   "meaning": "truly / in truth"
+  },
+  "enfakta": {
+   "kind": "twins",
+   "parts": [
+    "aktua"
+   ],
+   "now": "aktua",
+   "meaning": "in fact"
+  },
+  "longo": {
+   "kind": "twins",
+   "parts": [
+    "longa"
+   ],
+   "now": "longa",
+   "meaning": "long (duration)"
+  },
+  "uno": {
+   "kind": "twins",
+   "parts": [
+    "un"
+   ],
+   "now": "un",
+   "meaning": "one (standalone)"
+  },
+  "lisenso": {
+   "kind": "twins",
+   "parts": [
+    "permisa"
+   ],
+   "now": "permisa",
+   "meaning": "license / permit"
+  },
+  "manja": {
+   "kind": "twins",
+   "parts": [
+    "tabera"
+   ],
+   "now": "tabera",
+   "meaning": "food / nourishment"
+  },
+  "proksima": {
+   "kind": "twins",
+   "parts": [
+    "apuda"
+   ],
+   "now": "apuda",
+   "meaning": "near / close to"
+  },
+  "infra": {
+   "kind": "twins",
+   "parts": [
+    "sub"
+   ],
+   "now": "sub",
+   "meaning": "below / underneath"
+  },
+  "sensado": {
+   "kind": "twins",
+   "parts": [
+    "senti"
+   ],
+   "now": "senti",
+   "meaning": "felt sensation / body-sense"
+  },
+  "konosia": {
+   "kind": "twins",
+   "parts": [
+    "sabe"
+   ],
+   "now": "sabe",
+   "meaning": "knowledge (facts / stored knowledge)"
+  },
+  "unita": {
+   "kind": "twins",
+   "parts": [
+    "uni"
+   ],
+   "now": "uni",
+   "meaning": "unity"
+  }
+ },
+ "joined": [
+  "findina",
+  "interfida",
+  "kanonduba",
+  "kunparla",
+  "mansigno",
+  "medidina",
+  "molakora",
+  "nomvorto",
+  "noriesti",
+  "noriwesti",
+  "posmedi",
+  "ritovorto",
+  "samtempo",
+  "sentimetro",
+  "sudiesti",
+  "sudiwesti",
+  "tempsigno"
+ ],
+ "grammar": [
+  "akuli",
+  "des-imo",
+  "dina-du",
+  "dina-han",
+  "dina-heksa",
+  "dina-kuatro",
+  "dina-seti",
+  "dina-tri",
+  "dina-un",
+  "du-des",
+  "du-imo",
+  "han-des",
+  "heksa-des",
+  "itali",
+  "kuatro-des",
+  "mensa-des",
+  "mensa-des-du",
+  "mensa-des-un",
+  "mensa-du",
+  "mensa-han",
+  "mensa-heksa",
+  "mensa-kuatro",
+  "mensa-seti",
+  "mensa-soka",
+  "mensa-suna",
+  "mensa-tri",
+  "mensa-un",
+  "mili",
+  "seti-des",
+  "sinali",
+  "soka-des",
+  "suna-des",
+  "tali",
+  "tri-des",
+  "tuli",
+  "un-imo",
+  "uno-uno"
+ ],
+ "leftToLearn": [
+  "-imo",
+  "-iva",
+  "-li",
+  "a",
+  "abelo",
+  "abi",
+  "aborti",
+  "abraso",
+  "ademas",
+  "adilu",
+  "adio",
+  "adita",
+  "adreso",
+  "agordo",
+  "aida",
+  "ajabu",
+  "akorda",
+  "aksepta",
+  "aksidento",
+  "aktua",
+  "aku",
+  "akurata",
+  "akwa",
+  "aleria",
+  "alkolo",
+  "alma",
+  "almena",
+  "alohi",
+  "alta",
+  "altaro",
+  "altera",
+  "altramente",
+  "ama",
+  "ambi",
+  "ambulansa",
+  "ami",
+  "amili",
+  "anda",
+  "angla",
+  "angulo",
+  "anima",
+  "anke",
+  "ankora",
+  "ankro",
+  "ansiano",
+  "anstata",
+  "ante",
+  "anti",
+  "anua",
+  "aparte",
+  "apego",
+  "apela",
+  "aplika",
+  "aproksime",
+  "apruva",
+  "apuda",
+  "apunto",
+  "araneo",
+  "arbo",
+  "arivada",
+  "arkiva",
+  "arkoiris",
+  "armeo",
+  "armoni",
+  "arto",
+  "asekuro",
+  "asido",
+  "asta",
+  "ataka",
+  "atenda",
+  "au",
+  "audio",
+  "audita",
+  "auma",
+  "autsi",
+  "avanti",
+  "avi",
+  "aviono",
+  "avizo",
+  "bado",
+  "bagajo",
+  "balansa",
+  "bambu",
+  "banana",
+  "bankaro",
+  "basika",
+  "basta",
+  "bastono",
+  "bateria",
+  "belao",
+  "beni",
+  "beno",
+  "benzina",
+  "besa",
+  "beva",
+  "bileto",
+  "bilona",
+  "bisiklo",
+  "bitera",
+  "blanka",
+  "blanketo",
+  "bloka",
+  "blu",
+  "boka",
+  "bona",
+  "bosani",
+  "boski",
+  "bovino",
+  "brani",
+  "brasa",
+  "brata",
+  "bruluro",
+  "bruna",
+  "buka",
+  "bulira",
+  "buso",
+  "dadisi",
+  "damu",
+  "dansa",
+  "datos",
+  "de",
+  "debe",
+  "defekto",
+  "defensa",
+  "defino",
+  "degreo",
+  "dekreso",
+  "dele",
+  "delega",
+  "delfina",
+  "delibera",
+  "demanda",
+  "denta",
+  "denti",
+  "derma",
+  "des",
+  "deside",
+  "despa",
+  "destina",
+  "destra",
+  "devri",
+  "di",
+  "diarea",
+  "dimensio",
+  "dina",
+  "diskonto",
+  "distra",
+  "dita",
+  "divida",
+  "dokumento",
+  "dolo",
+  "doma",
+  "domi",
+  "dona",
+  "dora",
+  "dorso",
+  "dosio",
+  "du",
+  "duba",
+  "dulsa",
+  "dum",
+  "durante",
+  "e",
+  "efektive",
+  "efiko",
+  "egala",
+  "ekipo",
+  "ekso",
+  "eksta",
+  "elefanto",
+  "elekta",
+  "elektro",
+  "emerjensa",
+  "emosio",
+  "empura",
+  "en",
+  "eneria",
+  "eniro",
+  "enreta",
+  "ensaluta",
+  "enti",
+  "enton",
+  "erointu",
+  "erokatena",
+  "eropermisa",
+  "eroporta",
+  "erosalama",
+  "erospeka",
+  "erovalida",
+  "esepte",
+  "esi",
+  "eskalti",
+  "eskapa",
+  "eskondi",
+  "espaso",
+  "esposa",
+  "esti",
+  "estino",
+  "evada",
+  "fabulo",
+  "fakta",
+  "fakturo",
+  "falsa",
+  "faruno",
+  "fasila",
+  "fazolo",
+  "febro",
+  "feli",
+  "femina",
+  "fena",
+  "ferumo",
+  "festa",
+  "fida",
+  "fidela",
+  "fiero",
+  "filma",
+  "fin",
+  "fina",
+  "fira",
+  "flora",
+  "flua",
+  "flugi",
+  "foka",
+  "fola",
+  "foliano",
+  "fonto",
+  "forglisa",
+  "forlaso",
+  "forma",
+  "formiko",
+  "forsa",
+  "forsi",
+  "forta",
+  "foto",
+  "frasa",
+  "frida",
+  "frosta",
+  "frustra",
+  "fruta",
+  "fuata",
+  "fulmo",
+  "fura",
+  "furti",
+  "galino",
+  "gamba",
+  "gana",
+  "gazeto",
+  "gelo",
+  "gemelo",
+  "gida",
+  "goldo",
+  "gotong",
+  "governo",
+  "gramaro",
+  "gramo",
+  "granda",
+  "grata",
+  "gratao",
+  "gravida",
+  "gri",
+  "habita",
+  "hambre",
+  "han",
+  "hana",
+  "hanini",
+  "hapi",
+  "he",
+  "heksa",
+  "herba",
+  "hipnoso",
+  "hiro",
+  "hiverno",
+  "hm",
+  "hodi",
+  "honesta",
+  "honta",
+  "horaro",
+  "horlojo",
+  "horono",
+  "hotelo",
+  "huga",
+  "humi",
+  "hundo",
+  "idea",
+  "ikari",
+  "ikigai",
+  "importa",
+  "imposto",
+  "imuta",
+  "ingawa",
+  "inisa",
+  "insekto",
+  "insenso",
+  "inspira",
+  "instruo",
+  "integra",
+  "inter",
+  "intertempe",
+  "intima",
+  "intrada",
+  "intu",
+  "inundo",
+  "invita",
+  "invoka",
+  "isla",
+  "ita",
+  "iti",
+  "itino",
+  "jetao",
+  "joka",
+  "juga",
+  "juisi",
+  "justia",
+  "ka",
+  "kabesa",
+  "kalma",
+  "kama",
+  "kambio",
+  "kamero",
+  "kampo",
+  "kandela",
+  "kandida",
+  "kanon",
+  "kansela",
+  "kanta",
+  "kanuni",
+  "kapelo",
+  "karga",
+  "kargador",
+  "karni",
+  "kasi",
+  "katena",
+  "kati",
+  "kauzo",
+  "kavalo",
+  "kaverno",
+  "ke",
+  "kelka",
+  "kemo",
+  "keno",
+  "kesi",
+  "keso",
+  "ketu",
+  "kilogramo",
+  "kilometro",
+  "kina",
+  "kira",
+  "klara",
+  "klefa",
+  "klereso",
+  "klika",
+  "klima",
+  "klosa",
+  "koka",
+  "koko",
+  "kokoa",
+  "kolapsa",
+  "kolego",
+  "kolori",
+  "koma",
+  "komika",
+  "komo",
+  "kompato",
+  "kompra",
+  "komprende",
+  "komunita",
+  "kon",
+  "kondisio",
+  "konduka",
+  "konekta",
+  "konfida",
+  "konfidenso",
+  "konfido",
+  "konflikto",
+  "konfu",
+  "konklusio",
+  "konsekra",
+  "konsensa",
+  "konsento",
+  "konsilio",
+  "konsono",
+  "konstrui",
+  "konta",
+  "kontanto",
+  "kontenta",
+  "konto",
+  "kontra",
+  "kontrato",
+  "kontrolo",
+  "konviva",
+  "kopi",
+  "kora",
+  "korali",
+  "kori",
+  "korigo",
+  "korpo",
+  "kortea",
+  "korvo",
+  "kosa",
+  "kosta",
+  "kovrado",
+  "kreati",
+  "kreda",
+  "kresa",
+  "kruda",
+  "kuarta",
+  "kuatro",
+  "kuelo",
+  "kuidao",
+  "kulpa",
+  "kultura",
+  "kuniklo",
+  "kunvoto",
+  "kuri",
+  "kurta",
+  "kutime",
+  "kvadrato",
+  "kvitanso",
+  "kwando",
+  "kwanto",
+  "labori",
+  "laborina",
+  "laka",
+  "lako",
+  "lakto",
+  "lamenta",
+  "lampada",
+  "lando",
+  "lani",
+  "larga",
+  "lasa",
+  "lava",
+  "legi",
+  "legu",
+  "leksiko",
+  "lenta",
+  "lero",
+  "lesiona",
+  "lesono",
+  "letera",
+  "libre",
+  "libro",
+  "limina",
+  "limono",
+  "limpa",
+  "lingwa",
+  "linio",
+  "linka",
+  "lipa",
+  "lisana",
+  "litro",
+  "logio",
+  "lokala",
+  "lomi",
+  "longa",
+  "lonta",
+  "loto",
+  "luma",
+  "lumo",
+  "luna",
+  "ma",
+  "maizo",
+  "makarona",
+  "makino",
+  "maks",
+  "malu",
+  "mama",
+  "manea",
+  "mango",
+  "manka",
+  "mano",
+  "mantega",
+  "maparo",
+  "mara",
+  "maripi",
+  "marito",
+  "matina",
+  "medi",
+  "mediao",
+  "medika",
+  "medita",
+  "memo",
+  "mensa",
+  "menta",
+  "mente",
+  "mesaja",
+  "metalo",
+  "metro",
+  "mi",
+  "mianzi",
+  "miela",
+  "mikro",
+  "miksa",
+  "mila",
+  "milona",
+  "min",
+  "minim",
+  "minu",
+  "minuta",
+  "moda",
+  "modelo",
+  "moga",
+  "molta",
+  "monero",
+  "moneta",
+  "monta",
+  "monteto",
+  "mori",
+  "morta",
+  "moskito",
+  "multa",
+  "muro",
+  "musika",
+  "nada",
+  "naska",
+  "naso",
+  "natura",
+  "nau",
+  "navisa",
+  "neado",
+  "nebla",
+  "neda",
+  "nera",
+  "neva",
+  "nevidi",
+  "nido",
+  "no",
+  "noka",
+  "nokemo",
+  "nokeno",
+  "noma",
+  "nomodo",
+  "nontenta",
+  "nori",
+  "nosapa",
+  "nosela",
+  "noto",
+  "nova",
+  "novio",
+  "nuba",
+  "nubosa",
+  "nula",
+  "nulao",
+  "nulo",
+  "numero",
+  "nuna",
+  "nuri",
+  "nursa",
+  "o",
+  "objeto",
+  "ofero",
+  "ofta",
+  "oki",
+  "oleo",
+  "olvida",
+  "ombra",
+  "onda",
+  "oniono",
+  "onora",
+  "opa",
+  "opina",
+  "opte",
+  "orakla",
+  "orani",
+  "ordenato",
+  "oreki",
+  "osi",
+  "oska",
+  "otunio",
+  "ovo",
+  "padi",
+  "pagado",
+  "paketo",
+  "pali",
+  "palma",
+  "pano",
+  "papa",
+  "papaya",
+  "papero",
+  "par",
+  "pardona",
+  "parko",
+  "parla",
+  "parta",
+  "parti",
+  "pasa",
+  "pasajero",
+  "pasi",
+  "paso",
+  "pasporto",
+  "pasvordo",
+  "patato",
+  "pensa",
+  "perda",
+  "perdita",
+  "permisa",
+  "pero",
+  "persona",
+  "pesa",
+  "pesada",
+  "pesao",
+  "pesta",
+  "petra",
+  "pikanta",
+  "pilula",
+  "pinta",
+  "plafono",
+  "plasa",
+  "plastiko",
+  "playa",
+  "plena",
+  "plisa",
+  "plu",
+  "pluva",
+  "pluvino",
+  "podia",
+  "poema",
+  "pointo",
+  "poka",
+  "pola",
+  "polisi",
+  "polvera",
+  "pompiero",
+  "pona",
+  "ponta",
+  "por",
+  "pora",
+  "porekzemplo",
+  "porke",
+  "porta",
+  "pos",
+  "poseda",
+  "posibla",
+  "pratika",
+  "prefera",
+  "preka",
+  "prende",
+  "presioso",
+  "prima",
+  "priora",
+  "priskribo",
+  "proba",
+  "probabla",
+  "problemo",
+  "profilo",
+  "profunda",
+  "projekto",
+  "projeta",
+  "promisa",
+  "promota",
+  "pronoma",
+  "pronto",
+  "propono",
+  "prosa",
+  "prosento",
+  "prova",
+  "prudenta",
+  "publika",
+  "pude",
+  "purpura",
+  "purpusa",
+  "radi",
+  "rana",
+  "rapida",
+  "raporto",
+  "rara",
+  "reakta",
+  "regulo",
+  "rejekta",
+  "renkonta",
+  "repari",
+  "reposa",
+  "resiva",
+  "respeta",
+  "respira",
+  "responda",
+  "reta",
+  "retiro",
+  "retoka",
+  "retorna",
+  "reviza",
+  "rezerva",
+  "rifuza",
+  "rigida",
+  "riko",
+  "ripeta",
+  "risao",
+  "riska",
+  "riso",
+  "ritua",
+  "rivo",
+  "roja",
+  "rompi",
+  "rongo",
+  "rotunda",
+  "roza",
+  "sabar",
+  "sabe",
+  "sabora",
+  "salada",
+  "salama",
+  "salero",
+  "salono",
+  "salta",
+  "salvara",
+  "sama",
+  "sana",
+  "sanda",
+  "sanga",
+  "santa",
+  "sapa",
+  "sapone",
+  "sauso",
+  "seda",
+  "sejo",
+  "sekino",
+  "sekreta",
+  "sekunda",
+  "sekura",
+  "selebra",
+  "sema",
+  "semana",
+  "sembla",
+  "sempre",
+  "sen",
+  "senda",
+  "senta",
+  "senti",
+  "sento",
+  "separi",
+  "sera",
+  "seremoni",
+  "sereni",
+  "serio",
+  "serka",
+  "serpa",
+  "seruro",
+  "servilo",
+  "sesiono",
+  "seti",
+  "sezoni",
+  "sh",
+  "si",
+  "sibra",
+  "sielo",
+  "sigilo",
+  "signalo",
+  "signifa",
+  "signo",
+  "silaba",
+  "silenso",
+  "silva",
+  "simpla",
+  "sina",
+  "sinembargo",
+  "sinistra",
+  "sintoniza",
+  "siri",
+  "sirka",
+  "sirkulo",
+  "sismo",
+  "skata",
+  "skirmo",
+  "skopo",
+  "skota",
+  "skrivi",
+  "snova",
+  "soka",
+  "sola",
+  "solar",
+  "solo",
+  "solosa",
+  "sonia",
+  "sonilo",
+  "sopa",
+  "sora",
+  "sori",
+  "sorio",
+  "sorta",
+  "sosia",
+  "sote",
+  "spala",
+  "spera",
+  "spirito",
+  "spisa",
+  "sposo",
+  "spuro",
+  "sta",
+  "standi",
+  "stela",
+  "stoma",
+  "storia",
+  "strikte",
+  "sub",
+  "suba",
+  "subi",
+  "subtena",
+  "subtra",
+  "suda",
+  "sudi",
+  "suloa",
+  "suna",
+  "supero",
+  "supi",
+  "supra",
+  "suro",
+  "susa",
+  "ta",
+  "tabera",
+  "tablo",
+  "taksi",
+  "tala",
+  "tamburo",
+  "tana",
+  "tano",
+  "tari",
+  "tasa",
+  "tazga",
+  "te",
+  "tekla",
+  "telefona",
+  "televido",
+  "templo",
+  "tempo",
+  "teni",
+  "tensa",
+  "teo",
+  "tera",
+  "termina",
+  "teto",
+  "timi",
+  "timio",
+  "tipo",
+  "tiro",
+  "tirsta",
+  "toka",
+  "tomato",
+  "tomo",
+  "tondro",
+  "torako",
+  "torma",
+  "tortu",
+  "tota",
+  "tra",
+  "tradisa",
+  "traduka",
+  "transporto",
+  "trauma",
+  "treno",
+  "tri",
+  "triangulo",
+  "trilona",
+  "trisa",
+  "tro",
+  "trogarda",
+  "trova",
+  "tu",
+  "tualo",
+  "tupa",
+  "turki",
+  "turna",
+  "tuse",
+  "ubuntu",
+  "udito",
+  "uf",
+  "un",
+  "uni",
+  "urbano",
+  "urjenta",
+  "usa",
+  "uyana",
+  "vala",
+  "valideso",
+  "varma",
+  "vela",
+  "ven",
+  "venda",
+  "ventosa",
+  "vera",
+  "verda",
+  "verifi",
+  "verino",
+  "versio",
+  "vertiga",
+  "vervorto",
+  "vesa",
+  "vesti",
+  "via",
+  "video",
+  "viduo",
+  "vigilo",
+  "vila",
+  "vindelo",
+  "viro",
+  "visajo",
+  "vita",
+  "viva",
+  "vokalo",
+  "voli",
+  "vomita",
+  "vorto",
+  "vulnera",
+  "vulno",
+  "wa",
+  "wabi",
+  "we",
+  "wenta",
+  "westi",
+  "weto",
+  "wifai",
+  "ya",
+  "yari",
+  "yei",
+  "yela",
+  "yesta",
+  "yuna"
+ ]
+}

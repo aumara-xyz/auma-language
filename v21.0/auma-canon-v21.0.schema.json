@@ -1,0 +1,41 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Auma 21.0",
+ "type": "object",
+ "required": ["version", "date", "status", "license", "note", "design", "count", "words", "retired", "week"],
+ "properties": {
+  "version": {"const": "canon-v21.0"},
+  "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+  "status": {"type": "string"},
+  "license": {"type": "string"},
+  "note": {"type": "string"},
+  "design": {"type": "object", "description": "The pattern: ten pieces, feelings, how you know, numbers, sound. heart.py guards it."},
+  "count": {"type": "object"},
+  "words": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["word", "say", "meaning", "kind"],
+    "properties": {
+     "word": {"type": "string", "pattern": "^-?[a-z]+(-[a-z]+)*$"},
+     "id": {"type": "string", "pattern": "^A[0-9]{4}$", "description": "For life. Built words have none."},
+     "say": {"type": "string"},
+     "meaning": {"type": "string"},
+     "kind": {"enum": ["word", "number", "joined", "ending", "built", "older"]},
+     "now": {"type": "string", "description": "On an older word: the word that does its job."},
+     "parts": {"type": "array", "items": {"type": "string"}},
+     "was": {"type": "string", "description": "Its spelling in version 20."},
+     "meantInVersion20": {"type": "string"},
+     "new": {"const": true},
+     "swearWord": {"const": true},
+     "week1Day": {"type": "integer", "minimum": 1, "maximum": 7},
+     "note": {"type": "string"}
+    },
+    "additionalProperties": false
+   }
+  },
+  "retired": {"type": "array", "items": {"type": "object", "required": ["word", "id", "now"]}},
+  "retiredEarlier": {"type": "object", "description": "Spellings that went before version 21, and what to say today."},
+  "week": {"type": "array", "minItems": 7, "maxItems": 7}
+ }
+}

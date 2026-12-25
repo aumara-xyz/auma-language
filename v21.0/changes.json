@@ -1,0 +1,900 @@
+{
+ "spelling": [
+  {
+   "id": "A0032",
+   "old": "ira",
+   "new": "ikari",
+   "meaning": "angry"
+  },
+  {
+   "id": "A0423",
+   "old": "proda",
+   "new": "fiero",
+   "meaning": "proud"
+  },
+  {
+   "id": "A0428",
+   "old": "bora",
+   "new": "bosani",
+   "meaning": "bored"
+  },
+  {
+   "id": "A0548",
+   "old": "feka",
+   "new": "tazga",
+   "meaning": "a burst of strong feeling, like fuck"
+  },
+  {
+   "id": "A0946",
+   "old": "abri",
+   "new": "buka",
+   "meaning": "open"
+  }
+ ],
+ "merged": [
+  {
+   "id": "A0482",
+   "old": "beta",
+   "new": "buka",
+   "meaning": "open"
+  },
+  {
+   "id": "A0126",
+   "old": "ruma",
+   "new": "sonia",
+   "meaning": "dream"
+  }
+ ],
+ "meaning": [
+  {
+   "id": "A0169",
+   "word": "kori",
+   "before": "courageous / brave-hearted",
+   "now": "kind"
+  },
+  {
+   "id": "A0199",
+   "word": "suba",
+   "before": "under (movement)",
+   "now": "about / concerning"
+  },
+  {
+   "id": "A0278",
+   "word": "amala",
+   "before": "unconditional love",
+   "now": "love ya, I like"
+  },
+  {
+   "id": "A0279",
+   "word": "amara",
+   "before": "romantic love",
+   "now": "I love you deeply"
+  },
+  {
+   "id": "A0280",
+   "word": "amana",
+   "before": "communal love",
+   "now": "I am devoted to you"
+  },
+  {
+   "id": "A0319",
+   "word": "sanatano",
+   "before": "shrine / sanctuary",
+   "now": "hospital"
+  },
+  {
+   "id": "A0330",
+   "word": "tano",
+   "before": "land / ground",
+   "now": "place"
+  },
+  {
+   "id": "A0366",
+   "word": "timi",
+   "before": "time / measure duration",
+   "now": "fear / be afraid of"
+  },
+  {
+   "id": "A0418",
+   "word": "sorta",
+   "before": "fate / destiny",
+   "now": "luck / chance"
+  },
+  {
+   "id": "A0495",
+   "word": "susa",
+   "before": "arid / dried-out",
+   "now": "dirty"
+  },
+  {
+   "id": "A0647",
+   "word": "sana",
+   "before": "heal",
+   "now": "healthy"
+  }
+ ],
+ "new": [
+  {
+   "id": "A1094",
+   "word": "adilu",
+   "meaning": "fair"
+  },
+  {
+   "id": "A1093",
+   "word": "ajabu",
+   "meaning": "strange, weird"
+  },
+  {
+   "id": "A1097",
+   "word": "bado",
+   "meaning": "even so, still"
+  },
+  {
+   "id": "A1090",
+   "word": "dadisi",
+   "meaning": "curious"
+  },
+  {
+   "id": "A1098",
+   "word": "fabulo",
+   "meaning": "it never happened (a story, a joke, a made-up picture)"
+  },
+  {
+   "id": "A1091",
+   "word": "fuata",
+   "meaning": "follow"
+  },
+  {
+   "id": "A1095",
+   "word": "hanini",
+   "meaning": "miss somebody"
+  },
+  {
+   "id": "A1088",
+   "word": "ingawa",
+   "meaning": "although"
+  },
+  {
+   "id": "A1092",
+   "word": "komika",
+   "meaning": "funny"
+  },
+  {
+   "id": "A1089",
+   "word": "sote",
+   "meaning": "all of us, everyone alive"
+  },
+  {
+   "id": "A1096",
+   "word": "tari",
+   "meaning": "would, if things were different"
+  },
+  {
+   "id": "A1087",
+   "word": "uyana",
+   "meaning": "wake up"
+  }
+ ],
+ "older": [
+  {
+   "id": "A0688",
+   "old": "amora",
+   "now": "ama",
+   "meaning": "love (feeling)"
+  },
+  {
+   "id": "A0427",
+   "old": "ansi",
+   "now": "timiola",
+   "meaning": "anxious / nervous"
+  },
+  {
+   "id": "A0399",
+   "old": "basa",
+   "now": "noalta",
+   "meaning": "low / short (height)"
+  },
+  {
+   "id": "A0460",
+   "old": "belami",
+   "now": "amira",
+   "meaning": "dear friend"
+  },
+  {
+   "id": "A0226",
+   "old": "belina",
+   "now": "belaosa",
+   "meaning": "beauty"
+  },
+  {
+   "id": "A0383",
+   "old": "bloko",
+   "now": "bloka",
+   "meaning": "block (noun)"
+  },
+  {
+   "id": "A0225",
+   "old": "bonina",
+   "now": "bonasa",
+   "meaning": "goodness"
+  },
+  {
+   "id": "A0446",
+   "old": "breva",
+   "now": "nolonga",
+   "meaning": "brief / short (time)"
+  },
+  {
+   "id": "A0117",
+   "old": "bweno",
+   "now": "beno",
+   "meaning": "alright / okay"
+  },
+  {
+   "id": "A0472",
+   "old": "debi",
+   "now": "noforta",
+   "meaning": "weak (emotionally)"
+  },
+  {
+   "id": "A0262",
+   "old": "debio",
+   "now": "noforta",
+   "meaning": "weak"
+  },
+  {
+   "id": "A0847",
+   "old": "devoto",
+   "now": "amana",
+   "meaning": "commitment / devotion"
+  },
+  {
+   "id": "A1042",
+   "old": "dezerto",
+   "now": "nomodatano",
+   "meaning": "desert"
+  },
+  {
+   "id": "A0263",
+   "old": "difa",
+   "now": "nosama",
+   "meaning": "different"
+  },
+  {
+   "id": "A0438",
+   "old": "difisa",
+   "now": "nofasila",
+   "meaning": "difficult"
+  },
+  {
+   "id": "A0950",
+   "old": "doktoro",
+   "now": "masanari",
+   "meaning": "doctor (medical practitioner)"
+  },
+  {
+   "id": "A0254",
+   "old": "dono",
+   "now": "enton",
+   "meaning": "so / therefore"
+  },
+  {
+   "id": "A0424",
+   "old": "dubi",
+   "now": "duba",
+   "meaning": "doubtful / uncertain"
+  },
+  {
+   "id": "A0411",
+   "old": "dubio",
+   "now": "duba",
+   "meaning": "doubt (noun)"
+  },
+  {
+   "id": "A0514",
+   "old": "eneriao",
+   "now": "eneria",
+   "meaning": "energy (abstract)"
+  },
+  {
+   "id": "A0249",
+   "old": "enfakta",
+   "now": "aktua",
+   "meaning": "in fact"
+  },
+  {
+   "id": "A0953",
+   "old": "enferma",
+   "now": "nosana",
+   "meaning": "sick / ill"
+  },
+  {
+   "id": "A0932",
+   "old": "ensena",
+   "now": "malero",
+   "meaning": "teach"
+  },
+  {
+   "id": "A0933",
+   "old": "ensenisto",
+   "now": "malerari",
+   "meaning": "teacher"
+  },
+  {
+   "id": "A0341",
+   "old": "enverda",
+   "now": "vera",
+   "meaning": "truly / in truth"
+  },
+  {
+   "id": "A0960",
+   "old": "farmasia",
+   "now": "medikatano",
+   "meaning": "pharmacy"
+  },
+  {
+   "id": "A0924",
+   "old": "fineso",
+   "now": "finasa",
+   "meaning": "expiration / end-point"
+  },
+  {
+   "id": "A0407",
+   "old": "fortao",
+   "now": "fortasa",
+   "meaning": "strength (noun)"
+  },
+  {
+   "id": "A0181",
+   "old": "fortia",
+   "now": "fortasa",
+   "meaning": "strength"
+  },
+  {
+   "id": "A0344",
+   "old": "fota",
+   "now": "foto",
+   "meaning": "photograph"
+  },
+  {
+   "id": "A0300",
+   "old": "frutao",
+   "now": "fruta",
+   "meaning": "fruit (general)"
+  },
+  {
+   "id": "A0470",
+   "old": "furiosa",
+   "now": "ikarira",
+   "meaning": "angry (sustained) / furious"
+  },
+  {
+   "id": "A0826",
+   "old": "furora",
+   "now": "ikarira",
+   "meaning": "fury / raw rage"
+  },
+  {
+   "id": "A0325",
+   "old": "gardi",
+   "now": "floratano",
+   "meaning": "garden"
+  },
+  {
+   "id": "A1060",
+   "old": "gidisto",
+   "now": "gidari",
+   "meaning": "leader / guide"
+  },
+  {
+   "id": "A0952",
+   "old": "hospitalo",
+   "now": "sanatano",
+   "meaning": "hospital"
+  },
+  {
+   "id": "A0509",
+   "old": "humida",
+   "now": "moda",
+   "meaning": "humid"
+  },
+  {
+   "id": "A0593",
+   "old": "infra",
+   "now": "sub",
+   "meaning": "below / underneath"
+  },
+  {
+   "id": "A0615",
+   "old": "kafe",
+   "now": "kopitano",
+   "meaning": "cafe"
+  },
+  {
+   "id": "A0222",
+   "old": "kanto",
+   "now": "kanta",
+   "meaning": "song (noun)"
+  },
+  {
+   "id": "A0908",
+   "old": "kateno",
+   "now": "katena",
+   "meaning": "chain / linked sequence"
+  },
+  {
+   "id": "A0442",
+   "old": "klarao",
+   "now": "klarasa",
+   "meaning": "clarity (noun)"
+  },
+  {
+   "id": "A0901",
+   "old": "klare",
+   "now": "klara",
+   "meaning": "clearly / plainly (adverb derived from klara)"
+  },
+  {
+   "id": "A0765",
+   "old": "klarigo",
+   "now": "maklara",
+   "meaning": "explanation"
+  },
+  {
+   "id": "A0112",
+   "old": "klaro",
+   "now": "klara",
+   "meaning": "clearly / of course"
+  },
+  {
+   "id": "A0804",
+   "old": "kliento",
+   "now": "komprari",
+   "meaning": "client"
+  },
+  {
+   "id": "A0866",
+   "old": "kliniko",
+   "now": "sanatano",
+   "meaning": "clinic"
+  },
+  {
+   "id": "A0264",
+   "old": "kompla",
+   "now": "nosimpla",
+   "meaning": "complex"
+  },
+  {
+   "id": "A0233",
+   "old": "konfirma",
+   "now": "masuro",
+   "meaning": "confirm"
+  },
+  {
+   "id": "A0228",
+   "old": "konosia",
+   "now": "sabe",
+   "meaning": "knowledge (facts / stored knowledge)"
+  },
+  {
+   "id": "A0328",
+   "old": "kosina",
+   "now": "kokatano",
+   "meaning": "kitchen"
+  },
+  {
+   "id": "A0726",
+   "old": "kredo",
+   "now": "kreda",
+   "meaning": "belief"
+  },
+  {
+   "id": "A0415",
+   "old": "kresao",
+   "now": "kresa",
+   "meaning": "growth"
+  },
+  {
+   "id": "A0724",
+   "old": "kuraji",
+   "now": "branisa",
+   "meaning": "courage"
+  },
+  {
+   "id": "A0182",
+   "old": "kurita",
+   "now": "orisana",
+   "meaning": "cure / healing"
+  },
+  {
+   "id": "A1039",
+   "old": "laboristo",
+   "now": "laborari",
+   "meaning": "worker"
+  },
+  {
+   "id": "A0934",
+   "old": "leristo",
+   "now": "lerari",
+   "meaning": "learner / student"
+  },
+  {
+   "id": "A0269",
+   "old": "levi",
+   "now": "nopesada",
+   "meaning": "light (weight)"
+  },
+  {
+   "id": "A0723",
+   "old": "libra",
+   "now": "libresa",
+   "meaning": "freedom"
+  },
+  {
+   "id": "A0917",
+   "old": "limo",
+   "now": "limina",
+   "meaning": "limit / boundary"
+  },
+  {
+   "id": "A0871",
+   "old": "lisenso",
+   "now": "permisa",
+   "meaning": "license / permit"
+  },
+  {
+   "id": "A0447",
+   "old": "longo",
+   "now": "longa",
+   "meaning": "long (duration)"
+  },
+  {
+   "id": "A0465",
+   "old": "mala",
+   "now": "malura",
+   "meaning": "evil / wicked"
+  },
+  {
+   "id": "A0200",
+   "old": "manja",
+   "now": "tabera",
+   "meaning": "food / nourishment"
+  },
+  {
+   "id": "A0754",
+   "old": "memoria",
+   "now": "memo",
+   "meaning": "memory / stored memory"
+  },
+  {
+   "id": "A0612",
+   "old": "merkato",
+   "now": "kompratano",
+   "meaning": "market / store"
+  },
+  {
+   "id": "A0116",
+   "old": "mira",
+   "now": "vela",
+   "meaning": "look / see (discourse)"
+  },
+  {
+   "id": "A0433",
+   "old": "mola",
+   "now": "norigida",
+   "meaning": "soft / gentle"
+  },
+  {
+   "id": "A0718",
+   "old": "mostra",
+   "now": "mavela",
+   "meaning": "show"
+  },
+  {
+   "id": "A0684",
+   "old": "movila",
+   "now": "kina",
+   "meaning": "move"
+  },
+  {
+   "id": "A0417",
+   "old": "nasita",
+   "now": "naska",
+   "meaning": "birth"
+  },
+  {
+   "id": "A0768",
+   "old": "nekanon",
+   "now": "nokanon",
+   "meaning": "non-canon / not in the official canon"
+  },
+  {
+   "id": "A0157",
+   "old": "ofisa",
+   "now": "laboritano",
+   "meaning": "office"
+  },
+  {
+   "id": "A0824",
+   "old": "panika",
+   "now": "timiora",
+   "meaning": "panic"
+  },
+  {
+   "id": "A0749",
+   "old": "peligro",
+   "now": "nosekurasa",
+   "meaning": "danger"
+  },
+  {
+   "id": "A0466",
+   "old": "peno",
+   "now": "trisara",
+   "meaning": "sorrow / grief"
+  },
+  {
+   "id": "A0134",
+   "old": "penso",
+   "now": "pensa",
+   "meaning": "thought"
+  },
+  {
+   "id": "A0925",
+   "old": "permeso",
+   "now": "permisa",
+   "meaning": "permission artifact / grant"
+  },
+  {
+   "id": "A0490",
+   "old": "pova",
+   "now": "noriko",
+   "meaning": "poor"
+  },
+  {
+   "id": "A0788",
+   "old": "privata",
+   "now": "nopublika",
+   "meaning": "private"
+  },
+  {
+   "id": "A0196",
+   "old": "proksima",
+   "now": "apuda",
+   "meaning": "near / close to"
+  },
+  {
+   "id": "A0887",
+   "old": "promeso",
+   "now": "promisa",
+   "meaning": "vow / oath / solemn promise"
+  },
+  {
+   "id": "A0695",
+   "old": "pronta",
+   "now": "yari",
+   "meaning": "ready"
+  },
+  {
+   "id": "A0748",
+   "old": "protekta",
+   "now": "masekura",
+   "meaning": "protect"
+  },
+  {
+   "id": "A0904",
+   "old": "pruvo",
+   "now": "prova",
+   "meaning": "proof / evidence object"
+  },
+  {
+   "id": "A0886",
+   "old": "purifika",
+   "now": "malimpa",
+   "meaning": "purify / cleanse"
+  },
+  {
+   "id": "A0406",
+   "old": "rapi",
+   "now": "rapidara",
+   "meaning": "swift / agile"
+  },
+  {
+   "id": "A0979",
+   "old": "refujio",
+   "now": "sekuratano",
+   "meaning": "shelter / refuge"
+  },
+  {
+   "id": "A0235",
+   "old": "rekina",
+   "now": "reinisa",
+   "meaning": "restart / begin again"
+  },
+  {
+   "id": "A1050",
+   "old": "rekorda",
+   "now": "rememo",
+   "meaning": "remember"
+  },
+  {
+   "id": "A0835",
+   "old": "relasa",
+   "now": "malibre",
+   "meaning": "release / unwind / resolve"
+  },
+  {
+   "id": "A0778",
+   "old": "respondo",
+   "now": "responda",
+   "meaning": "response / feedback"
+  },
+  {
+   "id": "A0588",
+   "old": "resta",
+   "now": "taberatano",
+   "meaning": "restaurant"
+  },
+  {
+   "id": "A0927",
+   "old": "reusiko",
+   "now": "reusa",
+   "meaning": "replay / repeated-use attempt"
+  },
+  {
+   "id": "A0872",
+   "old": "rezervo",
+   "now": "rezerva",
+   "meaning": "reservation / reserve"
+  },
+  {
+   "id": "A0752",
+   "old": "rika",
+   "now": "riko",
+   "meaning": "rich / abundant"
+  },
+  {
+   "id": "A0503",
+   "old": "risa",
+   "now": "riso",
+   "meaning": "laughter (noun)"
+  },
+  {
+   "id": "A0227",
+   "old": "sabina",
+   "now": "sabesa",
+   "meaning": "wisdom"
+  },
+  {
+   "id": "A0177",
+   "old": "sanita",
+   "now": "sanasa",
+   "meaning": "health / wellness"
+  },
+  {
+   "id": "A0679",
+   "old": "seka",
+   "now": "nomoda",
+   "meaning": "dry / not wet"
+  },
+  {
+   "id": "A0833",
+   "old": "sensado",
+   "now": "senti",
+   "meaning": "felt sensation / body-sense"
+  },
+  {
+   "id": "A0920",
+   "old": "serkado",
+   "now": "serka",
+   "meaning": "search / act of looking"
+  },
+  {
+   "id": "A0494",
+   "old": "solao",
+   "now": "solasa",
+   "meaning": "alone / solo (quality)"
+  },
+  {
+   "id": "A0456",
+   "old": "sona",
+   "now": "domi",
+   "meaning": "sleep / slumber (noun)"
+  },
+  {
+   "id": "A0224",
+   "old": "sorao",
+   "now": "spera",
+   "meaning": "hope (abstract noun)"
+  },
+  {
+   "id": "A0516",
+   "old": "spirita",
+   "now": "spirito",
+   "meaning": "spiritual"
+  },
+  {
+   "id": "A0203",
+   "old": "spisao",
+   "now": "spisa",
+   "meaning": "spice"
+  },
+  {
+   "id": "A0402",
+   "old": "streta",
+   "now": "nolarga",
+   "meaning": "narrow / tight"
+  },
+  {
+   "id": "A0703",
+   "old": "sulo",
+   "now": "tera",
+   "meaning": "soil / ground"
+  },
+  {
+   "id": "A0825",
+   "old": "terora",
+   "now": "timiora",
+   "meaning": "dread / terror"
+  },
+  {
+   "id": "A0326",
+   "old": "toaleta",
+   "now": "lavatano",
+   "meaning": "bathroom"
+  },
+  {
+   "id": "A1080",
+   "old": "tribunalo",
+   "now": "justiatano",
+   "meaning": "court (legal institution)"
+  },
+  {
+   "id": "A0737",
+   "old": "unita",
+   "now": "uni",
+   "meaning": "unity"
+  },
+  {
+   "id": "A0564",
+   "old": "uno",
+   "now": "un",
+   "meaning": "one (standalone)"
+  },
+  {
+   "id": "A0799",
+   "old": "uzanto",
+   "now": "usari",
+   "meaning": "user"
+  },
+  {
+   "id": "A0426",
+   "old": "vako",
+   "now": "noplena",
+   "meaning": "empty (emotionally)"
+  },
+  {
+   "id": "A0214",
+   "old": "vakua",
+   "now": "noplena",
+   "meaning": "empty / void"
+  },
+  {
+   "id": "A0727",
+   "old": "verao",
+   "now": "verasa",
+   "meaning": "truth (lived / spiritual truth)"
+  },
+  {
+   "id": "A0457",
+   "old": "verita",
+   "now": "verasa",
+   "meaning": "truthfulness / factual truth"
+  },
+  {
+   "id": "A0396",
+   "old": "wata",
+   "now": "akwa",
+   "meaning": "water (element)"
+  }
+ ]
+}

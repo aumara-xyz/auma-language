@@ -1,0 +1,570 @@
+{
+ "version": "21.0",
+ "status": "Open edition. The pattern holds, the words are free to change with use. Nobody has tried it yet.",
+ "strength": {
+  "la": "light",
+  "ra": "deep",
+  "na": "lasting"
+ },
+ "builders": {
+  "ari": "someone who",
+  "sa": "the quality of",
+  "tano": "the place of"
+ },
+ "fronts": {
+  "ma": "make it so",
+  "re": "again",
+  "no": "the opposite",
+  "ori": "back to how it was"
+ },
+ "order": [
+  "front",
+  "word",
+  "strength",
+  "builder"
+ ],
+ "noGoesOn": "words that describe, never actions, and never a feeling that is also an action: ama, konfida, respeta, spera",
+ "oriGoesOn": "only where there is a natural state to go back to",
+ "buildLaw": "Learn the piece once, use it on every word where it makes sense. A built word is good Auma even if no list has it.",
+ "feelings": {
+  "ama": {
+   "plain": "love, care",
+   "la": "love ya, I like",
+   "ra": "I love you deeply",
+   "na": "I am devoted to you"
+  },
+  "hapi": {
+   "plain": "happy",
+   "la": "pleased",
+   "ra": "overjoyed",
+   "na": "content for good"
+  },
+  "trisa": {
+   "plain": "sad",
+   "la": "a bit down",
+   "ra": "grieving",
+   "na": "a sadness that stays"
+  },
+  "sereni": {
+   "plain": "at peace",
+   "la": "settling down",
+   "ra": "deep peace",
+   "na": "unshakeable peace"
+  },
+  "ikari": {
+   "plain": "angry",
+   "la": "annoyed",
+   "ra": "furious",
+   "na": "holding a grudge"
+  },
+  "timio": {
+   "plain": "fear",
+   "la": "nervous",
+   "ra": "terrified",
+   "na": "always on edge"
+  },
+  "lasa": {
+   "plain": "tired",
+   "la": "a bit tired",
+   "ra": "exhausted",
+   "na": "burnt out"
+  },
+  "grata": {
+   "plain": "grateful",
+   "la": "thankful",
+   "ra": "moved",
+   "na": "grateful for life"
+  },
+  "sori": {
+   "plain": "sorry",
+   "la": "my bad",
+   "ra": "deeply sorry",
+   "na": "I will always regret it"
+  },
+  "kalma": {
+   "plain": "calm",
+   "la": "calming down",
+   "ra": "completely calm",
+   "na": "never shaken"
+  },
+  "konfu": {
+   "plain": "confused",
+   "la": "puzzled",
+   "ra": "totally lost",
+   "na": "never quite getting it"
+  },
+  "enti": {
+   "plain": "excited",
+   "la": "keen",
+   "ra": "thrilled",
+   "na": "always full of energy"
+  },
+  "spera": {
+   "plain": "hope",
+   "la": "a small hope",
+   "ra": "a burning hope",
+   "na": "never giving up hope"
+  },
+  "sola": {
+   "plain": "alone, lonely",
+   "la": "a bit lonely",
+   "ra": "painfully lonely",
+   "na": "a loneliness that stays"
+  },
+  "kontenta": {
+   "plain": "satisfied",
+   "la": "fine with it",
+   "ra": "fully satisfied",
+   "na": "satisfied with life"
+  },
+  "frustra": {
+   "plain": "frustrated",
+   "la": "a bit stuck",
+   "ra": "at the end of my rope",
+   "na": "worn down by it"
+  },
+  "honta": {
+   "plain": "shame",
+   "la": "embarrassed",
+   "ra": "deeply ashamed",
+   "na": "living with shame"
+  },
+  "kulpa": {
+   "plain": "guilt",
+   "la": "a bit guilty",
+   "ra": "heavy guilt",
+   "na": "guilt that stays"
+  },
+  "huga": {
+   "plain": "cosy together",
+   "la": "snug",
+   "ra": "the warmest evening",
+   "na": "a home that is always warm"
+  },
+  "kori": {
+   "plain": "kind",
+   "la": "friendly",
+   "ra": "kind when it costs you",
+   "na": "kind to everyone, always"
+  },
+  "brani": {
+   "plain": "brave",
+   "la": "daring to try",
+   "ra": "fearless",
+   "na": "brave every day"
+  },
+  "konfida": {
+   "plain": "trust",
+   "la": "giving it a chance",
+   "ra": "trusting you with everything",
+   "na": "trust that has held"
+  },
+  "kompato": {
+   "plain": "compassion",
+   "la": "feeling for you",
+   "ra": "aching for you",
+   "na": "kind by nature"
+  },
+  "respeta": {
+   "plain": "respect",
+   "la": "polite respect",
+   "ra": "deep respect",
+   "na": "lasting respect"
+  },
+  "kuidao": {
+   "plain": "care",
+   "la": "looking out for",
+   "ra": "caring deeply",
+   "na": "always there for"
+  },
+  "tensa": {
+   "plain": "stressed",
+   "la": "a bit tense",
+   "ra": "stressed out",
+   "na": "always under stress"
+  },
+  "libre": {
+   "plain": "free",
+   "la": "loosened up",
+   "ra": "truly free",
+   "na": "free for good"
+  },
+  "fiero": {
+   "plain": "proud",
+   "la": "a bit proud",
+   "ra": "very proud",
+   "na": "quietly proud for good"
+  },
+  "bosani": {
+   "plain": "bored",
+   "la": "a bit bored",
+   "ra": "bored stiff",
+   "na": "a boredom that stays"
+  },
+  "foka": {
+   "plain": "focused",
+   "la": "half focused",
+   "ra": "locked in",
+   "na": "focused by habit"
+  },
+  "inspira": {
+   "plain": "inspired",
+   "la": "a spark",
+   "ra": "on fire",
+   "na": "always inspired"
+  }
+ },
+ "knowing": {
+  "nuna": {
+   "plain": "I was there",
+   "la": "I caught a little of it",
+   "ra": "I caught all of it",
+   "na": "I was there again and again"
+  },
+  "udito": {
+   "plain": "someone told me",
+   "la": "it is going around",
+   "ra": "someone who was there told me",
+   "na": "I keep hearing it"
+  },
+  "padi": {
+   "plain": "I worked it out",
+   "la": "it is a rough guess",
+   "ra": "I checked each step and can show you",
+   "na": "I get the same answer every time"
+  },
+  "intu": {
+   "plain": "I feel it",
+   "la": "a faint feeling",
+   "ra": "a strong feeling",
+   "na": "a feeling that will not go away"
+  }
+ },
+ "knowingPlace": "First in the sentence, then a pause. It is optional. To ask: nuna? and de sapa? A whole answer is: mi no voli pali.",
+ "knowingWeek": 1,
+ "fabulo": {
+  "plain": "it never happened: a story, a joke, a staged clip, an invented picture",
+  "na": "a make-believe that goes on"
+ },
+ "teller": {
+  "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami. One name each time, never two or a crowd.",
+  "always": "uditora always names someone, or says de persona to protect them. Without that it counts as uditola."
+ },
+ "passingOn": {
+  "nuna": "Your nuna stays with you. Whoever repeats it says udito, never nuna.",
+  "sticks": "-la and fabulo stay on when a claim is passed on.",
+  "thought": "What somebody worked out or felt goes to the bottom step when you repeat it: uditola de and their name. To say more, look at their steps yourself.",
+  "stairs": [
+   "nuna",
+   "uditora",
+   "udito",
+   "uditola"
+  ],
+  "direction": "A claim that is passed on steps down or stays. It never steps up.",
+  "often": "uditona says how often, not how sure. It stands on the bottom step with uditola."
+ },
+ "unmarked": "A sentence without a start says nothing about how you know. On your own words a start is free. When you pass on what somebody told you, say so.",
+ "passingOnThinking": "If what you worked out rests on something you were told, say that first, as a sentence of its own.",
+ "we": {
+  "we": "we, and you are with us",
+  "mili": "we, without you"
+ },
+ "auma": {
+  "au": "spirit, breath",
+  "ma": "together",
+  "auma": "souls together"
+ },
+ "sound": {
+  "rule": "At most one consonant, then a vowel. A syllable may close with n, m or ng.",
+  "mayBreak": [
+   "tazga"
+  ]
+ },
+ "counting": {
+  "words": [
+   "nula",
+   "un",
+   "du",
+   "tri",
+   "kuatro",
+   "han",
+   "heksa",
+   "seti",
+   "soka",
+   "suna",
+   "des",
+   "sento"
+  ],
+  "rule": "Small before big multiplies. Small after big adds.",
+  "upTo": 999,
+  "week": 1
+ },
+ "softCore": {
+  "plisa": {
+   "softer": "pilisa",
+   "how": "stretched"
+  },
+  "komprende": {
+   "softer": "pahami",
+   "how": "Indonesian"
+  },
+  "tri": {
+   "softer": "tolu",
+   "how": "Tongan and Samoan"
+  },
+  "kuatro": {
+   "softer": "kuato",
+   "how": "one letter out"
+  },
+  "heksa": {
+   "softer": "hekesa",
+   "how": "stretched"
+  },
+  "des": {
+   "softer": "deso",
+   "how": "stretched"
+  },
+  "persona": {
+   "softer": "insani",
+   "how": "Indonesian and Arabic"
+  },
+  "trisa": {
+   "softer": "tirisa",
+   "how": "stretched"
+  },
+  "kalma": {
+   "softer": "tenanga",
+   "how": "Indonesian"
+  },
+  "forta": {
+   "softer": "foruta",
+   "how": "stretched"
+  },
+  "granda": {
+   "softer": "garanda",
+   "how": "stretched"
+  },
+  "mikro": {
+   "softer": "kesili",
+   "how": "Indonesian"
+  },
+  "kulpa": {
+   "softer": "kulupa",
+   "how": "stretched"
+  },
+  "akwa": {
+   "softer": "awai",
+   "how": "from Hawaiian wai"
+  },
+  "gratao": {
+   "softer": "makasi",
+   "how": "Indonesian"
+  },
+  "tirsta": {
+   "softer": "tisita",
+   "how": "softened"
+  },
+  "pasporto": {
+   "softer": "pasepo",
+   "how": "softened"
+  },
+  "taksi": {
+   "softer": "takisi",
+   "how": "stretched"
+  },
+  "parla": {
+   "softer": "bisara",
+   "how": "Indonesian"
+  },
+  "respeta": {
+   "softer": "hesima",
+   "how": "from Swahili heshima"
+  },
+  "promeso": {
+   "softer": "janji",
+   "how": "Indonesian"
+  },
+  "espaso": {
+   "softer": "ruanga",
+   "how": "Indonesian"
+  },
+  "merkato": {
+   "softer": "bazara",
+   "how": "Persian, and many languages"
+  },
+  "parko": {
+   "softer": "tamani",
+   "how": "Indonesian"
+  },
+  "urbano": {
+   "softer": "kotana",
+   "how": "Indonesian"
+  },
+  "templo": {
+   "softer": "tempelo",
+   "how": "stretched"
+  },
+  "adreso": {
+   "softer": "alamati",
+   "how": "Indonesian"
+  },
+  "pos": {
+   "softer": "poso",
+   "how": "stretched"
+  },
+  "yesta": {
+   "softer": "yeseta",
+   "how": "stretched"
+  },
+  "sempre": {
+   "softer": "selalu",
+   "how": "Indonesian"
+  },
+  "treno": {
+   "softer": "kereta",
+   "how": "Indonesian"
+  },
+  "skrivi": {
+   "softer": "tulisi",
+   "how": "Indonesian"
+  },
+  "emerjensa": {
+   "softer": "darura",
+   "how": "from Swahili dharura"
+  },
+  "derma": {
+   "softer": "kulita",
+   "how": "from Indonesian kulit"
+  },
+  "bisiklo": {
+   "softer": "sepeda",
+   "how": "Indonesian"
+  },
+  "porke": {
+   "softer": "kerana",
+   "how": "Malay"
+  },
+  "objeto": {
+   "softer": "barangi",
+   "how": "Indonesian"
+  },
+  "klefa": {
+   "softer": "kunsi",
+   "how": "Indonesian"
+  },
+  "blanketo": {
+   "softer": "selimu",
+   "how": "Indonesian"
+  },
+  "stela": {
+   "softer": "setela",
+   "how": "stretched"
+  },
+  "arbo": {
+   "softer": "pohona",
+   "how": "Indonesian"
+  },
+  "gravida": {
+   "softer": "hamila",
+   "how": "Indonesian and Arabic"
+  },
+  "korpo": {
+   "softer": "badana",
+   "how": "Indonesian and Arabic"
+  },
+  "lakto": {
+   "softer": "maziwa",
+   "how": "Swahili"
+  },
+  "fruta": {
+   "softer": "matunda",
+   "how": "Swahili, fruits"
+  },
+  "karni": {
+   "softer": "niama",
+   "how": "from Swahili nyama"
+  },
+  "febro": {
+   "softer": "demama",
+   "how": "Indonesian"
+  },
+  "bruluro": {
+   "softer": "unguza",
+   "how": "Swahili to burn, not a wound"
+  },
+  "tablo": {
+   "softer": "meja",
+   "how": "Indonesian"
+  },
+  "alkolo": {
+   "softer": "alakola",
+   "how": "stretched"
+  },
+  "blu": {
+   "softer": "biru",
+   "how": "Indonesian"
+  },
+  "verda": {
+   "softer": "hijao",
+   "how": "Indonesian"
+  },
+  "blanka": {
+   "softer": "keoke",
+   "how": "cut short from Hawaiian keʻokeʻo"
+  },
+  "purpura": {
+   "softer": "ungu",
+   "how": "Indonesian"
+  },
+  "doktoro": {
+   "softer": "masanari",
+   "how": "ma + sana + ari"
+  },
+  "hospitalo": {
+   "softer": "sanatano",
+   "how": "sana + tano"
+  },
+  "vulnera": {
+   "softer": "lukai",
+   "how": "Indonesian"
+  },
+  "nursa": {
+   "softer": "muguzi",
+   "how": "from Swahili muuguzi"
+  },
+  "enferma": {
+   "softer": "nosana",
+   "how": "no + sana"
+  },
+  "farmasia": {
+   "softer": "medikatano",
+   "how": "medika + tano"
+  }
+ },
+ "softToday": {
+  "ordenato": {
+   "softer": "tarakili",
+   "how": "cut short from Swahili tarakilishi"
+  },
+  "autsi": {
+   "softer": "aduhi",
+   "how": "Indonesian"
+  },
+  "naska": {
+   "softer": "lahiri",
+   "how": "from Indonesian lahir"
+  },
+  "kortea": {
+   "softer": "potongo",
+   "how": "Indonesian"
+  },
+  "presioso": {
+   "softer": "mahali",
+   "how": "Indonesian"
+  },
+  "hipnoso": {
+   "softer": "somoni",
+   "how": "from Latin somnus, sleep"
+  }
+ }
+}

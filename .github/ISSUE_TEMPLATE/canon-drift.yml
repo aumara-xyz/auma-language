@@ -8,6 +8,7 @@ body:
       value: |
         Drift reports are bugs, not proposals — they get the fast track. The canon JSON is the
         source of truth over any model's weights and any document, including this repo's own docs.
+        **Everything here is public.** Leave out names and anything private.
   - type: input
     id: incorrect
     attributes:
@@ -18,7 +19,7 @@ body:
     id: correct
     attributes:
       label: The correct canonical form
-      description: "Check v19.0/DICTIONARY.md or the canon JSON."
+      description: "Check v21.0/DICTIONARY.md. For the app and its lessons, check v20.0/DICTIONARY.md."
     validations:
       required: true
   - type: textarea
