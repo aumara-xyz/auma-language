@@ -63,7 +63,7 @@ if __name__ == '__main__':
         'The March meanings look like guesses from the sound of the word: `laka` sounds like *lacrima*, a tear, so it became cry. Good guesses, often. But a guess fits only its own word. **So some ideas were left with two words and others with none.**', '',
         f'## {len(gaps)} ideas January had a word for and today doesn’t', '',
         ', '.join(f'**{r[1]}** ({r[0]})' for r in gaps)+'.', '',
-        'Three more were lost because the word itself vanished: **to like** (suki), **to follow** (seki), **curious** (kura). suki and seki can’t come back as they were: in Russian and Polish suki is an insult, and seki sits close to a Korean one. **Not having a word for “I like” is the biggest hole in the language.**', '',
+        'Three more were lost because the word itself vanished: **to like** (suki), **to follow** (seki), **curious** (kura). suki and seki can’t come back as they were: in Russian and Polish suki is an insult, and seki sits close to a Korean one. **Not having a word for “I like” is the biggest hole in version 20.** The draft offers a way to fill most of them, see [HOLES](HOLES.md).', '',
         '## The first week', '', *table(first), '',
         'The other first-week words either mean the same, like `mi` and `hapi`, or came later than January, like `voli`, `tabera` and `nuna`. `sana` is settled in the draft already. So **the first week doesn’t change.**', '',
         '## All the others', '', '*Now* is today’s word for January’s idea. *Then* is January’s word for today’s idea. ⚠ breaks the soft sound.', '', *table(rest), '',

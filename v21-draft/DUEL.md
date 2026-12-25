@@ -19,7 +19,7 @@ The March meanings look like guesses from the sound of the word: `laka` sounds l
 
 **wake up** (vela), **although** (anke), **stuck** (kati), **all of humanity** (weto), **about, concerning** (suba), **nowhere** (nokemo), **cool, chill** (koma), **place** (tano), **lie down** (lomi), **luck** (sorta), **healthy** (santa), **dirty** (susa), **kind** (kori).
 
-Three more were lost because the word itself vanished: **to like** (suki), **to follow** (seki), **curious** (kura). suki and seki can’t come back as they were: in Russian and Polish suki is an insult, and seki sits close to a Korean one. **Not having a word for “I like” is the biggest hole in the language.**
+Three more were lost because the word itself vanished: **to like** (suki), **to follow** (seki), **curious** (kura). suki and seki can’t come back as they were: in Russian and Polish suki is an insult, and seki sits close to a Korean one. **Not having a word for “I like” is the biggest hole in version 20.** The draft offers a way to fill most of them, see [HOLES](HOLES.md).
 
 ## The first week
 

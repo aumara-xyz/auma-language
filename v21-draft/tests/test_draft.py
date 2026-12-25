@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT/'src'))
 import clear  # noqa: E402
 import count  # noqa: E402
 import heart as H  # noqa: E402
+import holes  # noqa: E402
 import machine as M  # noqa: E402
 import passing as P  # noqa: E402
 import spec as S  # noqa: E402
@@ -300,6 +301,17 @@ class PassingOn(unittest.TestCase):
             self.assertEqual(P.pass_on(start, 'Nami'), 'fabulo de Nami')
         self.assertEqual(P.pass_on('nuna', 'Nami'), 'uditora de Nami')
         self.assertEqual(P.pass_on('uditora de Nami', 'Ravi', trail=True), 'udito de Ravi, de Nami')
+
+
+class Holes(unittest.TestCase):
+    def test_new_words_are_soft_free_and_clash_with_nothing(self):
+        for w in holes.DATA['words']:
+            self.assertEqual(holes.faults(w), [])
+        self.assertTrue(holes.faults('kwama') and holes.faults('lala'))
+
+    def test_every_example_is_understood(self):
+        for row in holes.DATA['holes']:
+            self.assertTrue(all('unclear' not in r for r in clear.read(row[5])), row)
 
 
 class Sound(unittest.TestCase):

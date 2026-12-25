@@ -46,13 +46,13 @@ Endings in -a, -i, -o and -u all work the same way. Nothing drops: `sereni` → 
 
 ## What goes wrong, and what the draft does
 
-**1. -na and -ina.** `hapi` + `-ina` comes out as `hapina`, the same as `hapi` + `-na`. It happens with every word in -i. 97 of the 900 words left to learn end that way.
+**1. -na and -ina.** `hapi` + `-ina` comes out as `hapina`, the same as `hapi` + `-na`. It happens with every word in -i. 98 of the 905 words left to learn end that way.
 - **In the draft:** a word in -i does not take -ina. `hapi` already names the feeling. It is the one exception in the machine, and it only solves half: `amina` can still be ami + na or ama + ina, and `sorina` sori + na or sora + ina.
 - **On offer:** a new ending **-sa** for “the quality of”: `bonasa`, `hapisa`, `fortasa`. The exception goes away, and it can’t be mistaken for -na. Japanese uses -sa for exactly this job. The cost: `bonina`, `belina` and `sabina` change, and it was not Peter’s sound. **I recommend -sa. Peter decides.**
 
 **2. -la and -ra sound close to many Japanese and Korean speakers,** and -la and -na to many in southwest China. Peter’s call: they stay. What a learner gets told: the sentence usually shows it. If it matters, say it with a word, `poka` a little or `supero` very. In the first week, say -ra long: hapiraaa. On how you know, a mix-up does matter. See the last lines of [KNOWING](KNOWING.md).
 
-**3. Words that split two ways.** Of the 801 words left to learn that can take a piece, one piece gives **54 forms that sound like another word** ([clash.py](src/clash.py)). With -sa it is 33. Most are words nobody builds (`kokari`, coconut person or cook). Real ones: `librari` could come from book or free, `amari` from love or friend, and `amila` (someone I know) is one vowel from `amala` (love ya), so `ami` is off the list of feelings. When it must be exact, use the [strict form](STRICT.md).
+**3. Words that split two ways.** Of the 805 words left to learn that can take a piece, one piece gives **54 forms that sound like another word** ([clash.py](src/clash.py)). With -sa it is 33. Most are words nobody builds (`kokari`, coconut person or cook). Real ones: `librari` could come from book or free, `amari` from love or friend, and `amila` (someone I know) is one vowel from `amala` (love ya), so `ami` is off the list of feelings. When it must be exact, use the [strict form](STRICT.md).
 
 **4. no- and no sound the same.** `ta esi noami` they are an enemy, `ta esi no ami` they are not a friend. That can do harm. So no- goes **only on words that describe** (`nosana`, `nobona`), never on an action, a person, or a feeling that is also an action: ama, konfida, respeta, spera. Even there a risk stays: `nobona` bad, `no bona` not good. In the strict form the two can’t be confused, and the hands tell them apart too.
 

@@ -24,7 +24,7 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 
 `vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 211 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
 
-**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 801 words that can take one gives 54 forms that sound like another word, such as `sorina` (sorry for good, or the quality of sora). With -sa in place of -ina it is 33.
+**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 805 words that can take one gives 54 forms that sound like another word, such as `sorina` (sorry for good, or the quality of sora). With -sa in place of -ina it is 33.
 
 ## Habit 2. One claim to a sentence, every place filled in order
 

@@ -9,6 +9,7 @@ Counted by [count.py](src/count.py) from a list I wrote by hand, [recipes.txt](s
 | **Can be built with the ten pieces** | **78** |
 | **The same idea twice**, like `kanto` song and `kanta` sing | **52** |
 | **Left to learn** | **900** |
+| New words on offer for ideas that had none, see [HOLES](HOLES.md) | +5 |
 | Three words gave way to two of January’s: `ruma` to `sonia`, `beta` and `abri` to `buka` | 2 |
 
 So **132 words no longer have to be memorized**, about one in eight. My first count said 171. A fresh reader found built words that felt forced and twins that were not twins, and I took them out. That is less than I hoped, and here is why: much of the dictionary is things (`limono`, `treno`, `kamero`) and app words (`kanonduba`, `valideso`). No small piece builds a lemon.
