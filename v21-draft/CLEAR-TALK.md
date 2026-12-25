@@ -30,7 +30,7 @@ In English these all sound equally sure.
 | 5 | Your flight was cancelled. | `udito de foliano, aviono di tu pasa esi kansela-iva` | It read a page. You can open the same one. |
 | 6 | The shop is closed today. | `uditola, kompratano esi klosa hodi` | It heard this somewhere. Check before you go. |
 | 7 | The bug is probably on the login page. | `padila, defekto esi en foliano di ensaluta` | A guess, and now it says so. |
-| 8 | I fixed the bug. | `udito de kontrolo, mi pasa repari defekto`<br>`padila, defekto fura no beni` | Two claims. A check shows the repair. That it stays gone is a guess. |
+| 8 | I fixed the bug. | `mi pasa repari defekto`<br>`udito de kontrolo, tota proba esi bona`<br>`padila, defekto fura no beni` | It answers for what it did. A check shows the result. That the bug stays gone is a guess. |
 | 9 | The numbers add up to 4,200. | `padira, tota esi kuatro-mila-du-sento` | Worked out. It checked each step and can show you. |
 | 10 | The answer is 17. | `padi, responda esi des-seti` | Worked out, not checked. |
 | 11 | This error keeps coming back. | `udito de dosio, iti defekto abi beni` | It is reading a record you can read too. |
@@ -50,6 +50,7 @@ The English did not lie. It hid the difference between seen, told, worked out an
 ## What an AI should mean by each
 
 - **nuna:** never. It means a person was there who answers for it.
+- **No start** for what it did itself: `mi pasa repari defekto.` Then the proof.
 - **udito de** and the tool, the page or the person: what it is reading or was told, in this conversation. You can open the same thing.
 - **uditola:** it comes from training and it can’t say where. Most of what an AI “knows” is this.
 - **padi:** worked out. **padira** only if each step was checked and it can show you.

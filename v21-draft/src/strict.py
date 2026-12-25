@@ -17,17 +17,23 @@ Sentences: one claim in each, every place in this order.
      di belongs to the thing just before it: ami di sina di mi is a friend of my child.
      e or o joins whole things, one kind to a place. en, kon and the others belong to the action, never to a thing.
   7. ask is ka for yes or no, or kemo, keno, ketu, komo. sapa, kosa and kwanto stand in the place they ask about, with no ka.
-  8. udito and fabulo may name who it came from: "udito de Ravi, de Nami, ...". uditora always does. A name has a capital.
-  9. ke does not appear. Two claims are two sentences. korigo. and gratao. stand alone, and so do ka nuna? and de sapa?
+  8. udito and fabulo may name who it came from: "udito de Ravi, de Nami, ...". uditora always does. That is one name, one
+     tool (dosio, foliano, kamero ...), or persona alone when the name is kept back. Never two joined, never a crowd, never tu.
+     A name that is also a word gets persona in front, here and as the first word of a sentence: de persona Vera.
+     A name is never a start, and keeps to one alphabet.
+  9. ke does not appear. Two claims are two sentences. gratao. stands alone, and so do ka nuna? and de sapa?
+ 10. korigo takes back one claim and says it again in full: "korigo, nuna, ponta te rompi."
+ 11. "no pali," as a start: I am not saying how I know. sen-tempo as the time word: nobody said when.
 """
 import json
 import re
 import sys
+import unicodedata
 import count
 import machine as M
 from heart import number, value
-from spec import SPEC
-from clear import KNOW, MODAL, TIME as TIMES
+from spec import FEEL, SPEC
+from clear import KNOW, MODAL, SILENT, TIME as TIMES, marker
 
 DAY = {'nau', 'hodi', 'doma', 'yesta'}
 TIME = {t for t in TIMES if t not in DAY}
@@ -41,15 +47,45 @@ ALWAYS_ALONE = {'mi', 'tu', 'ta', 'we', 'mili', 'tuli', 'tali', 'weto', 'sote', 
 OLD = {w: f'{w[:3]}-{w[3:]}' for w in ('amala', 'amara', 'amana')} | {'sanatano': 'sana-tano'}
 ASK = {'ka', 'kemo', 'keno', 'ketu', 'komo'}
 FILL = {'sapa', 'kosa', 'kwanto'}
-ALONE = {'korigo.', 'gratao.', 'ka nuna?', 'de sapa?'}
+ALONE = {'gratao.', 'ka nuna?', 'de sapa?'}
 SMALL = {*OPEN, *TIME, *MODAL, *KNOW, *ASK, 'no', 'ke', 'e', 'o', 'di', 'ma', 'si', 'pero', 'porke', 'kwando', 'enton', 'dono', 'solo', 'anke', 'ingawa'}
 NO_OPPOSITE = {'ama', 'konfida', 'respeta', 'spera', 'ami'}
 WORDS = {w for w in {*count.WORDS, 'fabulo'} if not w.startswith('-')}
 BASES = {w for w in WORDS if '-' not in w} - SMALL - NUMBER - WHICH - FILL - MORE - ALWAYS_ALONE - OLD.keys()
-NAME = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*")
+# What can hold words or a picture without being a person. The list may grow.
+TOOL = {'kontrolo', 'dosio', 'foliano', 'foto', 'video', 'audio', 'filma', 'gazeto', 'aplika', 'kamero', 'makino', 'libro', 'mesaja', 'letera', 'horaro',
+        'raporto', 'logio', 'skirmo', 'noto', 'papero', 'horlojo', 'maparo', 'avizo', 'eniro'}
+ONE_ALPHABET = {'HIRAGANA': 'CJK', 'KATAKANA': 'CJK', 'KATAKANA-HIRAGANA': 'CJK'}
 
 
 DIGITS = SPEC['counting']['words']
+
+
+def is_name(text):
+    """A name opens with a capital, or with a letter from an alphabet that has none."""
+    return bool(text) and text[0].isalpha() and text[0].lower() == text[0].upper() or text[:1].isupper()
+
+
+def read_name(text):
+    """Read a name, or raise Unclear. The parts of a full name are joined with a hyphen."""
+    letters = [c for c in text if c not in "-'’"]
+    if unicodedata.normalize('NFKC', text) != text or not all(unicodedata.category(c)[0] in 'LM' for c in letters) or re.search(r"^[-'’]|[-'’]$|[-'’]{2}", text):
+        raise Unclear(f'{text} is not written as a name')
+    used = {unicodedata.name(c, '?').split(' ')[0] for c in letters if c.isalpha()}
+    used = {ONE_ALPHABET.get(a, a) for a in used}
+    if len(used) != 1:
+        raise Unclear(f'{text} mixes alphabets: {", ".join(sorted(used))}')
+    if marker(text.lower().replace('-', '')):
+        raise Unclear(f'{text} is a way of knowing, so it can not be a name')
+    alphabet, = used
+    return {'name': text, **({} if alphabet == 'LATIN' else {'alphabet': alphabet.lower()})}
+
+
+def also_a_word(text):
+    """True if somebody who only hears this name could take it for a word."""
+    low = text.lower()
+    built = M.parse(low.replace('-', ''), WORDS)
+    return low in WORDS or low in SMALL or any(p[3] in ('ari', 'tano') or p[1] in FEEL for p in built)
 
 
 class Unclear(ValueError):
@@ -76,10 +112,8 @@ def spell(n):
 
 def word(text):
     """Take one strict word apart. Return its parts, or raise Unclear."""
-    if text[:1].isupper():
-        if not NAME.fullmatch(text) or text.lower() in SMALL | ALWAYS_ALONE | FILL | WHICH:
-            raise Unclear(f'{text} is not a name. Only names have a capital')
-        return {'name': text}
+    if is_name(text):
+        return read_name(text)
     if text in OLD:
         raise Unclear(f'{text} had another meaning in version 20. Write {OLD[text]}')
     if text in NUMBER:
@@ -162,23 +196,47 @@ def things(tokens, where):
     return {'join': joins[0] if joins else None, 'all': [[item(x, where) for x in split_on(p, {'di'})[0]] for p in parts]}
 
 
+def teller(text, base, how):
+    """Read one source: a name, a tool, or persona alone. Raise Unclear for anything else."""
+    words = text.split(' ')
+    first, rest = words[0], words[1:]
+    if (base, text) == ('fabulo', 'mi') or text == 'persona':
+        pass
+    elif is_name(first):
+        word(first)
+        if rest:
+            raise Unclear(f'{text}: one name. Join the parts of a full name with a hyphen')
+        if also_a_word(first):
+            raise Unclear(f'{first} is also a word. Say de persona {first}')
+    elif first == 'persona' and len(rest) == 1 and is_name(rest[0]):
+        word(rest[0])
+    elif first in TOOL and (not rest or len(rest) == 1 and is_name(rest[0]) or len(rest) == 2 and rest[0] == 'di' and is_name(rest[1])):
+        if how == ['ra']:
+            raise Unclear(f'{first} was not there, so it is udito and not udito-ra')
+    else:
+        raise Unclear(f'{text} is not one source. Give one name, one tool, or persona alone')
+    return things(words, 'who it came from')
+
+
 def start(text):
     """Read what stands before the sentence itself."""
+    if text == SILENT:
+        return {'word': SILENT, 'from': []}
     first, *more = text.split(', de ')
-    head, _, teller = first.partition(' de ')
+    head, _, nearest = first.partition(' de ')
     base, *how = head.split('-')
     if FILL & set(text.replace(',', '').split(' ')):
         raise Unclear('A start does not ask. To ask, say: de sapa?')
     if base not in KNOW or len(how) > 1 or how and how[0] not in KNOW[base]:
         raise Unclear(f'{head} is not a start')
-    tellers = ([teller] if teller else [])+more
+    tellers = ([nearest] if nearest else [])+more
     if tellers and base not in ('udito', 'fabulo') or how == ['la'] and len(tellers) > 1:
         raise Unclear(f'{head} does not take that name')
-    if len(tellers) > 2 or more and not teller:
+    if len(tellers) > 2 or more and not nearest or len(set(tellers)) < len(tellers):
         raise Unclear('One name, and one more at most')
     if head == 'udito-ra' and not tellers:
         raise Unclear('udito-ra always names who was there, or says de persona')
-    return {'word': base, **({'strength': how[0]} if how else {}), 'from': [things(t.split(' '), 'who it came from') for t in tellers]}
+    return {'word': base, **({'strength': how[0]} if how else {}), 'from': [teller(t, base, how) for t in tellers]}
 
 
 def read(sentence):
@@ -186,12 +244,21 @@ def read(sentence):
     text = sentence.strip()
     if text in ALONE:
         return {'alone': text}
+    if text == 'korigo.':
+        raise Unclear('korigo takes back one claim. Say that claim again after it: korigo, nuna, ponta te rompi.')
+    if text.startswith('korigo, '):
+        back = read(text.removeprefix('korigo, '))
+        if back.keys() & {'alone', 'takes back'} or text.endswith('?'):
+            raise Unclear('Only a claim can be taken back')
+        return {'takes back': back}
     if not re.fullmatch(r"[^\s,.?]+(?: [^\s,.?]+)*(?:, [^\s,.?]+(?: [^\s,.?]+)*)*[.?]", text):
         raise Unclear('Single spaces, a comma after the start, and . or ? at the end')
     out, (*head, body) = {}, text[:-1].split(', ')
     if head:
         out['start'] = start(', '.join(head))
     tokens = body.split(' ')
+    if not head and is_name(tokens[0]) and also_a_word(tokens[0]):
+        raise Unclear(f'{tokens[0]} opens the sentence, and it is also a word. If it is a name, say persona {tokens[0]}')
     fill = FILL & set(tokens)
     out['ask'] = tokens.pop(0) if tokens[0] in ASK else None
     if len(fill)+bool(out['ask']) != text.endswith('?'):
@@ -205,6 +272,8 @@ def read(sentence):
         if out['time'][0] not in FIRST or tokens[0] in FIRST:
             raise Unclear('Two time words: pasa or fura comes first')
         out['time'].append(tokens.pop(0))
+        if out['time'][1] == 'sen-tempo':
+            raise Unclear('sen-tempo says nobody said when, so no other time word fits')
     out['no'] = tokens[:1] == ['no'] and bool(tokens.pop(0))
     if tokens and tokens[0] in MODAL:
         out['modal'] = tokens.pop(0)
@@ -235,6 +304,8 @@ def write(parts):
     """Turn the parts back into the sentence. write(read(x)) is always x."""
     if 'alone' in parts:
         return parts['alone']
+    if 'takes back' in parts:
+        return 'korigo, '+write(parts['takes back'])
     head = ''
     if 'start' in parts:
         s = parts['start']

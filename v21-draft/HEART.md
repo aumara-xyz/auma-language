@@ -9,12 +9,23 @@
 5. **The sound.** One consonant, one vowel. Only n, m or ng may close a beat. Tazga alone may break it. ⏳
 6. **Counting.** Twelve words, zero to 999, no exceptions, in the first week.
 7. **How you know.** nuna I was there, udito I was told, padi I worked it out, intu I feel it. With the three strengths, first in the sentence, in the first week.
-8. **Where it came from.** de names who told you. Your nuna never passes on. -la and fabulo stick. A claim never steps up. ⏳
+8. **Where it came from.** de names who told you, one name at a time. Your nuna never passes on. -la and fabulo stick. What was only thought or felt goes to the bottom step. A claim never steps up.
 9. **Two kinds of we.** we has you in it, mili leaves you out. ⏳
-10. **ama.** amala love ya, amara I love you deeply, amana I am devoted to you. ⏳
+10. **ama.** amala love ya, and I like. amara I love you deeply, amana I am devoted to you.
 11. **au + ma.** Spirit, together. Souls together. ⏳
 
 ⏳ These are in the design, but no quote from Peter covers them yet. `fabulo` is a proposed word and waits for him too.
+
+## Locked for now, and still open
+
+The guard holds these spellings so that they can’t change by accident. **That is not a promise that they stay.** Four reviews found faults in some of them, and they wait for Peter:
+
+- the 30 feeling words, above all `ira`, `bora`, `huga` and `proda`
+- **-ina**, or -sa in its place
+- the number words `tri`, `kuatro`, `heksa` and `des`, which break the soft sound
+- `kori`, for kind or for brave
+
+What is a promise is the idea behind each line: three strengths on every feeling, a piece for the quality of a thing, twelve words that count. After learners start, spellings stay too.
 
 ## The guard
 

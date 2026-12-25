@@ -10,12 +10,15 @@ import re
 import sys
 import count
 import machine as M
+from passing import source
 from spec import KNOW as SOURCES, FEEL, FABULO
 
 KNOW = {**SOURCES, 'fabulo': FABULO}
 TIME = dict(pasa='past', fura='future', suda='already done', te='a moment ago', ven='about to', abi='goes on or keeps happening', sta='right now',
-            nau='now', hodi='today', doma='tomorrow', yesta='yesterday')
+            **{'sen-tempo': 'time not said'}, nau='now', hodi='today', doma='tomorrow', yesta='yesterday')
 MODAL = dict(pude='can', debe='must', devri='should', moga='might')
+SILENT = 'no pali'
+SENSE = {'vela', 'mira', 'rongo', 'toka', 'senti'}
 QUESTION = {'sapa', 'kosa', 'ketu', 'komo', 'kemo', 'keno', 'kwanto'}
 GROUP = dict(we='you are included', mili='you are left out')
 
@@ -39,6 +42,10 @@ def one(text):
     out, unclear = {'knows by': 'not said'}, []
     first, pause, rest = body.partition(',')
     word, _, teller = first.strip().partition(' de ')
+    if pause and first.strip() == SILENT:
+        out['knows by'], body = 'the speaker keeps that back', rest
+    if pause and first.strip() == 'korigo' and rest.strip():
+        return {'takes back': one(rest.strip()+('?' if asked else '.'))}
     if pause and marker(word):
         base, how = marker(word)
         out['knows by'] = KNOW[base][how or 'plain']
@@ -46,9 +53,9 @@ def one(text):
             unclear.append(f'{word} is your own, so it can not come from somebody else')
         if teller:
             out['from'] = teller
-        elif (base, how) == ('udito', 'ra'):
+        if base == 'udito' and (source(teller) == 'several' or how == 'ra' and source(teller) in (None, 'us')):
             out['knows by'] = KNOW[base]['la']
-            unclear.append('uditora names nobody, so it counts as uditola')
+            unclear.append(f'{word} needs one name, so it counts as uditola')
         if teller and re.match(r' de [^,]+,', rest):
             before, _, rest = rest.partition(',')
             out['and before that from'] = before.strip().removeprefix('de ')
@@ -64,6 +71,8 @@ def one(text):
     unclear += [f'{w} is a way of knowing, in the wrong place' for w in words if marker(w)]
     unclear += ['ka stands in front of the question' for w in words[1:] if w == 'ka']
     unclear += [f'{w} is not a word I can read' for w in words if not known(w)]
+    if out['knows by'] == 'not said' and words[:1] == ['mi'] and len(words) > 1 and not asked and not SENSE & set(words):
+        out['knows by'] = 'it is about the speaker'
     feelings = [(p, w) for w in words for p in M.parse(w, FEEL)[:1]]
     out['asked or told'] = 'asked' if asked or words[:1] == ['ka'] or QUESTION & set(words[:2]) else 'told'
     out['when'] = ', '.join(TIME[w] for w in words if w in TIME) or 'not said'
@@ -76,8 +85,8 @@ def one(text):
 
 
 def lower(text):
-    """Drop a capital from any word the list knows. What keeps its capital is a name."""
-    return re.sub(r'[^\W\d_]+(?:-[^\W\d_]+)*', lambda m: m[0].lower() if known(m[0].lower()) else m[0], text.strip())
+    """Drop the capital that opens a sentence, if the list knows the word. Every other capital is a name: Amara, Hana, Ma."""
+    return re.sub(r'(^|[.?!]\s+)([^\W\d_]+(?:-[^\W\d_]+)*)', lambda m: m[1]+(m[2].lower() if known(m[2].lower()) else m[2]), text.strip())
 
 
 def read(text):

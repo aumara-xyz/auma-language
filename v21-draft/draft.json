@@ -29,7 +29,7 @@
  "feelings": {
   "ama": {
    "plain": "love, care",
-   "la": "love ya",
+   "la": "love ya, I like",
    "ra": "I love you deeply",
    "na": "I am devoted to you"
   },
@@ -244,12 +244,13 @@
   "fabulo"
  ],
  "teller": {
-  "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami.",
+  "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami. One name each time, never two or a crowd.",
   "always": "uditora always names someone, or says de persona to protect them. Without that it counts as uditola."
  },
  "passingOn": {
   "nuna": "Your nuna stays with you. Whoever repeats it says udito, never nuna.",
   "sticks": "-la and fabulo stay on when a claim is passed on.",
+  "thought": "What somebody worked out or felt goes to the bottom step when you repeat it: uditola de and their name. To say more, look at their steps yourself.",
   "stairs": [
    "nuna",
    "uditora",

@@ -42,6 +42,10 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | **Questions:** sapa, kosa and kwanto stay where the answer would go. kemo, keno, ketu and komo go in front, where ka goes | `tu sta koka kosa?` `kemo tu fura beni?` |
 | **e or o, not both in one place** | “tea and rice or soup” has two readings |
 | **en, a, kon and the others belong to the action** | “I saw the man with the telescope” can’t happen. With an action in -iva, `par` names who did it |
+| **One source at a time:** one name, one tool, or `persona` alone. No two names joined, no crowd, no tu | `udito-ra de Lumi e Tavo` is refused |
+| **A name has a capital, keeps to one alphabet and is never a start.** If it is also a word, `persona` goes in front | Nami with one Russian letter in it is somebody else. `de persona Vera` |
+| **korigo is followed by the exact claim it takes back** | `korigo, nuna, ponta te rompi.` Alone it could mean any of forty |
+| **`sen-tempo`** in the place for time: nobody said when. **`no pali,`** as a start: I’m not saying how I know | Nobody has to make something up to be strict |
 | **No ke.** Two claims are two sentences | Each gets its own start |
 | **Only a name has a capital** | It is never mistaken for a word |
 | **No no- on ama, konfida, respeta, spera, ami. No -ina on a word in -i** | The same limits as in the [machine](MACHINE.md) |
@@ -54,6 +58,24 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 A sentence that breaks a rule is **refused, with the reason.** It is never guessed.
 
     python3 v21-draft/src/strict.py "udito de Ravi, de Nami, iti ponta te rompi."
+
+## A record: many sentences, many speakers
+
+A single sentence can’t show who is talking. A record can. Each line says what the speaker is, a person, an ai or a tool.
+
+    person Nami: nuna, ponta te rompi.
+    ai Oriel: mi pasa dele foto di Nami. udito de logio, foto sta esi dele-iva.
+    ai Oriel: udito de foliano, du « ponta te rompi. tu sta debe senda moneta. »
+
+- **Every claim has a start,** so a line that is cut out still shows how it is known. Only what the speaker did or feels needs none.
+- **An ai or a tool can’t say nuna,** and can’t say it saw, heard or felt something without naming the tool.
+- **What an ai did, it says itself.** If the next sentence doesn’t show it, the record says “nothing yet”.
+- **A quote opens with « and closes with »,** and says first how many sentences it holds. The words inside belong to the page, orders included. If somebody cuts a sentence out, or a page tries to close the quote and speak as the reader, the count is wrong and the record is refused.
+- **korigo** must match a claim the same speaker made.
+
+        python3 v21-draft/src/record.py notes.txt
+
+**What it can’t see:** whether the name before the colon is real, whether an ai says it is a person, or whether any of it is true. A quote holds strict Auma only. Other text stays in its own file.
 
 ## What was tested
 

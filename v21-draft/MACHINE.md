@@ -74,7 +74,7 @@ Endings in -a, -i, -o and -u all work the same way. Nothing drops: `sereni` → 
 ## What changes meaning if this is accepted
 
 - **A word no list has can be good Auma.** That overturns rule 16 of version 20.
-- **amala, amara, amana** go back to love ya, I love you deeply, I am devoted to you. Today they say unconditional, romantic and communal love. Those can be said in words.
+- **amala, amara, amana** go back to love ya (and I like), I love you deeply, I am devoted to you. Today they say unconditional, romantic and communal love. Those can be said in words.
 - **sana** means healthy. Today it says heal, which becomes `masana`. Peter should know this is a choice and not a return.
 - **sanatano** goes back to hospital. Today it says shrine, which stays `templo`.
 - **-ina** and **-ari** take over from today’s -ao and -isto: `fortina`, `lerari`.

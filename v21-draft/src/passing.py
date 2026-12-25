@@ -6,6 +6,20 @@ import machine as M
 from spec import KNOW
 
 STAIRS = ['nuna', 'uditora', 'udito', 'uditola']
+SEVERAL = {'e', 'o', 'tota', 'molta', 'kelka', 'poka', 'ambi'}
+US = {'mi', 'tu', 'ta', 'we', 'mili', 'tuli', 'tali'}
+
+
+def source(teller):
+    """Say what stands behind a name: 'one', 'kept' (persona), 'several', 'us' (tu, we ...) or None."""
+    words = (teller or '').split()
+    if not words:
+        return None
+    if SEVERAL & set(words):
+        return 'several'
+    if teller.lower() == 'persona':
+        return 'kept'
+    return 'us' if teller in US else 'one'
 
 
 def split(start):
@@ -19,13 +33,18 @@ def split(start):
 
 
 def step(start):
-    """Return the step a start stands on, 0 at the top, or None where the stairs do not apply."""
+    """Return the step a start stands on for somebody else, 0 at the top. None for fabulo.
+
+    What was thought or felt stands at the bottom: nobody saw it and nobody was told it.
+    """
     base, how, teller = split(start)
-    if base not in ('nuna', 'udito'):
+    if base == 'fabulo':
         return None
+    if base in ('padi', 'intu'):
+        return 3
     if base == 'nuna':
         return 0
-    if how in ('la', 'na') or how == 'ra' and not teller:
+    if how in ('la', 'na') or source(teller) in ('kept', 'several') or how == 'ra' and source(teller) != 'one':
         return 3
     return 1 if how == 'ra' else 2
 
@@ -40,8 +59,8 @@ def pass_on(start, teller, trail=False):
     base, how, before = split(start)
     if base == 'fabulo':
         return f'fabulo de {teller}'
-    if how == 'la' or before == 'persona' or step(start) == 3:
+    if how == 'la' or step(start) == 3:
         return f'uditola de {teller}'
     if base == 'nuna':
         return f'uditora de {teller}'
-    return f'udito de {teller}'+(f', de {before}' if trail and before else '')
+    return f'udito de {teller}'+(f', de {before}' if trail and source(before) == 'one' else '')

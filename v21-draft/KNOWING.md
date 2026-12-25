@@ -22,7 +22,11 @@ First in the sentence, then a pause. One start covers one sentence. On your own 
 
 **To ask:** `nuna?` Were you there? `de sapa?` From whom? And a whole answer is `mi no voli pali`, I don’t want to say. The three are taught together, on the same day. Never the questions without the right not to answer.
 
-**To take something back:** `korigo.` I was wrong. The good answer is `gratao`. Today it is taught on day 84. It should be in the second week.
+**One name, never a crowd.** `uditora de Lumi e Tavo` counts as uditola, and so does `de molta persona`. Forty accounts that say the same thing are not forty witnesses. And never `uditora de tu`: nobody can be made the witness of their own words. **If the name is also a word, say persona first:** `de persona Vera`. Without it people hear “the truth told me”, or a doctor where there is only an account called Doktoro.
+
+**To keep it back:** `no pali,` I’m not saying how I know.
+
+**To take something back:** `korigo.` I was wrong. Then say what was wrong. In a record it has to be the exact claim: `korigo, nuna, ponta te rompi.` The good answer is `gratao`. Today it is taught on day 84. It should be in the second week.
 
 ## Passing it on
 
@@ -31,8 +35,12 @@ First in the sentence, then a pause. One start covers one sentence. On your own 
 | `nuna,` from Nami | `uditora de Nami,` |
 | `uditora de Nami,` from Ravi | `udito de Ravi,` |
 | `uditola,` or `uditona,` from Ravi | `uditola de Ravi,` |
-| `padila,` from Ravi | `uditola de Ravi,` His rough guess must not become your news |
+| `padi,` or `intu,` from Ravi, with any ending | `uditola de Ravi,` It was only in his head |
 | `fabulo,` from Ravi | `fabulo de Ravi,` |
+
+**What was thought or felt goes to the bottom step.** Even `padira`. Ravi may have checked every step, but you haven’t, and `udito de Ravi` would sound as if somebody had seen it. If it matters, look at his steps and say your own padira.
+
+**intu about a person is still a claim about them.** `intuna, tu esi malu` is not made kinder by its start. Teach that on the same day as intu.
 
 **If what you worked out rests on something you were told, say that first,** as its own sentence: `uditola de Ravi, tali esi en kafe. padi, tali esi novio.` Otherwise padi washes a rumour clean.
 
@@ -40,7 +48,9 @@ A claim that is passed on steps down or stays. It never steps up. To step up, go
 
 ## An AI, a camera, a sensor
 
-**They never say nuna.** It means a person was there who answers for it. A tool’s result is `udito de` and the tool. Anything from an AI’s training is `uditola`. See the 20 examples in [CLEAR-TALK](CLEAR-TALK.md).
+**They never say nuna.** It means a person was there who answers for it. The same goes for “I saw” and “I heard”: an AI names the camera. A tool’s result is `udito de` and the tool.
+
+**What an AI did, it says plainly,** with no start: `mi pasa dele foto di tu.` I erased your photos. The proof is the next sentence, `udito de logio, …` Hearsay about yourself is a way of hiding. A tool’s name takes the tool word first, `makino Oriel`, so nobody takes it for a person. Anything from an AI’s training is `uditola`. See the 20 examples in [CLEAR-TALK](CLEAR-TALK.md).
 
 ## Where the study met the core
 

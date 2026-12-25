@@ -14,7 +14,7 @@ ROWS = [
     ('Your flight was cancelled.', ['udito de foliano, aviono di tu pasa esi kansela-iva'], 'It read a page. You can open the same one.'),
     ('The shop is closed today.', ['uditola, kompratano esi klosa hodi'], 'It heard this somewhere. Check before you go.'),
     ('The bug is probably on the login page.', ['padila, defekto esi en foliano di ensaluta'], 'A guess, and now it says so.'),
-    ('I fixed the bug.', ['udito de kontrolo, mi pasa repari defekto', 'padila, defekto fura no beni'], 'Two claims. A check shows the repair. That it stays gone is a guess.'),
+    ('I fixed the bug.', ['mi pasa repari defekto', 'udito de kontrolo, tota proba esi bona', 'padila, defekto fura no beni'], 'It answers for what it did. A check shows the result. That the bug stays gone is a guess.'),
     ('The numbers add up to 4,200.', ['padira, tota esi kuatro-mila-du-sento'], 'Worked out. It checked each step and can show you.'),
     ('The answer is 17.', ['padi, responda esi des-seti'], 'Worked out, not checked.'),
     ('This error keeps coming back.', ['udito de dosio, iti defekto abi beni'], 'It is reading a record you can read too.'),

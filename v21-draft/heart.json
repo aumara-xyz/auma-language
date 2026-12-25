@@ -14,7 +14,7 @@
     "feelings": {
      "ama": {
       "plain": "love, care",
-      "la": "love ya",
+      "la": "love ya, I like",
       "ra": "I love you deeply",
       "na": "I am devoted to you"
      },
@@ -1005,15 +1005,16 @@
   },
   {
    "id": "where-it-came-from",
-   "line": "de after a start names who it came from. Your nuna never passes on. -la and fabulo stick. A claim that is passed on never steps up.",
+   "line": "de after a start names who it came from, one name at a time. Your nuna never passes on. -la and fabulo stick. What was only thought or felt goes to the bottom step. A claim that is passed on never steps up.",
    "frozen": {
     "teller": {
-     "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami.",
+     "rule": "de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami. One name each time, never two or a crowd.",
      "always": "uditora always names someone, or says de persona to protect them. Without that it counts as uditola."
     },
     "passingOn": {
      "nuna": "Your nuna stays with you. Whoever repeats it says udito, never nuna.",
      "sticks": "-la and fabulo stay on when a claim is passed on.",
+     "thought": "What somebody worked out or felt goes to the bottom step when you repeat it: uditola de and their name. To say more, look at their steps yourself.",
      "stairs": [
       "nuna",
       "uditora",
@@ -1040,14 +1041,14 @@
     "uditola": "uditola de NAME",
     "uditora": "uditola de NAME",
     "uditona": "uditola de NAME",
-    "padi": "udito de NAME",
+    "padi": "uditola de NAME",
     "padila": "uditola de NAME",
-    "padira": "udito de NAME",
-    "padina": "udito de NAME",
-    "intu": "udito de NAME",
+    "padira": "uditola de NAME",
+    "padina": "uditola de NAME",
+    "intu": "uditola de NAME",
     "intula": "uditola de NAME",
-    "intura": "udito de NAME",
-    "intuna": "udito de NAME",
+    "intura": "uditola de NAME",
+    "intuna": "uditola de NAME",
     "uditora de Ravi": "udito de NAME",
     "uditora de persona": "uditola de NAME",
     "udito de Ravi": "udito de NAME",
@@ -1070,12 +1071,12 @@
   },
   {
    "id": "ama",
-   "line": "ama is love. amala love ya, amara I love you deeply, amana I am devoted to you.",
+   "line": "ama is love. amala love ya and I like, amara I love you deeply, amana I am devoted to you.",
    "frozen": {
     "feelings": {
      "ama": {
       "plain": "love, care",
-      "la": "love ya",
+      "la": "love ya, I like",
       "ra": "I love you deeply",
       "na": "I am devoted to you"
      }
@@ -1129,6 +1130,22 @@
     "how-you-know"
    ],
    "peter": "you give people all those prefixes and suffixes or endings or whatever, plus they can learn to count to 1 to 100 or more, all in a week. ... Also remember the evidentiality to it as well."
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    "where-it-came-from"
+   ],
+   "peter": "ok land all this now further",
+   "about": "The findings of the four reviews. It covers this item’s two changes: one name for each source, and what was only thought or felt goes to the bottom step when it is repeated."
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    "ama"
+   ],
+   "peter": "Auma can still be love, and Amala is like putting love more in natural language.",
+   "about": "amala is for things you like as well as for love ya."
   }
  ],
  "parts": [
@@ -1157,5 +1174,17 @@
   "counting",
   "softCore",
   "softToday"
- ]
+ ],
+ "stillOpen": {
+  "note": "Held against accidents, not promised. These spellings wait for Peter.",
+  "spellings": [
+   "the 30 feeling words",
+   "ina",
+   "tri",
+   "kuatro",
+   "heksa",
+   "des",
+   "kori"
+  ]
+ }
 }

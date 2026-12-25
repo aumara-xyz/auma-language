@@ -69,7 +69,7 @@ def work():
     for t in made:
         for p in resolve(t, made):
             assert p in PIECES or p in learn, (t, p)
-    love = {'amala': 'love ya', 'amara': 'I love you deeply', 'amana': 'I am devoted to you'}
+    love = {'amala': 'love ya, I like', 'amara': 'I love you deeply', 'amana': 'I am devoted to you'}
     table = {t: dict(kind=k, parts=p, now=newform(p), meaning=love.get(t, WORDS[t])) for t, (k, p) in made.items()}
     report = dict(words=len(CANON['vocab']), alreadyFromNumbersAndPlural=len(grammar), madeWithPieces=len(pieces), twins=len(twins),
                   joinedFromTwoWords=len(joined), leftToLearn=len(learn), grammarEndings=len(endings))

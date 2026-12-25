@@ -4,7 +4,7 @@ import json
 import machine as M
 
 OUT = Path(__file__).resolve().parents[1]
-F = '''ama|love, care|love ya|I love you deeply|I am devoted to you
+F = '''ama|love, care|love ya, I like|I love you deeply|I am devoted to you
 hapi|happy|pleased|overjoyed|content for good
 trisa|sad|a bit down|grieving|a sadness that stays
 sereni|at peace|settling down|deep peace|unshakeable peace
@@ -58,8 +58,8 @@ SPEC = dict(
     knowingPlace='First in the sentence, then a pause. It is optional. To ask: nuna? and de sapa? A whole answer is: mi no voli pali.',
     knowingWeek=1,
     fabulo=FABULO, waitingForPeter=['fabulo'],
-    teller=dict(rule='de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami.', always='uditora always names someone, or says de persona to protect them. Without that it counts as uditola.'),
-    passingOn=dict(nuna='Your nuna stays with you. Whoever repeats it says udito, never nuna.', sticks='-la and fabulo stay on when a claim is passed on.', stairs=['nuna', 'uditora', 'udito', 'uditola'], direction='A claim that is passed on steps down or stays. It never steps up.', often='uditona says how often, not how sure. It stands on the bottom step with uditola.'),
+    teller=dict(rule='de after udito or fabulo names who it came from: udito de Nami. One more name may follow: udito de Ravi, de Nami. One name each time, never two or a crowd.', always='uditora always names someone, or says de persona to protect them. Without that it counts as uditola.'),
+    passingOn=dict(nuna='Your nuna stays with you. Whoever repeats it says udito, never nuna.', sticks='-la and fabulo stay on when a claim is passed on.', thought='What somebody worked out or felt goes to the bottom step when you repeat it: uditola de and their name. To say more, look at their steps yourself.', stairs=['nuna', 'uditora', 'udito', 'uditola'], direction='A claim that is passed on steps down or stays. It never steps up.', often='uditona says how often, not how sure. It stands on the bottom step with uditola.'),
     unmarked='A sentence without a start says nothing about how you know. On your own words a start is free. When you pass on what somebody told you, say so.',
     passingOnThinking='If what you worked out rests on something you were told, say that first, as a sentence of its own.',
     we=dict(we='we, and you are with us', mili='we, without you'),

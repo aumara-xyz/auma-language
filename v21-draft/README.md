@@ -45,6 +45,7 @@ A first week reaches layer 5 and the first words of layer 6. See [WEEK-ONE](WEEK
 - [HEART](HEART.md): what may never be dropped again, and the test that guards it
 - [MISSING](MISSING.md): everything else from January, for Peter to keep or let go
 - [DUEL](DUEL.md): 70 words that changed meaning since January, each with a pick
+- [REVIEWS](REVIEWS.md): what four other AIs found on 25 December 2026, and what was done with each finding
 - [HOLES](HOLES.md): twelve ideas that had no word, and what to say for ten of them
 - [HISTORY](HISTORY.md) and [ESPERANTO](ESPERANTO.md): the evidence
 - [truth/](truth/TRUTH.md) and [hands/](hands/HANDS.md): the two full studies, with their sources, tests and pictures

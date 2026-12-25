@@ -62,6 +62,7 @@ On udito they make the stairs. A claim that is passed on steps down. It never st
 3. `udito de Ravi,` Ravi told me. He was not there, or I don't know.
 4. `uditola,` it is going around. `uditola de Ravi,` Ravi told me, and behind him the trail is lost.
 
+- **What was only thought or felt goes to the bottom.** `padi` and `intu`, with any ending, become `uditola de Ravi`. *(Changed after four reviews, later the same day.)*
 - **-la sticks, and so does fabulo.** If a claim reached you as uditola or fabulo, you pass it on that way. The one exception is in promise 3.
 - `uditora` needs a name. To protect someone, say `uditora de persona,` a person who was there told me, and I am keeping the name. The next person says `uditola de` and your name.
 - `uditona,` I keep hearing it, is also on the bottom step. Many mouths are not many eyes.
@@ -86,7 +87,7 @@ A joke can stay unmarked. When someone asks `nuna?`, the answer is `fabulo`.
 
 ## An AI, a camera, a sensor
 
-They never say nuna. nuna means a person was there who can be asked and who answers for it. An AI that speaks Auma always says how it knows, or that it doesn't.
+They never say nuna. nuna means a person was there who can be asked and who answers for it. An AI that speaks Auma always says how it knows, or that it doesn't. What it did itself, it says plainly, and then shows the proof.
 
 | What it is doing | What it says |
 | --- | --- |

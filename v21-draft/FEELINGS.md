@@ -4,7 +4,7 @@
 
 | Word | -la light | -ra deep | -na lasting |
 | --- | --- | --- | --- |
-| **ama** love, care | amala · love ya | amara · I love you deeply | amana · I am devoted to you |
+| **ama** love, care | amala · love ya, I like | amara · I love you deeply | amana · I am devoted to you |
 | **hapi** happy | hapila · pleased | hapira · overjoyed | hapina · content for good |
 | **trisa** sad | trisala · a bit down | trisara · grieving | trisana · a sadness that stays |
 | **sereni** at peace | serenila · settling down | serenira · deep peace | serenina · unshakeable peace |
