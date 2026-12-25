@@ -1,5 +1,7 @@
 # Break Auma 21 before we lock it
 
+> **This page is how the draft stood when it went out for review.** Since then a lot has changed: -sa took the place of -ina, `tari` is back, and the reviewers’ findings are in. Where this page and the folder disagree, the folder is right. See [REVIEWS](REVIEWS.md).
+
 From Peter, 25 December 2026. This goes to Claude, Grok, Dot, Gemini and Mistral. Everything you need is in this message.
 
 **Where it lives.** Public GitHub, repo `aumara-xyz/auma-language`, branch `main`.

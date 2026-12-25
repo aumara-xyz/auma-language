@@ -29,8 +29,10 @@ Sentences: one claim in each, every place in this order.
      we, mili, tuli and tali act as one group: we pasa kompra du pano is two in all. For each, name them.
  12. A clock time is the hour, then the minute: en horono-seti minuta-tri-des. 0 to 23, 0 to 59.
  13. padi-ra names what can show it: "padi-ra de dosio Proba-Log, ...". Without that, say padi.
- 14. A link may open the sentence: porke, enton, ke, si. links.py says how they join.
- 15. "no pali," as a start: I am not saying how I know. sen-tempo as the time word: nobody said when.
+ 14. A link may open the sentence: porke, enton, bado, ke, si. links.py says how they join.
+ 15. tari stands after the time word, and says it would be so if things were different: mi fura tari beni.
+     moga at the very front is a wish, about what is to come: moga tu fura esi sana.
+ 16. "no pali," as a start: I am not saying how I know. sen-tempo as the time word: nobody said when.
 """
 import itertools
 import json
@@ -60,13 +62,13 @@ HIDDEN = re.compile('[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180b-\u180f\u2
 LONGEST = 1000
 DESCRIBE = set((Path(__file__).parent/'describe.txt').read_text().split()) | set(FEEL)
 STATE = {'esi', 'senti', 'sembla', 'manea'}
-LINK = ('porke', 'enton', 'ke', 'si')
+LINK = ('porke', 'enton', 'ke', 'si', 'bado')
 ALWAYS_ALONE = {'mi', 'tu', 'ta', 'we', 'mili', 'tuli', 'tali', 'weto', 'sote', *DAY}
 OLD = {w: f'{w[:3]}-{w[3:]}' for w in ('amala', 'amara', 'amana')} | {'sanatano': 'sana-tano'}
 ASK = {'ka', 'kemo', 'keno', 'ketu', 'komo'}
 FILL = {'sapa', 'kosa', 'kwanto'}
 ALONE = {'gratao.', 'ka nuna?', 'de sapa?'}
-SMALL = {*OPEN, *TIME, *MODAL, *KNOW, *ASK, 'no', 'ke', 'e', 'o', 'di', 'ma', 'si', 'pero', 'porke', 'kwando', 'enton', 'dono', 'solo', 'anke', 'ingawa'}
+SMALL = {*OPEN, *TIME, *MODAL, *KNOW, *ASK, 'no', 'ke', 'e', 'o', 'di', 'ma', 'si', 'pero', 'porke', 'kwando', 'enton', 'dono', 'solo', 'anke', 'ingawa', 'tari', 'bado'}
 NO_OPPOSITE = {'ama', 'konfida', 'respeta', 'spera', 'ami'}
 WORDS = {w for w in {*count.WORDS, 'fabulo'} if not w.startswith('-')}
 BASES = {w for w in WORDS if '-' not in w} - SMALL - NUMBER - WHICH - FILL - MORE - ALWAYS_ALONE - OLD.keys()
@@ -163,8 +165,8 @@ def word(text):
     for name, group in (('strength', M.STRENGTH), ('builder', M.BUILDER), ('ending', ('iva',))):
         if rest and rest[0] in group:
             out[name], rest = rest[0], rest[1:]
-    if out.get('front') == 'no' and out['word'] in NO_OPPOSITE:
-        raise Unclear(f'{text}: no- does not go on {out["word"]}')
+    if out.get('front') == 'no' and (out['word'] in NO_OPPOSITE or out['word'] not in DESCRIBE):
+        raise Unclear(f'{text}: no- goes only on words that describe, and never on ama, konfida, respeta, spera or ami')
     if rest:
         raise Unclear(f'{text}: {rest[0]} is not a piece, or stands in the wrong place')
     return out
@@ -330,10 +332,12 @@ def read(sentence):
     text = sentence
     if len(text) > LONGEST:
         raise Unclear(f'Longer than {LONGEST} letters. Use more sentences')
+    if text.endswith(' no ka?'):
+        raise Unclear('no ka? makes a claim and asks at once. Say the claim with its start, and ask by itself')
     link, _, rest = text.partition(' ')
     if link in LINK:
         inner = read(rest)
-        if inner.keys() & {'alone', 'takes back', 'link'} or inner['ask'] or text.endswith('?'):
+        if inner.keys() & {'alone', 'takes back', 'link', 'wish'} or inner['ask'] or text.endswith('?'):
             raise Unclear(f'After {link} comes a claim')
         return {'link': link, **inner}
     if text in ALONE:
@@ -342,7 +346,7 @@ def read(sentence):
         raise Unclear('korigo takes back one claim. Say that claim again after it: korigo, nuna, ponta te rompi.')
     if text.startswith('korigo, '):
         back = read(text.removeprefix('korigo, '))
-        if back.keys() & {'alone', 'takes back'} or text.endswith('?'):
+        if back.keys() & {'alone', 'takes back', 'wish'} or text.endswith('?'):
             raise Unclear('Only a claim can be taken back')
         return {'takes back': back}
     if not re.fullmatch(r"[^\s,.?]+(?: [^\s,.?]+)*(?:, [^\s,.?]+(?: [^\s,.?]+)*)*[.?]", text):
@@ -353,8 +357,14 @@ def read(sentence):
     tokens = body.split(' ')
     if not head and is_name(tokens[0]) and also_a_word(tokens[0]):
         raise Unclear(f'{tokens[0]} opens the sentence, and it is also a word. If it is a name, say persona {tokens[0]}')
+    if tokens[0] == 'moga':
+        if head:
+            raise Unclear('A wish claims nothing, so it takes no start')
+        out['wish'] = bool(tokens.pop(0))
     fill = FILL & set(tokens)
-    out['ask'] = tokens.pop(0) if tokens[0] in ASK else None
+    out['ask'] = tokens.pop(0) if tokens and tokens[0] in ASK else None
+    if 'wish' in out and (fill or out['ask']):
+        raise Unclear('A wish does not ask')
     if len(fill)+bool(out['ask']) != text.endswith('?'):
         raise Unclear('A question has one asking word and ? at the end')
     at = next((i for i, t in enumerate(tokens) if t in TIME), None)
@@ -368,6 +378,10 @@ def read(sentence):
         out['time'].append(tokens.pop(0))
         if out['time'][1] == 'sen-tempo':
             raise Unclear('sen-tempo says nobody said when, so no other time word fits')
+    if tokens[:1] == ['tari']:
+        out['tari'] = bool(tokens.pop(0))
+    if 'wish' in out and (out['time'] != ['fura'] or 'tari' in out):
+        raise Unclear('A wish is about what is to come: moga tu fura esi sana')
     out['no'] = tokens[:1] == ['no'] and bool(tokens.pop(0))
     if tokens and tokens[0] in MODAL:
         out['modal'] = tokens.pop(0)
@@ -413,7 +427,7 @@ def write(parts):
     if 'start' in parts:
         s = parts['start']
         head += join(s)+''.join((' de ' if not i else ', de ')+say(t) for i, t in enumerate(s['from']))+', '
-    out = [parts['ask'], say(parts['who']), *parts['time'], 'no'*parts['no'], parts.get('modal'), 'no'*parts.get('no after modal', False),
+    out = ['moga'*('wish' in parts), parts['ask'], say(parts['who']), *parts['time'], 'tari'*('tari' in parts), 'no'*parts['no'], parts.get('modal'), 'no'*parts.get('no after modal', False),
            join(parts['action']), say(parts['what']) if 'what' in parts else '', *(f'{o} {say(t)}' for o, t in parts['places'])]
     text = head+' '.join(x for x in out if x)
     return text+('?' if parts['ask'] or set(re.split(r'[ ,]+', text)) & FILL else '.')

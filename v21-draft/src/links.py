@@ -1,11 +1,11 @@
 """How linked claims hang together. One reading for each pattern.
 
-    porke  because        enton  so, then        ke  what was said, known or wanted        si  if
+    porke  because     enton  so, then     bado  even so     ke  what was said, known or wanted     si  if
 
   1. A sentence with no link stands on its own. It starts clean: whatever came before is closed.
-  2. porke, enton and ke join their sentence to the one just before it, and to nothing else.
-  3. After ke you are inside what was said or known. After si you are inside what is only supposed.
-     You stay inside until a sentence with no link.
+  2. porke, enton, bado and ke join their sentence to the one just before it, and to nothing else.
+  3. After ke you are inside what was said or known, until a sentence with no link.
+     After si you are inside what is only supposed, until its enton is done. What follows is claimed again.
   4. si opens a condition and one enton closes it. Several si in a row all have to hold. Between si and its enton
      nothing else fits, but a si sentence may have one ke.
 
@@ -22,6 +22,8 @@ def tie(links):
     """Take the link of each sentence, None for none. Return for each: the sentence it joins, and what it stands inside."""
     out, inside, open_if, had_ke = [], (), None, False
     for i, link in enumerate(links):
+        if open_if is None and link != 'ke' and inside and inside[-1][0] == 'supposed':
+            inside = inside[:-1]
         if open_if is not None and not (link in ('si', 'enton') or link == 'ke' and not had_ke):
             raise Unclear(f'Sentence {i+1}: every si needs its enton first')
         if link is None:

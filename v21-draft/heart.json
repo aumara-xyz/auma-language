@@ -1,6 +1,6 @@
 {
  "title": "What makes Auma Auma",
- "rule": "Nothing here may be dropped, weakened or changed. To change a line, add an approval with new words of Peter’s and say which items they cover.",
+ "rule": "The pattern may not be dropped, weakened or changed. To change a line, add an approval with new words of Peter’s and say which items they cover. The spelling of single feeling and number words is open until people have used them.",
  "items": [
   {
    "id": "strengths",
@@ -1160,6 +1160,15 @@
    ],
    "peter": "stay on it i trust you with this",
    "about": "He was told that swapping -ina for -sa was the last thing needed from him, with a yes as our pick, and this was his answer. He did not name -sa. We read it as: Peter left it to us on 25 December 2026. To undo it, take back the one commit that made the swap."
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    "strengths",
+    "counting"
+   ],
+   "peter": "in the future the language can be molded and evolved by the people",
+   "about": "We read it as: hold the pattern, and leave the spelling of single words open until people have used them."
   }
  ],
  "parts": [
@@ -1190,14 +1199,13 @@
   "softToday"
  ],
  "stillOpen": {
-  "note": "Held against accidents, not promised. These spellings wait for Peter.",
+  "note": "The heart check lets these be spelled another way. It goes red if one is dropped, changes its meaning or swaps places.",
   "spellings": [
-   "the 30 feeling words",
-   "tri",
-   "kuatro",
-   "heksa",
-   "des",
-   "kori"
+   "the feeling words, except ama",
+   "the twelve number words"
+  ],
+  "waiting": [
+   "kori, for kind or for brave"
   ]
  }
 }

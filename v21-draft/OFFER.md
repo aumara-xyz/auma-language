@@ -1,6 +1,6 @@
 # Spellings that wait for Peter
 
-*Ready, tried out, and **not switched on**. All of it is in the [heart](HEART.md), so only Peter’s own words can turn it on. The swap of -ina for -sa stood here too. It is [done](MACHINE.md).*
+*Ready, tried out, and **not switched on**. The [heart](HEART.md) leaves these spellings open. Peter has not picked any of them. The swap of -ina for -sa stood here too. It is [done](MACHINE.md).*
 
 ## Feeling words
 

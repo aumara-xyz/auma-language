@@ -23,7 +23,7 @@ Every finding was checked against the code or a source before anything changed. 
 | Dot, Claude | Two loaves to Nami and Ravi: two, or four? | A number beside a list is refused. Say one sentence for each |
 | Dot | Strict took hour 40, and 7:30 had no safe form | `horono-seti minuta-tri-des`, hour 0 to 23, minute 0 to 59 |
 | Claude, Gemini | `des seti pesa`, `ami libro`, `supero bona ami` were accepted with a wrong meaning | One number to a thing. Only a describing word can describe, and it comes after the thing. I marked those words by hand |
-| Claude | Two claims could not be linked | porke, enton, ke and si, with four rules. I wrote the rules out twice and compared them on 97,655 patterns. He counted 2,801 with slightly different rules |
+| Claude | Two claims could not be linked | porke, enton, ke and si, with four rules. I wrote the rules out twice and compared them on every pattern. He counted 2,801 with slightly different rules |
 | Grok | `padira` gave a liar the best grade for free | In the strict form it has to name what can show it |
 | Grok | No test played a forger or a crowd, and the truth check was not part of the run | Both are in. The run fails if the truth check fails |
 | Grok, Gemini, Claude, Dot | **Four imagined learners quit,** three on day 5 and one on day 2 | Repair phrases on day 1, questions on day 2, the past on day 4 where nuna needs it, a guessing game on day 5. A test checks that no day uses a later word |
@@ -32,7 +32,7 @@ Every finding was checked against the code or a source before anything changed. 
 | Dot | `legari` is a reader and a vegetable seller | The common one keeps the short form, the other is said in full. **The machine can’t fix this one** |
 | Gemini | The soft sound check let c, q and x through, and the page described the rule wrongly | Auma’s 23 letters only. The page now says that n or m may close a beat before a consonant |
 | Claude, Gemini | The lock looked like a promise about spellings that may still change | [HEART](HEART.md) lists which spellings are still open |
-| Gemini | A 13-year-old can’t say funny, weird, not fair, I miss you | `komika`, `ajabu`, `noadilu`, `hanini`, on offer |
+| Gemini | A learner can’t say funny, weird, not fair, I miss you | `komika`, `ajabu`, `noadilu`, `hanini`, on offer |
 
 ## The rude sound-alikes, one by one
 
@@ -40,7 +40,7 @@ Gemini listed about 30 forms. Another AI looked each one up. **Most are a stretc
 
 | Form | Verdict |
 | --- | --- |
-| `kamina` | **Real.** A strong insult in Hindi and Urdu, same sound and stress. Nobody needs the word, and and since -sa it can’t be built |
+| `kamina` | **Real, and gone.** A strong insult in Hindi and Urdu, same sound and stress. Nobody needs the word, and and since -sa it can’t be built |
 | `maavi` | **Real.** Dung in Swahili. It is `ma-avi` now, with a gap |
 | `du ma`, `ta ma` | **Real** when the two words stand side by side. Curses in Vietnamese and Chinese. Say `weto` for together |
 | `orisana` | **Real, sacred and not rude.** Close to the name of a Yoruba god. In the heart, so Peter decides |
@@ -79,7 +79,9 @@ Another AI that had not seen the reviews attacked the new version. **All six pro
 - Names with invisible letters, and a crowd joined with hyphens.
 - Honest sentences that were refused: an ai that says it did **not** see something, plain questions, and 30 missing words that describe.
 
-**Not closed:** letters that look alike inside one alphabet, some names with invisible joiners (Sinhala), and whether a tool’s line really shows the deed beside it.
+**A second one, on the new words the same day,** found ten more: a lost feeling that the heart check let through, and an accusation inside “if I had time, Nami would not have stolen”. Those are closed and tested too.
+
+**Not closed:** what a wish or an “if” only hints at, letters that look alike inside one alphabet, some names with invisible joiners (Sinhala), and whether a tool’s line really shows the deed beside it.
 
 ## Still open
 

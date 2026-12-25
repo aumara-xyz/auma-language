@@ -2,7 +2,7 @@
 
 > **Draft, open for review.** No learner, no native speaker and no Deaf signer has tested any of it. [Version 20](../v20.0/README.md) is still the one in use: its lessons, app and dictionary have not changed.
 >
-> **Want to help? Try to break it.** [ONE-PROMPT-FOR-EVERYONE](ONE-PROMPT-FOR-EVERYONE.md) is the whole draft on one page, ready to give to an AI or a person. Tell us what you find in an [issue](https://github.com/aumara-xyz/auma-language/issues/new/choose).
+> **Want to help? Try to break it.** [ONE-PROMPT-FOR-EVERYONE](ONE-PROMPT-FOR-EVERYONE.md) is the draft on one page, as four AIs got it on 25 December 2026. Some of it has [changed since](REVIEWS.md). Tell us what you find in an [issue](https://github.com/aumara-xyz/auma-language/issues/new/choose).
 
 Peter made Auma and decides what goes in. An AI wrote these pages with him, so “I” here is the AI.
 
@@ -47,7 +47,11 @@ A first week reaches layer 5 and the first words of layer 6. See [WEEK-ONE](WEEK
 - [MISSING](MISSING.md): everything else from January, for Peter to keep or let go
 - [DUEL](DUEL.md): 70 words that changed meaning since January, each with a pick
 - [REVIEWS](REVIEWS.md): what four other AIs found on 25 December 2026, and what was done with each finding
-- [OFFER](OFFER.md): one change that waits for Peter, ready and not switched on
+- [OFFER](OFFER.md): spellings that wait for Peter, ready and not switched on
+- [LOCK](LOCK.md): what stands between this draft and version 21
+- [DAY-ONE](DAY-ONE.md): the first day, to try with a friend
+- [GROW](GROW.md): how the people who speak it can shape it
+- [BACK](BACK.md): would, even so, at last, right?, may you
 - [HOLES](HOLES.md): twelve ideas that had no word, and what to say for ten of them
 - [HISTORY](HISTORY.md) and [ESPERANTO](ESPERANTO.md): the evidence
 - [truth/](truth/TRUTH.md) and [hands/](hands/HANDS.md): the two full studies, with their sources, tests and pictures

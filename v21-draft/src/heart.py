@@ -3,24 +3,67 @@
     python3 heart.py            check the draft, the machine and the lock
     python3 heart.py --lock     lock again. It refuses without a new approval in Peter's words
 
-heart.json holds a full frozen copy of each part, and words the machine must still build. Adding is allowed in one place
-only: more feelings. Everything else has to match exactly, in the draft and in the machine.
+heart.json holds a full frozen copy of each part, and words the machine must still build. It holds the pattern: love, light,
+deep, lasting, the ten pieces, how you know. Two things are open until people have used them. The feeling words and the
+number words may be spelled another way, and more feelings may join. No feeling and no number may go, change its meaning or
+swap places with another. Everything else has to match exactly, in the draft and in the machine.
 
 This stops accidents. It does not stop somebody who sets out to change it, because anyone who can edit this file can edit
 the lock. What stops that is a person: nobody but Peter approves a change to these files.
 """
 from pathlib import Path
+import functools
 import hashlib
 import json
 import re
 import sys
+import count as C
 import machine as M
 import passing as P
 import spec as S
 
 ROOT = Path(__file__).resolve().parents[1]
 SOFT = re.compile(r'^(?:[bdfghjklmnprstvwyz]?[aeiou](?:ng|[mn])?)+$')
-MAY_GROW = {'feelings'}
+RESPELL = {'feelings', 'counting'}
+
+
+@functools.cache
+def built():
+    """Every form somebody can build from version 20's words, the feelings and the ways of knowing."""
+    bases = {x['token'] for x in C.CANON['vocab'] if '-' not in x['token']} | {*S.FEEL, *S.KNOW}
+    return {w.replace('-', '') for b in bases for p, w in M.forms(b).items() if any(p)}
+
+
+@functools.cache
+def taken():
+    return built() | {x['token'] for x in C.CANON['vocab']} | {*S.KNOW, 'fabulo', 'tari', 'bado'}
+
+
+@functools.cache
+def free(word):
+    """True for a soft word that is not there yet and that nobody can take for a built one."""
+    return bool(re.fullmatch('[a-z]{2,}', word)) and soft(word) and word not in taken()
+
+
+def held(part, now, frozen, item):
+    """True if this part still says what was frozen. In RESPELL a word may be written another way, if it is soft and new."""
+    if part not in RESPELL or type(now) is not type(frozen):
+        return now == frozen
+    if part == 'counting':
+        a, b = now.get('words'), frozen['words']
+        return {**now, 'words': b} == frozen and isinstance(a, list) and len(a) == len(b) and len(set(a)) == len(a) and \
+            all(x == y or isinstance(x, str) and free(x) for x, y in zip(a, b))
+    kept = {w: x for w, x in now.items() if w in frozen}
+    new = [x for w, x in now.items() if w not in frozen and free(w)]
+    return all(kept[w] == x if w in kept else item != 'ama' and x in new for w, x in frozen.items())
+
+
+def respelled(spec, heart):
+    """The words that are written another way than in the heart file: old, new."""
+    old = {k: v for item in heart['items'] for k, v in item['frozen'].items() if k in RESPELL and item['id'] != 'ama'}
+    named = {json.dumps(x, sort_keys=True): w for w, x in spec['feelings'].items()}
+    pairs = [(w, named[json.dumps(x, sort_keys=True)]) for w, x in old['feelings'].items() if w not in spec['feelings']]
+    return pairs+[(a, b) for a, b in zip(old['counting']['words'], spec['counting']['words']) if a != b]
 
 
 def soft(word):
@@ -82,8 +125,7 @@ def faults(spec, heart, hard, build=None, pass_on=None):
     for item in heart['items']:
         ok = all(tables[k] == v for k, v in item['frozen'].items() if k in tables)
         for part, frozen in item['frozen'].items():
-            now = spec.get(part)
-            ok &= all(isinstance(now, dict) and now.get(k) == v for k, v in frozen.items()) if part in MAY_GROW else now == frozen
+            ok &= held(part, spec.get(part), frozen, item['id'])
         for word, parts in item.get('builds', {}).items():
             try:
                 ok &= build(*parts) == word
@@ -98,13 +140,13 @@ def faults(spec, heart, hard, build=None, pass_on=None):
         if item['id'] == 'build-any-word':
             ok &= machine_fault(build) is None
         if item['id'] == 'strengths':
-            ok &= all(soft(w) and set(x) == {'plain', 'la', 'ra', 'na'} and all(x.values()) for w, x in spec.get('feelings', {}).items() if w not in item['frozen']['feelings'])
+            ok &= all(soft(w) and w not in built() and set(x) == {'plain', 'la', 'ra', 'na'} and all(x.values()) for w, x in spec.get('feelings', {}).items() if w not in item['frozen']['feelings'])
         if item['id'] == 'sound':
             ok &= hard <= item['hardAtMost']
         if item['id'] == 'counting' and ok:
             w = spec['counting']['words']
-            said = [tuple(number(n, w)) for n in range(spec['counting']['upTo']+1)]
-            ok &= len(set(said)) == len(said) and all(value(s, w) == n for n, s in enumerate(said))
+            said = [number(n, w) for n in range(spec['counting']['upTo']+1)]
+            ok &= len({''.join(s) for s in said}) == len(said) and all(value(s, w) == n for n, s in enumerate(said))
         if not ok:
             out.append(item['id'])
     return out
@@ -149,7 +191,8 @@ def main(args):
     if broken:
         return 'RED. Dropped, weakened or changed: '+', '.join(broken)
     waiting = [x['id'] for x in heart['items'] if not any(x['id'] in a['items'] for a in heart['approvals'])]
-    print(f'GREEN. All {len(heart["items"])} hold.'+(f' Still waiting for Peter’s own words: {", ".join(waiting)}.' if waiting else ''))
+    changed = ', '.join(f'{a} is now {b}' for a, b in respelled(spec, heart))
+    print(f'GREEN. All {len(heart["items"])} hold.'+(f' Still waiting for Peter’s own words: {", ".join(waiting)}.' if waiting else '')+(f' Spelled another way: {changed}.' if changed else ''))
     return None
 
 

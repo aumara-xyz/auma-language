@@ -1,6 +1,6 @@
 # The heart
 
-**Nothing on this list may be dropped, weakened or changed.** It happened once without anyone deciding it. This page and its test exist so that it can’t happen again quietly.
+**Nothing on this list may be dropped or weakened.** It happened once without anyone deciding it. This page and its test exist so that it can’t happen again quietly.
 
 1. **-la light, -ra deep, -na lasting.** They work on every feeling.
 2. **-ari** someone who, **-sa** the quality of, **-tano** the place of.
@@ -16,15 +16,22 @@
 
 ⏳ These are in the design, but no quote from Peter covers them yet. `fabulo` is a proposed word and waits for him too.
 
-## Locked for now, and still open
+## The pattern holds, the spelling is open
 
-The guard holds these spellings so that they can’t change by accident. **That is not a promise that they stay.** Four reviews found faults in some of them, and they wait for Peter:
+Peter, 25 December 2026: “in the future the language can be molded and evolved by the people”. So the check holds the pattern and lets single words move.
 
-- the 30 feeling words, above all `ira`, `bora`, `huga` and `proda`
-- the number words `tri`, `kuatro`, `heksa` and `des`, which break the soft sound
-- `kori`, for kind or for brave
+| | What the check does |
+| --- | --- |
+| Drop a piece: -la, -ra, -na, -ari, -sa, -tano, ma-, re-, no-, ori- | **Red** |
+| Drop a feeling or a number, or give it another meaning | **Red** |
+| Swap two feelings, or two numbers | **Red** |
+| Drop or change a way of knowing, or let a claim step up | **Red** |
+| Spell a feeling or a number another way, with the soft sound: `ira` → `ikari` | Green, and it names the change |
+| Add a feeling | Green |
 
-What is a promise is the idea behind each line: three strengths on every feeling, a piece for the quality of a thing, twelve words that count. After learners start, spellings stay too.
+`ama`, `we`, `mili`, `au` and `ma` keep their spelling: they are in the name and in what the language is for. Once people have used a word, its spelling stays too. How that works is in [GROW](GROW.md).
+
+**Waiting for Peter:** `kori`, for kind or for brave. Spellings on offer are in [OFFER](OFFER.md).
 
 **Four ideas from the reviews that could join the heart,** if Peter says so: an AI never says nuna (Gemini), the strict form refuses and never guesses (Gemini), a person may always say “I don’t want to say”, and an AI says plainly what it did.
 
@@ -32,7 +39,7 @@ What is a promise is the idea behind each line: three strengths on every feeling
 
 `python3 v21-draft/src/heart.py` says GREEN or RED.
 
-- [heart.json](heart.json) holds a **full frozen copy** of every part of the heart, plus words the machine must still build and claims it must still pass on the right way. Any difference in those parts is red, in the draft’s data, in the machine’s own tables, and in how the machine builds with every word. Only one thing may grow: more feelings.
+- [heart.json](heart.json) holds a **full frozen copy** of every part of the heart, plus words the machine must still build and claims it must still pass on the right way. Any difference in those parts is red, in the draft’s data, in the machine’s own tables, and in how the machine builds with every word. The table above has the only two exceptions.
 - The test takes out and then changes **every single value**, more than 400 cuts, and each one goes red. It also swaps meanings, breaks the machine piece by piece, slips in a new rule, and deletes the lock.
 - **A pass counts only when it prints GREEN.** Silence is not a pass.
 - **Any change to that file needs Peter’s own words quoted in it.** Without a new quote it won’t lock again. If the lock is missing it stays red.

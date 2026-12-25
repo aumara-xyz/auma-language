@@ -12,7 +12,7 @@ Everyday Auma stays loose. **Strict Auma is for what must not be misread:** a re
 
 Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and dates work as they do today.
 
-**Why it is needed.** Of the 1,093 words here, **264 look as if they carry a piece**, because they happen to begin or end with the same letters. In **35 of them** what is left over is a real word or piece, so a reader could truly be fooled:
+**Why it is needed.** Of the 1,095 words here, **265 look as if they carry a piece**, because they happen to begin or end with the same letters. In **36 of them** what is left over is a real word or piece, so a reader could truly be fooled:
 
 | Word | Is | Could be read as |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | `resta` | restaurant | re- + sta |
 | `tasa` | cup | ta + -sa |
 
-`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 264 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
+`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 265 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
 
 **In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 809 words that can take one gives 33 forms that sound like another word, such as `kesari` (keso or kesi, and -ari).
 
@@ -56,9 +56,10 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | **A name has a capital, keeps to one alphabet and is never a start.** If it is also a word, `persona` goes in front | Nami with one Russian letter in it is somebody else. `de persona Vera` |
 | **korigo is followed by the exact claim it takes back** | `korigo, nuna, ponta te rompi.` Alone it could mean any of forty |
 | **`sen-tempo`** in the place for time: nobody said when. **`no pali,`** as a start: I’m not saying how I know | Nobody has to make something up to be strict |
-| **Two claims are two sentences,** and a link can join them: porke, enton, ke, si | See below |
-| **Only a name has a capital** | It is never mistaken for a word |
-| **No no- on ama, konfida, respeta, spera, ami.** | The same limit as in the [machine](MACHINE.md) |
+| **Two claims are two sentences,** and a link can join them: porke, enton, bado, ke, si | See below |
+| **Only a name has a capital, and a name is one piece of text:** `Ana-Maria-Silva` | You see where a name starts and where it ends. `Ana de Souza` is Ana, from Souza. The name is `Ana-de-Souza` |
+| **A word keeps its last vowel before -ari** | `legi-ari` reads, `legu-ari` works with vegetables. In speech both are legari, so say `persona di legu` for the second |
+| **no- only on words that describe,** and never on ama, konfida, respeta, spera, ami | The same limit as in the [machine](MACHINE.md) |
 | **`ama-la`, not `amala`** | Version 20 has amala, amara, amana and sanatano with other meanings. With the hyphen it is always the new one |
 
     udito de Ravi, de Nami, iti ponta te rompi.
@@ -71,19 +72,24 @@ A sentence that breaks a rule is **refused, with the reason.** It is never guess
 
 ## Linking two claims
 
-A link stands at the very front of a sentence: `porke` because, `enton` so, `ke` what was said or known, `si` if.
+A link stands at the very front of a sentence: `porke` because, `enton` so, `bado` even so, `ke` what was said or known, `si` if.
 
 1. **A sentence with no link starts clean.** Whatever came before is closed.
-2. **porke, enton and ke join the sentence just before,** and nothing else.
-3. **After ke you are inside what was said or known. After si you are inside what is only supposed.** You stay inside until a sentence with no link. Nothing inside is claimed by the speaker. **So in a record you can’t put ke after your own “I know” or “I say”.** That would hide your claim. Say it by itself, with its start.
+2. **porke, enton, bado and ke join the sentence just before,** and nothing else.
+3. **After ke you are inside what was said or known. After si you are inside what is only supposed.** ke lasts until a sentence with no link. An if lasts until its enton is done, and what follows is claimed again. Nothing inside is claimed by the speaker. **So in a record you can’t put ke after your own “I know” or “I say”.** That would hide your claim. Say it by itself, with its start.
 4. **Every si is closed by an enton.** Several si in a row all have to hold.
+5. **`tari`, would, stands in every part of an if or in none.** With it the if says that it is not so, and so does an enton with tari and no. That is a claim, so about anybody but yourself it needs a start: `si udito de Lumi, Nami pasa tari no furti moneta` says that Nami did, and that Lumi told you.
 
         mi sta spera. ke tu fura beni.                       I hope that you will come.
         si pluva fura beni. enton mi fura no beni.           If it rains, I won’t come.
+        si mi sta tari teni tempo. enton mi fura tari beni.  If I had time, I would come.
+        si mi fura teni tempo. enton mi fura beni.           If I have time, I will come.
         Nami pasa pali. ke ponta pasa rompi. porke pluva pasa beni.      The “because” is Nami’s.
         pluva pasa beni. enton Nami pasa pali. ke ponta pasa rompi.      Now it is mine.
 
-Claude found this in the review. I wrote the rules out twice in two different ways and compared them on every pattern of up to seven sentences, 97,655 of them. 11,208 are allowed and each has one reading. The rest are refused. **Not tested: whether people can follow it out loud.**
+Claude found this in the review. I wrote the rules out twice in two different ways and compared them on every pattern of up to seven sentences, 335,922 of them. 32,212 are allowed and each has one reading. The rest are refused. **Not tested: whether people can follow it out loud.**
+
+**A wish** opens with `moga` and is about what is to come: `moga tu fura esi sana.` It claims nothing. It can still hint at something, like “may Nami not steal again”, and no rule sees that.
 
 ## A record: many sentences, many speakers
 
@@ -105,7 +111,7 @@ A single sentence can’t show who is talking. A record can. Each line says what
 
 ## What was tested
 
-- Every word that can take pieces, with every mix of pieces, about 75,000 forms. Each came apart into exactly what went in, and no two were written alike.
+- Every word that can take pieces, with every mix of pieces, about 63,000 forms. Each came apart into exactly what went in, and no two were written alike.
 - 20,000 random sentences that keep the rules. The generator makes them blindly, and strict refused more of them than it took. Each was taken apart and put back together, and came out the same, letter for letter. The rules about meaning have tests of their own, one for each example in the reviews. A fresh tester threw 1.5 million more at an earlier version: no two sentences ever came out with the same parts.
 
 ## What it can’t do

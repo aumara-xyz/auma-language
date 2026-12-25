@@ -80,6 +80,14 @@ def main():
     return work()[:4]
 
 
+def touched():
+    """Return version 20's words that go or change their meaning, and the lessons that use one."""
+    old = {x['token']: x['translation'] for x in CANON['vocab']}
+    words = {w for w in old if WORDS.get(w) != old[w]} | {w for w, t in work()[1].items() if t['now'] != w} | {'sana', 'amala', 'amara', 'amana'}
+    text = {d: ' '.join(x.get(k, '') for x in s for k in ('word', 'sentence', 'aumaText')).lower() for d, s in CANON['lessons'].items()}
+    return words, [d for d, t in text.items() if words & set(re.findall('[a-z]+', t))]
+
+
 def pages():
     """Return the two files as text, by name. Only running this script writes them, so tests can read them side by side."""
     report, table, learn, _, joined, grammar = work()

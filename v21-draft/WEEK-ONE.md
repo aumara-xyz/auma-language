@@ -1,6 +1,8 @@
 # The first week
 
-One step a day. Structure only, no scripts. *Changed on 25 December 2026: four AI reviewers each imagined a 13-year-old who quits, three of them on day 5 and one on day 2. No real learner has tried it.*
+One step a day. Structure only, no scripts. *Changed on 25 December 2026: four AI reviewers each imagined a learner who quits, three of them on day 5 and one on day 2. No real learner has tried it.*
+
+**Before any lesson, day 0:** think of somebody you love, and say one true `mi ama tu`. January opened like this. [DAY-ONE](DAY-ONE.md) has it, and day 1 as a page to try with a friend.
 
 | Day | The unlock | New words | What you can say that night |
 | --- | --- | --- | --- |
@@ -20,7 +22,7 @@ One step a day. Structure only, no scripts. *Changed on 25 December 2026: four A
 - **The past on day 4,** because nuna is about something that already happened. The old plan taught it on day 7.
 - **Day 5 is a game.** One person builds a word, the other guesses what it means. No list to learn.
 - **-sa is on day 5,** the quality of: `hapisa` happiness. It took the place of -ina, which had an exception that landed on the first word people like.
-- **Things a 13-year-old says:** that’s funny, that’s weird, not fair, I miss you. `komika`, `ajabu`, `adilu` and `hanini` are new and on offer. Gemini suggested them.
+- **Things friends say:** that’s funny, that’s weird, not fair, I miss you. `komika`, `ajabu`, `adilu` and `hanini` are new and on offer. Gemini suggested them.
 
 **On day 7, together with intu:** a feeling about a person is still a claim about them. `intu, ta esi ira` is fine to say to a friend and cruel to post.
 

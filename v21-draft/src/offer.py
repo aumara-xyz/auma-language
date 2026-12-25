@@ -26,7 +26,7 @@ if __name__ == '__main__':
     assert not faults(), faults()
     M.save(OUT/'OFFER.md', '\n'.join([
         '# Spellings that wait for Peter', '',
-        '*Ready, tried out, and **not switched on**. All of it is in the [heart](HEART.md), so only Peter’s own words can turn it on. The swap of -ina for -sa stood here too. It is [done](MACHINE.md).*', '',
+        '*Ready, tried out, and **not switched on**. The [heart](HEART.md) leaves these spellings open. Peter has not picked any of them. The swap of -ina for -sa stood here too. It is [done](MACHINE.md).*', '',
         '## Feeling words', '', '| Now | On offer | From | Why |', '| --- | --- | --- | --- |',
         *(f"| {old} | {'**'+x[0]+'**' if x[0] else 'open'} | {x[1]} | {x[2]} |" for old, x in OFFER['feelings'].items()), '',
         '## Number words that fit the soft sound', '', '| Now | On offer | From |', '| --- | --- | --- |', *(f'| {old} | **{x[0]}** | {x[1]} |' for old, x in OFFER['numbers'].items()), '',

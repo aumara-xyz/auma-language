@@ -22,6 +22,9 @@ What it holds
      ke comes after a word for saying, knowing, wishing or feeling. What you yourself say or know is your own claim, so it
      gets its own sentence and start, not a ke: a ke would hide it.
   5. korigo takes back one claim, word for word, that the same speaker made earlier and still stands by.
+  6. tari stands only in an if: in every si and the enton that closes it, or in none. si with tari says that it is not so,
+     and so does enton with tari and no. The record writes that down, and it needs a start like any other claim.
+  7. A wish with moga claims nothing.
 
 It can not tell whether a claim is true, or whether the name in front of the colon is real.
 """
@@ -29,7 +32,7 @@ import re
 import sys
 from clear import SENSE
 from links import tie
-from strict import FILL, NUMBER, STATE, TOOL, Unclear, amount, is_name, read, read_name, spell, start
+from strict import NOBODY, NUMBER, STATE, TOOL, Unclear, amount, is_name, read, read_name, spell, start, write
 
 KINDS = ('person', 'ai', 'tool')
 ME = {'mi', 'we', 'mili'}
@@ -106,7 +109,7 @@ def is_deed(parts, speaker):
 
 def check(kind, parts, speaker, inside=()):
     """Refuse what this speaker can not honestly say in this form. What stands inside a link is not their claim, so it needs no start."""
-    if parts.keys() & {'alone', 'takes back'}:
+    if parts.keys() & {'alone', 'takes back', 'wish'}:
         return
     how, mine = parts.get('start', {}).get('word'), about_self(parts, speaker)
     action = parts['action']['word']
@@ -126,10 +129,21 @@ def check(kind, parts, speaker, inside=()):
 
 def may_hold(parts, speaker):
     """Refuse a ke after a sentence that holds no claim, or that would hide the speaker's own."""
-    if 'action' not in parts or parts['action']['word'] not in HOLDS:
+    if 'action' not in parts or 'wish' in parts or parts['action']['word'] not in HOLDS:
         raise Unclear('ke comes after a word for saying, knowing, wishing or feeling')
     if parts['action']['word'] in OWN | SENSE and owner(parts['who'], speaker) and not denied(parts) and parts['time'][0] != 'fura':
         raise Unclear('What you say or know yourself is your own claim. Give it its own sentence and start, without ke')
+
+
+def not_so(kind, parts, speaker):
+    """An if with tari says that it is not so. That is a claim, so hold it to the rules for one, and return it."""
+    plain = {k: v for k, v in parts.items() if k not in ('link', 'tari')}
+    nobody = any(x['thing'].get('word') in NOBODY or x['thing'].get('number') == 'nula' or {'number': 'nula'} in x['first'] for t in (parts['who'], parts.get('what')) if t for chain in t['all'] for x in chain)
+    real = {**plain, 'no': not denied(parts) and not nobody, 'no after modal': False}
+    if kind != 'person' and is_deed(real, speaker):
+        raise Unclear(f'This says that {speaker} did it. Say that plainly, in a sentence of its own')
+    check(kind, real, speaker)
+    return write(plain)
 
 
 def show(entry, after, speaker):
@@ -158,12 +172,22 @@ def read_record(lines):
                 groups[-1][1].extend(said)
             for source, said in groups:
                 first, says = len(out), [read(s) for s in said]
-                for s, parts, tied in zip(said, says, tie([p.get('link') for p in says])):
+                ties = tie([p.get('link') for p in says])
+                ifs = {}
+                for i, (parts, tied) in enumerate(zip(says, ties)):
+                    opens = i if tied['link'] == 'si' and tied['joins'] is None else tied['joins'] if tied['link'] in ('si', 'enton') and says[tied['joins']].get('link') == 'si' else None
+                    if ifs.setdefault(opens, 'tari' in parts and opens is not None) != ('tari' in parts):
+                        raise Unclear('tari stands in every part of one if, or in none: si ... tari ... enton ... tari ...')
+                for s, parts, tied in zip(said, says, ties):
                     entry = dict(line=n, speaker=speaker, kind=kind, text=s, says=parts)
                     if tied['link']:
                         entry['joins'] = first+tied['joins'] if tied['joins'] is not None else None
                     if tied['inside']:
                         entry['not claimed'] = tied['inside'][-1][0]
+                    if 'wish' in parts:
+                        entry['not claimed'] = 'wished'
+                    if 'tari' in parts and (tied['link'] == 'si' or denied(parts)):
+                        entry['says it is not so'] = write({k: v for k, v in parts.items() if k not in ('link', 'tari')}) if source else not_so(kind, parts, speaker)
                     if source:
                         entry['quoted from'] = start(source)
                         if not entry['quoted from']['from']:
@@ -172,7 +196,7 @@ def read_record(lines):
                             raise Unclear(f'{speaker} can not be the source for {speaker}')
                     elif 'takes back' in parts:
                         back = s.removeprefix('korigo, ')
-                        same = [e for e in out if (e['speaker'], e['kind'], e['text']) == (speaker, kind, back) and not e.keys() & {'quoted from', 'taken back', 'not claimed'}]
+                        same = [e for e in out if (e['speaker'], e['kind'], e['text']) == (speaker, kind, back) and not e.keys() & {'quoted from', 'taken back'} and ('not claimed' not in e or 'says it is not so' in e)]
                         if not same:
                             raise Unclear(f'{speaker} does not stand by that claim in this record: {back}')
                         for e in same:
@@ -180,7 +204,10 @@ def read_record(lines):
                     else:
                         if tied['link'] == 'ke':
                             may_hold(out[-1]['says'], speaker)
-                        if not (parts.get('ask') or s.endswith('?')):
+                        if 'tari' in parts:
+                            if tied['link'] == 'enton' and parts.get('start', {}).get('word') == 'nuna':
+                                raise Unclear('Nobody was there for what is only imagined')
+                        elif not (parts.get('ask') or s.endswith('?')):
                             check(kind, parts, speaker, tied['inside'])
                     out.append(entry)
             for i, e in enumerate(out[before:], before):
@@ -194,6 +221,6 @@ def read_record(lines):
 if __name__ == '__main__':
     try:
         for e in read_record([x.rstrip('\n') for x in open(sys.argv[1], encoding='utf-8') if x.strip()]):
-            print(e['line'], e['kind'], e['speaker'], '|', e['text'], *(f'| {k}: {v}' for k, v in e.items() if k in ('taken back', 'a tool says next')), '| quoted' if 'quoted from' in e else '')
+            print(e['line'], e['kind'], e['speaker'], '|', e['text'], *(f'| {k}: {v}' for k, v in e.items() if k in ('taken back', 'a tool says next', 'not claimed', 'says it is not so')), '| quoted' if 'quoted from' in e else '')
     except Unclear as e:
         sys.exit(f'Not a strict record. {e}')

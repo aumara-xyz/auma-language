@@ -2,6 +2,7 @@ import copy
 import itertools
 import json
 import random
+import re
 import shutil
 import subprocess
 import sys
@@ -18,6 +19,8 @@ import heart as H  # noqa: E402
 import links  # noqa: E402
 import holes  # noqa: E402
 import machine as M  # noqa: E402
+import back  # noqa: E402
+import clash  # noqa: E402
 import offer  # noqa: E402
 import passing as P  # noqa: E402
 import record  # noqa: E402
@@ -54,7 +57,7 @@ class Heart(unittest.TestCase):
                         for i, v in enumerate(value):
                             yield from walk(v, (*path, i))
                 for path in walk(frozen, (part,)):
-                    if path == (part,) and part in H.MAY_GROW or path == ('feelings',):
+                    if path == ('feelings',):
                         path = (part, next(iter(frozen)))
                     for change in ('remove', 'change'):
                         bad = copy.deepcopy(DRAFT)
@@ -125,6 +128,29 @@ class Heart(unittest.TestCase):
         for name, bad in forgets.items():
             with self.subTest(name):
                 self.assertEqual(H.faults(DRAFT, HEART, HARD, pass_on=bad), ['where-it-came-from'])
+
+    def test_a_word_may_be_respelled_and_never_dropped(self):
+        def feeling(old, new):
+            return lambda s: s['feelings'].update({new: s['feelings'].pop(old)})
+        self.assertEqual(self.broken(feeling('ira', 'ikari')), [])
+        self.assertEqual(self.broken(feeling('ira', 'strktz')), ['strengths'])
+        self.assertEqual(self.broken(feeling('ama', 'alova')), ['ama'])
+        for w in ('', 'hapina', 'amala', 'nohapi', 'mi', 'nuna', 'ruma'):
+            self.assertIn('strengths', self.broken(feeling('trisa', w)), w)
+        self.assertEqual(self.broken(lambda s: s['feelings'].update(hapila=dict(plain='furious', la='x', ra='x', na='x'))), ['strengths'])
+        for w in HEART['items'][0]['frozen']['feelings']:
+            self.assertIn('strengths', self.broken(lambda s: s['feelings'].pop(w)), w)
+        self.assertEqual(self.broken(lambda s: s['feelings'].update(ira=s['feelings']['hapi'], hapi=s['feelings']['ira'])), ['strengths'])
+        number = lambda i, w: lambda s: s['counting']['words'].__setitem__(i, w)
+        self.assertEqual(self.broken(number(3, 'tolu')), [])
+        for w in ('tr', 'du', 'des', 'to lu', '', 'dusento', 'ma', 'mila'):
+            self.assertEqual(self.broken(number(3, w)), ['counting'], w)
+        self.assertEqual(self.broken(lambda s: s['counting']['words'].pop()), ['counting'])
+        self.assertEqual(self.broken(lambda s: s['counting'].update(words=[*s['counting']['words'][:2], 'tri', 'du', *s['counting']['words'][4:]])), ['counting'])
+        new = copy.deepcopy(DRAFT)
+        feeling('ira', 'ikari')(new)
+        number(3, 'tolu')(new)
+        self.assertEqual(H.respelled(new, HEART), [('ira', 'ikari'), ('tri', 'tolu')])
 
     def test_the_lock(self):
         with tempfile.TemporaryDirectory() as d:
@@ -224,13 +250,13 @@ class Strict(unittest.TestCase):
         seen = {}
         for base, f, s, b in itertools.product(sorted(strict.BASES), ('', *M.FRONT), ('', *M.STRENGTH), ('', *M.BUILDER)):
             parts = {k: v for k, v in dict(front=f, word=base, strength=s, builder=b).items() if v}
-            if f == 'no' and base in strict.NO_OPPOSITE:
+            if f == 'no' and (base in strict.NO_OPPOSITE or base not in strict.DESCRIBE):
                 continue
             text = strict.join(parts)
             self.assertNotIn(text, seen)
             seen[text] = 1
             self.assertEqual(strict.word(text), parts)
-        self.assertGreater(len(seen), 60000)
+        self.assertGreater(len(seen), 50000)
 
     def test_no_listed_word_is_ever_split(self):
         for w in strict.WORDS:
@@ -264,7 +290,7 @@ class Strict(unittest.TestCase):
         r = random.Random(21)
         bases = sorted(b for b in strict.BASES-strict.DESCRIBE if b not in strict.NO_OPPOSITE and b != 'esi')
         like = sorted(b for b in strict.BASES & strict.DESCRIBE if b not in strict.NO_OPPOSITE and b != 'esi')
-        w = lambda: strict.join({k: v for k, v in dict(front=r.choice(['', '', *M.FRONT]), word=r.choice(bases), strength=r.choice(['', '', *M.STRENGTH]), builder=r.choice(['', '', *M.BUILDER])).items() if v})
+        w = lambda: strict.join({k: v for k, v in dict(front=r.choice(['', '', 'ma', 're', 'ori']), word=r.choice(bases), strength=r.choice(['', '', *M.STRENGTH]), builder=r.choice(['', '', *M.BUILDER])).items() if v})
         one = lambda: ' '.join([*r.choice([[], [], ['iti'], ['du-des'], ['molta'], ['kelka']]), r.choice([w(), 'Nami', 'Jean-Luc']), *([r.choice(['', '', *(f+'-' for f in M.FRONT)])+r.choice(like)+r.choice(['', '', *('-'+s for s in M.STRENGTH)])] if r.random() < .3 else [])])
 
         def t():
@@ -358,7 +384,7 @@ class Links(unittest.TestCase):
 
     def scan(self, ls):
         """The rules of links.py told a second time, by looking back from each sentence."""
-        if ls[0] in ('porke', 'enton', 'ke'):
+        if ls[0] in ('porke', 'enton', 'ke', 'bado'):
             return None
         group, i = {}, 0
         while i < len(ls):
@@ -373,7 +399,7 @@ class Links(unittest.TestCase):
         out = []
         for i, link in enumerate(ls):
             clean = max(k for k in range(i+1) if ls[k] is None or k == 0)
-            inside = [('supposed', k) if ls[k] == 'si' else ('content', k-1) for k in range(clean, i+1) if ls[k] == 'si' and group[k] == k or ls[k] == 'ke' and (k not in group or k == i)]
+            inside = [('supposed', k) if ls[k] == 'si' else ('content', k-1) for k in range(clean, i+1) if ls[k] == 'si' and group[k] == k and (group.get(i) == k or ls[max(g for g in group if group[g] == k)+1] == 'ke') or ls[k] == 'ke' and (k not in group or k == i)]
             joins = None if link is None or link == 'si' and group[i] == i else group[i] if i in group and link in ('si', 'enton') else i-1
             out.append(dict(link=link, joins=joins, inside=tuple(inside)))
         return out
@@ -390,13 +416,18 @@ class Links(unittest.TestCase):
                 self.assertEqual(tied, self.scan(ls), ls)
                 count_ += tied is not None
             good.append(count_)
-        self.assertEqual(good, [1, 5, 23, 102, 449, 1972, 8656])
+        self.assertEqual(good, [1, 6, 33, 176, 933, 4938, 26125])
 
     def test_what_is_inside_is_not_claimed(self):
         out = record.read_record(['person Ravi: nuna, Nami pasa pali. ke ponta pasa rompi. porke pluva pasa beni. nuna, mi pasa vela ponta.'])
         self.assertEqual([e.get('not claimed') for e in out], [None, 'content', 'content', None])
         out = record.read_record(['person Ravi: si pluva fura beni. enton mi fura no beni. padi, ta fura beni.'])
         self.assertEqual([e.get('not claimed') for e in out], ['supposed', 'supposed', None])
+        out = record.read_record(['person Ravi: si pluva fura beni. enton mi fura no beni. bado nuna, Nami pasa beni.'])
+        self.assertEqual([e.get('not claimed') for e in out], ['supposed', 'supposed', None])
+        for link in ('bado', 'porke', 'enton'):
+            with self.assertRaises(strict.Unclear):
+                record.read_record([f'ai Oriel: si pluva fura beni. enton mi fura beni. {link} Nami pasa furti moneta.'])
 
     def test_loose_links_are_refused(self):
         for text in ('porke pluva pasa beni.', 'ke pluva pasa beni.', 'si pluva fura beni.', 'si pluva fura beni. mi fura no beni.', 'mi sta sabe. enton Kiro pasa furti moneta.',
@@ -448,6 +479,19 @@ class Sources(unittest.TestCase):
                 strict.read(f'persona {name} sta ama Nami.')
         self.assertEqual(clear.read('udito de Amara, Nami ama Hana')[0]['from'], 'Amara')
         self.assertNotIn('feeling', clear.read('udito de Nami, ta vela Amara')[0])
+
+    def test_you_see_where_a_name_starts_and_ends(self):
+        for s in ('Ana Maria sta ama Nami.', 'mi sta ama Ana Maria Silva.', 'udito de Ana Maria, ponta te rompi.', 'persona Ana Maria sta beni.'):
+            with self.subTest(s), self.assertRaises(strict.Unclear):
+                strict.read(s)
+        for s in ('Ana-Maria sta ama Nami.', 'mi sta ama Ana-Maria-Silva.', 'mi sta ama Ana-de-Souza.', 'udito de persona Ma, Ke sta ama Tu.', 'mi sta ama persona Vera e Nami.'):
+            self.assertEqual(strict.write(strict.read(s)), s)
+
+    def test_ari_keeps_the_vowel_apart_in_strict(self):
+        self.assertEqual((M.build('legi', builder='ari'), M.build('legu', builder='ari')), ('legari', 'legari'))
+        self.assertEqual((strict.word('legi-ari')['word'], strict.word('legu-ari')['word']), ('legi', 'legu'))
+        with self.assertRaises(strict.Unclear):
+            strict.word('leg-ari')
 
     def test_a_tool_was_not_there(self):
         with self.assertRaises(strict.Unclear):
@@ -596,6 +640,113 @@ class Holes(unittest.TestCase):
     def test_every_example_is_understood(self):
         for row in holes.DATA['holes']:
             self.assertTrue(all('unclear' not in r for r in clear.read(row[5])), row)
+
+
+class Back(unittest.TestCase):
+    """January's small words that have a home again."""
+    def bad(self, *lines):
+        with self.subTest(lines), self.assertRaises(strict.Unclear):
+            record.read_record(lines)
+
+    def test_every_example_is_read(self):
+        for r in back.ROWS:
+            self.assertEqual(len(r['talk']), 3)
+            for auma, _ in r['talk']:
+                with self.subTest(auma):
+                    self.assertTrue(all('unclear' not in x for x in clear.read(auma)), clear.read(auma))
+            for text in r['strict']:
+                with self.subTest(text):
+                    said = record.SENTENCE.findall(text)
+                    self.assertEqual(' '.join(strict.write(strict.read(s.strip())) for s in said), text)
+                    record.read_record([f'person Nami: {" ".join(s.strip() if i or r["say"] != "bado" or s.startswith("mi") else "no pali, "+s.strip() for i, s in enumerate(said))}'])
+
+    def test_would_and_will_are_never_the_same(self):
+        kept, open_ = clear.read('si mi tari teni tempo, mi tari beni.')[0], clear.read('si mi teni tempo, mi fura beni.')[0]
+        self.assertIn('imagined', kept['real or not'])
+        self.assertIn('open', open_['real or not'])
+        a = record.read_record(['person Nami: si mi sta tari teni tempo. enton mi fura tari beni.'])
+        b = record.read_record(['person Nami: si mi fura teni tempo. enton mi fura beni.'])
+        self.assertEqual(a[0]['says it is not so'], 'mi sta teni tempo.')
+        self.assertNotIn('says it is not so', b[0])
+        self.assertEqual([e['not claimed'] for e in a+b], ['supposed']*4)
+
+    def test_an_if_can_not_smuggle_in_a_claim(self):
+        smuggled = 'si {}Nami pasa tari no furti moneta. enton mi fura tari esi hapi.'
+        self.bad('person Ravi: '+smuggled.format(''))
+        out = record.read_record(['person Ravi: '+smuggled.format('udito-la de Lumi, ')])
+        self.assertEqual(out[0]['says it is not so'], 'udito-la de Lumi, Nami pasa no furti moneta.')
+        self.bad('ai Oriel: si mi pasa tari no vela ponta. enton mi fura tari esi hapi.')
+        self.bad('ai Oriel: si mi pasa tari no dele foto. enton Nami fura tari esi hapi.')
+        self.bad('ai Oriel: si mi sta tari teni tempo. enton Nami pasa tari no furti moneta.')
+        self.bad('ai Oriel: si mi sta tari teni tempo. enton mi pasa tari no vela Nami en tomo.')
+        self.bad('ai Oriel: si mi pasa tari vela nosapa. enton mi fura tari beni.')
+        self.bad('ai Oriel: si mi pasa tari dele nulao. enton mi fura tari beni.')
+        self.bad('ai Oriel: si mi pasa tari no-vela Nami. enton mi fura tari beni.')
+        self.bad('ai Oriel: mi pasa no no-vela Nami.')
+        line = 'si nuna, Nami pasa tari no furti moneta.'
+        out = record.read_record([f'person Kiro: {line} enton mi pasa tari esi hapi.', f'person Kiro: korigo, {line}'])
+        self.assertEqual(out[0]['taken back'], 2)
+        self.bad('ai Oriel: si nuna, pluva pasa tari no beni. enton mi fura tari anda.')
+        record.read_record(['ai Oriel: si mi pasa tari vela ponta. enton mi pasa tari pali iti.'])
+
+    def test_tari_belongs_to_an_if_and_to_all_of_it(self):
+        self.bad('person Nami: mi fura tari beni.')
+        self.bad('person Nami: si mi sta tari teni tempo. enton mi fura beni.')
+        self.bad('person Nami: si mi sta teni tempo. enton mi fura tari beni.')
+        self.bad('person Nami: si mi sta tari teni tempo. si tu sta teni tempo. enton mi fura tari beni.')
+        record.read_record(['person Nami: si mi sta tari teni tempo. si padi, tu sta tari teni tempo. enton mi fura tari beni.'])
+        self.bad('person Nami: si mi sta tari teni tempo. enton nuna, mi fura tari beni.')
+        for s in ('mi tari beni.', 'mi tari fura beni.', 'mi fura no tari beni.', 'mi fura tari.'):
+            with self.subTest(s), self.assertRaises(strict.Unclear):
+                strict.read(s)
+        for s in ('mi fura tari no beni.', 'mi fura tari no pude beni.', 'mi pasa suda tari beni.'):
+            self.assertEqual(strict.write(strict.read(s)), s)
+
+    def test_right_is_a_claim_and_a_wish_is_not(self):
+        said = clear.read('Kiro pasa furti moneta, no ka?')[0]
+        self.assertEqual((said['knows by'], said['asked or told']), ('not said', 'told, and you are asked to agree'))
+        self.assertEqual(clear.read('nuna, ta pasa beni, no ka?')[0]['knows by'], 'I was there')
+        self.assertEqual(clear.read('ka nuna?')[0]['asked or told'], 'asked')
+        self.assertEqual(clear.read('moga tu esi sana.')[0]['asked or told'], 'wished')
+        for s in ('moga Kiro pasa furti moneta.', 'nuna, moga Kiro furti moneta.', 'mi tari beni, bado Kiro pasa furti moneta.'):
+            self.assertIn('unclear', clear.read(s)[0])
+        self.assertIn('not so', clear.read('si Kiro pasa tari no furti moneta, mi tari beni.')[0]['real or not'])
+        self.assertEqual(clear.read('ta moga beni.')[0]['can or must'], 'might')
+        self.bad('person Nami: Kiro pasa furti moneta, no ka?')
+        self.assertEqual(record.read_record(['ai Oriel: moga tu fura esi sana.'])[0]['not claimed'], 'wished')
+        self.bad('ai Oriel: moga tu fura sabe. ke ponta te rompi.')
+        for s in ('moga Kiro pasa furti moneta.', 'moga tu fura tari beni.', 'nuna, moga tu fura beni.', 'moga ka tu fura beni?', 'moga sapa fura beni?', 'korigo, moga tu fura beni.', 'porke moga tu fura beni.', 'moga.', 'moga'):
+            with self.subTest(s), self.assertRaises(strict.Unclear):
+                strict.read(s)
+
+    def test_even_so_claims_both_sides(self):
+        out = record.read_record(['person Nami: nuna, pluva sta beni. bado mi fura anda.'])
+        self.assertEqual([e.get('not claimed') for e in out], [None, None])
+        self.assertEqual(out[1]['joins'], 0)
+        self.bad('person Nami: bado mi fura anda.')
+        self.bad('person Nami: nuna, pluva sta beni. bado Kiro pasa furti moneta.')
+        self.assertEqual(clear.read('tu esi ira. bado mi ama tu.')[1]['joined by'], 'even so')
+
+
+class Pages(unittest.TestCase):
+    def test_the_numbers_on_the_pages_are_current(self):
+        page = lambda name: (ROOT/name).read_text()
+        words, lessons = count.touched()
+        self.assertIn(f'{len(words)} of version 20’s 1,086 words', page('LOCK.md'))
+        self.assertIn(f'{len(lessons)} of the 84', page('LOCK.md'))
+        looks, tempting = strict.lookalikes()
+        self.assertIn(f'**{len(looks)} look as if they carry a piece**', page('STRICT.md'))
+        self.assertIn(f'**{len(tempting)} of them**', page('STRICT.md'))
+        self.assertIn(f'**{len(clash.clashes(clash.words()))} forms that sound like another word**', page('MACHINE.md'))
+
+    def test_day_one_needs_only_day_one(self):
+        said = re.findall(r'^(?:\| |> )\*\*([^*-][^*]*)\*\*', (ROOT/'DAY-ONE.md').read_text(), re.M)
+        said = [s for s in said if (' ' in s or s == 'salama') and s != 'A draft.']
+        self.assertGreater(len(said), 8)
+        for s in said:
+            with self.subTest(s):
+                self.assertLessEqual(set(re.findall('[a-z]+', s)), set(week.DAYS[0][1].split()))
+                self.assertNotIn('unclear', clear.read(s)[0])
 
 
 class Offer(unittest.TestCase):

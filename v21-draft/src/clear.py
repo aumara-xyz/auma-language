@@ -18,6 +18,7 @@ TIME = dict(pasa='past', fura='future', suda='already done', te='a moment ago', 
             **{'sen-tempo': 'time not said'}, nau='now', hodi='today', doma='tomorrow', yesta='yesterday')
 MODAL = dict(pude='can', debe='must', devri='should', moga='might')
 SILENT = 'no pali'
+JOIN = dict(porke='because', enton='so, then', bado='even so', si='if')
 SENSE = {'vela', 'mira', 'rongo', 'toka', 'senti'}
 QUESTION = {'sapa', 'kosa', 'ketu', 'komo', 'kemo', 'keno', 'kwanto'}
 GROUP = dict(we='you are included', mili='you are left out')
@@ -40,6 +41,13 @@ def one(text):
     asked = text.endswith('?')
     body = text.rstrip('.?!').strip()
     out, unclear = {'knows by': 'not said'}, []
+    agree = asked and re.fullmatch(r'(.+?),? no ka', body)
+    if agree:
+        # It makes a claim and asks you to agree, so it counts as told.
+        body, asked = agree[1], False
+    link, _, after = body.partition(' ')
+    if link in JOIN and after:
+        out['joined by'], body = JOIN[link], after
     first, pause, rest = body.partition(',')
     word, _, teller = first.strip().partition(' de ')
     if pause and first.strip() == SILENT:
@@ -75,6 +83,18 @@ def one(text):
         out['knows by'] = 'it is about the speaker'
     feelings = [(p, w) for w in words for p in M.parse(w, FEEL)[:1]]
     out['asked or told'] = 'asked' if asked or words[:1] == ['ka'] or QUESTION & set(words[:2]) else 'told'
+    if agree:
+        out['asked or told'] = 'told, and you are asked to agree'
+    if words[:1] == ['moga']:
+        if out['knows by'] == 'not said' and not {'pasa', 'te', 'suda', 'sta', 'abi', 'tari'} & set(words):
+            out.update({'knows by': 'it claims nothing', 'asked or told': 'wished'})
+        else:
+            unclear.append('a wish is about what is to come, and takes no start')
+    if 'tari' in words:
+        out['real or not'] = 'only imagined, and it says that it is not so' if out.get('joined by') == 'if' or 'no' in words else 'only imagined: it would be so if things were different'
+        unclear += [f'{w} opens a second claim, so give it its own sentence' for w in words[1:] if w in ('bado', 'porke')]
+    elif out.get('joined by') == 'if':
+        out['real or not'] = 'open: it may be so'
     out['when'] = ', '.join(TIME[w] for w in words if w in TIME) or 'not said'
     out['can or must'] = ', '.join(MODAL[w] for w in words if w in MODAL)
     out['denied'] = ' '.join(words[i+1] for i, w in enumerate(words[:-1]) if w == 'no')

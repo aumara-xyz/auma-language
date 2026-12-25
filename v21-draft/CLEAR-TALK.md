@@ -12,9 +12,11 @@ Every sentence has fixed places. If something is not said, the reader sees “no
 | Then | **can, must, should, might** | pude, debe, devri, moga |
 | On the feeling | **how strong or lasting** | -la, -ra, -na |
 
-[clear.py](src/clear.py) reads these places from an everyday sentence. It is under 90 lines and has no AI in it, so it gives the same answer every time. If a start stands in the wrong place or something is not a word, it says so. For sentences that can only be read one way, use the [strict form](STRICT.md).
+[clear.py](src/clear.py) reads these places from an everyday sentence. It is about 115 lines and has no AI in it, so it gives the same answer every time. If a start stands in the wrong place or something is not a word, it says so. For sentences that can only be read one way, use the [strict form](STRICT.md).
 
     padila, ta fura beni   →   a rough guess · told · future
+
+**This is for what people and AI say to each other.** As the inner language of an AI’s memory it lost: in one test with one small model, simple labels got 421 of 750 questions right, plain English 455 and strict Auma 366. *That test is not in this folder, so nobody can rerun it from here.*
 
 ## Twenty AI answers, said again
 

@@ -16,7 +16,7 @@ def clashes(bases):
 
 def words():
     """The words left to learn that can take pieces."""
-    small = SMALL | NUMBER | C.WORDS.keys() & set('mi tu ta we mili iti ita aku itino siri weto esi sapa kosa ketu kemo keno komo kwanto a ya au nau ante pos hiro tiro wa yei he uf hm sh opa autsi'.split())
+    small = SMALL | NUMBER | C.WORDS.keys() & set('mi tu ta we mili iti ita aku itino siri weto esi sapa kosa ketu kemo keno komo kwanto a ya au nau ante pos hiro tiro wa yei he uf hm sh opa autsi tari bado'.split())
     return [w for w in C.main()[2] if '-' not in w and w not in small]
 
 

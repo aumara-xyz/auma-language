@@ -51,6 +51,6 @@ None of the 5 comes from a Romance language.
 ## What it doesn’t settle
 
 - `amala` and `amara` differ by l and r. “I like you” heard as “I love you deeply” will happen. The heart keeps both endings, so this is the price.
-- `ingawa` joins two claims, and the strict form has no place for that yet. In strict Auma, say two sentences.
+- `ingawa` joins two claims. The strict form says the same from the other end, with [bado](BACK.md).
 - The 5 new words make the list to learn longer by 5.
 
