@@ -2,6 +2,17 @@
 
 ---
 
+## v20.1: Old words mended
+
+25 December 2026 · [What changed](v20.1/RELEASE-NOTES.md) · [Edition](v20.1/README.md)
+
+- Change no word. Put right the old spellings that 20.0 left in two data tables, the guides, the proposal checker and the GitHub forms.
+- Give this edition its own [grammar](v20.1/GRAMMAR.md), [sound](v20.1/SPEECH.md) and [garden](v20.1/GARDEN.md) guides.
+- Mark the four swear words as swear words, with no age attached. They stay out of the app for now.
+- Stop the build when an old spelling is found.
+
+No learner, listener or native speaker has tested this edition. The website, voice recordings and model training are unchanged.
+
 ## v20.0: A clean start
 
 25 December 2026 · [What changed](v20.0/RELEASE-NOTES.md) · [Edition](v20.0/README.md) · [The Foundation](v20.0/FOUNDATION.md) · [Migration notes](v20.0/MIGRATION.md) · [What could still break](v20.0/WHAT-COULD-BREAK.md)

@@ -7,16 +7,16 @@
 **The language of light · Open to everyone**
 
 [![canon lint](https://github.com/aumara-xyz/auma-language/actions/workflows/canon-lint.yml/badge.svg)](https://github.com/aumara-xyz/auma-language/actions/workflows/canon-lint.yml)
-[![edition 20.0](https://img.shields.io/badge/edition-20.0-8a2be2)](v20.0/README.md)
-[![1,086 entries](https://img.shields.io/badge/entries-1086-4c9aff)](v20.0/DICTIONARY.md)
+[![edition 20.1](https://img.shields.io/badge/edition-20.1-8a2be2)](v20.1/README.md)
+[![1,086 entries](https://img.shields.io/badge/entries-1086-4c9aff)](v20.1/DICTIONARY.md)
 [![learn at auma.one](https://img.shields.io/badge/learn-auma.one-34d399)](https://auma.one)
 [![license CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
 
-[**Start speaking**](v20.0/FIRST-CONVERSATION.md) · [84-day course](v20.0/README.md) · [Dictionary](v20.0/DICTIONARY.md) · [The rules on one page](v20.0/FOUNDATION.md)
+[**Start speaking**](v20.1/FIRST-CONVERSATION.md) · [84-day course](v20.1/README.md) · [Dictionary](v20.1/DICTIONARY.md) · [The rules on one page](v20.1/FOUNDATION.md)
 
 </div>
 
-**[Download Auma Lingwa 20.0](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** · [App guide and source](app/)
+**[Download Auma Lingwa 20.1](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** · [App guide and source](app/)
 
 Open the downloaded file in your browser. Choose a week, try a lesson and swap roles in the conversation at the end. The course, lexicon, Codex and Vision work offline.
 
@@ -31,25 +31,25 @@ Imagine someone says “we’ll go tomorrow.” Are you invited?
 
 Try each with a friend. Let your friend point to the people going. Swap roles. If either of you is unsure, say `mi no komprende` (“I don’t understand”) or `ripeta, plisa` (“Repeat, please”).
 
-**Edition 20.0 is the current release.** The [release record](CURRENT.json) points to it and the [lock](v20.0/LOCK.json) records its file digests. The course, dictionary and reading materials here are available without an account.
+**Edition 20.1 is the current release.** The [release record](CURRENT.json) points to it and the [lock](v20.1/LOCK.json) records its file digests. The course, dictionary and reading materials here are available without an account.
 
 ## Start here
 
 | For | Begin with |
 | --- | --- |
-| Learning alone | [First conversation](v20.0/FIRST-CONVERSATION.md) and [Week 1](v20.0/course/week-01.md). Borrow a complete phrase, then learn its parts. |
-| Practicing together | [16 conversations](v20.0/SPEAK.md) and [eight graded stories](v20.0/READERS.md). Change one fact and see whether your partner notices. |
-| Teaching | [Meanings that overlap](v20.0/SENSES.md), [speech and listening](v19.0/SPEECH.md) and [grammar cases](v19.0/GRAMMAR.md). Where they leave something open, the [Foundation](v20.0/FOUNDATION.md) may have settled it since. |
-| Contributing | [Community Garden](v19.0/GARDEN.md) and [contributor guide](CONTRIBUTING.md). Show us what you tried to say and where someone misunderstood. |
-| Building a tutor | [Canon JSON](v20.0/auma-canon-v20.0.json), [migration guide](v20.0/MIGRATION.md), [tutor records](v19.0/TUTOR.md) and [release checks](v20.0/verify.sh). |
+| Learning alone | [First conversation](v20.1/FIRST-CONVERSATION.md) and [Week 1](v20.1/course/week-01.md). Borrow a complete phrase, then learn its parts. |
+| Practicing together | [16 conversations](v20.1/SPEAK.md) and [eight graded stories](v20.1/READERS.md). Change one fact and see whether your partner notices. |
+| Teaching | [Meanings that overlap](v20.1/SENSES.md), [speech and listening](v20.1/SPEECH.md) and [grammar cases](v20.1/GRAMMAR.md). Where they leave something open, the [Foundation](v20.1/FOUNDATION.md) may have settled it since. |
+| Contributing | [Community Garden](v20.1/GARDEN.md) and [contributor guide](CONTRIBUTING.md). Show us what you tried to say and where someone misunderstood. |
+| Building a tutor | [Canon JSON](v20.1/auma-canon-v20.1.json), [migration guide](v20.1/MIGRATION.md), [tutor records](v19.0/TUTOR.md) and [release checks](v20.1/verify.sh). |
 
-## What changed in 20.0
+## What changed in 20.0 and 20.1
 
-**The language now has a [foundation](v20.0/FOUNDATION.md).** Six promises and sixteen rules on one page. Later editions may add to the rules and may not reverse them. Words can still change until real people have used them. Then they keep their spelling and their meaning.
+**The language now has a [foundation](v20.1/FOUNDATION.md).** Six promises and sixteen rules on one page. Later editions may add to the rules and may not reverse them. Words can still change until real people have used them. Then they keep their spelling and their meaning.
 
-Forty words have a new spelling, because they were rude, painful or easily misheard in another language. Four is now `kuatro` and six is `heksa`. [Here is the full list](v20.0/RELEASE-NOTES.md) and [the reasons](v20.0/WORDS-ABROAD.md). The grammar now covers “you must not” and “you don’t have to”, questions inside sentences, large numbers, clock times and dates. Every word shows where to lean. [What could still break](v20.0/WHAT-COULD-BREAK.md) lists the remaining risks in order.
+Forty words have a new spelling, because they were rude, painful or easily misheard in another language. Four is now `kuatro` and six is `heksa`. [Here is the full list](v20.0/RELEASE-NOTES.md) and [the reasons](v20.1/WORDS-ABROAD.md). The grammar now covers “you must not” and “you don’t have to”, questions inside sentences, large numbers, clock times and dates. Every word shows where to lean. [What could still break](v20.1/WHAT-COULD-BREAK.md) lists the remaining risks in order.
 
-The dictionary holds **1,086 entries**. The 84 days offer a partner exercise each day and 384 quizzes. The app has no swear words. The dictionary keeps four, marked for adults. Course completion alone cannot establish proficiency. No learner or native speaker has tested this edition.
+The dictionary holds **1,086 entries**. The 84 days offer a partner exercise each day and 384 quizzes. The app has no swear words. The dictionary keeps four, marked as swear words. Course completion alone cannot establish proficiency. No learner or native speaker has tested this edition.
 
 ### A few patterns to try
 
@@ -75,7 +75,7 @@ The language is a shared commons. The seed core protects pronouns, particles, nu
 
 **Heal, don’t hook.** Auma exists to help people find language for what matters. Learners should be free to carry the words, lessons and relationships they build into their own communities.
 
-The [Auma site](https://auma.one) also has separate paths for [practice](https://auma.one/practice), the [lexicon](https://auma.one/lexicon), the [codex](https://auma.one/codex) and [chat](https://auma.one/chat). For the exact 20.0 content, use the files in this repository.
+The [Auma site](https://auma.one) also has separate paths for [practice](https://auma.one/practice), the [lexicon](https://auma.one/lexicon), the [codex](https://auma.one/codex) and [chat](https://auma.one/chat). For the exact 20.1 content, use the files in this repository.
 
 ## How to use the canon
 
@@ -84,9 +84,9 @@ Start from [CURRENT.json](CURRENT.json) and check the selected edition against i
 From the repository root, try the offline reference tools with Python 3.9 or later.
 
 ```sh
-python3 v20.0/src/coach.py --english we
-python3 v20.0/src/coach.py --auma 'tu no debe anda'
-python3 v20.0/src/coach.py --number 3500
+python3 v20.1/src/coach.py --english we
+python3 v20.1/src/coach.py --auma 'tu no debe anda'
+python3 v20.1/src/coach.py --number 3500
 ```
 
 The first lookup asks which people belong to the group. The second explains that a duty was lifted. The last says a number in Auma. The tool covers registered terms and examples. It cannot grade unrestricted speech.
@@ -97,17 +97,18 @@ Run the following with Python and [Bun](https://bun.sh) installed.
 
 ```sh
 bun tools/aumaCanonLint.ts
-sh v20.0/verify.sh
+sh v20.1/verify.sh
 ```
 
-The default lint checks 20.0. Release verification covers the current edition and then checks that v19.0 and older editions are unchanged. A valid file can still contain a poor example. [Report an issue](https://github.com/aumara-xyz/auma-language/issues/new/choose) with the day, wording and intended meaning.
+The default lint checks 20.1. Release verification covers the current edition and then checks that v20.0, v19.0 and older editions are unchanged. A valid file can still contain a poor example. [Report an issue](https://github.com/aumara-xyz/auma-language/issues/new/choose) with the day, wording and intended meaning.
 
 ## Versioning
 
 | Edition | Role |
 | --- | --- |
-| [20.0](v20.0/README.md) · 2026-12-25 | Current language, lessons and foundation. |
-| [v19.0](v19.0/README.md) · 2026-12-15 | Previous release. Its conversation, meaning and listening guides are still in use. |
+| [20.1](v20.1/README.md) · 2026-12-25 | Current language, lessons and foundation. |
+| [v20.0](v20.0/README.md) · 2026-12-25 | Forty new spellings and the foundation. Mended by 20.1. |
+| [v19.0](v19.0/README.md) · 2026-12-15 | Earlier release, with the old spellings. The website still runs it. |
 | [v18](v18.0/README.md) | Preserved vocabulary candidate. Its adoption occurred in v19. |
 | [v17](v17.0/GRAMMAR-v17.md) | Previous released reference. The generated [docs directory](docs/) and `tools/renderDocs.ts` remain pinned to it for reproducibility. |
 | [v16](v16.0/) | Historical launch baseline. |
@@ -117,7 +118,7 @@ The default lint checks 20.0. Release verification covers the current edition an
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a word, challenge a translation or report canon drift. Peter Viviani holds final canon authority in this phase. For a new word, run `python3 v20.0/src/new_word.py yourword` first. Changes to governance also need a recorded decision and a versioned release.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a word, challenge a translation or report canon drift. Peter Viviani holds final canon authority in this phase. For a new word, run `python3 v20.1/src/new_word.py yourword` first. Changes to governance also need a recorded decision and a versioned release.
 
 ## License
 

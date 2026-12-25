@@ -8,7 +8,7 @@ import {bundle} from './build.mjs'
 
 const {JSDOM, VirtualConsole}=createRequire(import.meta.url)('jsdom')
 const html=readFileSync(new URL('Auma-Lingwa.html',import.meta.url),'utf8')
-const canon=JSON.parse(readFileSync(new URL('../v20.0/auma-canon-v20.0.json',import.meta.url),'utf8'))
+const canon=JSON.parse(readFileSync(new URL('../v20.1/auma-canon-v20.1.json',import.meta.url),'utf8'))
 const key='auma.lingwa.v19.study'
 const dayID=d=>'day-'+String(d).padStart(2,'0')
 
@@ -56,7 +56,7 @@ function open(t, {saved,day=21000,blocked=false,hash='',url='https://lingwa.inva
     }finally{w.close()}
   })
   assert.deepEqual(errors,[])
-  assert.equal(w.Lingwa.edition,'canon-v20.0')
+  assert.equal(w.Lingwa.edition,'canon-v20.1')
   return {w,one,all,text,click,go,act,drill,input,raw,state}
 }
 

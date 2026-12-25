@@ -1,0 +1,34 @@
+{
+  "proposalId": "head-pain-phrase",
+  "revision": 1,
+  "previousSha256": null,
+  "meaningId": "pain-in-head",
+  "baseSha256": "d58732522fc2a0e83a77a265ea2826c8d582636f08e1176bfb977e0e5565fd53",
+  "sourceGroups": [
+    "G037"
+  ],
+  "status": "community_garden",
+  "kind": "phrase",
+  "proposedToken": "dolo en kabesa",
+  "intendedMeaning": "pain in the head",
+  "partOfSpeech": "noun phrase",
+  "reason": "A learner wants to describe where it hurts. Try an ordinary phrase before coining a word for headache.",
+  "etymology": "dolo (pain), en (in), kabesa (head). The separate words retain their meanings.",
+  "collisionCheck": "A location answers where. It leaves the cause open. Compare a listener’s reply to mi senti dolo with their reply to the more precise example.",
+  "pronunciation": "doh-loh ehn kah-beh-sah",
+  "introducedDayRecommendation": 13,
+  "exampleSentences": [
+    {
+      "auma": "mi senti dolo en kabesa.",
+      "english": "I feel pain in my head."
+    },
+    {
+      "auma": "ka tu senti dolo en kabesa?",
+      "english": "Do you feel pain in your head?"
+    }
+  ],
+  "culturalRisk": "Invite different descriptions of discomfort. Never infer a diagnosis from the phrase.",
+  "usage": [],
+  "dissentIssues": [],
+  "migration": "If useful, add a search alias for headache and a practice item after both Day 13 cards. Keep all three entries unchanged."
+}
