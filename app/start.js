@@ -59,7 +59,7 @@ function repaint(keep=false){
   view.innerHTML=page==='play'||gameIds.includes(page)?juga.render(page):page.startsWith('day-')?lesson():pages[page]?pages[page]():['codex','vision'].includes(page)?shelf(page):/^(codex|vision)-/.test(page)?chapter(page):drill.render(page)
   if(page==='dictionary')paintWords()
   if(page==='tutor'&&tutorQuery)askLocal(tutorQuery)
-  document.title='Auma Lingwa · '+(page.startsWith('day-')?'Day '+lessonDay+' · '+D.journey[lessonDay-1].title:page==='journey'?'V19':view.querySelector('h1')?.textContent||page)
+  document.title='Auma Lingwa · '+(page.startsWith('day-')?'Day '+lessonDay+' · '+D.journey[lessonDay-1].title:page==='journey'?'20.0':view.querySelector('h1')?.textContent||page)
   if(!keep){view.focus({preventScroll:true});window.scrollTo(0,0)}
   else window.scrollTo(0,y)
 }
@@ -72,7 +72,6 @@ function act(action,b){
     case 'select':selectDay(+arg);break
     case 'continue':changeStep(1);break
     case 'previous':changeStep(-1);break
-    case 'optional':switchOptional();break
     case 'pick':if(pick===null){pick=+arg;repaint(true)}break
     case 'retry':pick=null;repaint(true);break
     case 'reveal':endShown=true;repaint(true);break
@@ -126,5 +125,5 @@ window.addEventListener('popstate',fromAddress)
 window.Lingwa=Object.freeze({
   openRecord:id=>go(id),
   setActive(value){active=!!value;if(!active){juga.suspend();clearTimeout(noticeTimer);$('#notice').textContent=''}},
-  edition:'canon-v19'
+  edition:'canon-v20.0'
 })

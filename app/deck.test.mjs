@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 
 const read=file=>readFileSync(new URL(file,import.meta.url),'utf8')
-const {vocab}=JSON.parse(read('../v19.0/auma-canon-v19.json'))
+const {vocab}=JSON.parse(read('../v20.0/auma-canon-v20.0.json'))
 const byWord=new Map(vocab.map(w=>[w.token,w]))
 const makeDeck=Function('"use strict";\n'+read('deck.js')+'\nreturn makeDeck')()
 const seeded=seed=>()=>((seed=(Math.imul(1664525,seed)+1013904223)>>>0)/2**32)
@@ -24,7 +24,7 @@ test('all 101 Day 2 forms use the locked roots, suppress ones before des and omi
   const deck=makeDeck(vocab,seeded(1))
   const forms=Array.from({length:101},(_,i)=>deck.number(i))
   assert.equal(new Set(forms).size,101)
-  const digits='nula un du tri fo han sisa seti soka suna'.split(' ')
+  const digits='nula un du tri kuatro han heksa seti soka suna'.split(' ')
   assert.deepEqual(forms.slice(0,10),digits)
   for(let n=0;n<=100;n++){
     for(const term of forms[n].split('-'))assert.equal(byWord.get(term).introducedDay,2)
@@ -36,7 +36,7 @@ test('all 101 Day 2 forms use the locked roots, suppress ones before des and omi
   }
   assert.equal(forms[100],'sento')
   assert.deepEqual([11,23,32,36,63,71,85,99].map(deck.number),[
-    'des-un','du-des-tri','tri-des-du','tri-des-sisa','sisa-des-tri',
+    'des-un','du-des-tri','tri-des-du','tri-des-heksa','heksa-des-tri',
     'seti-des-un','soka-des-han','suna-des-suna'
   ])
   for(const invalid of [NaN,-1,101,3.5,Infinity,null,'42'])assert.throws(()=>deck.number(invalid),RangeError)

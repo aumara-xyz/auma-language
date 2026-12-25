@@ -32,14 +32,14 @@
               "english": "Today the sky is blue."
             },
             {
-              "auma": "odi, sielo esi blu.",
+              "auma": "udito, sielo esi blu.",
               "english": "I heard that the sky is blue."
             }
           ]
         },
         {
           "title": "Room for an accent",
-          "body": "Keep g hard, even in legi. Give j the opening sound of “judge” and y the opening sound of “yes”. A tapped or clearly spoken r works. Stress is still open in v19. Choose a rhythm that lets your listener hear each vowel.",
+          "body": "Keep g hard, even in legi. Give j the opening sound of “judge” and y the opening sound of “yes”. A tapped or clearly spoken r works. Lean a little on the next-to-last vowel of every word. The lean never changes a meaning, so there is no wrong accent.",
           "examples": [
             {
               "auma": "legi",
@@ -235,18 +235,18 @@
       "sections": [
         {
           "title": "A place in time",
-          "body": "Kani means “eat”. Often the setting tells you when. If the timing matters, put pasa or fura before the verb. To say the meal did not happen, place no between the time marker and the action.",
+          "body": "Tabera means “eat”. Often the setting tells you when. If the timing matters, put pasa or fura before the verb. To say the meal did not happen, place no between the time marker and the action.",
           "examples": [
             {
-              "auma": "mi pasa kani.",
+              "auma": "mi pasa tabera.",
               "english": "I ate."
             },
             {
-              "auma": "mi pasa no kani.",
+              "auma": "mi pasa no tabera.",
               "english": "I didn’t eat."
             },
             {
-              "auma": "mi fura kani.",
+              "auma": "mi fura tabera.",
               "english": "I will eat."
             }
           ]
@@ -256,19 +256,19 @@
           "body": "Te puts the meal just behind you. Ven puts it just ahead. Suda places a completed meal before another point in the story. Say the time marker first when combining it with suda.",
           "examples": [
             {
-              "auma": "mi te kani.",
+              "auma": "mi te tabera.",
               "english": "I just ate."
             },
             {
-              "auma": "mi ven kani.",
+              "auma": "mi ven tabera.",
               "english": "I’m about to eat."
             },
             {
-              "auma": "mi pasa suda kani.",
+              "auma": "mi pasa suda tabera.",
               "english": "I had already eaten."
             },
             {
-              "auma": "mi fura suda kani.",
+              "auma": "mi fura suda tabera.",
               "english": "I will have eaten by then."
             }
           ]
@@ -278,11 +278,11 @@
           "body": "Durante measures how long something lasts. En can locate a future event. Abi can describe a habit or an activity continuing over time. Ask which the speaker means if both would fit.",
           "examples": [
             {
-              "auma": "mi kuri durante un hori.",
+              "auma": "mi kuri durante un horono.",
               "english": "I run for an hour."
             },
             {
-              "auma": "mi debe anda en du hori.",
+              "auma": "mi debe anda en du horono.",
               "english": "I must go in two hours."
             },
             {
@@ -317,8 +317,18 @@
           ]
         },
         {
-          "title": "When the answer is unclear",
-          "body": "Suppose someone says tu no debe anda. Do they mean you can stay home if you like, or that you are forbidden to go? Both readings are possible. Ask the speaker to choose before making plans. Version 19 leaves this construction open."
+          "title": "Free, or forbidden?",
+          "body": "Suppose someone says tu no debe anda. No denies what comes right after it. Here it denies the duty, so you are free to stay home. Put it after debe and it denies the going. Now you must stay. When safety depends on it, ask the speaker to say it a second way.",
+          "examples": [
+            {
+              "auma": "tu no debe anda.",
+              "english": "You don’t have to go."
+            },
+            {
+              "auma": "tu debe no anda.",
+              "english": "You must not go."
+            }
+          ]
         },
         {
           "title": "A group and a person",
@@ -347,7 +357,7 @@
       "sections": [
         {
           "title": "Build a number",
-          "body": "Start with nula for zero and des for ten. Count from one to nine with un, du, tri, fo, han, sisa, seti, soka, suna. A digit before des counts tens. A digit after des counts ones. Stop at sento for one hundred.",
+          "body": "Start with nula for zero and des for ten. Count from one to nine with un, du, tri, kuatro, han, heksa, seti, soka, suna. A digit before des counts tens. A digit after des counts ones. Sento is a hundred, mila a thousand, milona a million. The same rule holds all the way up.",
           "examples": [
             {
               "auma": "des-du",
@@ -358,12 +368,16 @@
               "english": "Twenty"
             },
             {
-              "auma": "tri-des-sisa",
+              "auma": "tri-des-heksa",
               "english": "Thirty-six"
             },
             {
-              "auma": "sisa-des-tri",
+              "auma": "heksa-des-tri",
               "english": "Sixty-three"
+            },
+            {
+              "auma": "tri-mila-han-sento",
+              "english": "3,500"
             }
           ]
         },
@@ -382,6 +396,10 @@
             {
               "auma": "mi esi lasa dina-han.",
               "english": "I’m tired on Friday."
+            },
+            {
+              "auma": "horono-tri",
+              "english": "Three o’clock"
             }
           ]
         },
@@ -533,7 +551,7 @@
               "english": "I see that the sky is blue."
             },
             {
-              "auma": "odi, sielo esi blu.",
+              "auma": "udito, sielo esi blu.",
               "english": "I hear that the sky is blue."
             },
             {
@@ -565,7 +583,7 @@
           "body": "You can see the sky. A friend has told you where another person is. Give each claim its own sentence so the listener can follow the change of source. They can still ask when you looked and who told you.",
           "examples": [
             {
-              "auma": "nuna, sielo esi blu. odi, ta esi en tomo.",
+              "auma": "nuna, sielo esi blu. udito, ta esi en tomo.",
               "english": "I see that the sky is blue. I hear that they’re at home."
             }
           ]
@@ -606,7 +624,7 @@
     {
       "id": "vision-name",
       "title": "The first light",
-      "subtitle": "Six words the community has chosen to protect.",
+      "subtitle": "Six words Auma has promised to protect.",
       "sections": [
         {
           "title": "Say the name slowly",
@@ -666,7 +684,7 @@
               "english": "I see that they are in the park."
             },
             {
-              "auma": "odi, ta esi en parko.",
+              "auma": "udito, ta esi en parko.",
               "english": "I hear that they are in the park."
             }
           ]
@@ -706,7 +724,7 @@
         },
         {
           "title": "Pass it on",
-          "body": "Version 19 holds 1,086 entries and 84 days of practice. The language materials are shared under CC BY-SA 4.0. You can adapt and share them with credit, a note of your changes and the same license. To start today, teach one line to someone you care about. Wait for their answer.",
+          "body": "Version 20.0 holds 1,086 entries and 84 days of practice. Words can still change while the first people try them. Your progress stays when they do. What you say, write, sing or film in Auma is yours. The course and dictionary are shared under CC BY-SA 4.0. You can adapt and share them with credit, a note of your changes and the same license. To start today, teach one line to someone you care about. Wait for their answer.",
           "examples": [
             {
               "auma": "auma esi dona-iva a tuli.",

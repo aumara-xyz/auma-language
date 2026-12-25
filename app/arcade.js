@@ -9,7 +9,7 @@ const juga=(()=>{
       ranges:['4 colors','6 colors','7 colors · ink always differs']},
     nume:{name:'Nume Rush',tone:'peach',type:'Numbers',icon:'bolt',
       intro:'Switch between digits and Auma number words.',
-      sample:'fo-des-du',hint:'Four tens and two make 42. Try it both ways.',
+      sample:'kuatro-des-du',hint:'Four tens and two make 42. Try it both ways.',
       ranges:['0 to 10','0 to 20 and multiples of ten','0 to 100 · close answers']},
     stela:{name:'Stela Match',tone:'violet',type:'Memory',icon:'cards',
       intro:'Flip the stars and pair each word with its meaning.',
@@ -47,7 +47,7 @@ const juga=(()=>{
       <div class="jg-ledger">${score(state.arcade.lumo)} <span>${tidy(rounds(Object.values(state.arcade.records)),'round')} played</span>
         <details><summary>How scoring works</summary>
         <p>Earn 10 lumo per correct answer or matched pair. A streak of three or more gives 5 extra for every hit from the third onward. Each game, level and clock setting keeps its own best score.</p>
-        <p>Only completed rounds count. Arcade points stay in V19 on this device. You can replay mistakes freely without earning extra points or changing your lesson progress.</p></details></div>
+        <p>Only completed rounds count. Arcade points stay on this device. You can replay mistakes freely without earning extra points or changing your lesson progress.</p></details></div>
       </section>`
   }
   function guide(id,level){

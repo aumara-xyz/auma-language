@@ -1,6 +1,9 @@
 const $=s=>document.querySelector(s), view=$('#view'), modal=$('#modal')
 const D=JSON.parse($('#edition').textContent), P=D.practice, V=new Map(D.vocab.map(w=>[w.token,w]))
 const storageKey='auma.lingwa.v19.study'
+// Some words changed spelling in 20.0. Progress saved under an old spelling moves to the new one.
+const renamed=new Map(D.vocab.flatMap(w=>(w.formerly||[]).map(old=>[old,w.token])))
+const currentWord=t=>renamed.get(t)||t
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 const pad=n=>String(n).padStart(2,'0')
 const dayOK=n=>Number.isInteger(n)&&n>=1&&n<=84
@@ -22,14 +25,14 @@ function loadState(){
   try{raw=JSON.parse(localStorage.getItem(storageKey))||{}}catch{localOK=false}
   const validList=(l,check)=>Array.isArray(l)?[...new Set(l.filter(check))]:[]
   const entries=(m,valid)=>Object.fromEntries(Object.entries(m||{}).filter(([k,v])=>valid(k,v)))
+  const moved=m=>({...Object.fromEntries(Object.entries(m||{}).filter(([k])=>renamed.has(k)).map(([k,v])=>[currentWord(k),v])),...m})
   return {
     arcade:gameStats(raw.arcade),
     day: dayOK(raw.day)?raw.day:1,
-    done:validList(raw.done,dayOK),stars:validList(raw.stars,k=>V.has(k)),
+    done:validList(raw.done,dayOK),stars:validList(Array.isArray(raw.stars)?raw.stars.map(currentWord):[],k=>V.has(k)),
     steps:entries(raw.steps,(k,v)=>dayOK(+k)&&Number.isInteger(v)&&v>=0&&v<=D.lessons[k]?.length),
-    reviews:entries(raw.reviews,(k,v)=>V.has(k)&&Number.isInteger(v?.stage)&&v.stage>=0&&v.stage<=3&&Number.isInteger(v.day)),
-    seen:entries(raw.seen,(k,v)=>V.has(k)&&Number.isInteger(v)),
-    optional:raw.optional===true, skipped:raw.skipped===true
+    reviews:entries(moved(raw.reviews),(k,v)=>V.has(k)&&Number.isInteger(v?.stage)&&v.stage>=0&&v.stage<=3&&Number.isInteger(v.day)),
+    seen:entries(moved(raw.seen),(k,v)=>V.has(k)&&Number.isInteger(v))
   }
 }
 const state=loadState()
@@ -132,5 +135,5 @@ function progress(){
  return `<div class="page">${back('journey')}<p class="eyebrow">Your progress</p><h1>${n} of 84 days</h1><p class="lead">${Object.keys(state.seen).length} words studied · ${state.stars.length} saved · ${drill.dueCount()} due for review</p>
  <section class="stack">${weekNames.map((title,i)=>`<div class="panel"><div class="heading"><b>${pad(i+1)} · ${title}</b><small>${countDone(i)} / 7</small></div>
  <div class="sevendays">${D.journey.slice(i*7,i*7+7).map(({title,dayNumber:d})=>`<button data-go="${dayID(d)}" title="${esc(title)}" class="${state.done.includes(d)?'done':state.steps[d]?'started':''}">${d}${state.done.includes(d)?ico('check'):''}</button>`).join('')}</div></div>`).join('')}</section>
- <p class="muted">Your progress stays with this copy of the app in this browser or Spatial profile. V19 keeps previous editions’ progress separate.</p></div>`
+ <p class="muted">Your progress stays with this copy of the app in this browser or Spatial profile. Progress from version 19.0 carries over.</p></div>`
 }

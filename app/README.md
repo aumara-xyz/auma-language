@@ -1,4 +1,4 @@
-# Auma Lingwa · V19
+# Auma Lingwa · 20.0
 
 **[Download the standalone app](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** and open the saved HTML file in your browser. No account, installer or model endpoint is needed. The course, guides and three landscapes are in the file. Keep it at the same location and use the same browser to resume. Browsers differ in how they retain local-file storage.
 
@@ -6,13 +6,13 @@
 
 Select **Day 1** on the mountain map. Read the first examples, then try a change of speaker. Try `mi no komprende` and `ripeta, plisa` with a friend. The last step of each day offers a new situation, a reply to compare with yours, and an invitation to switch roles.
 
-All 84 days are open from the start. On a wide screen, select a day to see its lesson on the right. On a narrow screen, look just below the map. Use **Jump to day** to enter a number or **All weeks** to browse. [Day 84](https://auma.one/day/84) opens directly even on a first visit. The landscape changes with each four-week stage. There is no penalty for moving back and forth. A visit never counts as finishing a lesson. On Day 82 arithmetic works independently of the optional strong-language section.
+All 84 days are open from the start. On a wide screen, select a day to see its lesson on the right. On a narrow screen, look just below the map. Use **Jump to day** to enter a number or **All weeks** to browse. [Day 84](https://auma.one/day/84) opens directly even on a first visit. The landscape changes with each four-week stage. There is no penalty for moving back and forth. A visit never counts as finishing a lesson. Day 82 is arithmetic. The swear words stay in the edition's dictionary and are not in the app.
 
 - **Practice** brings back words after one, seven and 21 days from first study. A word that needed a cue returns the next day. You can preview a short round without affecting the schedule.
 - **Phrasebook**, **Conversations** and **Stories** let you try 14 expressions, 16 scenes and eight bilingual readings. Reveal an English line when you need it.
-- **Lexicon** searches 1,086 entries in Auma or English. Bookmark a word to practice it later.
+- **Lexicon** searches 1,082 entries in Auma or English. Bookmark a word to practice it later.
 - **Ask Auma** uses local reference material. Try `we` or `tu no debe anda`. It can explain entries and known contrasts. It cannot grade free speech or act on a conversation.
-- **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [locked edition](../v19.0/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
+- **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [current edition](../v20.0/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
 - **Listen & watch** links to the [podcast](https://www.aumara.xyz/auma) and [Esperanto film by Disambi](https://www.youtube.com/watch?v=mcX1OF7fEas). The original chat remains on auma.one. These external resources need internet access.
 - **[Play](https://auma.one/juga)** works offline in the standalone file. Decode colors in [Stroop of Light](https://auma.one/juga/stroop), translate numbers in both directions in [Nume Rush](https://auma.one/juga/nume) and pair words with their meanings in [Stela Match](https://auma.one/juga/stela).
 
@@ -20,7 +20,7 @@ All 84 days are open from the start. On a wide screen, select a day to see its l
 
 Choose a level. Open **Study first** to see that level’s vocabulary. Press 1–4 for multiple choice, use arrow keys and Enter on the matching board, or tap. Escape pauses and resumes. Sound is optional and starts off. A hidden tab or inactive Spatial pane pauses your round. Resume it while the document stays open. Reloading clears unfinished rounds. Completed V19 scores and bests persist separately from lesson credit and earlier editions. Each hit earns ten lumo plus five from the third consecutive hit onward. Retrying misses is unscored.
 
-Local progress uses `auma.lingwa.v19.study`. Moving between a downloaded file, a web origin and a host installation can give you separate progress. No browser history, conversations or earlier edition records are imported. Clearing site data can erase your progress.
+Local progress uses `auma.lingwa.v19.study`, the same place as 19.0, so nothing is lost. Words that changed spelling move to the new one. Moving between a downloaded file, a web origin and a host installation can give you separate progress. No browser history, conversations or earlier edition records are imported. Clearing site data can erase your progress.
 
 ## Rebuild
 
@@ -31,7 +31,7 @@ node app/build.mjs
 node app/build.mjs --check
 ```
 
-The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the language data and readers. The [edition lock](../v19.0/LOCK.json) remains unchanged. The [reading text](content.json) is an explanatory companion. If the two differ, the edition takes precedence. For the optional DOM tests install jsdom 29 in a scratch directory.
+The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the language data and readers. The [edition lock](../v20.0/LOCK.json) remains unchanged. The [reading text](content.json) is an explanatory companion. If the two differ, the edition takes precedence. For the optional DOM tests install jsdom 29 in a scratch directory.
 
 ```sh
 deps="$(mktemp -d)"

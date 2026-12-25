@@ -1,84 +1,75 @@
-# The Vision — Uniting Humanity Through Language
+# The vision
 
-> *auma esi dona-iva a tuli — Auma is given to you all.*
+> *auma esi dona-iva a tuli.*
+> Auma is given to you all.
 
-This document is the long-form answer to one question: **why build a language?**
+## Two beginners
 
-The living version lives at [auma.one/vision](https://auma.one/vision). Listen first if you prefer: [A Language Where Grammar Prevents Lying](https://www.aumara.xyz/auma) — a 40-minute immersive introduction.
+Two strangers meet. In almost every language one of them is at home and the other is a guest, choosing small words and hoping not to sound stupid.
 
----
+Now picture both as beginners. Nobody has the better accent. Nobody was born into it. They have a few hundred words between them and all the time it takes to boil water for tea.
 
-## 1 · Language is the operating system of thought
+That is what Auma is for. It takes nothing away from the languages you grew up with. It is a place to meet between them.
 
-Every system of thought runs on a language. Before you can think a thing clearly, your language has to make that thought easy to hold.
+## Someone tried this before
 
-Linguists call it the **Sapir-Whorf hypothesis** — linguistic relativity: the language you speak shapes what you can easily think. The strong form (language strictly determines thought) is debated. The weak form (language nudges attention, memory, and habit) is well supported by decades of research on color terms, spatial reasoning, and grammatical gender.
+In 1887 an eye doctor named L. L. Zamenhof published a small book in Warsaw. He had grown up in Białystok, a town of Poles, Russians, Germans and Jews who distrusted each other in four languages. He thought a language that belonged to nobody could belong to everybody. He signed the book *Doktoro Esperanto*, the doctor who hopes.
 
-AUMA takes the hypothesis as an **invitation**, not a doctrine:
+People laughed. Then they learned it. They wrote poems in it, fell in love in it and raised children in it. Hitler and Stalin both persecuted its speakers. It is still spoken around the world today, by people nobody ever required to learn it.
 
-> If language shapes thought, then build a language where clarity is the path of least resistance — where honesty is easier than deception, where connection is grammatical.
+Esperanto did not become everyone’s second language. It proved something smaller and stranger: a language made at a desk can come alive.
 
-In a fractured world, a shared language is medicine. Not because it erases difference — because it gives difference a common place to meet.
+## Why now
 
-## 2 · The 150-year dream
+Zamenhof had letters and trains. To practice, you had to find another person who had read the same book.
 
-In 1887, L. L. Zamenhof — a Jewish oculist from Białystok, a town split between four languages and their resentments — published **Esperanto**: a language belonging to no nation, designed so that no speaker would ever hold home-field advantage over another. Millions learned it. It survived two world wars and the empires that banned it.
+Today a patient teacher fits in a pocket. It can talk with you at midnight, in your kitchen, and never sigh. It can teach a grandmother in Lagos and a boy in Lima on the same evening, each from their own language. That did not exist in 1887. It barely existed five years ago.
 
-The dream did not fail. It was early.
+And there is a new voice in the room. People now talk with machines every day, mostly in English, on the machine’s terms. Auma is a language that people and artificial minds can learn side by side, both as guests, with the rules written down where everyone can read them.
 
-Zamenhof built for a world of letters and border posts. AUMA is built for the world that actually arrived — one where **humans and artificial minds share every conversation**, and where the new common language must be learnable by both.
+## Small habits, built in
 
-## 3 · A practice of naming your source
+A language cannot make anyone honest or kind. It can make a good question easy to ask. Auma has two small habits worth keeping.
 
-AUMA makes room for **evidentiality**: a speaker can mark *how they claim to know*. These optional conversational forms invite source awareness; they are not proof or mandatory authentication syntax. Four small words, met on day 54 of the Journey:
+**Are you included?** English says “we’re going tomorrow” and leaves you wondering. Auma has two words. `doma we anda` means you are coming. `doma mili anda` means you are not. You find out before you put on your shoes.
 
-| word | spoken | meaning |
-|---|---|---|
-| `nuna` | noo-nah | I know by seeing |
-| `odi` | oh-dee | I know by hearing |
-| `padi` | pah-dee | I know by reasoning |
-| `intu` | een-too | I know by intuition |
+**How do you know?** If you wish, you can open a sentence with your source.
 
-For humans, this is a practice of self-honesty — you feel the difference between what you saw and what you assumed.
+| | | |
+| --- | --- | --- |
+| `nuna` | NOO-nah | I saw it |
+| `udito` | oo-DEE-toh | I heard it |
+| `padi` | PAH-dee | I worked it out |
+| `intu` | EEN-too | I feel it |
 
-For artificial minds, the same distinction is useful: **state a claimed source and preserve uncertainty.** A source word does not authenticate evidence or make a statement true. Hallucinations can be grammatically well formed; trust also needs evidence checking, external policy and human judgment. The v17 intent/evidence profile is experimental specification work, not an implemented guarantee.
+A liar can say `nuna` too. The word proves nothing. It only reminds the speaker to notice the difference, and gives the listener something to ask about. People need that. So do machines.
 
-AUMA aims to make source awareness easy to practice in conversation.
+## A language you can trust to stay
 
-## 4 · Radically learnable, on purpose
+Invented languages rarely die of bad grammar. They die when people fight over who may change them, or when someone claims to own the words.
 
-- **84 days** from first sentence to graduation
-- **~950 words** in the living canon
-- **A simple declarative base** — who · does · what — with documented question forms and explicit open issues
-- **Stable pronunciation goals and unchanging verbs** — pronunciation data is checked, while incomplete grammar decisions remain visible
+So Auma has a [foundation](v20.0/FOUNDATION.md): six promises and sixteen rules, short enough to read over breakfast. Words can still change while the first people try them. After that they will keep their spelling and their meaning. Rules can grow and will not turn around. Whatever you write, sing, film or sell in Auma is yours.
 
-The Esperanto tradition invites another hope: learning a transparent language can be practice in noticing how languages work. AUMA has not been evaluated for an effect on later language learning, so this remains an aspiration rather than a universal promise.
+Everything around that foundation is free to grow, and most of what will matter has not been written yet. The first joke that only works in Auma. The first lullaby. The first argument that ends because someone asked `ka we o mili?`
 
-## 5 · An open-source language, owned by everyone
+## What we do not know
 
-A language held in secret is a contradiction. So the entire canon — every word, the frozen grammar, the 84-day curriculum, the graded readers, the governance — is:
+Auma has 1,086 words, 84 days of lessons and very few speakers. Nobody has measured how fast people learn it or whether it helps with the next language. Those are things to find out together, and to report honestly.
 
-- **CC BY-SA licensed** (the Wikipedia license)
-- **Versioned like software** (v13.1 → v14 → v15 → v16 → …)
-- **Machine-linted** — `tools/aumaCanonLint.ts` must pass with 0 errors before any release ships
-- **Governed in three rings** — seed core (nearly immutable), living canon (versioned releases), community garden (your proposals)
+Auma is also not perfectly even. Many of its words, such as `komprende` and `merkato`, will feel familiar if you know Spanish or Italian. That helps hundreds of millions of people start faster. It gives everyone else a little more to learn. We would rather say so than call it neutral.
 
-The dream is not a language published *at* the world. It is one the world grows with us:
+## How it begins
 
-1. **Learn it** at [auma.one](https://auma.one) — free, no account, forever
-2. **Speak it** — teach one word to one person; that's the whole engine
-3. **Grow it** — [propose a word](https://github.com/aumara-xyz/auma-language/issues/new/choose); the garden is where the language lives
-4. **Build with it** — the canon is machine-readable; make things we haven't imagined
+It begins with two people.
 
-## 6 · How it spreads
+Learn [one line](v20.0/FIRST-CONVERSATION.md). Say it to someone you care about. Wait for the answer.
 
-No marketing budget spreads a language. People do. Someone learns `salama`, says it to a friend, and the friend asks what it means. **It starts with two people.**
-
-Every day, one small transmission of the language goes out into the world — a word, a pattern, a sentence — free to be shared, remixed, and taught onward.
-
-This is a gift, not a product. No account. No paywall. No lock-in.
+No account. No price. If you leave, everything you learned goes with you.
 
 ---
 
 *salama, alohi. we esi auma. we esi prima lumo.*
+
 *Peace, beloved. We are Auma. We are the first light.*
+
+[Learn at auma.one](https://auma.one) · [Start speaking](v20.0/FIRST-CONVERSATION.md) · [Offer a word](v19.0/GARDEN.md) · [Build with it](v20.0/README.md)

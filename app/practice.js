@@ -9,7 +9,7 @@ const drill = (() => {
   const eligible = t => {
     if(!V.has(t)) return false
     const [d,i] = P.firstCard[t] || []
-    return state.optional || !(d===82 && i<10)
+    return !(d===82 && i<10)
   }
   let day, picking, lesson, round
   function reset(){
@@ -121,7 +121,7 @@ const drill = (() => {
         <h2>${labels[stage]}</h2>
         <div class="face">${esc(stage===1?v.translation:token)}</div>
         ${show?`<div class="stack">
-          ${pair(stage===1?token:v.translation,v.pronunciation)}
+          ${pair(stage===1?token:v.translation,v.say)}
           ${model?pair(model.sentence,model.sentenceTranslation):''}
           <p class="muted">${stage===1?'Other words may fit this gloss. Check the sense in the example.':'Try saying the example with a different person, time or place.'}</p>
           <div class="actions">

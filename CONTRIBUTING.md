@@ -1,8 +1,8 @@
 # Contributing to AUMA Language
 
-**Start with the [v19 dictionary](v19.0/DICTIONARY.md) and [grammar](v19.0/GRAMMAR.md).** Show us the sentence you wanted to say, what another person understood and what you tried next. A small misunderstanding between speakers can tell us more than a long list of synonyms.
+**Start with [the Foundation](v20.0/FOUNDATION.md) and the [dictionary](v20.0/DICTIONARY.md).** Show us the sentence you wanted to say, what another person understood and what you tried next. A small misunderstanding between speakers can tell us more than a long list of synonyms.
 
-The active definition lives in the [v19 canon JSON](v19.0/auma-canon-v19.json), identified by [CURRENT.json](CURRENT.json). Check it before relying on an older lesson, a model response or a remembered expression. The [v18 proposal records](v18.0/README.md) remain historical. Their 138 proposed entries were adopted in v19.
+The active definition lives in the [20.0 canon JSON](v20.0/auma-canon-v20.0.json), identified by [CURRENT.json](CURRENT.json). Check it before relying on an older lesson, a model response or a remembered expression. The [v18 proposal records](v18.0/README.md) remain historical. Their 138 proposed entries were adopted in v19.
 
 ## Choose the right path
 
@@ -10,16 +10,16 @@ The active definition lives in the [v19 canon JSON](v19.0/auma-canon-v19.json), 
 | --- | --- |
 | The lesson, teacher or dictionary display disagrees with the active canon. | [Report canon drift](https://github.com/aumara-xyz/auma-language/issues/new?template=canon-drift.yml) under `bug: canon drift`. Include the incorrect form, correct entry, version and location. |
 | You need a phrase, a new meaning or a new word. | Start in the [Community Garden](v19.0/GARDEN.md). Use the [new word form](https://github.com/aumara-xyz/auma-language/issues/new?template=propose-new-word.yml) for a new root. |
-| An existing form causes repeated misunderstandings or harm. | [Propose a deprecation](https://github.com/aumara-xyz/auma-language/issues/new?template=propose-deprecation.yml) under `proposal: deprecation`. Name the precise form or sense, a possible replacement and how speakers, lessons and tools should migrate. |
+| An existing form causes repeated misunderstandings or harm. | [Propose a deprecation](https://github.com/aumara-xyz/auma-language/issues/new?template=propose-deprecation.yml) under `proposal: deprecation`. Accepted spellings no longer change. Name the form, the harm and a second word that could stand beside it. |
 | You want to change who decides or how a decision is appealed. | Open a [governance discussion](https://github.com/aumara-xyz/auma-language/issues) using the `governance` label. Describe the current rule, proposed change and affected people. |
 
 Use short, fictional examples when reporting a problem. Keep private messages, recordings, identities and personal details out of public issues.
 
 ## Try an existing expression first
 
-Suppose a learner wants to say “headache.” Test `dolo en kapo` with a partner. If that works across the situations you care about, a phrase may be enough. If it repeatedly fails, explain exactly what meaning was lost. That gives the next proposal a test.
+Suppose a learner wants to say “headache.” Test `dolo en kabesa` with a partner. If that works across the situations you care about, a phrase may be enough. If it repeatedly fails, explain exactly what meaning was lost. That gives the next proposal a test.
 
-For a new word, open one issue per proposed form and include the following.
+For a new word, first run `python3 v20.0/src/new_word.py yourword`. It compares the word with the whole dictionary, as heard by speakers of eight languages. Then open one issue per proposed form and include the following.
 
 - Lowercase spelling, intended meaning, part of speech, pronunciation and the source of the idea.
 - A natural example with an English gloss, plus the closest existing expression and why it falls short.
@@ -49,9 +49,9 @@ Run the checks from the repository root using Python 3.9 or later and Bun.
 
 ```sh
 bun tools/aumaCanonLint.ts
-sh v19.0/verify.sh
+sh v20.0/verify.sh
 ```
 
-The default lint targets v19. Every release must have zero lint errors. Review warnings and retain evidence of unresolved issues. The verifier also exercises historical checks. Passing tests cannot establish semantic completeness, community adoption, cultural acceptance or listening performance.
+The default lint targets 20.0. Every release must have zero lint errors. Review warnings and retain evidence of unresolved issues. The verifier also exercises historical checks. Passing tests cannot establish semantic completeness, community adoption, cultural acceptance or listening performance.
 
-The old `docs/` pages, `tools/renderDocs.ts` and `tools/releaseCheck.py` belong to the v17 reproducibility checks. Generate v19 material through its own [versioned tools](v19.0/src/) as described in [MIGRATION.md](v19.0/MIGRATION.md). Teaching app updates, deployment and model training each have a separate lifecycle.
+The old `docs/` pages, `tools/renderDocs.ts` and `tools/releaseCheck.py` belong to the v17 reproducibility checks. Generate 20.0 material with its own [versioned tools](v20.0/src/). Never edit v19.0. Teaching app updates, deployment and model training each have a separate lifecycle.

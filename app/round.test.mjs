@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 
 const read=name=>readFileSync(new URL(name,import.meta.url),'utf8')
-const {vocab}=JSON.parse(read('../v19.0/auma-canon-v19.json'))
+const {vocab}=JSON.parse(read('../v20.0/auma-canon-v20.0.json'))
 const {makeDeck,gameStats,newRound,playRound,recordRound}=Function(
   '"use strict";\n'+read('deck.js')+'\n'+read('round.js')+
   '\nreturn {makeDeck,gameStats,newRound,playRound,recordRound}'
