@@ -27,6 +27,8 @@ The guard holds these spellings so that they can’t change by accident. **That 
 
 What is a promise is the idea behind each line: three strengths on every feeling, a piece for the quality of a thing, twelve words that count. After learners start, spellings stay too.
 
+**Four ideas from the reviews that could join the heart,** if Peter says so: an AI never says nuna (Gemini), the strict form refuses and never guesses (Gemini), a person may always say “I don’t want to say”, and an AI says plainly what it did.
+
 ## The guard
 
 `python3 v21-draft/src/heart.py` says GREEN or RED.

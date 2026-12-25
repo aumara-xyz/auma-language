@@ -29,6 +29,12 @@ Sign languages are full languages and belong to Deaf communities. These are gest
 
 `fabulo` has a sign ready, but the word waits for Peter.
 
+**Proposed after Gemini’s review, and not drawn yet.** Checked against sources, not by any person:
+
+- **6 to 10:** fingers level and held together, never tilted up. Two raised fingers with the back of the hand out are an insult in Britain, Ireland and Australia. Japanese, Taiwan and Korean sign languages also count 6 to 9 sideways, and add the thumb for 6 to 8.
+- **0:** a round, hollow O, held still. Bunched fingertips that move mean “wait” in much of the Arab world and “what do you want?” in Italy. Never just thumb and first finger: that ring is an insult in Brazil and Turkey.
+- **ori-:** an open hand that sweeps back over the shoulder, and no thumb. I found no source that calls a thumb pointing back rude, but a raised one is, in Iran, Iraq and parts of West Africa.
+
 **Missing:** past and future, a million, `de`, `ta`, `tuli`, `weto`, greetings and most words.
 ''')
 print(len(rows), 'signs')

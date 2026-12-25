@@ -38,7 +38,8 @@ def build(base, front='', strength='', builder=''):
     word = base
     for piece in (strength, builder):
         word = glue(word, piece) if piece else word
-    return front+word
+    # ma + akurata: a hyphen, and a small gap in speech, or the two vowels run together.
+    return front+('-' if front and front[-1] == word[0] else '')+word
 
 
 def forms(base):

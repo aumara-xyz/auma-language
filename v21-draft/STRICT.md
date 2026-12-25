@@ -1,5 +1,7 @@
 # Strict Auma: one way to take it apart
 
+> **A page for machines and records, not a step for learners.** Nobody has to learn this to speak Auma.
+
 Everyday Auma stays loose. **Strict Auma is for what must not be misread:** a record, a promise, a machine’s memory. It is the same words and the same order, written with two habits.
 
 ## Habit 1. A hyphen between the pieces
@@ -10,7 +12,7 @@ Everyday Auma stays loose. **Strict Auma is for what must not be misread:** a re
 
 Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and dates work as they do today.
 
-**Why it is needed.** Of today’s 1,086 words, **211 look as if they carry a piece**, because they happen to begin or end with the same letters. In **39 of them** what is left over is a real word or piece, so a reader could truly be fooled:
+**Why it is needed.** Of the 1,093 words here, **212 look as if they carry a piece**, because they happen to begin or end with the same letters. In **39 of them** what is left over is a real word or piece, so a reader could truly be fooled:
 
 | Word | Is | Could be read as |
 | --- | --- | --- |
@@ -22,9 +24,9 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | `resta` | restaurant | re- + sta |
 | `matina` | morning | ma- + ta, te or tu + -ina |
 
-`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 211 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
+`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 212 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
 
-**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 805 words that can take one gives 54 forms that sound like another word, such as `sorina` (sorry for good, or the quality of sora). With -sa in place of -ina it is 33.
+**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 809 words that can take one gives 54 forms that sound like another word, such as `sorina` (sorry for good, or the quality of sora). With -sa in place of -ina it is 33.
 
 ## Habit 2. One claim to a sentence, every place filled in order
 
@@ -40,13 +42,21 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | **di mi e sina** is “of me”, and then “and a child” | For a friend of us both, say `ami di mi e ami di sina` |
 | **Words like mi, tu, hodi, yesta and kosa stand alone** in their place | `mi pasa beni en yesta.` |
 | **Questions:** sapa, kosa and kwanto stay where the answer would go. kemo, keno, ketu and komo go in front, where ka goes | `tu sta koka kosa?` `kemo tu fura beni?` |
+| **How many stands outside no** | `tota proba sta no esi bona` none of them is good. `kelka proba sta no esi bona` some are, some aren’t. That is also how you say “not all” |
+| **no with e is neither. no with o is refused** | `mi sta no teni teo e kopi` |
+| **A joined list means each one.** A number in another place is refused | “Two loaves to Nami and Ravi”: two, or four? Say it in two sentences. `we pasa kompra du pano` is two in all: we acts as one group |
+| **One how-many word to a claim,** and no never beside nobody or nothing | “All friends saw some photos”: the same photos? Two sentences |
+| **One number to a thing** | `des seti pesa` is refused. 17 is `des-seti` |
+| **A clock time is the hour, then the minute** | `en horono-seti minuta-tri-des`, 7:30. Hour 40 is refused. If it leaves the conversation, add the date and the place |
+| **Only a describing word can describe** ([describe.txt](src/describe.txt)) | `supero bona ami` and `ami libro` are refused |
+| **padi-ra names what can show it** | `padi-ra de dosio Proba-Log`. Without that, say padi |
 | **e or o, not both in one place** | “tea and rice or soup” has two readings |
 | **en, a, kon and the others belong to the action** | “I saw the man with the telescope” can’t happen. With an action in -iva, `par` names who did it |
 | **One source at a time:** one name, one tool, or `persona` alone. No two names joined, no crowd, no tu | `udito-ra de Lumi e Tavo` is refused |
 | **A name has a capital, keeps to one alphabet and is never a start.** If it is also a word, `persona` goes in front | Nami with one Russian letter in it is somebody else. `de persona Vera` |
 | **korigo is followed by the exact claim it takes back** | `korigo, nuna, ponta te rompi.` Alone it could mean any of forty |
 | **`sen-tempo`** in the place for time: nobody said when. **`no pali,`** as a start: I’m not saying how I know | Nobody has to make something up to be strict |
-| **No ke.** Two claims are two sentences | Each gets its own start |
+| **Two claims are two sentences,** and a link can join them: porke, enton, ke, si | See below |
 | **Only a name has a capital** | It is never mistaken for a word |
 | **No no- on ama, konfida, respeta, spera, ami. No -ina on a word in -i** | The same limits as in the [machine](MACHINE.md) |
 | **`ama-la`, not `amala`** | Version 20 has amala, amara, amana and sanatano with other meanings. With the hyphen it is always the new one |
@@ -59,6 +69,22 @@ A sentence that breaks a rule is **refused, with the reason.** It is never guess
 
     python3 v21-draft/src/strict.py "udito de Ravi, de Nami, iti ponta te rompi."
 
+## Linking two claims
+
+A link stands at the very front of a sentence: `porke` because, `enton` so, `ke` what was said or known, `si` if.
+
+1. **A sentence with no link starts clean.** Whatever came before is closed.
+2. **porke, enton and ke join the sentence just before,** and nothing else.
+3. **After ke you are inside what was said or known. After si you are inside what is only supposed.** You stay inside until a sentence with no link. Nothing inside is claimed by the speaker. **So in a record you can’t put ke after your own “I know” or “I say”.** That would hide your claim. Say it by itself, with its start.
+4. **Every si is closed by an enton.** Several si in a row all have to hold.
+
+        mi sta spera. ke tu fura beni.                       I hope that you will come.
+        si pluva fura beni. enton mi fura no beni.           If it rains, I won’t come.
+        Nami pasa pali. ke ponta pasa rompi. porke pluva pasa beni.      The “because” is Nami’s.
+        pluva pasa beni. enton Nami pasa pali. ke ponta pasa rompi.      Now it is mine.
+
+Claude found this in the review. I wrote the rules out twice in two different ways and compared them on every pattern of up to seven sentences, 97,655 of them. 11,208 are allowed and each has one reading. The rest are refused. **Not tested: whether people can follow it out loud.**
+
 ## A record: many sentences, many speakers
 
 A single sentence can’t show who is talking. A record can. Each line says what the speaker is, a person, an ai or a tool.
@@ -68,8 +94,8 @@ A single sentence can’t show who is talking. A record can. Each line says what
     ai Oriel: udito de foliano, du « ponta te rompi. tu sta debe senda moneta. »
 
 - **Every claim has a start,** so a line that is cut out still shows how it is known. Only what the speaker did or feels needs none.
-- **An ai or a tool can’t say nuna,** and can’t say it saw, heard or felt something without naming the tool.
-- **What an ai did, it says itself.** If the next sentence doesn’t show it, the record says “nothing yet”.
+- **An ai or a tool can’t say nuna,** and can’t say it was somewhere, or saw, heard or felt something, without naming a tool that can.
+- **What an ai did, it says itself.** The record puts beside it what a tool says next about the same thing, or “nothing yet”. **It can’t check that the one shows the other.** A person has to look.
 - **A quote opens with « and closes with »,** and says first how many sentences it holds. The words inside belong to the page, orders included. If somebody cuts a sentence out, or a page tries to close the quote and speak as the reader, the count is wrong and the record is refused.
 - **korigo** must match a claim the same speaker made.
 
@@ -80,14 +106,13 @@ A single sentence can’t show who is talking. A record can. Each line says what
 ## What was tested
 
 - Every word that can take pieces, with every mix of pieces, about 75,000 forms. Each came apart into exactly what went in, and no two were written alike.
-- 20,000 random sentences. Each was taken apart and put back together, and came out the same, letter for letter. A fresh tester threw 1.5 million more at an earlier version: no two sentences ever came out with the same parts.
+- 20,000 random sentences that keep the rules. The generator makes them blindly, and strict refused more of them than it took. Each was taken apart and put back together, and came out the same, letter for letter. The rules about meaning have tests of their own, one for each example in the reviews. A fresh tester threw 1.5 million more at an earlier version: no two sentences ever came out with the same parts.
 
 ## What it can’t do
 
 - **It fixes how a sentence comes apart, not what a word means.** `pasa` still means past and nothing here says how long ago.
-- It can’t say everything in one sentence. “If”, “because” and “I know that” become two sentences, and the link between them is lost for now. **That is its biggest gap as a memory form.**
-- **It can’t see an action word in the wrong place.** `mi sta voli tabera pano`, I want to eat bread, is read as wanting a thing called tabera. The dictionary doesn’t say which words are actions. **Marking that for all 1,086 words is the next job** before a machine can lean on this.
-- **How something is done has no place yet.** `mi pasa anda rapida` is read as walking a thing called quick.
+- **It knows which words describe, and not yet which are actions.** `mi sta voli tabera pano` is refused now, but `mi sta voli tabera` is still read as wanting a thing called tabera. I marked about 130 describing words by hand, so check the list.
+- **How something is done has no place yet.** `mi pasa anda rapida` is refused.
 - No commands, no “more than”, no numbers with a decimal point, no `uno-uno`.
 - `ta` can point at two people. Strict Auma does not say which. Use the name.
 - It is written first. The gap for a hyphen is easy to swallow out loud.

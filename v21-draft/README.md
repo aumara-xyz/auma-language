@@ -14,18 +14,19 @@ Auma was built so that you learn a small piece once and use it everywhere. Betwe
 
 ## The layers
 
-Each layer is complete by itself. Stop after any of them and you can already speak. The next one adds depth and changes nothing below it.
+You can stop after any layer and already speak. The next one adds depth and changes nothing below it.
 
 | | Layer | What is in it | What you can newly say |
 | --- | --- | --- | --- |
 | 1 | **Speak** | who, does, what. mi, tu, ta, we, mili. ka asks, no denies | mi ama tu. ka tu beni? |
 | 2 | **Feel** | -la light, -ra deep, -na lasting | mi amara tu. mi esi hapila. |
 | 3 | **Count** | twelve words, zero to 999. Days and months come free | des-seti. dina-tri. mensa-des-du. |
-| 4 | **Say how you know** | nuna, udito, padi, intu, and de for who told you. Later the same three strengths | udito de Nami, ponta te rompi. nuna? de sapa? |
+| 4 | **Say how you know** | `pasa` for what is past, nuna, udito, padi, intu, and de for who told you. Later the same three strengths | udito de Nami, ponta te rompi. nuna? de sapa? |
 | 5 | **Build** | -ari, -ina, -tano, ma-, re-, no-, ori- | malerari, lerotano, nosana, orisana |
 | 6 | **Point and connect** | time words, ke, si, porke, and the grid if Peter takes it | mi sabe ke tu fura beni |
 | 7 | **Hand it on** | passing on a claim without making it bigger, taking one back | udito de Ravi, de Nami. korigo. |
-| 8 | **Say it strictly** | the same words, with hyphens and every place filled | mi sta esi no-hapi-la. |
+
+**For machines, not for learners:** [STRICT](STRICT.md), the same words with every place filled, for records that must not be misread.
 
 **Beside the voice:** [HANDS](HANDS.md), a sign for each piece, 37 in all. *Not a sign language. Deaf signers need to check it before anyone teaches it.* And the flip, a game, in [IDEAS](IDEAS.md).
 
@@ -46,6 +47,7 @@ A first week reaches layer 5 and the first words of layer 6. See [WEEK-ONE](WEEK
 - [MISSING](MISSING.md): everything else from January, for Peter to keep or let go
 - [DUEL](DUEL.md): 70 words that changed meaning since January, each with a pick
 - [REVIEWS](REVIEWS.md): what four other AIs found on 25 December 2026, and what was done with each finding
+- [OFFER](OFFER.md): one change that waits for Peter, ready and not switched on
 - [HOLES](HOLES.md): twelve ideas that had no word, and what to say for ten of them
 - [HISTORY](HISTORY.md) and [ESPERANTO](ESPERANTO.md): the evidence
 - [truth/](truth/TRUTH.md) and [hands/](hands/HANDS.md): the two full studies, with their sources, tests and pictures

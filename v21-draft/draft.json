@@ -307,7 +307,7 @@
   },
   "tri": {
    "softer": "tolu",
-   "how": "Polynesian"
+   "how": "Tongan and Samoan"
   },
   "kuatro": {
    "softer": "kuato",
@@ -375,7 +375,7 @@
   },
   "respeta": {
    "softer": "hesima",
-   "how": "Swahili"
+   "how": "from Swahili heshima"
   },
   "promeso": {
    "softer": "janji",
@@ -403,7 +403,7 @@
   },
   "adreso": {
    "softer": "alamati",
-   "how": "Indonesian and Hindi"
+   "how": "Indonesian"
   },
   "pos": {
    "softer": "poso",
@@ -427,11 +427,11 @@
   },
   "emerjensa": {
    "softer": "darura",
-   "how": "Swahili"
+   "how": "from Swahili dharura"
   },
   "derma": {
    "softer": "kulita",
-   "how": "Indonesian"
+   "how": "from Indonesian kulit"
   },
   "bisiklo": {
    "softer": "sepeda",
@@ -475,11 +475,11 @@
   },
   "fruta": {
    "softer": "matunda",
-   "how": "Swahili"
+   "how": "Swahili, fruits"
   },
   "karni": {
    "softer": "niama",
-   "how": "Swahili"
+   "how": "from Swahili nyama"
   },
   "febro": {
    "softer": "demama",
@@ -487,7 +487,7 @@
   },
   "bruluro": {
    "softer": "unguza",
-   "how": "Swahili"
+   "how": "Swahili to burn, not a wound"
   },
   "tablo": {
    "softer": "meja",
@@ -507,7 +507,7 @@
   },
   "blanka": {
    "softer": "keoke",
-   "how": "Hawaiian"
+   "how": "cut short from Hawaiian keʻokeʻo"
   },
   "purpura": {
    "softer": "ungu",
@@ -527,7 +527,7 @@
   },
   "nursa": {
    "softer": "muguzi",
-   "how": "Swahili"
+   "how": "from Swahili muuguzi"
   },
   "enferma": {
    "softer": "nosana",
@@ -541,7 +541,7 @@
  "softToday": {
   "ordenato": {
    "softer": "tarakili",
-   "how": "Swahili"
+   "how": "cut short from Swahili tarakilishi"
   },
   "autsi": {
    "softer": "aduhi",
@@ -549,7 +549,7 @@
   },
   "naska": {
    "softer": "lahiri",
-   "how": "Indonesian"
+   "how": "from Indonesian lahir"
   },
   "kortea": {
    "softer": "potongo",
@@ -561,7 +561,7 @@
   },
   "hipnoso": {
    "softer": "somoni",
-   "how": "sleep, many languages"
+   "how": "from Latin somnus, sleep"
   }
  }
 }

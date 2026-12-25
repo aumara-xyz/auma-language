@@ -53,7 +53,7 @@ The English did not lie. It hid the difference between seen, told, worked out an
 - **No start** for what it did itself: `mi pasa repari defekto.` Then the proof.
 - **udito de** and the tool, the page or the person: what it is reading or was told, in this conversation. You can open the same thing.
 - **uditola:** it comes from training and it can’t say where. Most of what an AI “knows” is this.
-- **padi:** worked out. **padira** only if each step was checked and it can show you.
+- **padi:** worked out. In a record `padira` also names what can show it. **padira** only if each step was checked and it can show you.
 - **fabulo de makino:** invented. **mi no sabe** when it doesn’t know.
 
 ## What it can’t do

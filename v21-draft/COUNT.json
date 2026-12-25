@@ -5,7 +5,7 @@
   "madeWithPieces": 78,
   "twins": 52,
   "joinedFromTwoWords": 17,
-  "leftToLearn": 905,
+  "leftToLearn": 909,
   "grammarEndings": 3
  },
  "pieces": {
@@ -513,7 +513,7 @@
     "ma",
     "akurata"
    ],
-   "now": "maakurata",
+   "now": "ma-akurata",
    "meaning": "correction / corrected form"
   },
   "konfirma": {
@@ -1200,11 +1200,13 @@
   "aborti",
   "abraso",
   "ademas",
+  "adilu",
   "adio",
   "adita",
   "adreso",
   "agordo",
   "aida",
+  "ajabu",
   "akorda",
   "aksepta",
   "aksidento",
@@ -1448,6 +1450,7 @@
   "hambre",
   "han",
   "hana",
+  "hanini",
   "hapi",
   "he",
   "heksa",
@@ -1543,6 +1546,7 @@
   "kolego",
   "kolori",
   "koma",
+  "komika",
   "komo",
   "kompato",
   "kompra",

@@ -1,6 +1,6 @@
 # Back to one consonant, one vowel
 
-**January’s rule:** (C)V(N). At most one consonant, then a vowel. A beat may close only with n, m or ng. Peter remembered right: the rule was that two consonants never stand together. The rule vanished in the same rebuild as the endings.
+**January’s rule:** (C)V(N). At most one consonant, then a vowel. A beat may close only with n, m or ng. Peter remembered it as “two consonants never stand together”, and that is nearly it. **One exception is in the rule itself:** n or m may close a beat, and the next beat may open with a consonant. So `sen-ti` and `tem-pe-lo` fit, and `tri-sa`, `for-ta` and `ak-wa` don’t. Only Auma’s 23 letters count, so nothing with c, q or x fits. The rule vanished in the same rebuild as the endings.
 
 **It was never fully kept.** Counting every word, hyphens included:
 
@@ -22,6 +22,8 @@ Two ways to soften, and I used both:
 1. **Stretch it.** Slip in a vowel: `plisa` → `pilisa`, `trisa` → `tirisa`. You still recognize it.
 2. **Take a word that was soft to begin with.** Indonesian, Swahili and Hawaiian already sound like this. January named two of them as roots of Auma. This brings back the soft sound **and** the sources outside Europe in one move.
 
+**What Gemini’s review found in this list,** each checked at a source: `mahali` is the everyday Swahili word for place, `tamani` is Swahili for longing, and `makasi` is scissors in Swahili. None is rude, and none is a good first impression. `unguza` means to burn and not a burn. **I would swap those four.** Several words are cut or respelled to fit the sound, and the table now says so instead of calling them the real word.
+
 **The price is real:** Spanish, Italian and French speakers lose words they know on sight. And 60 changes are a lot, one day after 40. If it happens, do it once, before anyone starts learning.
 
 **I recommend** it for the core only, together with version 21, after native speakers of Indonesian and Swahili have looked at the list. The other 370 hard words can wait. `tazga` stays as the one word allowed to break it. That is what makes it a swear word.
@@ -35,7 +37,7 @@ The three feelings here need Peter’s own ear, because they are his: `trisa`, `
 | --- | --- | --- |
 | plisa | **pilisa** | stretched |
 | komprende | **pahami** | Indonesian |
-| tri | **tolu** | Polynesian |
+| tri | **tolu** | Tongan and Samoan |
 | kuatro | **kuato** | one letter out |
 | heksa | **hekesa** | stretched |
 | des | **deso** | stretched |
@@ -52,21 +54,21 @@ The three feelings here need Peter’s own ear, because they are his: `trisa`, `
 | pasporto | **pasepo** | softened |
 | taksi | **takisi** | stretched |
 | parla | **bisara** | Indonesian |
-| respeta | **hesima** | Swahili |
+| respeta | **hesima** | from Swahili heshima |
 | promeso | **janji** | Indonesian |
 | espaso | **ruanga** | Indonesian |
 | merkato | **bazara** | Persian, and many languages |
 | parko | **tamani** | Indonesian |
 | urbano | **kotana** | Indonesian |
 | templo | **tempelo** | stretched |
-| adreso | **alamati** | Indonesian and Hindi |
+| adreso | **alamati** | Indonesian |
 | pos | **poso** | stretched |
 | yesta | **yeseta** | stretched |
 | sempre | **selalu** | Indonesian |
 | treno | **kereta** | Indonesian |
 | skrivi | **tulisi** | Indonesian |
-| emerjensa | **darura** | Swahili |
-| derma | **kulita** | Indonesian |
+| emerjensa | **darura** | from Swahili dharura |
+| derma | **kulita** | from Indonesian kulit |
 | bisiklo | **sepeda** | Indonesian |
 | porke | **kerana** | Malay |
 | objeto | **barangi** | Indonesian |
@@ -77,20 +79,20 @@ The three feelings here need Peter’s own ear, because they are his: `trisa`, `
 | gravida | **hamila** | Indonesian and Arabic |
 | korpo | **badana** | Indonesian and Arabic |
 | lakto | **maziwa** | Swahili |
-| fruta | **matunda** | Swahili |
-| karni | **niama** | Swahili |
+| fruta | **matunda** | Swahili, fruits |
+| karni | **niama** | from Swahili nyama |
 | febro | **demama** | Indonesian |
-| bruluro | **unguza** | Swahili |
+| bruluro | **unguza** | Swahili to burn, not a wound |
 | tablo | **meja** | Indonesian |
 | alkolo | **alakola** | stretched |
 | blu | **biru** | Indonesian |
 | verda | **hijao** | Indonesian |
-| blanka | **keoke** | Hawaiian |
+| blanka | **keoke** | cut short from Hawaiian keʻokeʻo |
 | purpura | **ungu** | Indonesian |
 | doktoro | **masanari** | ma + sana + ari |
 | hospitalo | **sanatano** | sana + tano |
 | vulnera | **lukai** | Indonesian |
-| nursa | **muguzi** | Swahili |
+| nursa | **muguzi** | from Swahili muuguzi |
 | enferma | **nosana** | no + sana |
 | farmasia | **medikatano** | medika + tano |
 
@@ -98,9 +100,9 @@ The three feelings here need Peter’s own ear, because they are his: `trisa`, `
 
 | Now | Softer | From |
 | --- | --- | --- |
-| ordenato | **tarakili** | Swahili |
+| ordenato | **tarakili** | cut short from Swahili tarakilishi |
 | autsi | **aduhi** | Indonesian |
-| naska | **lahiri** | Indonesian |
+| naska | **lahiri** | from Indonesian lahir |
 | kortea | **potongo** | Indonesian |
 | presioso | **mahali** | Indonesian |
-| hipnoso | **somoni** | sleep, many languages |
+| hipnoso | **somoni** | from Latin somnus, sleep |

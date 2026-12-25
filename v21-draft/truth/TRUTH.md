@@ -165,7 +165,7 @@ Two rounds by an AI told to act as liar, troll, propagandist and lazy teenager: 
 
 ## Results
 
-- **The stairs, run.** A script tried every chain of up to six people. When everyone is honest, nuna never spreads, no claim climbs, fabulo never falls off, and asking `de sapa?` always leads back to the first person, as long as every name was kept. If each person keeps the name 8 times in 10, the trail survives five people only 1 time in 3.
+- **The stairs, run.** A script tried every chain of up to six people: honest ones, lazy ones, liars, and forgers who name a witness who does not exist. A forger’s trail stops at a name nobody can find. The words can’t prevent that, they only show where to ask. When everyone is honest, nuna never spreads, no claim climbs, fabulo never falls off, and asking `de sapa?` always leads back to the first person, as long as every name was kept. If each person keeps the name 8 times in 10, the trail survives five people only 1 time in 3.
 - **Blind readers, run.** Two fresh AI readers got one page and 28 cases. My answers were written down first, so I could not change them to fit. Both matched 27. Both missed the same one, the protected source, because my rule was wrong. A third read the repaired page and matched 39 of 40. In the other one it refused to post at all, which was the kinder answer. After the last repairs a fourth reader matched 12 of 12 new cases, and its complaints were fixed in the text. Nobody has read those last word changes.
 - The one told to act as a lazy 14-year-old would use `nuna`, `nuna?`, `fabulo`, `korigo` and `udito de Kim`, and would skip most endings.
 - These readers are AI. They follow written rules far better than people do. Expect worse from people.

@@ -26,7 +26,7 @@ First in the sentence, then a pause. One start covers one sentence. On your own 
 
 **To keep it back:** `no pali,` I’m not saying how I know.
 
-**To take something back:** `korigo.` I was wrong. Then say what was wrong. In a record it has to be the exact claim: `korigo, nuna, ponta te rompi.` The good answer is `gratao`. Today it is taught on day 84. It should be in the second week.
+**To take something back:** `korigo.` I was wrong. Then say what was wrong. In a record it has to be the exact claim: `korigo, nuna, ponta te rompi.` The good answer is `gratao`. Version 20 taught it on day 84. The [first week](WEEK-ONE.md) has it on day 4.
 
 ## Passing it on
 

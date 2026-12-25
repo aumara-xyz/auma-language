@@ -19,6 +19,44 @@ Every finding was checked against the code or a source before anything changed. 
 | Claude | A web page’s second sentence sounded like the AI’s own order | A quote opens, closes, and says how many sentences it holds |
 | Grok | Cut out one line and the label was gone | In a record every claim has a start |
 | Claude | Strict Auma made you claim a time nobody gave | `sen-tempo`, without time. `no pali,` does the same for how you know. Both use words that were there |
+| Claude | “All tests not good” had two meanings | How many stands outside no. `tota … no` is none, `no … e` is neither, and “not all” is said with `kelka` |
+| Dot, Claude | Two loaves to Nami and Ravi: two, or four? | A number beside a list is refused. Say one sentence for each |
+| Dot | Strict took hour 40, and 7:30 had no safe form | `horono-seti minuta-tri-des`, hour 0 to 23, minute 0 to 59 |
+| Claude, Gemini | `des seti pesa`, `ami libro`, `supero bona ami` were accepted with a wrong meaning | One number to a thing. Only a describing word can describe, and it comes after the thing. I marked those words by hand |
+| Claude | Two claims could not be linked | porke, enton, ke and si, with four rules. I wrote the rules out twice and compared them on 97,655 patterns. He counted 2,801 with slightly different rules |
+| Grok | `padira` gave a liar the best grade for free | In the strict form it has to name what can show it |
+| Grok | No test played a forger or a crowd, and the truth check was not part of the run | Both are in. The run fails if the truth check fails |
+| Grok, Gemini, Claude, Dot | **Four imagined learners quit,** three on day 5 and one on day 2 | Repair phrases on day 1, questions on day 2, the past on day 4 where nuna needs it, a guessing game on day 5. A test checks that no day uses a later word |
+| Claude | Layers that don’t stand alone, and strict as a layer | Strict is a page for machines now. `pasa` moved to the layer that needs it |
+| Gemini | `maakurata` can’t be heard | Two equal vowels keep a hyphen and a gap: `ma-akurata` |
+| Dot | `legari` is a reader and a vegetable seller | The common one keeps the short form, the other is said in full. **The machine can’t fix this one** |
+| Gemini | The soft sound check let c, q and x through, and the page described the rule wrongly | Auma’s 23 letters only. The page now says that n or m may close a beat before a consonant |
+| Claude, Gemini | The lock looked like a promise about spellings that may still change | [HEART](HEART.md) lists which spellings are still open |
+| Gemini | A 13-year-old can’t say funny, weird, not fair, I miss you | `komika`, `ajabu`, `noadilu`, `hanini`, on offer |
+
+## The rude sound-alikes, one by one
+
+Gemini listed about 30 forms. Another AI looked each one up. **Most are a stretch. These are real:**
+
+| Form | Verdict |
+| --- | --- |
+| `kamina` | **Real.** A strong insult in Hindi and Urdu, same sound and stress. Nobody needs the word, and with -sa it can’t be built |
+| `maavi` | **Real.** Dung in Swahili. It is `ma-avi` now, with a gap |
+| `du ma`, `ta ma` | **Real** when the two words stand side by side. Curses in Vietnamese and Chinese. Say `weto` for together |
+| `orisana` | **Real, sacred and not rude.** Close to the name of a Yoruba god. In the heart, so Peter decides |
+| `hapila` | **Real but mild,** in some Arabic dialects: foolish |
+| `amina` | True, and harmless. It is amen in Swahili |
+| `huga`, `ara` | Weak, close to real. One sound away from a rude word in Bangladesh and in Amharic. Ask a speaker first |
+| `bora`, `sabina`, `manina`, `resivara`, `madu`, `mabi-`, `mavila`, `kirari`, `akula`, `ungu`, `janji`, `tenanga` | Weak. Another vowel, another stress, or only a piece of the word. **He missed one:** `bora` itself is rude in Icelandic |
+| `makasi` | No source found for the Hausa meaning. It is scissors in Swahili |
+| `tamani`, `mahali` | True and not rude: longing and place in Swahili. I would swap both |
+
+**His new words:** most check out. `halaki` sounds like ruin or slaughter in Arabic and Urdu, and `latifa` is a joke in Hindi and Urdu, so neither goes in. For like, follow, wake up and although the draft keeps what it has.
+
+**His word origins:** six of seven corrections hold, and SOUND.md says so now. One was wrong: `lisan` does mean the tongue in the mouth, in Indonesian, Turkish, Urdu and Swahili. The check also found seven more words that are respelled and were not marked. `gotong`, `wabi` and `mianzi` are version 20 words with a loose meaning. They are on the list for later.
+
+**The hand signs:** the risks are partly real. Changes for 6 to 10, 0 and ori- are [proposed](HANDS.md), not drawn, and not checked by any person.
+
 
 ## Not taken
 
@@ -26,17 +64,26 @@ Every finding was checked against the code or a source before anything changed. 
 | --- | --- | --- |
 | Grok, Claude | Take -la, -ra and -na off the ways of knowing | They are Peter’s design. The holes around them get fixed instead |
 | Grok | An ai may never say `uditora` | If Nami tells it she was there, `uditora de Nami` is the honest way to pass that on |
+| Gemini | Block pieces on small words and on `kira` | Strict already does it for the small words. For `kira` the Persian word is one stress away. Peter chose that word |
+| Gemini | Cut about 120 words about therapy and rules from the learner list | A good point about lessons, and lessons wait until the language is settled |
+| Dot | Drop “one meaning only” | Half taken. It says one written form now, and the meanings have tests |
 
-## Still to do
+## A fresh attacker, after the fixes
 
-- “All … not”, a number with several receivers, and one clock time (Claude, Dot)
-- Links between claims: because, so, that, if (Claude)
-- `padira` has to name what it can show (Grok)
-- Words that describe in the wrong place, `supero bona ami` (Gemini, Claude)
-- The first week. All four imagined a learner who quits, three of them on day 5
-- Two built words that sound the same, `legari` from read and from vegetable (Dot), and double vowels like `maakurata` (Gemini)
-- What the soft sound rule really allows (Gemini)
-- Rude sound-alikes, new words and word origins (Gemini). Each one gets checked against a source first
-- The hand signs for 6, 7, 0 and ori- (Gemini)
+Another AI that had not seen the reviews attacked the new version. **All six promises of the machine form broke somewhere.** What it found is closed and tested:
 
-**For Peter only,** because they are in the [heart](HEART.md): -sa for -ina, the feeling words, the number words, and kori.
+- An ai could still say it was there: “I was at the bridge with Nami”, “my eyes saw”, or itself as its own witness.
+- `ke` could hide a claim: “I know. That the bridge broke.”
+- A page title with a quote mark in it could speak as somebody else. Outside text goes in through one function now, which refuses it.
+- Two givers and one “to”, twice “par”, “nobody didn’t come”, 7 in the evening or 7 in the morning.
+- Names with invisible letters, and a crowd joined with hyphens.
+- Honest sentences that were refused: an ai that says it did **not** see something, plain questions, and 30 missing words that describe.
+
+**Not closed:** letters that look alike inside one alphabet, some names with invisible joiners (Sinhala), and whether a tool’s line really shows the deed beside it.
+
+## Still open
+
+- **For Peter only,** because they are in the [heart](HEART.md): -sa for -ina, the feeling words, the number words, and kori. One change is [ready and not switched on](OFFER.md).
+- `mi amala tu` means something else in version 20, which the app still teaches (Grok). It stays that way until version 21 replaces it.
+- Strict Auma doesn’t know yet which words are actions, and has no place for how something is done.
+- Whether people can follow any of this out loud.

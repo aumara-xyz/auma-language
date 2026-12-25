@@ -19,7 +19,7 @@ import passing as P
 import spec as S
 
 ROOT = Path(__file__).resolve().parents[1]
-SOFT = re.compile(r'^(?:[bcdfghjklmnpqrstvwxyz]?[aeiou](?:ng|[mn])?)+$')
+SOFT = re.compile(r'^(?:[bdfghjklmnprstvwyz]?[aeiou](?:ng|[mn])?)+$')
 MAY_GROW = {'feelings'}
 
 
@@ -55,7 +55,8 @@ def plain(base, front, strength, builder):
     if builder == 'ina' and not strength and base[-1] == 'i':
         return None
     word = base+strength
-    return front+(word[:-1]+builder if builder in ('ari', 'ina') and word[-1] in 'aeiou' else word+builder)
+    word = word[:-1]+builder if builder in ('ari', 'ina') and word[-1] in 'aeiou' else word+builder
+    return front+('-' if front and front[-1] == word[0] else '')+word
 
 
 def machine_fault(build):

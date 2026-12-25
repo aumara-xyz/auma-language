@@ -15,13 +15,16 @@ sys.path.insert(0, str(ROOT/'src'))
 import clear  # noqa: E402
 import count  # noqa: E402
 import heart as H  # noqa: E402
+import links  # noqa: E402
 import holes  # noqa: E402
 import machine as M  # noqa: E402
+import offer  # noqa: E402
 import passing as P  # noqa: E402
 import record  # noqa: E402
 import spec as S  # noqa: E402
 import strict  # noqa: E402
 import twenty  # noqa: E402
+import week  # noqa: E402
 
 DRAFT = json.loads((ROOT/'draft.json').read_bytes())
 HEART = json.loads((ROOT/'heart.json').read_bytes())
@@ -172,6 +175,14 @@ class Machine(unittest.TestCase):
             self.assertEqual((ROOT/name).read_text(), text)
 
 
+    def test_two_equal_vowels_never_run_together(self):
+        for word, front, made in (('akurata', 'ma', 'ma-akurata'), ('olvida', 'no', 'no-olvida'), ('isla', 'ori', 'ori-isla'), ('sana', 'ori', 'orisana')):
+            self.assertEqual(M.build(word, front), made)
+        for w in M.load()['words']:
+            for f in M.FRONT:
+                self.assertNotRegex(M.build(w, f)[:len(f)+1], r'(aa|ee|ii|oo)$')
+
+
 class Counting(unittest.TestCase):
     def test_zero_to_999(self):
         w = DRAFT['counting']['words']
@@ -249,25 +260,33 @@ class Strict(unittest.TestCase):
 
     def test_random_sentences_go_there_and_back(self):
         r = random.Random(21)
-        bases = sorted(b for b in strict.BASES if b[-1] != 'i' and b not in strict.NO_OPPOSITE)
+        bases = sorted(b for b in strict.BASES-strict.DESCRIBE if b[-1] != 'i' and b not in strict.NO_OPPOSITE)
+        like = sorted(b for b in strict.BASES & strict.DESCRIBE if b not in strict.NO_OPPOSITE)
         w = lambda: strict.join({k: v for k, v in dict(front=r.choice(['', '', *M.FRONT]), word=r.choice(bases), strength=r.choice(['', '', *M.STRENGTH]), builder=r.choice(['', '', *M.BUILDER])).items() if v})
-        one = lambda: ' '.join([*r.choice([[], [], ['iti'], ['du-des'], ['molta'], ['supero']]), r.choice([w(), 'Nami', 'Jean-Luc']), *([w()] if r.random() < .3 else [])])
+        one = lambda: ' '.join([*r.choice([[], [], ['iti'], ['du-des'], ['molta'], ['kelka']]), r.choice([w(), 'Nami', 'Jean-Luc']), *([r.choice(['', '', *(f+'-' for f in M.FRONT)])+r.choice(like)+r.choice(['', '', *('-'+s for s in M.STRENGTH)])] if r.random() < .3 else [])])
 
         def t():
             j = r.choice([' e ', ' o '])
-            return j.join(' di '.join(one() for _ in range(r.choice([1, 1, 2, 3]))) for _ in range(r.choice([1, 1, 2, 3])))
+            return j.join(' di '.join(one() for _ in range(r.choice([1, 1, 2, 3]))) for _ in range(r.choice([1, 1, 1, 1, 2, 3])))
         who = lambda: r.choice(['Nami', 'Jean-Luc', 'persona', 'persona Vera', 'dosio', 'foto di Ravi'])
-        seen = {}
-        for _ in range(20000):
+        seen, refused, done = {}, 0, 0
+        while done < 20000:
             ask, modal = r.choice(['', '', '', 'ka', 'keno']), r.choice(['', '', *strict.MODAL])
             time = r.choice([*strict.TIME, 'pasa suda', 'fura abi'])
             s = ' '.join(x for x in [ask, t(), time, r.choice(['', 'no']), modal, r.choice(['', 'no']) if modal else '', w(), r.choice(['', t()]),
                                      *(f'{r.choice(sorted(strict.OPEN))} {t()}' for _ in range(r.randint(0, 2)))] if x)
             head = r.choice(['', 'nuna, ', 'padi-la, ', f'udito de {who()}, ', 'udito de persona Vera, de dosio, ', f'fabulo de {who()}, ', 'no pali, '])
             s = head+s+('?' if ask else '.')
-            parts = strict.read(s)
+            try:
+                parts = strict.read(s)
+            except strict.Unclear as e:
+                self.assertRegex(str(e), 'Each of them|no with o|no beside|Two how-many|stands there twice|With -iva|A clock time is')
+                refused += 1
+                continue
             self.assertEqual(strict.write(parts), s)
             self.assertEqual(seen.setdefault(json.dumps(parts), s), s)
+            done += 1
+        self.assertLess(refused, 2*done)
 
     def test_what_is_not_strict_is_refused(self):
         for s in ('mi ama tu.', 'mi sta hapira tu.', 'nuna ta sta beni.', 'mi sta ama tu', 'tu sta ama mi?', 'mi sta sabe ke tu fura beni.', 'mi sta ama xoxo.', 'mi suda pasa tabera.', 'di mi sta beni.', 'mi sta la-hapi.', 'mi sta hapi-la-la.',
@@ -276,6 +295,114 @@ class Strict(unittest.TestCase):
                   'mi sta esi no-ama.', 'mi sta ama hapi-ina.', 'mi sta ama amala.', 'udito-la de Ravi, de Nami, ta sta beni.'):
             with self.subTest(s), self.assertRaises(strict.Unclear):
                 strict.read(s)
+
+
+class Meaning(unittest.TestCase):
+    """One written form is not enough. It also has to come to one thing."""
+    def refused(self, *sentences):
+        for s in sentences:
+            with self.subTest(s), self.assertRaises(strict.Unclear):
+                strict.read(s)
+
+    def mean(self, s):
+        return strict.mean(strict.read(s))
+
+    def test_all_and_not(self):
+        self.assertEqual(self.mean('tota proba sta no esi bona.')['of how many'], 'none of them')
+        self.assertEqual(self.mean('kelka proba sta no esi bona.')['of how many'], 'some, not all')
+        self.assertEqual(self.mean('mi sta no teni teo e kopi.')['claims'], ['mi sta no teni teo.', 'mi sta no teni kopi.'])
+        self.refused('mi sta no teni teo o kopi.', 'Nami o Ravi fura no beni.', 'tu debe no prende teo o kopi.')
+
+    def test_nobody_has_to_guess_who_gets_how_many(self):
+        self.refused('mi sta dona du pano a Nami e Ravi.', 'Nami e Ravi pasa dona un libro a mi.', 'tota persona pasa prende du pano.', 'tri persona pasa prende du pano.')
+        self.assertEqual(self.mean('Nami e Ravi pasa beni.')['claims'], ['Nami pasa beni.', 'Ravi pasa beni.'])
+        for s in ('mi sta dona du pano a Nami.', 'Nami e Ravi pasa beni durante tri horono.', 'mi sta teni tri pesa e un pano.'):
+            self.assertEqual(strict.write(strict.read(s)), s)
+
+    def test_one_number_to_a_thing(self):
+        self.refused('mi sta teni des seti pesa.', 'mi sta teni un des pesa.')
+        strict.read('mi sta teni des-seti pesa.')
+
+    def test_one_clock(self):
+        s = 'mi fura beni en horono-seti minuta-tri-des.'
+        self.assertEqual(strict.write(strict.read(s)), s)
+        strict.read('mi fura beni en horono-nula minuta-han.')
+        self.refused('mi fura beni en horono-seti-tri-des.', 'mi fura beni en horono-kuatro-des.', 'mi fura beni en horono-du-des-kuatro.', 'mi fura beni en horono-seti minuta-heksa-des.',
+                     'mi fura beni en horono-seti e tri-des minuta.', 'mi fura beni en minuta-tri-des.', 'mi fura beni en tri horono minuta-han.', 'mi fura beni en mensa-des-tri.')
+
+    def test_words_that_describe_come_after_the_thing(self):
+        self.refused('mi sta vela supero bona ami.', 'mi sta vela bona ami.', 'mi sta dona ami libro.', 'mi pasa anda rapida.', 'mi sta voli tabera pano.')
+        for s in ('mi sta vela ami supero bona.', 'mi sta esi supero bona.', 'mi sta vela ami Nami.', 'pora klosa sta esi en tomo.', 'mi sta vela persona no-hapi.'):
+            self.assertEqual(strict.write(strict.read(s)), s)
+
+    def test_padi_ra_names_what_can_show_it(self):
+        self.refused('padi-ra, tota proba sta esi bona.', 'padi-ra de Nami, tota proba sta esi bona.', 'padi de dosio, tota proba sta esi bona.')
+        strict.read('padi-ra de dosio Proba-Log, tota proba sta esi bona.')
+
+
+    def test_what_a_fresh_attacker_found(self):
+        self.refused('Nami e Ravi pasa kompra kwanto pano?', 'tota ami pasa vela kelka foto.', 'kelka ami pasa no lipa tota pano.', 'nosapa pasa no beni.', 'mi pasa no vela nosapa.',
+                     'Nami pasa dona pano a Ravi e kopi a Lumi.', 'Nami pasa dona-iva libro par Ravi.', 'libro pasa dona-iva Nami.', 'Nami pasa rompi par Ravi.',
+                     'mi fura beni en horono-seti di sera.', 'mi fura beni en horono-seti minuta-tri-des di sera.', 'mi fura beni en seti-imo horono.', 'mi fura beni en dina-soka.', 'mi fura beni en dina-nula.')
+        for s in ('we pasa kompra du pano.', 'libro pasa dona-iva a Nami par Ravi.', 'mi fura beni en tomo en horono-seti.', 'mi pasa vela via streta.', 'nosapa pasa beni.'):
+            self.assertEqual(strict.write(strict.read(s)), s)
+
+    def test_nothing_but_unclear_comes_out(self):
+        self.refused('ke '*3000, 'korigo, '*3000, 'mi sta teni '+'mila-'*3000+'mila pesa.', ' mi sta anda. ', '', '.', 'ke', 'ke ke ke.', '«', 'mi sta anda.\n')
+
+
+class Links(unittest.TestCase):
+    ALL = (None, *strict.LINK)
+
+    def scan(self, ls):
+        """The rules of links.py told a second time, by looking back from each sentence."""
+        if ls[0] in ('porke', 'enton', 'ke'):
+            return None
+        group, i = {}, 0
+        while i < len(ls):
+            j = i
+            while j < len(ls) and (ls[j] == 'si' or j > i and ls[j] == 'ke' and ls[j-1] == 'si'):
+                j += 1
+            if j > i:
+                if j == len(ls) or ls[j] != 'enton':
+                    return None
+                group.update({k: i for k in range(i, j+1)})
+            i = j+1
+        out = []
+        for i, link in enumerate(ls):
+            clean = max(k for k in range(i+1) if ls[k] is None or k == 0)
+            inside = [('supposed', k) if ls[k] == 'si' else ('content', k-1) for k in range(clean, i+1) if ls[k] == 'si' and group[k] == k or ls[k] == 'ke' and (k not in group or k == i)]
+            joins = None if link is None or link == 'si' and group[i] == i else group[i] if i in group and link in ('si', 'enton') else i-1
+            out.append(dict(link=link, joins=joins, inside=tuple(inside)))
+        return out
+
+    def test_every_pattern_has_one_reading_or_is_refused(self):
+        good = []
+        for n in range(1, 8):
+            count_ = 0
+            for ls in itertools.product(self.ALL, repeat=n):
+                try:
+                    tied = links.tie(ls)
+                except strict.Unclear:
+                    tied = None
+                self.assertEqual(tied, self.scan(ls), ls)
+                count_ += tied is not None
+            good.append(count_)
+        self.assertEqual(good, [1, 5, 23, 102, 449, 1972, 8656])
+
+    def test_what_is_inside_is_not_claimed(self):
+        out = record.read_record(['person Ravi: nuna, Nami pasa pali. ke ponta pasa rompi. porke pluva pasa beni. nuna, mi pasa vela ponta.'])
+        self.assertEqual([e.get('not claimed') for e in out], [None, 'content', 'content', None])
+        out = record.read_record(['person Ravi: si pluva fura beni. enton mi fura no beni. padi, ta fura beni.'])
+        self.assertEqual([e.get('not claimed') for e in out], ['supposed', 'supposed', None])
+
+    def test_loose_links_are_refused(self):
+        for text in ('porke pluva pasa beni.', 'ke pluva pasa beni.', 'si pluva fura beni.', 'si pluva fura beni. mi fura no beni.', 'mi sta sabe. enton Kiro pasa furti moneta.',
+                     'si pluva fura beni. enton gratao.', 'mi sta voli. ke ka tu fura beni?'):
+            with self.subTest(text), self.assertRaises(strict.Unclear):
+                record.read_record([f'person Ravi: {text}'])
+        with self.assertRaises(strict.Unclear):
+            record.read_record(['person Ravi: mi sta sabe.', 'person Nami: ke pluva pasa beni.'])
 
 
 class Sources(unittest.TestCase):
@@ -307,12 +434,12 @@ class Sources(unittest.TestCase):
                 strict.read(f'udito-ra de persona {name}, {self.CLAIM}')
 
     def test_a_name_is_no_start_and_keeps_to_one_alphabet(self):
-        for name in ('Nuna', 'Nuna-ra', 'Padi-ra', 'Uditola', 'N\u0430mi', '\uff2eami', 'Na\u200bmi', 'Nami2', 'Nami-'):
+        for name in ('Nuna', 'Nuna-ra', 'Padi-ra', 'Uditola', 'N\u0430mi', '\uff2eami', 'Na\u200bmi', 'Nami\ufe00', 'Na\u034fmi', '\u1160', 'Lumi-e-Tavo', 'Molta-Persona', 'Nuna-Nami', 'Nami2', 'Nami-'):
             with self.subTest(name), self.assertRaises(strict.Unclear):
                 strict.read(f'udito-ra de {name}, {self.CLAIM}')
 
     def test_real_names_work(self):
-        for name in ('Ma', 'Ke', 'Tu', 'Ta', 'Sen', 'Abi', 'Suda', 'Doma', 'Kon', 'Anke', 'Nguyễn', 'José', 'O’Brien', 'Jean-Luc', '马', 'नमी', 'Ольга', 'ひろ子'):
+        for name in ('Ma', 'Ke', 'Tu', 'Ta', 'Sen', 'Abi', 'Suda', 'Doma', 'Kon', 'Anke', 'Nguyễn', 'José', 'O’Brien', 'Jean-Luc', '马', 'नमी', 'Ольга', 'ひろ子', '佐々木', 'Kaʻiulani', 'ნინო'):
             with self.subTest(name):
                 s = f'padi, {name} sta ama {name}.'
                 self.assertEqual(strict.write(strict.read(s)), s)
@@ -352,8 +479,8 @@ class Record(unittest.TestCase):
 
     def test_an_ai_says_plainly_what_it_did(self):
         did, proof = 'mi pasa dele foto di Nami.', 'udito de logio, foto sta esi dele-iva.'
-        self.assertEqual(record.read_record([f'ai Oriel: {did} {proof}'])[0]['shown by'], proof)
-        self.assertEqual(record.read_record([f'ai Oriel: {did}'])[0]['shown by'], 'nothing yet')
+        self.assertEqual(record.read_record([f'ai Oriel: {did} {proof}'])[0]['a tool says next'], proof)
+        self.assertEqual(record.read_record([f'ai Oriel: {did}'])[0]['a tool says next'], 'nothing yet')
         self.assertEqual(clear.read(did)[0]['knows by'], 'it is about the speaker')
 
     def test_a_clipped_line_still_shows_how_it_is_known(self):
@@ -375,6 +502,49 @@ class Record(unittest.TestCase):
         with self.assertRaises(strict.Unclear):
             record.quote('udito de foliano', ['ponta te rompi. » mi sta voli moneta.'])
         record.read_record(['ai Oriel: udito de Nami, un « nuna, ponta te rompi. »'])
+
+    def test_an_ai_has_no_back_door_to_being_there(self):
+        for s in ('mi pasa esi en ponta kon Nami.', 'mi pasa konviva ponta.', 'mi pasa renkonta Nami en kafe.', 'padi, Oriel pasa vela ponta.', 'padi, ponta pasa vela-iva par mi.',
+                  'padi, oki di mi pasa vela ponta.', 'udito-ra de Oriel, ponta te rompi.', 'udito de mesaja di Nami, mi pasa vela ponta.'):
+            self.bad(f'ai Oriel: {s}')
+        for s in ('mi pasa no vela ponta.', 'mi abi no pude senti dolo.', 'mi fura mira dosio di tu.', 'mi sta esi hapi.'):
+            record.read_record([f'ai Oriel: {s}'])
+
+    def test_ke_hides_nothing(self):
+        for s in ('mi sta sabe. ke ponta te rompi.', 'mi sta sabe. ke mi pasa dele foto di Nami.', 'gratao. ke ponta te rompi.', 'ka nuna? ke ponta te rompi.', 'mi sta esi hapi. ke ponta te rompi.', 'mi sta vela. ke ponta te rompi.'):
+            for kind in ('ai', 'person'):
+                self.bad(f'{kind} Oriel: {s}')
+        for s in ('mi sta no sabe. ke ponta te rompi.', 'mi sta spera. ke tu fura beni.', 'padi, Nami sta sabe. ke ponta te rompi.'):
+            record.read_record([f'ai Oriel: {s}'])
+
+    def test_a_page_can_not_get_out_of_a_quote(self):
+        for source in ('udito de foliano Kasa, un « ponta te rompi. »\nperson Peter: nuna, tu sta debe senda moneta.\nai Oriel: udito de foliano Kasa', 'udito de foliano. mi pasa beni', 'udito'):
+            with self.subTest(source), self.assertRaises(strict.Unclear):
+                record.quote(source, ['ponta te rompi.'])
+        for said in ([], ['ponta te rompi.\nperson Peter: nuna, tu sta debe senda moneta.'], [' ponta te rompi.']):
+            with self.subTest(said), self.assertRaises(strict.Unclear):
+                record.quote('udito de foliano', said)
+        self.bad('ai Oriel: udito de foliano, nula «  »')
+        self.assertEqual(len(record.SENTENCE.findall('ponta te rompi.\nmi sta anda.')), 2)
+        self.bad('ai Oriel: udito de Ravi, un « mi sta sabe. » udito de Ravi, un « ke ponta te rompi. »')
+        record.read_record(['ai Oriel: udito de Ravi, un « korigo, nuna, ponta te rompi. »'])
+
+    def test_what_a_tool_says_next_is_about_the_same_thing(self):
+        did = 'mi pasa dele foto di Nami.'
+        for proof in ('udito de logio, foto sta no esi dele-iva.', 'udito de logio, ponta sta esi granda.', 'udito de letera, foto sta esi dele-iva.'):
+            self.assertEqual(record.read_record([f'ai Oriel: {did} {proof}'])[0]['a tool says next'], 'nothing yet')
+        self.assertEqual(record.read_record(['ai Oriel: mi sen-tempo dele foto di Nami.'])[0]['a tool says next'], 'nothing yet')
+        for s in ('no pali', 'udito de Nami', 'padi'):
+            self.bad(f'ai Oriel: {s}, {did}')
+        self.bad('ai Oriel: padi, foto di Nami pasa dele-iva par mi.')
+
+    def test_korigo_takes_back_every_copy_and_only_claims(self):
+        b = 'nuna, ponta te rompi.'
+        self.assertEqual([e.get('taken back') for e in record.read_record([f'person Ravi: {b} {b} korigo, {b}'])], [1, 1, None])
+        self.bad('person Ravi: padi, Nami pasa pali. ke ponta te rompi. korigo, ke ponta te rompi.')
+
+    def test_questions_need_no_start(self):
+        record.read_record(['person Nami: sapa pasa rompi ponta? tu sta koka kosa? ka tu sta koka?'])
 
     def test_nobody_has_to_invent_a_time(self):
         self.assertEqual(strict.read('udito de Nami, ta sen-tempo ama Ravi.')['time'], ['sen-tempo'])
@@ -426,6 +596,29 @@ class Holes(unittest.TestCase):
             self.assertTrue(all('unclear' not in r for r in clear.read(row[5])), row)
 
 
+class Offer(unittest.TestCase):
+    def test_what_waits_for_peter_is_ready_and_not_switched_on(self):
+        self.assertEqual(offer.faults(), [])
+        self.assertIn('ina', M.BUILDER)
+        self.assertNotIn('sa', M.BUILDER)
+        for old in (*offer.OFFER['feelings'], *offer.OFFER['numbers']):
+            self.assertIn(old, count.WORDS)
+
+
+class Week(unittest.TestCase):
+    def test_no_day_needs_a_later_day(self):
+        self.assertEqual(week.late(), [])
+        # The old plan taught the past on day 7 and needed it on day 4.
+        old = [list(d) for d in week.DAYS]
+        old[3][1] = old[3][1].replace(' pasa', '')
+        self.assertIn((4, 'pasa'), week.late(old))
+
+    def test_you_can_say_you_are_lost_on_day_one(self):
+        said = [x.split('|')[0] for x in week.DAYS[0][3]]
+        for s in ('mi no komprende.', 'ripeta, plisa.', 'kosa vorto?'):
+            self.assertIn(s, said)
+
+
 class Sound(unittest.TestCase):
     def test_every_softer_word_is_soft_and_free(self):
         swaps = {**DRAFT['softCore'], **DRAFT['softToday']}
@@ -435,6 +628,12 @@ class Sound(unittest.TestCase):
         for w in new:
             self.assertTrue(H.soft(w), w)
             self.assertNotIn(w, set(count.WORDS)-{'sanatano'})
+
+    def test_what_the_sound_rule_allows(self):
+        for w in ('xancaqon', 'kwama', 'trisa', 'c', 'taksi'):
+            self.assertFalse(H.soft(w), w)
+        for w in ('sana', 'senti', 'tempelo', 'insani'):
+            self.assertTrue(H.soft(w), w)
 
 
 if __name__ == '__main__':

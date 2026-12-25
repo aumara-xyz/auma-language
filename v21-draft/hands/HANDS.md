@@ -136,6 +136,10 @@ Partly. German children of about eight who acted out English words remembered ro
 | Turning a flat hand over for "the opposite" | Looked almost the same as -ina, 0.94 out of 1 (run) |
 | A long sweep up to the other shoulder | Could be taken for a straight-arm salute (AI reader) |
 
+## Proposed after the review of 25 December 2026
+
+Not drawn yet, and not checked by any person. 6 to 10 with the fingers level and together. 0 as a round, hollow O, held still. ori- as an open hand that sweeps back over the shoulder, without the thumb. The reasons are in [../HANDS.md](../HANDS.md). Sources: Wikipedia on the V sign, OK sign and thumbs up; Sagara and Kikusawa on numerals in Japanese, Taiwan and Korean sign languages; lifeprint.com for ASL zero and past.
+
 ## Still risky, keep the care note
 
 | Sign | Watch out |
