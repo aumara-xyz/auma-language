@@ -61,7 +61,7 @@ Real sign languages do something close to this. In a study of Austrian Sign Lang
 | Piece | Meaning | How to do it | Why |
 | --- | --- | --- | --- |
 | **-ari** | someone who | Point two fingers down like a pair of legs and stand them on the air in front of you. | A little person. |
-| **-ina** | the quality of | Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little. | The air that comes off a thing. |
+| **-sa** | the quality of | Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little. | The air that comes off a thing. |
 | **-tano** | the place of | Curve your hand into a dome, palm down, and set it down in front of you once. | A little house. |
 
 ### Answers and questions
@@ -133,7 +133,7 @@ Partly. German children of about eight who acted out English words remembered ro
 | Finger pointing sideways at the eye | At a glance it looks like a gun to the head (seen in our own drawing) |
 | Circles for "lasting" | Next to the ear or temple it says "crazy" (search results) |
 | Fist for ten | Four, then a fist, looks like the Signal for Help used by people in danger at home (read) |
-| Turning a flat hand over for "the opposite" | Looked almost the same as -ina, 0.94 out of 1 (run) |
+| Turning a flat hand over for "the opposite" | Looked almost the same as -sa, 0.94 out of 1 (run) |
 | A long sweep up to the other shoulder | Could be taken for a straight-arm salute (AI reader) |
 
 ## Proposed after the review of 25 December 2026

@@ -1,6 +1,6 @@
 import random,json
 from pages import *; from text import T
-ks=['la','ra','na','nuna','udito','padi','intu','fabulo','korigo','ma','re','no-','ori','ari','ina','tano','ya','no','ka','mi','tu','we','mili','ama']
+ks=['la','ra','na','nuna','udito','padi','intu','fabulo','korigo','ma','re','no-','ori','ari','sa','tano','ya','no','ka','mi','tu','we','mili','ama']
 random.seed(29); random.shuffle(ks)
 with ProcessPoolExecutor(4) as ex: ims=list(ex.map(draw,ks,[480]*24,[600]*24))
 w,h=128,160; sh=Image.new('RGB',(8*(w+6),3*(h+26)),(0,0,0)); d=ImageDraw.Draw(sh)

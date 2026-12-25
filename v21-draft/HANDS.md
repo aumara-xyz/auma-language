@@ -31,7 +31,7 @@ Sign languages are full languages and belong to Deaf communities. These are gest
 | **no-** | the opposite | Reach across your chest and touch your other shoulder with your fingertips. |
 | **ori-** | back to how it was | Make a fist beside your shoulder with the back of the hand outward, and point the thumb back over that shoulder. |
 | **-ari** | someone who | Point two fingers down like a pair of legs and stand them on the air in front of you. |
-| **-ina** | the quality of | Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little. |
+| **-sa** | the quality of | Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little. |
 | **-tano** | the place of | Curve your hand into a dome, palm down, and set it down in front of you once. |
 | **ya** | yes | Hold a fist in front of your chest and nod it twice from the wrist, like a head. |
 | **no** | no, not | Hold one finger up beside your shoulder and wag it from side to side. |

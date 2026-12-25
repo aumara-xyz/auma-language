@@ -739,11 +739,11 @@
   },
   {
    "id": "builders",
-   "line": "-ari someone who, -ina the quality of, -tano the place of.",
+   "line": "-ari someone who, -sa the quality of, -tano the place of.",
    "frozen": {
     "builders": {
      "ari": "someone who",
-     "ina": "the quality of",
+     "sa": "the quality of",
      "tano": "the place of"
     }
    },
@@ -760,12 +760,6 @@
      "",
      "ari"
     ],
-    "bonina": [
-     "bona",
-     "",
-     "",
-     "ina"
-    ],
     "lerotano": [
      "lero",
      "",
@@ -777,6 +771,18 @@
      "",
      "",
      "tano"
+    ],
+    "bonasa": [
+     "bona",
+     "",
+     "",
+     "sa"
+    ],
+    "hapisa": [
+     "hapi",
+     "",
+     "",
+     "sa"
     ]
    }
   },
@@ -1146,6 +1152,14 @@
    ],
    "peter": "Auma can still be love, and Amala is like putting love more in natural language.",
    "about": "amala is for things you like as well as for love ya."
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    "builders"
+   ],
+   "peter": "stay on it i trust you with this",
+   "about": "He was told that swapping -ina for -sa was the last thing needed from him, with a yes as our pick, and this was his answer. He did not name -sa. We read it as: Peter left it to us on 25 December 2026. To undo it, take back the one commit that made the swap."
   }
  ],
  "parts": [
@@ -1179,7 +1193,6 @@
   "note": "Held against accidents, not promised. These spellings wait for Peter.",
   "spellings": [
    "the 30 feeling words",
-   "ina",
    "tri",
    "kuatro",
    "heksa",

@@ -51,11 +51,9 @@ def value(said, words):
 
 
 def plain(base, front, strength, builder):
-    """The joining rule once more, written on its own, to hold the machine against. None where the machine must refuse."""
-    if builder == 'ina' and not strength and base[-1] == 'i':
-        return None
+    """The joining rule once more, written on its own, to hold the machine against."""
     word = base+strength
-    word = word[:-1]+builder if builder in ('ari', 'ina') and word[-1] in 'aeiou' else word+builder
+    word = word[:-1]+builder if builder == 'ari' and word[-1] in 'aeiou' else word+builder
     return front+('-' if front and front[-1] == word[0] else '')+word
 
 
@@ -64,7 +62,7 @@ def machine_fault(build):
     for base in [*json.loads((ROOT/'words.json').read_bytes())['words'], 'nuvira', 'dokulo']:
         for f in ('', 'ma', 're', 'no', 'ori'):
             for s in ('', 'la', 'ra', 'na'):
-                for b in ('', 'ari', 'ina', 'tano'):
+                for b in ('', 'ari', 'sa', 'tano'):
                     try:
                         made = build(base, f, s, b)
                     except ValueError:

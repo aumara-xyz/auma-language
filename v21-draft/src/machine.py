@@ -4,8 +4,7 @@
     python3 machine.py --all sana        show every word one base can make
 
 One word = one front piece at most, the base word, one strength at most, one builder at most.
-A front piece changes nothing. A back piece that starts with a vowel (-ari, -ina) takes the place of the last vowel.
-A word that ends in -i does not take -ina, because hapi + -ina would sound like hapi + -na. The plain word names the quality.
+A front piece changes nothing. -ari takes the place of the last vowel. Everything else is simply added, with no exceptions.
 """
 from pathlib import Path
 import json
@@ -14,7 +13,7 @@ import sys
 
 FRONT = dict(ma='make it so', re='again', no='the opposite', ori='back to how it was')
 STRENGTH = dict(la='light', ra='deep', na='lasting')
-BUILDER = dict(ari='someone who', ina='the quality of', tano='the place of')
+BUILDER = dict(ari='someone who', sa='the quality of', tano='the place of')
 VOWELS = 'aeiou'
 
 
@@ -33,8 +32,6 @@ def glue(word, piece):
 
 
 def build(base, front='', strength='', builder=''):
-    if builder == 'ina' and not strength and base[-1] == 'i':
-        raise ValueError(f'{base} names its own quality. {base}ina would sound like {base} + na.')
     word = base
     for piece in (strength, builder):
         word = glue(word, piece) if piece else word
@@ -43,10 +40,9 @@ def build(base, front='', strength='', builder=''):
 
 
 def forms(base):
-    """Every word one base can make, with the parts that made it: 5 x 4 x 4 = 80, the base included (75 for a word in -i)."""
-    return {(f, s, b): build(base, f, s, b) 
-            for f in ('', *FRONT) for s in ('', *STRENGTH) for b in ('', *BUILDER)
-            if not (b == 'ina' and not s and base[-1] == 'i')}
+    """Every word one base can make, with the parts that made it: 5 x 4 x 4 = 80, the base included."""
+    return {(f, s, b): build(base, f, s, b)
+            for f in ('', *FRONT) for s in ('', *STRENGTH) for b in ('', *BUILDER)}
 
 
 def parse(word, bases):

@@ -5,7 +5,7 @@
 Everyday Auma stays loose. Strict Auma is for anything that must not be misread: records, promises, a machine's memory.
 
 Words
-  1. Pieces are joined with a hyphen, and the word stays whole: hapi-ra, lero-ari, bona-ina, ma-lero-ari.
+  1. Pieces are joined with a hyphen, and the word stays whole: hapi-ra, lero-ari, bona-sa, ma-lero-ari.
   2. A word written without a hyphen is one word, always. vera, kemo and noma are never taken apart.
   3. A word that is not in the list, and not built this way, is an error. It is never guessed.
 
@@ -165,8 +165,6 @@ def word(text):
             out[name], rest = rest[0], rest[1:]
     if out.get('front') == 'no' and out['word'] in NO_OPPOSITE:
         raise Unclear(f'{text}: no- does not go on {out["word"]}')
-    if out.get('builder') == 'ina' and out['word'][-1] == 'i' and 'strength' not in out:
-        raise Unclear(f'{text}: {out["word"]} already names the quality')
     if rest:
         raise Unclear(f'{text}: {rest[0]} is not a piece, or stands in the wrong place')
     return out

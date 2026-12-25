@@ -43,7 +43,7 @@ F0='Draft, 25 Dec 2026. Not a sign language. Deaf signers need to check it befor
 PG=[('Three moves, any sign','Imagine your hand on water. The way a sign ends says how strong it is.',[['la','ra','na'],['nuna-la','nuna-ra','nuna-na']],395,140),
 ('How do you know?','Raise your eyebrows and any of these is a question. The word fabulo is new and not agreed yet.',[['nuna','udito','padi'],['intu','fabulo','korigo']],395,140),
 ('Fronts','These come before the word. Sign one, then say or sign the word.',[['ma','re'],['no-','ori']],400,130),
-('Builders and answers','A builder comes after the word: -ari turns learn into learner.',[['ari','ina','tano'],['ya','no','ka']],395,140),
+('Builders and answers','A builder comes after the word: -ari turns learn into learner.',[['ari','sa','tano'],['ya','no','ka']],395,140),
 ('People','Point only at yourself. Give other people an open hand.',[['mi','tu','we'],['mili','ama','ama-ra']],395,140),
 ('Count on one hand','Fingers up: 1 to 5. Turn the hand sideways: add five. Then one hop for each zero.',[['1','2','3','4','5'],['6','7','8','9','10'],['0','100','1000']],0,0)]
 def job(a):

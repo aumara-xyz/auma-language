@@ -22,7 +22,7 @@ You can stop after any layer and already speak. The next one adds depth and chan
 | 2 | **Feel** | -la light, -ra deep, -na lasting | mi amara tu. mi esi hapila. |
 | 3 | **Count** | twelve words, zero to 999. Days and months come free | des-seti. dina-tri. mensa-des-du. |
 | 4 | **Say how you know** | `pasa` for what is past, nuna, udito, padi, intu, and de for who told you. Later the same three strengths | udito de Nami, ponta te rompi. nuna? de sapa? |
-| 5 | **Build** | -ari, -ina, -tano, ma-, re-, no-, ori- | malerari, lerotano, nosana, orisana |
+| 5 | **Build** | -ari, -sa, -tano, ma-, re-, no-, ori- | malerari, lerotano, nosana, orisana |
 | 6 | **Point and connect** | time words, ke, si, porke, and the grid if Peter takes it | mi sabe ke tu fura beni |
 | 7 | **Hand it on** | passing on a claim without making it bigger, taking one back | udito de Ravi, de Nami. korigo. |
 

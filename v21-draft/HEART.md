@@ -3,7 +3,7 @@
 **Nothing on this list may be dropped, weakened or changed.** It happened once without anyone deciding it. This page and its test exist so that it can’t happen again quietly.
 
 1. **-la light, -ra deep, -na lasting.** They work on every feeling.
-2. **-ari** someone who, **-ina** the quality of, **-tano** the place of.
+2. **-ari** someone who, **-sa** the quality of, **-tano** the place of.
 3. **ma-** make it so, **re-** again, **no-** the opposite, **ori-** back to how it was.
 4. **Build any word.** Learn a piece once, use it everywhere it makes sense. A built word is good Auma even if no list has it.
 5. **The sound.** One consonant, one vowel. Only n, m or ng may close a beat. Tazga alone may break it. ⏳
@@ -21,7 +21,6 @@
 The guard holds these spellings so that they can’t change by accident. **That is not a promise that they stay.** Four reviews found faults in some of them, and they wait for Peter:
 
 - the 30 feeling words, above all `ira`, `bora`, `huga` and `proda`
-- **-ina**, or -sa in its place
 - the number words `tri`, `kuatro`, `heksa` and `des`, which break the soft sound
 - `kori`, for kind or for brave
 

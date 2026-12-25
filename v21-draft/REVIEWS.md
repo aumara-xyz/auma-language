@@ -40,7 +40,7 @@ Gemini listed about 30 forms. Another AI looked each one up. **Most are a stretc
 
 | Form | Verdict |
 | --- | --- |
-| `kamina` | **Real.** A strong insult in Hindi and Urdu, same sound and stress. Nobody needs the word, and with -sa it can’t be built |
+| `kamina` | **Real.** A strong insult in Hindi and Urdu, same sound and stress. Nobody needs the word, and and since -sa it can’t be built |
 | `maavi` | **Real.** Dung in Swahili. It is `ma-avi` now, with a gap |
 | `du ma`, `ta ma` | **Real** when the two words stand side by side. Curses in Vietnamese and Chinese. Say `weto` for together |
 | `orisana` | **Real, sacred and not rude.** Close to the name of a Yoruba god. In the heart, so Peter decides |
@@ -83,7 +83,7 @@ Another AI that had not seen the reviews attacked the new version. **All six pro
 
 ## Still open
 
-- **For Peter only,** because they are in the [heart](HEART.md): -sa for -ina, the feeling words, the number words, and kori. One change is [ready and not switched on](OFFER.md).
+- **For Peter only,** because they are in the [heart](HEART.md): the feeling words, the number words, and kori. New spellings are [ready and not switched on](OFFER.md). -sa took the place of -ina on 25 December 2026, after Peter left it to us.
 - `mi amala tu` means something else in version 20, which the app still teaches (Grok). It stays that way until version 21 replaces it.
 - Strict Auma doesn’t know yet which words are actions, and has no place for how something is done.
 - Whether people can follow any of this out loud.

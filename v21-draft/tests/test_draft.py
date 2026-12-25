@@ -107,7 +107,7 @@ class Heart(unittest.TestCase):
         self.assertIn('build-any-word', self.broken(lambda s: None, build=shy))
 
     def test_a_machine_that_drops_a_piece_goes_red(self):
-        for piece, item in dict(la='strengths', ra='strengths', na='strengths', ari='builders', ina='builders', tano='builders',
+        for piece, item in dict(la='strengths', ra='strengths', na='strengths', ari='builders', sa='builders', tano='builders',
                                 ma='fronts', re='fronts', no='fronts', ori='fronts').items():
             def lame(*parts, piece=piece):
                 return M.build(parts[0], *('' if p == piece else p for p in parts[1:]))
@@ -152,7 +152,7 @@ class Heart(unittest.TestCase):
 
 class Machine(unittest.TestCase):
     def test_january_words_come_out_as_written(self):
-        january = {'hapila': ('hapi', '', 'la', ''), 'amana': ('ama', '', 'na', ''), 'musikari': ('musika', '', '', 'ari'), 'bonina': ('bona', '', '', 'ina'),
+        january = {'hapila': ('hapi', '', 'la', ''), 'amana': ('ama', '', 'na', ''), 'musikari': ('musika', '', '', 'ari'), 'bonasa': ('bona', '', '', 'sa'),
                    'lerotano': ('lero', '', '', 'tano'), 'malero': ('lero', 'ma', '', ''), 'masereni': ('sereni', 'ma', '', ''), 'orisana': ('sana', 'ori', '', ''), 'nobona': ('bona', 'no', '', '')}
         for word, parts in january.items():
             self.assertEqual(M.build(*parts), word)
@@ -162,8 +162,10 @@ class Machine(unittest.TestCase):
         for w, s in itertools.product([*S.FEEL, *S.KNOW], M.STRENGTH):
             self.assertNotIn(w+s, taken)
 
-    def test_hapina_has_one_reading(self):
+    def test_no_word_is_an_exception(self):
         self.assertEqual(M.parse('hapina', S.FEEL), [('', 'hapi', 'na', '')])
+        self.assertEqual(M.parse('hapisa', S.FEEL), [('', 'hapi', '', 'sa')])
+        self.assertEqual({len(M.forms(w)) for w in M.load()['words']}, {80})
 
     def test_one_word_never_makes_the_same_form_twice(self):
         for w in (w for w in M.load()['words'] if len(w) > 3):
@@ -222,7 +224,7 @@ class Strict(unittest.TestCase):
         seen = {}
         for base, f, s, b in itertools.product(sorted(strict.BASES), ('', *M.FRONT), ('', *M.STRENGTH), ('', *M.BUILDER)):
             parts = {k: v for k, v in dict(front=f, word=base, strength=s, builder=b).items() if v}
-            if f == 'no' and base in strict.NO_OPPOSITE or b == 'ina' and not s and base[-1] == 'i':
+            if f == 'no' and base in strict.NO_OPPOSITE:
                 continue
             text = strict.join(parts)
             self.assertNotIn(text, seen)
@@ -260,8 +262,8 @@ class Strict(unittest.TestCase):
 
     def test_random_sentences_go_there_and_back(self):
         r = random.Random(21)
-        bases = sorted(b for b in strict.BASES-strict.DESCRIBE if b[-1] != 'i' and b not in strict.NO_OPPOSITE)
-        like = sorted(b for b in strict.BASES & strict.DESCRIBE if b not in strict.NO_OPPOSITE)
+        bases = sorted(b for b in strict.BASES-strict.DESCRIBE if b not in strict.NO_OPPOSITE and b != 'esi')
+        like = sorted(b for b in strict.BASES & strict.DESCRIBE if b not in strict.NO_OPPOSITE and b != 'esi')
         w = lambda: strict.join({k: v for k, v in dict(front=r.choice(['', '', *M.FRONT]), word=r.choice(bases), strength=r.choice(['', '', *M.STRENGTH]), builder=r.choice(['', '', *M.BUILDER])).items() if v})
         one = lambda: ' '.join([*r.choice([[], [], ['iti'], ['du-des'], ['molta'], ['kelka']]), r.choice([w(), 'Nami', 'Jean-Luc']), *([r.choice(['', '', *(f+'-' for f in M.FRONT)])+r.choice(like)+r.choice(['', '', *('-'+s for s in M.STRENGTH)])] if r.random() < .3 else [])])
 
@@ -292,7 +294,7 @@ class Strict(unittest.TestCase):
         for s in ('mi ama tu.', 'mi sta hapira tu.', 'nuna ta sta beni.', 'mi sta ama tu', 'tu sta ama mi?', 'mi sta sabe ke tu fura beni.', 'mi sta ama xoxo.', 'mi suda pasa tabera.', 'di mi sta beni.', 'mi sta la-hapi.', 'mi sta hapi-la-la.',
                   'udito-ra, ta sta beni.', 'nuna de Nami, ta sta beni.', 'fabulo-ra, ta sta beni.', 'udito de Ana, de Bo, de Cy, ta sta beni.', 'ka sapa sta beni?', 'sapa sta beni.', 'ami e sina o mama sta beni.', 'kosa tu sta koka?', 'yesta mi pasa beni.',
                   'mi sta sabe tu esi hapi.', 'mi abi esi hapi kwando mi kanta.', 'Mi sta ama tu.', 'mi sta ama sina-li.', 'mi sta teni un-des pesa.', 'udito de sapa, ta sta beni.',
-                  'mi sta esi no-ama.', 'mi sta ama hapi-ina.', 'mi sta ama amala.', 'udito-la de Ravi, de Nami, ta sta beni.'):
+                  'mi sta esi no-ama.', 'mi sta ama bona-ina.', 'mi sta ama amala.', 'udito-la de Ravi, de Nami, ta sta beni.'):
             with self.subTest(s), self.assertRaises(strict.Unclear):
                 strict.read(s)
 
@@ -599,8 +601,6 @@ class Holes(unittest.TestCase):
 class Offer(unittest.TestCase):
     def test_what_waits_for_peter_is_ready_and_not_switched_on(self):
         self.assertEqual(offer.faults(), [])
-        self.assertIn('ina', M.BUILDER)
-        self.assertNotIn('sa', M.BUILDER)
         for old in (*offer.OFFER['feelings'], *offer.OFFER['numbers']):
             self.assertIn(old, count.WORDS)
 

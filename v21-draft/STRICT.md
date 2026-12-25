@@ -6,13 +6,13 @@ Everyday Auma stays loose. **Strict Auma is for what must not be misread:** a re
 
 ## Habit 1. A hyphen between the pieces
 
-`hapi-ra`, `lero-ari`, `bona-ina`, `ma-lero-ari`. The word itself stays whole, so `lerari` is written `lero-ari`.
+`hapi-ra`, `lero-ari`, `bona-sa`, `ma-lero-ari`. The word itself stays whole, so `lerari` is written `lero-ari`.
 
 > **A word with no hyphen is one word, always. A word with a hyphen comes apart at the hyphens, and nowhere else.**
 
 Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and dates work as they do today.
 
-**Why it is needed.** Of the 1,093 words here, **212 look as if they carry a piece**, because they happen to begin or end with the same letters. In **39 of them** what is left over is a real word or piece, so a reader could truly be fooled:
+**Why it is needed.** Of the 1,093 words here, **264 look as if they carry a piece**, because they happen to begin or end with the same letters. In **35 of them** what is left over is a real word or piece, so a reader could truly be fooled:
 
 | Word | Is | Could be read as |
 | --- | --- | --- |
@@ -22,11 +22,11 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | `mano` | hand | ma- + no |
 | `mila` | thousand | mi + -la |
 | `resta` | restaurant | re- + sta |
-| `matina` | morning | ma- + ta, te or tu + -ina |
+| `tasa` | cup | ta + -sa |
 
-`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 212 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
+`vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 264 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
 
-**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 809 words that can take one gives 54 forms that sound like another word, such as `sorina` (sorry for good, or the quality of sora). With -sa in place of -ina it is 33.
+**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 809 words that can take one gives 33 forms that sound like another word, such as `kesari` (keso or kesi, and -ari).
 
 ## Habit 2. One claim to a sentence, every place filled in order
 
@@ -58,7 +58,7 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 | **`sen-tempo`** in the place for time: nobody said when. **`no pali,`** as a start: I’m not saying how I know | Nobody has to make something up to be strict |
 | **Two claims are two sentences,** and a link can join them: porke, enton, ke, si | See below |
 | **Only a name has a capital** | It is never mistaken for a word |
-| **No no- on ama, konfida, respeta, spera, ami. No -ina on a word in -i** | The same limits as in the [machine](MACHINE.md) |
+| **No no- on ama, konfida, respeta, spera, ami.** | The same limit as in the [machine](MACHINE.md) |
 | **`ama-la`, not `amala`** | Version 20 has amala, amara, amana and sanatano with other meanings. With the hyphen it is always the new one |
 
     udito de Ravi, de Nami, iti ponta te rompi.

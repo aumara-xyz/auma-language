@@ -1,4 +1,4 @@
-"""Everyday built words that sound like another word. Prints one count for -ina and one for the -sa on offer."""
+"""Everyday built words that sound like another word."""
 import collections
 import count as C
 import machine as M
@@ -23,6 +23,4 @@ def words():
 if __name__ == '__main__':
     bases = words()
     print(len(bases), 'words left to learn that can take pieces,', sum(w[-1] == 'i' for w in bases), 'end in -i')
-    print('-ina:', len(clashes(bases)), sorted(clashes(bases)))
-    M.BUILDER = {k: v for k, v in M.BUILDER.items() if k != 'ina'} | {'sa': 'the quality of'}
-    print('-sa: ', len(clashes(bases)), sorted(clashes(bases)))
+    print(len(clashes(bases)), 'forms sound like another word:', sorted(clashes(bases)))

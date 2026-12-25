@@ -19,8 +19,8 @@ DAYS = [
     ('Were you there?', 'nuna udito de sapa pali pasa korigo', '',
      ['nuna, ta pasa beni.|I was there, they came.', 'udito de Nami, ta pasa beni.|Nami told me they came.', 'nuna?|Were you there?', 'de sapa?|From whom?',
       'mi no voli pali.|I don’t want to say.', 'korigo.|I was wrong.']),
-    ('A guessing game: build a word, let a friend guess it', 'lero koka kanta libro', 'ari tano',
-     ['kokari|someone who cooks', 'kantari|someone who sings', 'lerari|someone who learns', 'lerotano|a place to learn', 'librotano|a place of books']),
+    ('A guessing game: build a word, let a friend guess it', 'lero koka kanta libro', 'ari tano sa',
+     ['hapisa|happiness', 'kokari|someone who cooks', 'kantari|someone who sings', 'lerari|someone who learns', 'lerotano|a place to learn', 'librotano|a place of books']),
     ('Turn a word around', 'sana kalma legi bona adilu', 'ma re no ori',
      ['iti esi noadilu!|That’s not fair!', 'mi esi nosana.|I’m ill.', 'relegi iti, plisa.|Read this again, please.', 'mi malero tu.|I teach you.', 'mi orikalma.|I’m calming down again.', 'iti esi nobona.|This is bad.']),
     ('Later, and how sure you are', 'fura padi intu e hanini au ma', '',
@@ -55,7 +55,7 @@ TAIL = '''
 - **Questions on day 2.** Numbers moved to day 3.
 - **The past on day 4,** because nuna is about something that already happened. The old plan taught it on day 7.
 - **Day 5 is a game.** One person builds a word, the other guesses what it means. No list to learn.
-- **-ina waits.** It has an exception, hapi + -ina, that lands on the first word people like. It comes back when Peter has chosen between -ina and -sa.
+- **-sa is on day 5,** the quality of: `hapisa` happiness. It took the place of -ina, which had an exception that landed on the first word people like.
 - **Things a 13-year-old says:** that’s funny, that’s weird, not fair, I miss you. `komika`, `ajabu`, `adilu` and `hanini` are new and on offer. Gemini suggested them.
 
 **On day 7, together with intu:** a feeling about a person is still a claim about them. `intu, ta esi ira` is fine to say to a friend and cruel to post.

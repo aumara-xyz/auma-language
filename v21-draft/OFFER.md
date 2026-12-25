@@ -1,15 +1,6 @@
-# One change that waits for Peter
+# Spellings that wait for Peter
 
-*Ready, tried out, and **not switched on**. All of it is in the [heart](HEART.md), so only Peter’s own words can turn it on.*
-
-## -sa for the quality of a thing, in place of -ina
-
-- Built words that sound like another word: **54 with -ina, 33 with -sa**.
-- The one exception in the machine goes away. `hapisa` is happiness, `hapina` stays content for good.
-- It also ends `kamina`, an insult in Hindi and Urdu.
-- The cost: `bonina` and `sabina` become `bonasa` and `sabesa`. And -ina was Peter’s sound.
-
-**I recommend it.** So does Gemini, and Grok’s imagined learner quit over that exception.
+*Ready, tried out, and **not switched on**. All of it is in the [heart](HEART.md), so only Peter’s own words can turn it on. The swap of -ina for -sa stood here too. It is [done](MACHINE.md).*
 
 ## Feeling words
 

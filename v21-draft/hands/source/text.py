@@ -15,7 +15,7 @@ T={
 'no-':('no-','the opposite','Reach across to your other shoulder','Reach across your chest and touch your other shoulder with your fingertips.','The other side.'),
 'ori':('ori-','back to how it was','Thumb over your shoulder','Make a fist beside your shoulder with the back of the hand outward, and point the thumb back over that shoulder.','Back there.'),
 'ari':('-ari','someone who','Two fingers stand like legs','Point two fingers down like a pair of legs and stand them on the air in front of you.','A little person.'),
-'ina':('-ina','the quality of','Fingers ripple beside your face','Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little.','The air that comes off a thing.'),
+'sa':('-sa','the quality of','Fingers ripple beside your face','Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little.','The air that comes off a thing.'),
 'tano':('-tano','the place of','Set down a little dome','Curve your hand into a dome, palm down, and set it down in front of you once.','A little house.'),
 'ya':('ya','yes','Fist nods twice','Hold a fist in front of your chest and nod it twice from the wrist, like a head.','Your fist nods.'),
 'no':('no','no, not','One finger wags','Hold one finger up beside your shoulder and wag it from side to side.','Everyone knows it.'),

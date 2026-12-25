@@ -32,8 +32,8 @@ A common complaint about Esperanto is that so many opposites are built with one 
 
 ## Misfits
 
-- **belao** gives `belaina`, not `belina`. The word was `bela` in version 1.
-- **-ao** has done two jobs since version 1: strength (`fortao`) and food (`pesao`). -ina takes the first, the plain word takes the second.
+- **belao** gives `belaosa`. The word was `bela` in version 1.
+- **-ao** has done two jobs since version 1: strength (`fortao`) and food (`pesao`). -sa takes the first, the plain word takes the second.
 - `ensena` teach, `ensenisto` teacher become `malero`, `malerari`. `leristo` becomes `lerari`.
 - Man, woman, wife, husband, mother, father are all separate words. There is no piece for male or female, and I suggest it stays that way.
 - No piece for a tool (pen, key, lock) or for “can be done”. Esperanto has both. Each would build about a dozen words.
