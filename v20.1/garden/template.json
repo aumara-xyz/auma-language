@@ -1,0 +1,28 @@
+{
+  "proposalId": "",
+  "revision": 1,
+  "previousSha256": null,
+  "meaningId": "",
+  "baseSha256": "d58732522fc2a0e83a77a265ea2826c8d582636f08e1176bfb977e0e5565fd53",
+  "sourceGroups": [],
+  "status": "community_garden",
+  "kind": "",
+  "proposedToken": "",
+  "intendedMeaning": "",
+  "partOfSpeech": "",
+  "reason": "",
+  "etymology": "",
+  "collisionCheck": "",
+  "pronunciation": "",
+  "introducedDayRecommendation": null,
+  "exampleSentences": [
+    {
+      "auma": "",
+      "english": ""
+    }
+  ],
+  "culturalRisk": "",
+  "usage": [],
+  "dissentIssues": [],
+  "migration": ""
+}

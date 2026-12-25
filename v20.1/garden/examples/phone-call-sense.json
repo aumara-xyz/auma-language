@@ -1,0 +1,34 @@
+{
+  "proposalId": "phone-call-sense",
+  "revision": 1,
+  "previousSha256": null,
+  "meaningId": "phone-call-event",
+  "baseSha256": "d58732522fc2a0e83a77a265ea2826c8d582636f08e1176bfb977e0e5565fd53",
+  "sourceGroups": [
+    "G065"
+  ],
+  "status": "community_garden",
+  "kind": "sense",
+  "proposedToken": "apela",
+  "intendedMeaning": "one phone call as an event",
+  "partOfSpeech": "noun",
+  "reason": "The v19 verb names calling someone. Can listeners recognize an event in subject position without inferring a new conversion rule?",
+  "etymology": "Experimental noun reading of the registered verb apela. Only the noun is under review.",
+  "collisionCheck": "telefona names the device. The verb apela covers calling by voice as well. Ask whether the new examples suggest a shout, a device, or a phone conversation.",
+  "pronunciation": "ah-peh-lah",
+  "introducedDayRecommendation": 74,
+  "exampleSentences": [
+    {
+      "auma": "apela esi breva.",
+      "english": "The phone call is brief."
+    },
+    {
+      "auma": "ka apela esi longo?",
+      "english": "Is the phone call long?"
+    }
+  ],
+  "culturalRisk": "Do not assume everyone places voice calls. Try a text-only comparison without collecting private messages.",
+  "usage": [],
+  "dissentIssues": [],
+  "migration": "Hold this reading in the Garden. Keep the verb and any later noun on separate sense records and teach no general conversion rule."
+}

@@ -12,17 +12,17 @@
 
 import { readFileSync } from 'fs';
 
-const defaultPath = 'v20.0/auma-canon-v20.0.json';
+const defaultPath = 'v20.1/auma-canon-v20.1.json';
 const path = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? defaultPath;
 const canon = JSON.parse(readFileSync(path, 'utf8'));
-const v19 = canon.version === 'canon-v19' || canon.version === 'canon-v20.0';
-const v200 = canon.version === 'canon-v20.0';
+const v19 = canon.version === 'canon-v19' || canon.version === 'canon-v20.0' || canon.version === 'canon-v20.1';
+const v20 = canon.version === 'canon-v20.0' || canon.version === 'canon-v20.1';
 const V: any[] = canon.vocab;
 const L: Record<string, any[]> = canon.lessons;
 
 const errors: string[] = [];
 const warnings: string[] = [];
-if (path === defaultPath && !v200) errors.push('active canon version must be canon-v20.0');
+if (path === defaultPath && canon.version !== 'canon-v20.1') errors.push('active canon version must be canon-v20.1');
 
 // Tokens that are legitimate outside the lexicon: the language's own name in
 // metatext, and paralinguistic sound tokens (see pronunciationPolicy).
@@ -32,7 +32,7 @@ const EXEMPT = new Set(['auma', 'hm', 'sh']);
 // example text, correct answers). Distractor options and explains that
 // *discuss* deprecated forms are allowed.
 const DEPRECATED = ['deja', 'todi', 'pasuna', 'agon', 'skirvi', 'lingua', 'kanita', 'skrivita', 'kokata', 'lavita', 'na', 'nu', 'justa', 'despues', 'siti'];
-if (v200) DEPRECATED.push(...canon.foundation.changedWords.map((w: any) => w.old));
+if (v20) DEPRECATED.push(...canon.foundation.changedWords.map((w: any) => w.old));
 
 const tokenize = (t: unknown): string[] =>
   String(t ?? '')
@@ -125,7 +125,7 @@ for (const day of canon.journey ?? []) {
 {
   let readers: any = null;
   // V19 requires its own complete corpus. Preserve the historical optional lookup.
-  const names = v200 ? ['readers-v3.1.json'] : v19 ? ['readers-v3.json'] : ['auma-readers-v2.json', 'readers-v1.json', 'auma-readers-v1.json'];
+  const names = v20 ? ['readers-v3.1.json'] : v19 ? ['readers-v3.json'] : ['auma-readers-v2.json', 'readers-v1.json', 'auma-readers-v1.json'];
   for (const name of names) {
     try { readers = JSON.parse(readFileSync(path.replace(/[^/\\]+$/, name), 'utf8')); break; } catch { /* optional */ }
   }

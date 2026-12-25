@@ -1,4 +1,4 @@
-# Auma Lingwa · 20.0
+# Auma Lingwa · 20.1
 
 **[Download the standalone app](https://github.com/aumara-xyz/auma-language/raw/main/app/Auma-Lingwa.html)** and open the saved HTML file in your browser. No account, installer or model endpoint is needed. The course, guides and three landscapes are in the file. Keep it at the same location and use the same browser to resume. Browsers differ in how they retain local-file storage.
 
@@ -12,7 +12,7 @@ All 84 days are open from the start. On a wide screen, select a day to see its l
 - **Phrasebook**, **Conversations** and **Stories** let you try 14 expressions, 16 scenes and eight bilingual readings. Reveal an English line when you need it.
 - **Lexicon** searches 1,082 entries in Auma or English. Bookmark a word to practice it later.
 - **Ask Auma** uses local reference material. Try `we` or `tu no debe anda`. It can explain entries and known contrasts. It cannot grade free speech or act on a conversation.
-- **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [current edition](../v20.0/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
+- **Codex** and **Vision** revisit the [original site](https://auma.one/) in light of the [current edition](../v20.1/). In particular, claiming a source never proves a statement true. Try each contrast with a listener.
 - **Listen & watch** links to the [podcast](https://www.aumara.xyz/auma) and [Esperanto film by Disambi](https://www.youtube.com/watch?v=mcX1OF7fEas). The original chat remains on auma.one. These external resources need internet access.
 - **[Play](https://auma.one/juga)** works offline in the standalone file. Decode colors in [Stroop of Light](https://auma.one/juga/stroop), translate numbers in both directions in [Nume Rush](https://auma.one/juga/nume) and pair words with their meanings in [Stela Match](https://auma.one/juga/stela).
 
@@ -31,7 +31,7 @@ node app/build.mjs
 node app/build.mjs --check
 ```
 
-The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the language data and readers. The [edition lock](../v20.0/LOCK.json) remains unchanged. The [reading text](content.json) is an explanatory companion. If the two differ, the edition takes precedence. For the optional DOM tests install jsdom 29 in a scratch directory.
+The build reads [CURRENT.json](../CURRENT.json) and checks the hashes of the language data and readers. The [edition lock](../v20.1/LOCK.json) remains unchanged. The [reading text](content.json) is an explanatory companion. If the two differ, the edition takes precedence. For the optional DOM tests install jsdom 29 in a scratch directory.
 
 ```sh
 deps="$(mktemp -d)"

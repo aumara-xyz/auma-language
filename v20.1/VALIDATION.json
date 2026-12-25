@@ -1,0 +1,554 @@
+{
+ "status": "locked",
+ "parent": "b0ea69bcaf0de6d499b35f1dc4807455a46e19c5d2b1cbf52882b2b830fbc88c",
+ "canon": "d58732522fc2a0e83a77a265ea2826c8d582636f08e1176bfb977e0e5565fd53",
+ "lessons": 84,
+ "vocabulary": 1086,
+ "steps": 1649,
+ "quizzes": 384,
+ "answerPositions": [
+  128,
+  128,
+  128
+ ],
+ "addedSteps": 19,
+ "editedSteps": 218,
+ "changedWords": {
+  "nasi": "naska",
+  "suko": "juisi",
+  "sura": "furiosa",
+  "pika": "mikro",
+  "linga": "lisana",
+  "odi": "udito",
+  "veka": "ansiano",
+  "bano": "toaleta",
+  "sisa": "heksa",
+  "fo": "kuatro",
+  "kona": "konviva",
+  "kani": "tabera",
+  "kapo": "kabesa",
+  "kura": "kuidao",
+  "mui": "supero",
+  "itili": "itino",
+  "hori": "horono",
+  "nudi": "makarona",
+  "peli": "kapelo",
+  "seki": "kortea",
+  "peto": "torako",
+  "peda": "podia",
+  "komputa": "ordenato",
+  "pajina": "foliano",
+  "nusi": "nosela",
+  "kolo": "kuelo",
+  "koli": "monteto",
+  "salo": "salero",
+  "fasa": "visajo",
+  "kara": "presioso",
+  "mota": "movila",
+  "buta": "mantega",
+  "transo": "hipnoso",
+  "sala": "salono",
+  "punta": "pointo",
+  "lanza": "jetao",
+  "dura": "rigida",
+  "sita": "urbano",
+  "mesia": "mediao",
+  "aya": "autsi",
+  "dina-fo": "dina-kuatro",
+  "dina-sisa": "dina-heksa",
+  "mensa-fo": "mensa-kuatro",
+  "mensa-sisa": "mensa-heksa",
+  "fo-des": "kuatro-des",
+  "sisa-des": "heksa-des"
+ },
+ "wordUsesChecked": 5775,
+ "crowding": {
+  "oneLetterPairs": 696,
+  "sharesByLength": {
+   "4": [
+    203,
+    233
+   ],
+   "5": [
+    139,
+    254
+   ],
+   "6": [
+    31,
+    215
+   ],
+   "7": [
+    9,
+    119
+   ],
+   "8": [
+    2,
+    55
+   ]
+  },
+  "merged": {
+   "Arabic": [
+    [
+     "ante",
+     "anti"
+    ],
+    [
+     "basa",
+     "pasa"
+    ],
+    [
+     "beno",
+     "peno"
+    ],
+    [
+     "besa",
+     "pesa"
+    ],
+    [
+     "blu",
+     "plu"
+    ],
+    [
+     "boka",
+     "poka"
+    ],
+    [
+     "bona",
+     "pona"
+    ],
+    [
+     "bora",
+     "pora"
+    ],
+    [
+     "de",
+     "di"
+    ],
+    [
+     "debe",
+     "debi"
+    ],
+    [
+     "destra",
+     "distra"
+    ],
+    [
+     "fena",
+     "fina"
+    ],
+    [
+     "fin",
+     "ven"
+    ],
+    [
+     "fira",
+     "vera"
+    ],
+    [
+     "kori",
+     "kuri"
+    ],
+    [
+     "molta",
+     "multa"
+    ],
+    [
+     "nori",
+     "nuri"
+    ],
+    [
+     "sembla",
+     "simpla"
+    ],
+    [
+     "serka",
+     "sirka"
+    ],
+    [
+     "solo",
+     "sulo"
+    ],
+    [
+     "sona",
+     "suna"
+    ],
+    [
+     "sopa",
+     "suba"
+    ],
+    [
+     "subi",
+     "supi"
+    ],
+    [
+     "vela",
+     "vila"
+    ]
+   ],
+   "French": [
+    [
+     "e",
+     "he"
+    ]
+   ],
+   "Hindi": [
+    [
+     "festa",
+     "pesta"
+    ],
+    [
+     "foka",
+     "poka"
+    ],
+    [
+     "fola",
+     "pola"
+    ],
+    [
+     "forta",
+     "porta"
+    ],
+    [
+     "roja",
+     "roza"
+    ],
+    [
+     "vesti",
+     "westi"
+    ]
+   ],
+   "Japanese": [
+    [
+     "abi",
+     "avi"
+    ],
+    [
+     "amala",
+     "amara"
+    ],
+    [
+     "belao",
+     "verao"
+    ],
+    [
+     "besa",
+     "vesa"
+    ],
+    [
+     "kompla",
+     "kompra"
+    ],
+    [
+     "longo",
+     "rongo"
+    ],
+    [
+     "luma",
+     "ruma"
+    ],
+    [
+     "mala",
+     "mara"
+    ],
+    [
+     "mila",
+     "mira"
+    ],
+    [
+     "molta",
+     "morta"
+    ],
+    [
+     "pola",
+     "pora"
+    ],
+    [
+     "proba",
+     "prova"
+    ],
+    [
+     "sola",
+     "sora"
+    ],
+    [
+     "solao",
+     "sorao"
+    ],
+    [
+     "sulo",
+     "suro"
+    ],
+    [
+     "vela",
+     "vera"
+    ]
+   ],
+   "Korean": [
+    [
+     "abi",
+     "avi"
+    ],
+    [
+     "amala",
+     "amara"
+    ],
+    [
+     "belao",
+     "verao"
+    ],
+    [
+     "besa",
+     "vesa"
+    ],
+    [
+     "festa",
+     "pesta"
+    ],
+    [
+     "foka",
+     "poka"
+    ],
+    [
+     "fola",
+     "pola",
+     "pora"
+    ],
+    [
+     "forta",
+     "porta"
+    ],
+    [
+     "frasa",
+     "plasa"
+    ],
+    [
+     "kompla",
+     "kompra"
+    ],
+    [
+     "longo",
+     "rongo"
+    ],
+    [
+     "luma",
+     "ruma"
+    ],
+    [
+     "mala",
+     "mara"
+    ],
+    [
+     "mila",
+     "mira"
+    ],
+    [
+     "molta",
+     "morta"
+    ],
+    [
+     "proba",
+     "prova"
+    ],
+    [
+     "roja",
+     "roza"
+    ],
+    [
+     "sola",
+     "sora"
+    ],
+    [
+     "solao",
+     "sorao"
+    ],
+    [
+     "sulo",
+     "suro"
+    ],
+    [
+     "vela",
+     "vera"
+    ]
+   ],
+   "Mandarin": [
+    [
+     "basa",
+     "pasa"
+    ],
+    [
+     "beno",
+     "peno"
+    ],
+    [
+     "besa",
+     "pesa"
+    ],
+    [
+     "blu",
+     "plu"
+    ],
+    [
+     "boka",
+     "poka"
+    ],
+    [
+     "bona",
+     "pona"
+    ],
+    [
+     "bora",
+     "pora"
+    ],
+    [
+     "de",
+     "te"
+    ],
+    [
+     "du",
+     "tu"
+    ],
+    [
+     "duba",
+     "tupa"
+    ],
+    [
+     "kwando",
+     "kwanto"
+    ],
+    [
+     "sanda",
+     "santa"
+    ],
+    [
+     "senda",
+     "senta"
+    ],
+    [
+     "subi",
+     "supi"
+    ],
+    [
+     "venda",
+     "wenta"
+    ],
+    [
+     "vesti",
+     "westi"
+    ]
+   ],
+   "Russian": [
+    [
+     "bloka",
+     "bloko"
+    ],
+    [
+     "dona",
+     "dono"
+    ],
+    [
+     "fota",
+     "foto"
+    ],
+    [
+     "kanta",
+     "kanto"
+    ],
+    [
+     "klara",
+     "klaro"
+    ],
+    [
+     "koka",
+     "koko"
+    ],
+    [
+     "koma",
+     "komo"
+    ],
+    [
+     "konta",
+     "konto"
+    ],
+    [
+     "kreda",
+     "kredo"
+    ],
+    [
+     "laka",
+     "lako"
+    ],
+    [
+     "libra",
+     "libro"
+    ],
+    [
+     "longa",
+     "longo"
+    ],
+    [
+     "luma",
+     "lumo"
+    ],
+    [
+     "nula",
+     "nulo"
+    ],
+    [
+     "pasa",
+     "paso"
+    ],
+    [
+     "pensa",
+     "penso"
+    ],
+    [
+     "pronta",
+     "pronto"
+    ],
+    [
+     "rezerva",
+     "rezervo"
+    ],
+    [
+     "rika",
+     "riko"
+    ],
+    [
+     "risa",
+     "riso"
+    ],
+    [
+     "senta",
+     "sento"
+    ],
+    [
+     "sola",
+     "solo"
+    ],
+    [
+     "spirita",
+     "spirito"
+    ],
+    [
+     "tana",
+     "tano"
+    ]
+   ],
+   "Spanish": [
+    [
+     "abi",
+     "avi"
+    ],
+    [
+     "besa",
+     "vesa"
+    ],
+    [
+     "proba",
+     "prova"
+    ]
+   ]
+  }
+ },
+ "limits": "Computed checks on written text. No learner, listener or native speaker has tested this edition."
+}

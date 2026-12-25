@@ -9,7 +9,7 @@ const read = name=>bytes(name).toString('utf8')
 const sha = buffer=>createHash('sha256').update(buffer).digest('hex')
 export function bundle(){
   const manifest=JSON.parse(read('../CURRENT.json'))
-  assert.equal(manifest.canonVersion,'canon-v20.0')
+  assert.equal(manifest.canonVersion,'canon-v20.1')
   assert.equal(manifest.status,'locked')
   const load=(path,digest)=>{
     const b=bytes('../'+path)
@@ -34,16 +34,16 @@ export function bundle(){
   assert.equal(practice.partnerDays.length,84)
   assert.equal(vocab.length,1086)
   assert.equal(readers.length,8)
-  // The app is for all ages. The four swear words stay in the edition's dictionary and never enter the app.
+  // The four swear words stay in the edition's dictionary and out of the app until the new set is chosen.
   // Emptied Day 82 steps keep their numbers, so saved progress still points at the right place.
   practice.senses.groups=practice.senses.groups.map(g=>({...g,guide:g.guide.replace(' Feka is a strong expletive.','')}))
-  const adult=new Set(vocab.filter(w=>w.audience==='adults').map(w=>w.token))
-  for(const day in practice.reviews)practice.reviews[day]=practice.reviews[day].filter(([t])=>!adult.has(t))
-  for(const t of adult)delete practice.firstCard[t]
-  for(const g of practice.senses.groups)g.tokens=g.tokens.filter(t=>!adult.has(t))
+  const strong=new Set(vocab.filter(w=>w.strongLanguage).map(w=>w.token))
+  for(const day in practice.reviews)practice.reviews[day]=practice.reviews[day].filter(([t])=>!strong.has(t))
+  for(const t of strong)delete practice.firstCard[t]
+  for(const g of practice.senses.groups)g.tokens=g.tokens.filter(t=>!strong.has(t))
   const data={practice,cases,readers,book,
-    vocab:vocab.filter(w=>!adult.has(w.token)).map(({notes,...w})=>w),journey,
-    lessons:{...lessons,82:lessons[82].map(step=>step.audience==='adults'?{type:'explain',title:'',content:''}:step)}}
+    vocab:vocab.filter(w=>!strong.has(w.token)).map(({notes,...w})=>w),journey,
+    lessons:{...lessons,82:lessons[82].map(step=>step.strongLanguage?{type:'explain',title:'',content:''}:step)}}
   assert.equal(data.vocab.length,1082)
   assert.ok(!/\b(?:damu|feka|skata|skota)\b/i.test(JSON.stringify(data)),'A swear word reached the app')
   const files={

@@ -18,7 +18,7 @@ body:
     id: correct
     attributes:
       label: The correct canonical form
-      description: "Check v19.0/DICTIONARY.md or the canon JSON."
+      description: "Check v20.1/DICTIONARY.md or the canon JSON."
     validations:
       required: true
   - type: textarea

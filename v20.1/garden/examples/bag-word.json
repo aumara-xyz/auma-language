@@ -1,0 +1,35 @@
+{
+  "proposalId": "bag-word",
+  "revision": 1,
+  "previousSha256": null,
+  "meaningId": "individual-bag",
+  "baseSha256": "d58732522fc2a0e83a77a265ea2826c8d582636f08e1176bfb977e0e5565fd53",
+  "sourceGroups": [
+    "G143",
+    "G179"
+  ],
+  "status": "community_garden",
+  "kind": "word",
+  "proposedToken": "sakelo",
+  "intendedMeaning": "an individual bag for carrying things",
+  "partOfSpeech": "noun",
+  "reason": "Ask for a single bag at a market without implying travel or a parcel. Two v18 groups point to this single gap.",
+  "etymology": "Trial form coined here with English sack as a memory cue. The ending carries no independent meaning.",
+  "collisionCheck": "Compare a loose bag, a wrapped parcel (paketo) and packed luggage (bagajo). If speakers can already distinguish them reliably, drop the proposed root.",
+  "pronunciation": "sah-keh-loh",
+  "introducedDayRecommendation": 19,
+  "exampleSentences": [
+    {
+      "auma": "mi porta sakelo.",
+      "english": "I carry a bag."
+    },
+    {
+      "auma": "ka tu teni sakelo?",
+      "english": "Are you holding a bag?"
+    }
+  ],
+  "culturalRisk": "Check local associations and whether speakers include a woven carrier. Test confusion with paketo before recommending use.",
+  "usage": [],
+  "dissentIssues": [],
+  "migration": "Keep bagajo for luggage. If accepted in a future release, add a separate card after porta and teni, a TTS entry and a parcel contrast after Day 39."
+}
