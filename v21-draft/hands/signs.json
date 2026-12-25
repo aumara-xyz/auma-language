@@ -1,0 +1,224 @@
+{
+ "la": {
+  "auma": "-la",
+  "meaning": "light",
+  "how": "Hold one hand flat in front of your chest, palm down, as if it lies on water, and let it bounce up twice, small and quick.",
+  "why": "A pat on the surface."
+ },
+ "ra": {
+  "auma": "-ra",
+  "meaning": "deep",
+  "how": "With the same flat hand, push slowly down as if through deep water, stop dead, and hold while you count to two.",
+  "why": "You went deep."
+ },
+ "na": {
+  "auma": "-na",
+  "meaning": "lasting",
+  "how": "With the same flat hand, slide slowly out to your own side in soft waves, elbow bent, hand no higher than your chest.",
+  "why": "A wave that keeps going."
+ },
+ "nuna": {
+  "auma": "nuna",
+  "meaning": "I was there",
+  "how": "Raise one finger in front of your cheek so its tip points up at your own eye, and stop before it touches.",
+  "why": "My own eye, standing for all your senses."
+ },
+ "udito": {
+  "auma": "udito",
+  "meaning": "I was told",
+  "how": "Cup your hand behind your ear with the palm facing forward, as if to hear better.",
+  "why": "My ear caught it."
+ },
+ "padi": {
+  "auma": "padi",
+  "meaning": "I worked it out",
+  "how": "Rest your chin between your thumb and first finger, as people do when they think.",
+  "why": "The thinking face."
+ },
+ "intu": {
+  "auma": "intu",
+  "meaning": "I feel it",
+  "how": "Spread your hand on your belly, just under your ribs, and wiggle the fingertips.",
+  "why": "Butterflies."
+ },
+ "fabulo": {
+  "auma": "fabulo",
+  "meaning": "it is made up",
+  "how": "Hold your hand up beside your face like a puppet and open and close its mouth twice.",
+  "why": "The puppet says it, not me."
+ },
+ "korigo": {
+  "auma": "korigo",
+  "meaning": "I was wrong",
+  "how": "Lay your palm on your own forehead once, softly.",
+  "why": "Oh! My mistake."
+ },
+ "ma": {
+  "auma": "ma-",
+  "meaning": "make it happen",
+  "how": "Hold one hand up like a wall, thumb toward you, and shove it sideways across your chest, never at a person.",
+  "why": "A shove starts things."
+ },
+ "re": {
+  "auma": "re-",
+  "meaning": "again",
+  "how": "Point one finger sideways in front of your chest and draw one full circle with the tip.",
+  "why": "Once more round."
+ },
+ "no-": {
+  "auma": "no-",
+  "meaning": "the opposite",
+  "how": "Reach across your chest and touch your other shoulder with your fingertips.",
+  "why": "The other side."
+ },
+ "ori": {
+  "auma": "ori-",
+  "meaning": "back to how it was",
+  "how": "Make a fist beside your shoulder with the back of the hand outward, and point the thumb back over that shoulder.",
+  "why": "Back there."
+ },
+ "ari": {
+  "auma": "-ari",
+  "meaning": "someone who",
+  "how": "Point two fingers down like a pair of legs and stand them on the air in front of you.",
+  "why": "A little person."
+ },
+ "ina": {
+  "auma": "-ina",
+  "meaning": "the quality of",
+  "how": "Hold your open hand up beside your face, palm toward you, and ripple the fingers as it rises a little.",
+  "why": "The air that comes off a thing."
+ },
+ "tano": {
+  "auma": "-tano",
+  "meaning": "the place of",
+  "how": "Curve your hand into a dome, palm down, and set it down in front of you once.",
+  "why": "A little house."
+ },
+ "ya": {
+  "auma": "ya",
+  "meaning": "yes",
+  "how": "Hold a fist in front of your chest and nod it twice from the wrist, like a head.",
+  "why": "Your fist nods."
+ },
+ "no": {
+  "auma": "no",
+  "meaning": "no, not",
+  "how": "Hold one finger up beside your shoulder and wag it from side to side.",
+  "why": "Everyone knows it."
+ },
+ "ka": {
+  "auma": "ka",
+  "meaning": "a question",
+  "how": "Hold one open hand out to your side, palm up, raise your eyebrows, and keep them up until you finish asking.",
+  "why": "I do not have the answer."
+ },
+ "mi": {
+  "auma": "mi",
+  "meaning": "I, me",
+  "how": "Touch the middle of your chest with one finger.",
+  "why": "Me."
+ },
+ "tu": {
+  "auma": "tu",
+  "meaning": "you",
+  "how": "Hold out an open hand, palm up, toward the person. Do not point at them.",
+  "why": "I offer you the word."
+ },
+ "we": {
+  "auma": "we",
+  "meaning": "we, and you too",
+  "how": "Hold one hand open, palm up, and move it from you to the other person and back.",
+  "why": "You are in it."
+ },
+ "mili": {
+  "auma": "mili",
+  "meaning": "we, but not you",
+  "how": "Put your fingertips on your own shoulder, on the same side as the hand.",
+  "why": "The people beside me."
+ },
+ "ama": {
+  "auma": "ama",
+  "meaning": "love",
+  "how": "Lay your whole palm over your heart.",
+  "why": "From here."
+ },
+ "1": {
+  "auma": "un",
+  "meaning": "1",
+  "how": "Hold one finger up near your shoulder, palm out.",
+  "why": ""
+ },
+ "2": {
+  "auma": "du",
+  "meaning": "2",
+  "how": "Hold two fingers up, palm out.",
+  "why": ""
+ },
+ "3": {
+  "auma": "tri",
+  "meaning": "3",
+  "how": "Hold three fingers up, thumb on the little finger.",
+  "why": ""
+ },
+ "4": {
+  "auma": "kuatro",
+  "meaning": "4",
+  "how": "Hold four fingers up, thumb folded in.",
+  "why": ""
+ },
+ "5": {
+  "auma": "han",
+  "meaning": "5",
+  "how": "Hold the open hand up beside your shoulder, palm out, still.",
+  "why": ""
+ },
+ "6": {
+  "auma": "heksa",
+  "meaning": "6",
+  "how": "Turn the hand sideways, palm toward you, and show one finger.",
+  "why": ""
+ },
+ "7": {
+  "auma": "seti",
+  "meaning": "7",
+  "how": "Sideways, two fingers.",
+  "why": ""
+ },
+ "8": {
+  "auma": "soka",
+  "meaning": "8",
+  "how": "Sideways, three fingers.",
+  "why": ""
+ },
+ "9": {
+  "auma": "suna",
+  "meaning": "9",
+  "how": "Sideways, four fingers.",
+  "why": ""
+ },
+ "10": {
+  "auma": "des",
+  "meaning": "10",
+  "how": "Sideways, all five fingers.",
+  "why": ""
+ },
+ "0": {
+  "auma": "nula",
+  "meaning": "0",
+  "how": "Bring all your fingertips round to your thumb to make an O.",
+  "why": ""
+ },
+ "100": {
+  "auma": "sento",
+  "meaning": "100",
+  "how": "Make ten and hop it out to your side twice, one hop for each zero.",
+  "why": ""
+ },
+ "1000": {
+  "auma": "mila",
+  "meaning": "1,000",
+  "how": "Make ten and hop it out to your side three times, one hop for each zero.",
+  "why": ""
+ }
+}

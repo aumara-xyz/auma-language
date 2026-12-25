@@ -1,0 +1,89 @@
+"""Read everyday Auma and report only what is openly said. One record for each sentence.
+
+    python3 clear.py "nunara, tota proba esi bona"
+
+It reads fixed places. It never guesses. If something is in the wrong place or not a word, it says so in "unclear".
+For a form that comes apart one way only, see strict.py.
+"""
+import json
+import re
+import sys
+import count
+import machine as M
+from spec import KNOW as SOURCES, FEEL, FABULO
+
+KNOW = {**SOURCES, 'fabulo': FABULO}
+TIME = dict(pasa='past', fura='future', suda='already done', te='a moment ago', ven='about to', abi='goes on or keeps happening', sta='right now',
+            nau='now', hodi='today', doma='tomorrow', yesta='yesterday')
+MODAL = dict(pude='can', debe='must', devri='should', moga='might')
+QUESTION = {'sapa', 'kosa', 'ketu', 'komo', 'kemo', 'keno', 'kwanto'}
+GROUP = dict(we='you are included', mili='you are left out')
+
+
+def marker(word):
+    """Return (word, strength) if this is one of the ways of knowing."""
+    if word in KNOW:
+        return word, ''
+    return (word[:-2], word[-2:]) if word[:-2] in KNOW and word[-2:] in KNOW[word[:-2]] else None
+
+
+def known(word):
+    """A word with a capital letter is a name."""
+    return word[0].isupper() or word in count.WORDS or word in QUESTION or all(p in count.WORDS or '-'+p in count.WORDS for p in word.split('-')) or \
+        bool(marker(word)) or bool(M.parse(word, {**count.WORDS, **FEEL}))
+
+
+def one(text):
+    asked = text.endswith('?')
+    body = text.rstrip('.?!').strip()
+    out, unclear = {'knows by': 'not said'}, []
+    first, pause, rest = body.partition(',')
+    word, _, teller = first.strip().partition(' de ')
+    if pause and marker(word):
+        base, how = marker(word)
+        out['knows by'] = KNOW[base][how or 'plain']
+        if teller and base not in ('udito', 'fabulo'):
+            unclear.append(f'{word} is your own, so it can not come from somebody else')
+        if teller:
+            out['from'] = teller
+        elif (base, how) == ('udito', 'ra'):
+            out['knows by'] = KNOW[base]['la']
+            unclear.append('uditora names nobody, so it counts as uditola')
+        if teller and re.match(r' de [^,]+,', rest):
+            before, _, rest = rest.partition(',')
+            out['and before that from'] = before.strip().removeprefix('de ')
+            rest = rest if ',' not in before else ''
+        body = rest
+    words = re.findall(r'[^\W\d_]+(?:-[^\W\d_]+)*', body)
+    if words == ['de', 'sapa'] and asked:
+        return {'asks for the source': 'from whom', 'asked or told': 'asked'}
+    if words == ['korigo']:
+        return {'takes back': 'I was wrong'}
+    if words[:1] == ['ka'] and len(words) == 2 and marker(words[1]) or asked and len(words) == 1 and marker(words[0]):
+        return {'asks for the source': KNOW[marker(words[-1])[0]]['plain'], 'asked or told': 'asked'}
+    unclear += [f'{w} is a way of knowing, in the wrong place' for w in words if marker(w)]
+    unclear += ['ka stands in front of the question' for w in words[1:] if w == 'ka']
+    unclear += [f'{w} is not a word I can read' for w in words if not known(w)]
+    feelings = [(p, w) for w in words for p in M.parse(w, FEEL)[:1]]
+    out['asked or told'] = 'asked' if asked or words[:1] == ['ka'] or QUESTION & set(words[:2]) else 'told'
+    out['when'] = ', '.join(TIME[w] for w in words if w in TIME) or 'not said'
+    out['can or must'] = ', '.join(MODAL[w] for w in words if w in MODAL)
+    out['denied'] = ' '.join(words[i+1] for i, w in enumerate(words[:-1]) if w == 'no')
+    out['who is in'] = ', '.join(GROUP[w] for w in words if w in GROUP)
+    out['feeling'] = ', '.join(M.say(p) for p, _ in feelings)
+    out['unclear'] = '; '.join(unclear)
+    return {k: v for k, v in out.items() if v}
+
+
+def lower(text):
+    """Drop a capital from any word the list knows. What keeps its capital is a name."""
+    return re.sub(r'[^\W\d_]+(?:-[^\W\d_]+)*', lambda m: m[0].lower() if known(m[0].lower()) else m[0], text.strip())
+
+
+def read(text):
+    """Return one record for each sentence. A source never reaches past its own sentence."""
+    return [one(s) for s in re.findall(r'[^.?!]+[.?!]?', lower(text)) if re.search(r'\w', s)]
+
+
+if __name__ == '__main__':
+    print(json.dumps(read(' '.join(sys.argv[1:])), ensure_ascii=False, indent=1))

@@ -1,0 +1,84 @@
+"""Count how far the ten pieces go on today's dictionary. Writes ../COUNT.json and prints the totals."""
+from pathlib import Path
+import collections
+import json
+import re
+import machine as M
+
+CANON = json.loads((Path(__file__).resolve().parents[1]/'base.json').read_bytes())
+WORDS = {x['token']: x['translation'] for x in CANON['vocab']}
+# What this draft changes in the word list. Take a file away and its changes are gone.
+CHANGES = [json.loads(p.read_bytes()) for p in sorted((Path(__file__).parent/'changes').glob('*.json'))]
+for change in CHANGES:
+    for old in change.get('retired', {}):
+        del WORDS[old]
+    WORDS.update(change['words'])
+RETIRED = {old: new for change in CHANGES for old, new in change.get('retired', {}).items()}
+
+
+def recipes():
+    kind, out = None, {}
+    for line in (Path(__file__).parent/'recipes.txt').read_text().splitlines():
+        if line.startswith('#'):
+            kind = re.search(r'\[(\w+)\]', line)[1] if '[' in line else kind
+        elif '?' not in line and line.strip():
+            word, parts = (x.strip() for x in line.split('='))
+            if word in RETIRED:
+                continue
+            assert word in WORDS, word
+            assert word not in out, word
+            out[word] = (kind, parts.split('+'))
+    return out
+
+
+def resolve(word, made, seen=()):
+    """Follow a word down to the words that have to be learned."""
+    assert word not in seen, ('Circle', seen, word)
+    if word not in made:
+        return [word]
+    return [p for part in made[word][1] for p in ([part] if part in PIECES else resolve(part, made, (*seen, word)))]
+
+
+PIECES = {*M.FRONT, *M.STRENGTH, *M.BUILDER}
+
+
+def newform(parts):
+    f = parts[0] if len(parts) > 1 and parts[0] in M.FRONT else ''
+    rest = parts[1:] if f else parts
+    s = next((p for p in rest[1:] if p in M.STRENGTH), '')
+    b = next((p for p in rest[1:] if p in M.BUILDER), '')
+    assert len(parts) == 1+bool(f)+bool(s)+bool(b), parts
+    return M.build(rest[0], f, s, b)
+
+
+def main():
+    made = recipes()
+    grammar = {t for t in WORDS if '-' in t.strip('-') or t in {'mili', 'tuli', 'tali', 'itali', 'akuli', 'sinali'}}
+    joined = {'medidina': 'medi+dina', 'findina': 'fin+dina', 'posmedi': 'pos+medi', 'noriesti': 'nori+esti', 'noriwesti': 'nori+westi',
+              'sudiesti': 'sudi+esti', 'sudiwesti': 'sudi+westi', 'nomvorto': 'noma+vorto', 'vervorto': 'vorto', 'ritovorto': 'ritua+vorto',
+              'kunparla': 'kon+parla', 'kunvoto': 'kon', 'kanonduba': 'kanon+duba', 'milona': 'mila', 'molakora': 'mola+kora', 'interfida': 'inter+fida',
+              'samtempo': 'sama+tempo', 'tempsigno': 'tempo+signo', 'mansigno': 'mano+signo', 'anstata': '', 'sentimetro': 'sento+metro',
+              'kilometro': 'metro', 'kilogramo': 'gramo'}
+    joined = {t for t, p in joined.items() if len(p.split('+')) == 2 and t not in made}
+    pieces = {t for t, (k, _) in made.items() if k == 'pieces'}
+    twins = {t for t, (k, _) in made.items() if k == 'twins'}
+    endings = {t for t in WORDS if t.startswith('-')}
+    assert not grammar & (pieces | twins)
+    learn = set(WORDS)-grammar-pieces-twins-joined
+    for t in made:
+        for p in resolve(t, made):
+            assert p in PIECES or p in learn, (t, p)
+    love = {'amala': 'love ya', 'amara': 'I love you deeply', 'amana': 'I am devoted to you'}
+    table = {t: dict(kind=k, parts=p, now=newform(p), meaning=love.get(t, WORDS[t])) for t, (k, p) in made.items()}
+    report = dict(words=len(CANON['vocab']), alreadyFromNumbersAndPlural=len(grammar), madeWithPieces=len(pieces), twins=len(twins),
+                  joinedFromTwoWords=len(joined), leftToLearn=len(learn), grammarEndings=len(endings))
+    OUT = Path(__file__).resolve().parents[1]
+    restored = {'sana': 'healthy (its January meaning; version 20 says heal)', 'ama': 'love, care'}
+    (OUT/'words.json').write_text(json.dumps(dict(note='The words left to learn when the pieces do their work. Meanings from version 20, except where January is restored.', words={t: restored.get(t, WORDS[t]) for t in WORDS if t in learn}), ensure_ascii=False, indent=1)+'\n')
+    (OUT/'COUNT.json').write_text(json.dumps(dict(report=report, pieces=table, joined=sorted(joined), grammar=sorted(grammar), leftToLearn=sorted(learn)), ensure_ascii=False, indent=1)+'\n')
+    return report, table, learn, made
+
+
+if __name__ == '__main__':
+    report, *_ = main()
+    print(json.dumps(report, indent=1))

@@ -41,6 +41,7 @@ Try each with a friend. Let your friend point to the people going. Swap roles. I
 | Practicing together | [16 conversations](v20.0/SPEAK.md) and [eight graded stories](v20.0/READERS.md). Change one fact and see whether your partner notices. |
 | Teaching | [Meanings that overlap](v20.0/SENSES.md), [speech and listening](v19.0/SPEECH.md) and [grammar cases](v19.0/GRAMMAR.md). Where they leave something open, the [Foundation](v20.0/FOUNDATION.md) may have settled it since. |
 | Contributing | [Community Garden](v19.0/GARDEN.md) and [contributor guide](CONTRIBUTING.md). Show us what you tried to say and where someone misunderstood. |
+| Helping with the next version | [Auma 21, a draft](v21-draft/README.md), open for review. Nobody has tested it with learners, native speakers or Deaf signers. Not for learning from yet. [One page to try to break](v21-draft/ONE-PROMPT-FOR-EVERYONE.md). |
 | Building a tutor | [Canon JSON](v20.0/auma-canon-v20.0.json), [migration guide](v20.0/MIGRATION.md), [tutor records](v19.0/TUTOR.md) and [release checks](v20.0/verify.sh). |
 
 ## What changed in 20.0
@@ -106,6 +107,7 @@ The default lint checks 20.0. Release verification covers the current edition an
 
 | Edition | Role |
 | --- | --- |
+| [21, draft](v21-draft/README.md) · 2026-12-25 | Open for review. Not a release. The language, lessons and app are still 20.0. |
 | [20.0](v20.0/README.md) · 2026-12-25 | Current language, lessons and foundation. |
 | [v19.0](v19.0/README.md) · 2026-12-15 | Previous release. Its conversation, meaning and listening guides are still in use. |
 | [v18](v18.0/README.md) | Preserved vocabulary candidate. Its adoption occurred in v19. |
