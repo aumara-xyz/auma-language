@@ -48,7 +48,7 @@ Endings in -a, -i, -o and -u all work the same way. Nothing drops: `sereni` → 
 
 **1. -ina became -sa, on 25 December 2026.** `hapi` + `-ina` came out as `hapina`, the same as `hapi` + `-na`, and so did every other word in -i. Now `hapisa` is happiness and `hapina` stays content for good. Japanese uses -sa for exactly this job.
 - **What changes:** `bonina` → `bonasa` goodness, `belina` → `belaosa` beauty, `sabina` → `sabesa` wisdom, `sanina` → `sanasa` health, `fortina` → `fortasa` strength. Everything else built with -ina follows the same way.
-- **What it cost:** -ina was in January’s design, and it was Peter’s sound. He left the choice to us. Taking back one commit undoes it.
+- **What it cost:** -ina was in January’s design, and it was Peter’s sound. He left the choice to us. The swap is commit 459d80c. Later changes touch the same pages, so undoing it takes some work by hand.
 
 **2. -la and -ra sound close to many Japanese and Korean speakers,** and -la and -na to many in southwest China. Peter’s call: they stay. What a learner gets told: the sentence usually shows it. If it matters, say it with a word, `poka` a little or `supero` very. In the first week, say -ra long: hapiraaa. On how you know, a mix-up does matter. See the last lines of [KNOWING](KNOWING.md).
 

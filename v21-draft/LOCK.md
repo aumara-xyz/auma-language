@@ -6,7 +6,7 @@
 
 | | What | What I would do |
 | --- | --- | --- |
-| ✓ | **-sa or -ina** | Done. He left it to us on 25 December 2026, and it is -sa. One commit undoes it |
+| ✓ | **-sa or -ina** | Done. He left it to us on 25 December 2026, and it is -sa. The swap is a commit of its own, 459d80c. Later changes touch the same pages, so undoing it now takes some work by hand |
 | 1 | **A few feeling words:** `ira`, `bora`, `proda`, `huga` | Swap the first three, their -na forms land on a country, a people and “sold”. Ask a Bengali speaker about `huga` first. See [OFFER](OFFER.md) |
 | 2 | **`kori`:** brave, or kind as in January | Kind. `brani` is there for brave |
 | 3 | **`fabulo`:** it never happened | Take it. Nothing else marks a story or a made picture |
