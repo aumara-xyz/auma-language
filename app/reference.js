@@ -17,20 +17,20 @@ function media(){
 }
 function about(){
  return `<section class="page narrow">${back('journey')}<p class="eyebrow">Lingwa di lumo</p><h1>Auma Lingwa</h1>
-  <div class="panel article"><h3>Version 19.1 · 22 December 2026</h3><p>84 lessons, 1,086 dictionary entries and a conversation for every day. You can study offline. Your progress stays on this device.</p>
+  <div class="panel article"><h3>Version 20.0 · 25 December 2026</h3><p>84 lessons, 1,082 dictionary entries and a conversation for every day. You can study offline. Your progress stays on this device.</p>
   <p>Each day ends with a conversation. Change one thing about the model reply and ask your partner what changed. When the course is over, return to Practice for words still due.</p>
   <p>Adapted from AUMA Language by Aumara / Peter Viviani. This edition adds the interactive journey, study tools and a revised Codex and Vision.</p>
-  <div class="footlinks">${external(repo+'/tree/main/v19.1','Language release')}
+  <div class="footlinks">${external(repo+'/tree/main/v20.0','Language release')}
   ${external(repo+'/blob/main/v19.0/GARDEN.md','Community Garden')}${external(repo+'/raw/main/app/Auma-Lingwa.html','Download the standalone app')}
   ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')}</div></div></section>`
 }
 function shelf(id){
  const isVision=id==='vision',items=D.book[id],tone=isVision?'violet':'blue'
- return `<section class="page ${tone}"><p class="eyebrow">${isVision?'Lingwa di lumo':'Language guide · 19.1'}</p><h1>${isVision?'The vision':'The Codex'}</h1>
+ return `<section class="page ${tone}"><p class="eyebrow">${isVision?'Lingwa di lumo':'Language guide · 20.0'}</p><h1>${isVision?'The vision':'The Codex'}</h1>
    <p class="lead">${isVision?'Why build a shared language when a machine can translate?':'Try a sentence, change one part and listen for the difference.'}</p>
    ${isVision?`<div class="cols">${mediaBlock(0)}${mediaBlock(1)}</div><h2 class="section-title">Read the vision</h2>`:''}
    <div class="cols chapters">${items.map((x,i)=>`<button class="portal" data-go="${x.id}"><span class="tile">${pad(i+1)}</span><span><b>${esc(x.title)}</b><small>${esc(x.subtitle)}</small></span>${ico('next')}</button>`).join('')}</div>
-   <div class="under">${isVision?external(repo+'/blob/main/VISION.md','Read the founding vision'):external(repo+'/blob/main/v19.1/FOUNDATION.md','The Foundation')}
+   <div class="under">${isVision?external(repo+'/blob/main/VISION.md','Read the founding vision'):external(repo+'/blob/main/v20.0/FOUNDATION.md','The Foundation')}
    ${isVision?external(repo+'/blob/main/v19.0/GARDEN.md','Contribute a word'):'<button data-go="tutor">Explore a distinction '+ico('arrow')+'</button>'}</div></section>`
 }
 function chapter(id){
@@ -48,7 +48,7 @@ const glossTokens=x=>x.translation.toLowerCase().split(' / ').map(e=>e.split(' (
 const sortedWords=[...V.values()].sort((a,b)=>a.token.localeCompare(b.token,'en'))
 function dictionary(){
  return `<section class="page"><div class="heading"><h1>Lexicon</h1><button class="secondary ${onlyStars?'favorited':''}" aria-pressed="${onlyStars}" data-do="filterStars">${ico('pin')} Saved · ${state.stars.length}</button></div>
- <p class="lead">1,086 entries · Search in Auma or English.</p>
+ <p class="lead">${V.size.toLocaleString('en')} entries · Search in Auma or English.</p>
  <label class="field">${ico('search')}<input type="search" id="query" value="${esc(lexQuery)}" aria-label="Search the lexicon" placeholder="Try salama, we or dawn…" autocomplete="off" maxlength="100"></label>
  <div id="wordlist"></div></section>`
 }
@@ -68,7 +68,7 @@ function wordBody(t){
  const detail=P.senses.groups.find(g=>g.tokens.includes(t))
  return `<p class="phonetic">${esc(x.say)}</p><h3>${esc(x.translation)}</h3>
  ${s?examples(s.sentence,s.sentenceTranslation):''}
- ${x.formerly?`<p class="muted">Spelled ${esc(x.formerly.join(', '))} before 19.1.</p>`:''}
+ ${x.formerly?`<p class="muted">Spelled ${esc(x.formerly.join(', '))} before 20.0.</p>`:''}
  ${detail?`<p>${esc(detail.guide)}</p>`:''}
  <div class="actions">${x.introducedDay?`<button class="secondary" data-go="${dayID(x.introducedDay)}">Day ${x.introducedDay} ${ico('arrow')}</button>`:'<span class="muted">Reference entry</span>'}
  ${starButton(t)}</div>`
@@ -77,7 +77,7 @@ function showWord(t){ if(V.has(t))pop(t,wordBody(t)) }
 let tutorQuery=''
 function tutor(){
  const d=selected,a=P.partnerDays[d-1]
- return `<section class="page narrow">${back('journey')}<p class="eyebrow">Offline guide · 19.1</p><h1>Ask Auma</h1><p class="lead">Look up an Auma word, an English meaning or one of ${D.cases.length} worked examples. This guide uses the book on your device.</p>
+ return `<section class="page narrow">${back('journey')}<p class="eyebrow">Offline guide · 20.0</p><h1>Ask Auma</h1><p class="lead">Look up an Auma word, an English meaning or one of ${D.cases.length} worked examples. This guide uses the book on your device.</p>
   <form id="tutor-form"><label class="field">${ico('spark')}<input type="text" id="question" maxlength="180" aria-label="Word or sentence" placeholder="Try we or tu no debe anda" value="${esc(tutorQuery)}" autocomplete="off"><button class="icon-btn" aria-label="Find answer">${ico('arrow')}</button></label></form>
   <div class="chips">${['we','book','mi no komprende','tu no debe anda','auma'].map(x=>`<button data-do="ask:${x}">${x}</button>`).join('')}</div>
   <div id="reply" class="stack" aria-live="polite"></div>

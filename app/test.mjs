@@ -8,7 +8,7 @@ import {bundle} from './build.mjs'
 
 const {JSDOM, VirtualConsole}=createRequire(import.meta.url)('jsdom')
 const html=readFileSync(new URL('Auma-Lingwa.html',import.meta.url),'utf8')
-const canon=JSON.parse(readFileSync(new URL('../v19.1/auma-canon-v19.1.json',import.meta.url),'utf8'))
+const canon=JSON.parse(readFileSync(new URL('../v20.0/auma-canon-v20.0.json',import.meta.url),'utf8'))
 const key='auma.lingwa.v19.study'
 const dayID=d=>'day-'+String(d).padStart(2,'0')
 
@@ -56,7 +56,7 @@ function open(t, {saved,day=21000,blocked=false,hash='',url='https://lingwa.inva
     }finally{w.close()}
   })
   assert.deepEqual(errors,[])
-  assert.equal(w.Lingwa.edition,'canon-v19.1')
+  assert.equal(w.Lingwa.edition,'canon-v20.0')
   return {w,one,all,text,click,go,act,drill,input,raw,state}
 }
 
@@ -166,13 +166,10 @@ test('Day 1 resumes on reload, gives feedback and completes only through the fin
   assert.equal(again.all('.node.done').length,1)
 })
 
-test('optional Day 82, saved words and a scheduled review stay separate from previews',t=>{
+test('Day 82 arithmetic, saved words and a scheduled review stay separate from previews',t=>{
   const ui=open(t,{hash:'#day-82'})
   assert.equal(ui.text('.lessoncard h2'),'Mathematics')
-  ui.act('optional')
-  assert.equal(ui.text('.lessoncard h2'),canon.lessons[82][0].title)
-  ui.act('optional')
-  assert.equal(ui.text('.lessoncard h2'),'Mathematics')
+  assert.equal(ui.one('[data-do="optional"]'),null)
   ui.go('day-01')
   for(let i=0;i<3;i++)ui.act('continue')
   const token=canon.lessons[1][2].word
@@ -268,13 +265,13 @@ test('session-only lessons work when browser storage is unavailable',t=>{
   assert.match(ui.text('.peek .primary'),/resume/i)
 })
 
-test('all 1,649 steps reach their own partner exercise, including the opt-in material',t=>{
+test('all 1,636 steps reach their own partner exercise, and Day 82 is arithmetic only',t=>{
   const ui=open(t)
   let cards=0, quizzes=0, steps=0
   for (let d=1;d<=84;d++){
     ui.go(dayID(d))
-    if(d===82)ui.act('optional')
-    for(const step of canon.lessons[d]){
+    for(const [i,step] of canon.lessons[d].entries()){
+      if(d===82&&(i<10||[16,19,20].includes(i)))continue
       if(step.type==='quiz'){
         ui.act('pick:'+step.correctIndex)
         assert.equal(ui.all('.correct').length,1)
@@ -291,9 +288,9 @@ test('all 1,649 steps reach their own partner exercise, including the opt-in mat
     assert.ok(ui.text('main').includes(canon.practice_v19.partnerDays[d-1].model))
     ui.act('complete')
   }
-  assert.deepEqual({steps,cards,quizzes},{steps:1649,cards:985,quizzes:384})
+  assert.deepEqual({steps,cards,quizzes},{steps:1636,cards:977,quizzes:381})
   assert.equal(ui.state().done.length,84)
-  assert.equal(Object.keys(ui.state().seen).length,984)
+  assert.equal(Object.keys(ui.state().seen).length,977)
 })
 
 test('the web and offline arcade open the three setups without granting points or losing study data',t=>{
@@ -337,7 +334,7 @@ test('the web and offline arcade open the three setups without granting points o
 test('number mistakes are explained in both directions and retries never award a second score',t=>{
   const ui=open(t,{url:'https://auma.one/juga/nume'})
   const game=key=>ui.click('[data-game="'+key+'"]')
-  const words='nula un du tri fo han sisa seti soka suna des'.split(' ')
+  const words='nula un du tri kuatro han heksa seti soka suna des'.split(' ')
   const solve=(miss=false)=>{
     const prompt=ui.text('.jg-question strong')
     const answer=words.includes(prompt)?String(words.indexOf(prompt)):words[+prompt]

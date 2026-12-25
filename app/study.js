@@ -1,8 +1,8 @@
-// Keep the edition's step numbers even when optional Day 82 material is hidden.
+// Keep the edition's step numbers. Day 82 opens on arithmetic and its first ten steps are empty in the app.
 let lessonDay=1,step=0,pick=null,endShown=false,finished=false
 const optional82=n=>n<10||[16,19,20].includes(n)
 function indexes(d){
-  return D.lessons[d].map((_,i)=>i).filter(i=>d!==82||state.optional||!optional82(i))
+  return D.lessons[d].map((_,i)=>i).filter(i=>d!==82||!optional82(i))
 }
 function startDay(d){
   selected=lessonDay=d
@@ -31,7 +31,6 @@ function finish(){
   if(step!==D.lessons[lessonDay].length)return
   if(!state.done.includes(lessonDay))state.done.push(lessonDay)
   delete state.steps[lessonDay]
-  if(lessonDay===82)state.skipped=!state.optional
   state.day=following()
   save()
   finished=true
@@ -43,11 +42,6 @@ function following(){
     if(!state.done.includes(next))return next
   }
   return lessonDay
-}
-function switchOptional(){
-  state.optional=!state.optional
-  delete state.steps[82]
-  startDay(82);save();repaint()
 }
 function starButton(t){
   const on=state.stars.includes(t)
@@ -91,18 +85,16 @@ function lesson(){
   const pos=s?list.indexOf(step):list.length
   if(finished){
     const n=following()
-    return `<section class="page narrow center"><div class="lessoncard"><div class="bigicon">${ico('check')}</div><p class="eyebrow">Day ${pad(d)} complete</p><h1>${esc(item.title)}</h1><p class="lead">${state.done.length} of 84 days complete. ${d===82&&state.skipped?'You finished the arithmetic section. ':''}${n===d?'Bring your favorite phrase into a conversation.':'Take a break or move on when you’re ready.'}</p>
+    return `<section class="page narrow center"><div class="lessoncard"><div class="bigicon">${ico('check')}</div><p class="eyebrow">Day ${pad(d)} complete</p><h1>${esc(item.title)}</h1><p class="lead">${state.done.length} of 84 days complete. ${n===d?'Bring your favorite phrase into a conversation.':'Take a break or move on when you’re ready.'}</p>
     <div class="actions">${n!==d?`<button class="primary" data-go="${dayID(n)}">Day ${n} · ${esc(D.journey[n-1].title)} ${ico('arrow')}</button>`:''}<button class="secondary" data-go="practice">Practice</button><button class="secondary" data-do="home">Back to journey</button></div></div></section>`
   }
   const batch=P.batches[d],which=batch.findIndex(([a,b])=>step>=a&&step<b)
   const meta=s?`Step ${pos+1} of ${list.length}`:'Partner practice'
-  const optional=d===82&&pos===0?`<div class="opt-in"><p>${state.optional?'This lesson includes strong language.':'You’ll study arithmetic. The optional section includes strong language.'}</p><button class="textbtn" data-do="optional">${state.optional?'Arithmetic only':'Include strong language'}</button></div>`:''
   const nextSet=s&&batch[1]&&batch[1][0]===list[pos+1]
   return `<div class="page narrow">
     <div class="heading">${back('journey')}<span class="muted">Day ${pad(d)} · ${esc(item.title)}</span></div>
-    <div class="lesson-head"><span>${s&&batch.length>1&&!(d===82&&!state.optional)?`Set ${which+1} of 2`:'Day '+pad(d)}</span><span>${meta}</span></div>
+    <div class="lesson-head"><span>${s&&batch.length>1&&d!==82?`Set ${which+1} of 2`:'Day '+pad(d)}</span><span>${meta}</span></div>
     <progress max="${list.length+1}" value="${pos}"></progress>
-    ${optional}
     <article class="lessoncard">
     ${s?present(s,d,step):closing(d)}
     <div class="stepnav"><button class="secondary" data-do="previous" ${pos===0?'disabled':''}>${ico('back')} Back</button>

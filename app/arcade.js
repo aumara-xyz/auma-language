@@ -9,7 +9,7 @@ const juga=(()=>{
       ranges:['4 colors','6 colors','7 colors · ink always differs']},
     nume:{name:'Nume Rush',tone:'peach',type:'Numbers',icon:'bolt',
       intro:'Switch between digits and Auma number words.',
-      sample:'fo-des-du',hint:'Four tens and two make 42. Try it both ways.',
+      sample:'kuatro-des-du',hint:'Four tens and two make 42. Try it both ways.',
       ranges:['0 to 10','0 to 20 and multiples of ten','0 to 100 · close answers']},
     stela:{name:'Stela Match',tone:'violet',type:'Memory',icon:'cards',
       intro:'Flip the stars and pair each word with its meaning.',

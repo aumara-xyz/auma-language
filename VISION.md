@@ -48,7 +48,7 @@ A liar can say `nuna` too. The word proves nothing. It only reminds the speaker 
 
 Invented languages rarely die of bad grammar. They die when people fight over who may change them, or when someone claims to own the words.
 
-So Auma has a [foundation](v19.1/FOUNDATION.md): six promises and sixteen rules, short enough to read over breakfast. Words you have learned will keep their spelling and their meaning. Rules can grow and will not turn around. Whatever you write, sing, film or sell in Auma is yours.
+So Auma has a [foundation](v20.0/FOUNDATION.md): six promises and sixteen rules, short enough to read over breakfast. Words can still change while the first people try them. After that they will keep their spelling and their meaning. Rules can grow and will not turn around. Whatever you write, sing, film or sell in Auma is yours.
 
 Everything around that foundation is free to grow, and most of what will matter has not been written yet. The first joke that only works in Auma. The first lullaby. The first argument that ends because someone asked `ka we o mili?`
 
@@ -62,7 +62,7 @@ Auma is also not perfectly even. Many of its words, such as `komprende` and `mer
 
 It begins with two people.
 
-Learn [one line](v19.1/FIRST-CONVERSATION.md). Say it to someone you care about. Wait for the answer.
+Learn [one line](v20.0/FIRST-CONVERSATION.md). Say it to someone you care about. Wait for the answer.
 
 No account. No price. If you leave, everything you learned goes with you.
 
@@ -72,4 +72,4 @@ No account. No price. If you leave, everything you learned goes with you.
 
 *Peace, beloved. We are Auma. We are the first light.*
 
-[Learn at auma.one](https://auma.one) · [Start speaking](v19.1/FIRST-CONVERSATION.md) · [Offer a word](v19.0/GARDEN.md) · [Build with it](v19.1/README.md)
+[Learn at auma.one](https://auma.one) · [Start speaking](v20.0/FIRST-CONVERSATION.md) · [Offer a word](v19.0/GARDEN.md) · [Build with it](v20.0/README.md)

@@ -2,12 +2,15 @@
 
 ---
 
-## v19.1 — The Foundation
+## v20.0: A clean start
 
-22 December 2026 · [Edition](v19.1/README.md) · [The Foundation](v19.1/FOUNDATION.md) · [Migration notes](v19.1/MIGRATION.md) · [What could still break](v19.1/WHAT-COULD-BREAK.md)
+25 December 2026 · [What changed](v20.0/RELEASE-NOTES.md) · [Edition](v20.0/README.md) · [The Foundation](v20.0/FOUNDATION.md) · [Migration notes](v20.0/MIGRATION.md) · [What could still break](v20.0/WHAT-COULD-BREAK.md)
 
-- Publish six promises and sixteen rules that later editions may extend and may not reverse.
-- Change five spellings that insult or offend speakers of other languages: `nasi` → `naska`, `pika` → `mikro`, `linga` → `lisana`, `suko` → `juisi`, `sura` → `furiosa`. Change three more that are easily heard as another word: `odi` → `udito`, `veka` → `ansiano`, `bano` → `toaleta`. Meanings stay. `kona` is protected and waits for the founder.
+- Publish sixteen rules that later editions may extend and may not reverse, and six promises. The first promise, that words keep their spelling, starts only when real people have used the language and Peter Viviani says so.
+- Change twelve spellings that are rude or painful in other languages: `sisa` → `heksa`, `fo` → `kuatro`, `kona` → `konviva`, `kani` → `tabera`, `kapo` → `kabesa`, `kura` → `kuidao`, `mui` → `supero`, `itili` → `itino`, `hori` → `horono`, `nudi` → `makarona`, `peli` → `kapelo`, `seki` → `kortea`. Thursday, Saturday, April, June, forty and sixty move with them.
+- Change eight more from two earlier reviews: `nasi` → `naska`, `suko` → `juisi`, `sura` → `furiosa`, `pika` → `mikro`, `linga` → `lisana`, `odi` → `udito`, `veka` → `ansiano`, `bano` → `toaleta`.
+- Change twenty with a milder problem and a clean replacement: `peto` → `torako`, `peda` → `podia`, `komputa` → `ordenato`, `pajina` → `foliano`, `nusi` → `nosela`, `kolo` → `kuelo`, `koli` → `monteto`, `salo` → `salero`, `fasa` → `visajo`, `kara` → `presioso`, `mota` → `movila`, `buta` → `mantega`, `transo` → `hipnoso`, `sala` → `salono`, `punta` → `pointo`, `lanza` → `jetao`, `dura` → `rigida`, `sita` → `urbano`, `mesia` → `mediao`, `aya` → `autsi`. Meanings stay.
+- Make Day 82 an arithmetic day. Keep the four swear words in the dictionary, marked for adults, and leave them out of the app.
 - Settle what `no` denies, questions inside sentences, numbers of any size, decimals, clock times and dates.
 - Fix the beat on the next-to-last vowel. Show it in every entry. It never changes a meaning.
 - Give each of the 1,086 entries a permanent number.
@@ -15,7 +18,7 @@
 - Add a checker for new words and a number converter.
 - Rewrite the vision to say only what holds up. Carry learner progress across in the offline app.
 
-No learner, listener or native speaker has tested this edition. The website, voice recordings and model training are unchanged. Two reviews were made, by Claude Opus 5.6 and by Mythos. [Where they disagree](v19.1/WHAT-COULD-BREAK.md#where-the-two-reviews-disagree) is written down.
+No learner, listener or native speaker has tested this edition. The website, voice recordings and model training are unchanged. A draft called 19.1 was never released and is part of this edition. [Where the two AI reviews disagree](v20.0/WHAT-COULD-BREAK.md#where-the-two-reviews-disagree) is written down.
 
 ## v19.0 — Auma Lingwa
 

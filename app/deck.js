@@ -58,7 +58,7 @@ function makeDeck(vocab, random=Math.random){
   }
 
   // Day 2 defines exactly these twelve roots and a 0–100 composition rule.
-  const roots='nula un du tri fo han sisa seti soka suna des sento'.split(' ')
+  const roots='nula un du tri kuatro han heksa seti soka suna des sento'.split(' ')
   const meanings=roots.map(gloss)
   function number(n){
     if(!Number.isInteger(n)||n<0||n>100)throw new RangeError('Expected an integer from 0 to 100')
@@ -97,9 +97,9 @@ function makeDeck(vocab, random=Math.random){
   // A single, short dictionary gloss per card. The levels draw from week 1,
   // weeks 2–4, then weeks 5–12. Neither language reuses a face in the set.
   const groups=[
-    'tu bona plisa ripeta noma nova yuna hapi trisa lasa kalma senti dona akwa kani beva pano dina matina sera adio ami konsento ya',
-    'sita noka nau parko kafe templo sielo luna stela arbo rivo monta kora mano oki boka treno buso kopi teo lakto ovo sopa pluva gelo tondro kuri nada playa flora avi onda letera vorto libro kanta',
-    'tempo semana mensa anua hori minuta memo riso monero hiverno verino otunio isla boski korali miela faruno abelo araneo fortia eskondi verifi olvida silenso nudi risao naso oreki peda tamburo hundo feli rana lako fola nido kaverno kuniklo papero limono fira nuba arkoiris snova torma fena ponta silaba'
+    'tu bona plisa ripeta noma nova yuna hapi trisa lasa kalma senti dona akwa tabera beva pano dina matina sera adio ami konsento ya',
+    'urbano noka nau parko kafe templo sielo luna stela arbo rivo monta kora mano oki boka treno buso kopi teo lakto ovo sopa pluva gelo tondro kuri nada playa flora avi onda letera vorto libro kanta',
+    'tempo semana mensa anua horono minuta memo riso monero hiverno verino otunio isla boski korali miela faruno abelo araneo fortia eskondi verifi olvida silenso makarona risao naso oreki podia tamburo hundo feli rana lako fola nido kaverno kuniklo papero limono fira nuba arkoiris snova torma fena ponta silaba'
   ].map(line=>line.split(' '))
   function stela(level){
     check(level)

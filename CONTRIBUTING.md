@@ -1,8 +1,8 @@
 # Contributing to AUMA Language
 
-**Start with [the Foundation](v19.1/FOUNDATION.md) and the [dictionary](v19.1/DICTIONARY.md).** Show us the sentence you wanted to say, what another person understood and what you tried next. A small misunderstanding between speakers can tell us more than a long list of synonyms.
+**Start with [the Foundation](v20.0/FOUNDATION.md) and the [dictionary](v20.0/DICTIONARY.md).** Show us the sentence you wanted to say, what another person understood and what you tried next. A small misunderstanding between speakers can tell us more than a long list of synonyms.
 
-The active definition lives in the [19.1 canon JSON](v19.1/auma-canon-v19.1.json), identified by [CURRENT.json](CURRENT.json). Check it before relying on an older lesson, a model response or a remembered expression. The [v18 proposal records](v18.0/README.md) remain historical. Their 138 proposed entries were adopted in v19.
+The active definition lives in the [20.0 canon JSON](v20.0/auma-canon-v20.0.json), identified by [CURRENT.json](CURRENT.json). Check it before relying on an older lesson, a model response or a remembered expression. The [v18 proposal records](v18.0/README.md) remain historical. Their 138 proposed entries were adopted in v19.
 
 ## Choose the right path
 
@@ -17,9 +17,9 @@ Use short, fictional examples when reporting a problem. Keep private messages, r
 
 ## Try an existing expression first
 
-Suppose a learner wants to say “headache.” Test `dolo en kapo` with a partner. If that works across the situations you care about, a phrase may be enough. If it repeatedly fails, explain exactly what meaning was lost. That gives the next proposal a test.
+Suppose a learner wants to say “headache.” Test `dolo en kabesa` with a partner. If that works across the situations you care about, a phrase may be enough. If it repeatedly fails, explain exactly what meaning was lost. That gives the next proposal a test.
 
-For a new word, first run `python3 v19.1/src/new_word.py yourword`. It compares the word with the whole dictionary, as heard by speakers of eight languages. Then open one issue per proposed form and include the following.
+For a new word, first run `python3 v20.0/src/new_word.py yourword`. It compares the word with the whole dictionary, as heard by speakers of eight languages. Then open one issue per proposed form and include the following.
 
 - Lowercase spelling, intended meaning, part of speech, pronunciation and the source of the idea.
 - A natural example with an English gloss, plus the closest existing expression and why it falls short.
@@ -49,9 +49,9 @@ Run the checks from the repository root using Python 3.9 or later and Bun.
 
 ```sh
 bun tools/aumaCanonLint.ts
-sh v19.1/verify.sh
+sh v20.0/verify.sh
 ```
 
-The default lint targets 19.1. Every release must have zero lint errors. Review warnings and retain evidence of unresolved issues. The verifier also exercises historical checks. Passing tests cannot establish semantic completeness, community adoption, cultural acceptance or listening performance.
+The default lint targets 20.0. Every release must have zero lint errors. Review warnings and retain evidence of unresolved issues. The verifier also exercises historical checks. Passing tests cannot establish semantic completeness, community adoption, cultural acceptance or listening performance.
 
-The old `docs/` pages, `tools/renderDocs.ts` and `tools/releaseCheck.py` belong to the v17 reproducibility checks. Generate 19.1 material with its own [versioned tools](v19.1/src/). Never edit v19.0. Teaching app updates, deployment and model training each have a separate lifecycle.
+The old `docs/` pages, `tools/renderDocs.ts` and `tools/releaseCheck.py` belong to the v17 reproducibility checks. Generate 20.0 material with its own [versioned tools](v20.0/src/). Never edit v19.0. Teaching app updates, deployment and model training each have a separate lifecycle.

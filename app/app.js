@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s), view=$('#view'), modal=$('#modal')
 const D=JSON.parse($('#edition').textContent), P=D.practice, V=new Map(D.vocab.map(w=>[w.token,w]))
 const storageKey='auma.lingwa.v19.study'
-// Eight words changed spelling in 19.1. Progress saved under an old spelling moves to the new one.
+// Some words changed spelling in 20.0. Progress saved under an old spelling moves to the new one.
 const renamed=new Map(D.vocab.flatMap(w=>(w.formerly||[]).map(old=>[old,w.token])))
 const currentWord=t=>renamed.get(t)||t
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
@@ -32,8 +32,7 @@ function loadState(){
     done:validList(raw.done,dayOK),stars:validList(Array.isArray(raw.stars)?raw.stars.map(currentWord):[],k=>V.has(k)),
     steps:entries(raw.steps,(k,v)=>dayOK(+k)&&Number.isInteger(v)&&v>=0&&v<=D.lessons[k]?.length),
     reviews:entries(moved(raw.reviews),(k,v)=>V.has(k)&&Number.isInteger(v?.stage)&&v.stage>=0&&v.stage<=3&&Number.isInteger(v.day)),
-    seen:entries(moved(raw.seen),(k,v)=>V.has(k)&&Number.isInteger(v)),
-    optional:raw.optional===true, skipped:raw.skipped===true
+    seen:entries(moved(raw.seen),(k,v)=>V.has(k)&&Number.isInteger(v))
   }
 }
 const state=loadState()

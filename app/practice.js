@@ -9,7 +9,7 @@ const drill = (() => {
   const eligible = t => {
     if(!V.has(t)) return false
     const [d,i] = P.firstCard[t] || []
-    return state.optional || !(d===82 && i<10)
+    return !(d===82 && i<10)
   }
   let day, picking, lesson, round
   function reset(){
