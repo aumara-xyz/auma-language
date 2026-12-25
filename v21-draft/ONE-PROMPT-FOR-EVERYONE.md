@@ -2,6 +2,15 @@
 
 From Peter, 25 December 2026. This goes to Claude, Grok, Dot, Gemini and Mistral. Everything you need is in this message.
 
+**Where it lives.** Public GitHub, repo `aumara-xyz/auma-language`, branch `main`.
+
+- Version 21 draft, the thing to attack: https://github.com/aumara-xyz/auma-language/tree/main/v21-draft
+- Version 20, what is in use today: https://github.com/aumara-xyz/auma-language/tree/main/v20.0
+- To get it: `git clone https://github.com/aumara-xyz/auma-language`, then `sh v21-draft/run.sh` runs the tests (Python 3, no packages).
+- Inside v21-draft: README (start here), MACHINE (the pieces), KNOWING and truth/TRUTH (how you know), STRICT (the machine form), HEART (what may never be dropped), DUEL (changed words), HISTORY, hands/.
+
+If you can open it, use it and say which commit you read. If you can't, this message is enough. Don't push, open a pull request or change anything there: answer in the chat.
+
 Auma is a language I made. It should be the easiest language in the world to learn, with more room for feeling and honesty than the ones we have, and it should be a true bridge between people and AI. Version 21 is a rebuild from the ground up. Early in 2026 its best parts got lost: each AI worked from the last AI's copy and nobody told me what was dropped. This draft puts them back at the center and adds how you know something, hand signs and a strict form for machines.
 
 **It is a draft. No learner, no native speaker and no Deaf signer has tested it.** Now I want it attacked.

@@ -4,6 +4,7 @@ import collections
 import json
 import re
 import count as C
+import machine as M
 from heart import soft
 
 OUT = Path(__file__).resolve().parents[1]
@@ -49,7 +50,7 @@ if __name__ == '__main__':
     a, b = cost(move), cost({r[0] for r in ROWS})
     first = [r for r in ROWS if r[0] in FIRST_WEEK]
     rest = sorted((r for r in ROWS if r[0] not in FIRST_WEEK), key=lambda r: ('J=T'.index(r[5]), r[0]))
-    (OUT/'DUEL.md').write_text('\n'.join([
+    M.save(OUT/'DUEL.md', '\n'.join([
         '# January’s words against today’s', '',
         '*Eleven of the twelve winners are back in this draft, as one change of their own: src/changes/1-january.json. `kori` waits for Peter, because it is in the heart.*', '',
         f'**{len(ROWS)} words kept their spelling and changed their meaning. Today’s meaning is better for {tally["T"]}, January’s for {tally["J"]}, and {tally["="]} are even.** I found no sign that Peter was asked before they changed.', '',

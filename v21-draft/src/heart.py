@@ -140,7 +140,7 @@ def main(args):
         new = [q for q in quotes if hashlib.sha256(q.encode()).hexdigest() not in lock['quotes']]
         if not new or min(map(len, new)) < 20:
             return 'Not locked. Add an approval with new words of Peter’s first.'
-        state.write_text(json.dumps(dict(sha256=stamp(heart), quotes=[hashlib.sha256(q.encode()).hexdigest() for q in quotes]), indent=1)+'\n')
+        M.save(state, json.dumps(dict(sha256=stamp(heart), quotes=[hashlib.sha256(q.encode()).hexdigest() for q in quotes]), indent=1)+'\n')
         print('locked')
         return None
     if lock['sha256'] != stamp(heart):

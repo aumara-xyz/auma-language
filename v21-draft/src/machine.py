@@ -9,12 +9,22 @@ A word that ends in -i does not take -ina, because hapi + -ina would sound like 
 """
 from pathlib import Path
 import json
+import os
 import sys
 
 FRONT = dict(ma='make it so', re='again', no='the opposite', ori='back to how it was')
 STRENGTH = dict(la='light', ra='deep', na='lasting')
 BUILDER = dict(ari='someone who', ina='the quality of', tano='the place of')
 VOWELS = 'aeiou'
+
+
+def save(path, text):
+    """Write a file in one step, and only when it changed, so that nobody reading it at that moment finds it empty."""
+    path = Path(path)
+    if not path.exists() or path.read_text() != text:
+        new = path.with_name(f'.{path.name}.{os.getpid()}')
+        new.write_text(text)
+        os.replace(new, path)
 
 
 def glue(word, piece):

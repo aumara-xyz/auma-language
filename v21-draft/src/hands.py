@@ -1,11 +1,12 @@
 """Write ../HANDS.md from ../signs.json, which comes from the hands study."""
 from pathlib import Path
 import json
+import machine as M
 
 OUT = Path(__file__).resolve().parents[1]
 signs = json.loads((OUT/'signs.json').read_bytes())
 rows = [f"| **{x['auma']}** | {x['meaning']} | {x['how']} |" for x in signs.values()]
-(OUT/'HANDS.md').write_text('''# A hand beside the voice
+M.save(OUT/'HANDS.md', '''# A hand beside the voice
 
 > **Not a sign language. Deaf signers need to check it before anyone teaches it.**
 

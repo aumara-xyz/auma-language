@@ -46,7 +46,7 @@ if __name__ == '__main__':
     lines = ['| | The AI said | In Auma | What you can now see |', '| --- | --- | --- | --- |']
     lines += [f"| {i} | {e} | {'<br>'.join('`'+s+'`' for s in a)} | {w} |" for i, (e, a, w) in enumerate(ROWS, 1)]
     head, mid, tail = path.read_text().split('<!-- twenty -->')
-    path.write_text(head+'<!-- twenty -->\n'+'\n'.join(lines)+'\n<!-- twenty -->'+tail)
+    M.save(path, head+'<!-- twenty -->\n'+'\n'.join(lines)+'\n<!-- twenty -->'+tail)
     for _, a, _ in ROWS:
         for s in a:
             assert not unknown(s), (s, unknown(s))

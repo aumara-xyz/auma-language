@@ -70,15 +70,15 @@ SPEC = dict(
 )
 
 if __name__ == '__main__':
-    (OUT/'draft.json').write_text(json.dumps(SPEC, ensure_ascii=False, indent=1)+'\n')
+    M.save(OUT/'draft.json', json.dumps(SPEC, ensure_ascii=False, indent=1)+'\n')
     rows = [f"| **{w}** {x['plain']} | {M.build(w, strength='la')} · {x['la']} | {M.build(w, strength='ra')} · {x['ra']} | {M.build(w, strength='na')} · {x['na']} |" for w, x in FEEL.items()]
     know = [f"| **{w}** {x['plain']} | {w}la · {x['la']} | {w}ra · {x['ra']} | {w}na · {x['na']} |" for w, x in KNOW.items()]
     head = ['| Word | -la light | -ra deep | -na lasting |', '| --- | --- | --- | --- |']
-    (OUT/'FEELINGS.md').write_text('\n'.join([
+    M.save(OUT/'FEELINGS.md', '\n'.join([
         '# One feeling, four strengths', '', '**-la light, -ra deep, -na lasting.** Put it on the end. Nothing else changes.', '', *head, *rows, '',
         '## The same three on how you know', '', 'New idea, 25 December 2026. Here -la means little behind it, -ra a lot behind it, -na again and again. They show how much stands behind a claim, never that it is true.', '', *head, *know, '', '**fabulo**, a proposed fifth start, waits for Peter: '+FABULO['plain']+'. Its only ending is -na: fabulona, '+FABULO['na']+'.', ''])+'\n')
     table = lambda d: ['| Now | Softer | From |', '| --- | --- | --- |', *[f"| {a} | **{x['softer']}** | {x['how']} |" for a, x in d.items()]]
     text = (OUT/'SOUND.md').read_text() if (OUT/'SOUND.md').exists() else ''
     if '<!-- tables -->' in text:
         text = text.split('<!-- tables -->')[0]+'<!-- tables -->\n'+'\n'.join(['## The 60 hard words in a learner’s first 200', '', *table(SPEC['softCore']), '', '## Today’s other new words', '', *table(SPEC['softToday']), ''])
-        (OUT/'SOUND.md').write_text(text)
+        M.save(OUT/'SOUND.md', text)

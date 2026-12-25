@@ -124,7 +124,7 @@ class Heart(unittest.TestCase):
     def test_the_lock(self):
         with tempfile.TemporaryDirectory() as d:
             copy_ = Path(d)/'v21-draft'
-            shutil.copytree(ROOT, copy_)
+            shutil.copytree(ROOT, copy_, ignore=shutil.ignore_patterns('.*', 'hands', 'truth'))
             run = lambda *a: subprocess.run([sys.executable, '-B', str(copy_/'src/heart.py'), *a], capture_output=True, text=True)
             heart, lock = copy_/'heart.json', copy_/'heart.lock.json'
             kept = lock.read_text()
@@ -166,7 +166,8 @@ class Machine(unittest.TestCase):
             self.assertEqual(len(set(made.values())), len(made), w)
 
     def test_count_is_current(self):
-        self.assertEqual(json.loads((ROOT/'COUNT.json').read_bytes())['report'], count.main()[0])
+        for name, text in count.pages().items():
+            self.assertEqual((ROOT/name).read_text(), text)
 
 
 class Counting(unittest.TestCase):

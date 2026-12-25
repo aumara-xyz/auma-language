@@ -51,7 +51,8 @@ def newform(parts):
     return M.build(rest[0], f, s, b)
 
 
-def main():
+def work():
+    """Return report, table, words to learn, recipes, joined words and grammar words."""
     made = recipes()
     grammar = {t for t in WORDS if '-' in t.strip('-') or t in {'mili', 'tuli', 'tali', 'itali', 'akuli', 'sinali'}}
     joined = {'medidina': 'medi+dina', 'findina': 'fin+dina', 'posmedi': 'pos+medi', 'noriesti': 'nori+esti', 'noriwesti': 'nori+westi',
@@ -72,13 +73,24 @@ def main():
     table = {t: dict(kind=k, parts=p, now=newform(p), meaning=love.get(t, WORDS[t])) for t, (k, p) in made.items()}
     report = dict(words=len(CANON['vocab']), alreadyFromNumbersAndPlural=len(grammar), madeWithPieces=len(pieces), twins=len(twins),
                   joinedFromTwoWords=len(joined), leftToLearn=len(learn), grammarEndings=len(endings))
-    OUT = Path(__file__).resolve().parents[1]
+    return report, table, learn, made, joined, grammar
+
+
+def main():
+    return work()[:4]
+
+
+def pages():
+    """Return the two files as text, by name. Only running this script writes them, so tests can read them side by side."""
+    report, table, learn, _, joined, grammar = work()
     restored = {'sana': 'healthy (its January meaning; version 20 says heal)', 'ama': 'love, care'}
-    (OUT/'words.json').write_text(json.dumps(dict(note='The words left to learn when the pieces do their work. Meanings from version 20, except where January is restored.', words={t: restored.get(t, WORDS[t]) for t in WORDS if t in learn}), ensure_ascii=False, indent=1)+'\n')
-    (OUT/'COUNT.json').write_text(json.dumps(dict(report=report, pieces=table, joined=sorted(joined), grammar=sorted(grammar), leftToLearn=sorted(learn)), ensure_ascii=False, indent=1)+'\n')
-    return report, table, learn, made
+    show = lambda x: json.dumps(x, ensure_ascii=False, indent=1)+'\n'
+    return {
+        'words.json': show(dict(note='The words left to learn when the pieces do their work. Meanings from version 20, except where January is restored.', words={t: restored.get(t, WORDS[t]) for t in WORDS if t in learn})),
+        'COUNT.json': show(dict(report=report, pieces=table, joined=sorted(joined), grammar=sorted(grammar), leftToLearn=sorted(learn)))}
 
 
 if __name__ == '__main__':
-    report, *_ = main()
-    print(json.dumps(report, indent=1))
+    for name, text in pages().items():
+        M.save(Path(__file__).resolve().parents[1]/name, text)
+    print(json.dumps(main()[0], indent=1))
