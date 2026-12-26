@@ -1,6 +1,6 @@
 # Words that sound alike, worst first
 
-Auma has 1,005 words in use without a hyphen. **568 pairs of them are one sound apart.** Most can’t do harm, because they never stand in the same place. This page is about the ones that can.
+Auma has 1,027 words in use without a hyphen. **569 pairs of them are one sound apart.** Most can’t do harm, because they never stand in the same place. This page is about the ones that can.
 
 > **How it was done, and what it isn’t.** A program put every pair, and every two or three words run together, into about 4,100 sentences from the lessons and these pages. Then an AI read the rest one by one and asked: do both make sense here? Nobody has listened to anything. How close two sounds are is a guess from the letters. If your ear says something else, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 
@@ -8,9 +8,7 @@ Auma has 1,005 words in use without a hyphen. **568 pairs of them are one sound 
 
 | You say | They hear | What helps |
 | --- | --- | --- |
-| `iti no esi sekura` this isn’t safe | `itino esi sekura` these are safe. **The same sounds** | Never say `itino`. Say `iti`, for one or for many |
 | `uditora de Ravi, …` Ravi was there | `uditola de Ravi, …` Ravi only guessed | Say `udito de Ravi, ta pensa ke …` for the second. l and r are one sound for many people |
-| `iti prova nulao` this proves nothing | `iti proba nulao` this tries nothing | For many speakers of Spanish and other languages b and v are one sound. Say `masuro`, confirm: `iti masuro nulao` |
 | `kuatro, no soka` four, not eight | `kuatro o soka` four or eight | `kuatro, e no soka` |
 | `mi neva domi` I never sleep | `mi neda domi` I need sleep | `debe` for need before an action: `mi debe domi` |
 | `ta esi sama` no change | `ta esi sana` they’re well | `ta esi koma yesta`, like yesterday |
@@ -18,6 +16,8 @@ Auma has 1,005 words in use without a hyphen. **568 pairs of them are one sound 
 | `mi tabera nau` I’m eating now | `mi tabera no` | Keep `nau` last, `no` never stands there |
 | `no. padi.` no, I worked it out | `no pali.` I’m not telling | `mi no voli pali` for the second |
 | `amala`, `amara` | the other one | `mi ama tu koma ami` for the light one |
+
+**Two words are gone because of this.** `itino`, these, had the same sounds as `iti no`, this isn’t. So “these are safe” and “this isn’t safe” came out alike. Say `iti`, for one or for many. `prova`, prove, was one sound from `proba`, try, and for many speakers of Spanish and other languages b and v are the same sound. Say `masuro`, confirm: `iti masuro nulao`.
 
 ## These mix up a detail
 
@@ -44,7 +44,7 @@ Auma has 1,005 words in use without a hyphen. **568 pairs of them are one sound 
 
 ## Without gaps
 
-Speech has no spaces. So an AI got 126 sentences with all words run together, and only the pauses left. **It found every word again,** except that a small `a` was heard once too often in five of them, which changed nothing. In two places it saw a second way to cut that also made sense: `ta no` and `tano`, `iti no` and `itino`. Both are in the first table. `mi sabe ke tu…` and `ketu…` take a second look too, and then the sentence decides.
+Speech has no spaces. So an AI got 126 sentences with all words run together, and only the pauses left. **It found every word again,** except that a small `a` was heard once too often in five of them, which changed nothing. In two places it saw a second way to cut that also made sense. One was `ta no` and `tano`, in the first table. The other was `iti no` and `itino`, and it is gone. `mi sabe ke tu…` and `ketu…` take a second look too, and then the sentence decides.
 
 ## Harmless
 

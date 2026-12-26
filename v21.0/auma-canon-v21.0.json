@@ -308,7 +308,7 @@
   }
  },
  "count": {
-  "word": 919,
+  "word": 941,
   "number": 31,
   "joined": 17,
   "ending": 3,
@@ -1072,6 +1072,14 @@
    "kind": "word"
   },
   {
+   "word": "bibira",
+   "id": "A1101",
+   "new": true,
+   "say": "bee-BEE-rah",
+   "meaning": "lips",
+   "kind": "word"
+  },
+  {
    "word": "bileto",
    "id": "A0856",
    "say": "bee-LEH-toh",
@@ -1133,6 +1141,14 @@
    "id": "A0657",
    "say": "bloo",
    "meaning": "blue",
+   "kind": "word"
+  },
+  {
+   "word": "bohongi",
+   "id": "A1118",
+   "new": true,
+   "say": "boh-HOHN-ghee",
+   "meaning": "lie, on purpose",
    "kind": "word"
   },
   {
@@ -1279,6 +1295,14 @@
    "new": true,
    "say": "dah-DEE-see",
    "meaning": "curious",
+   "kind": "word"
+  },
+  {
+   "word": "damasi",
+   "id": "A1117",
+   "new": true,
+   "say": "dah-MAH-see",
+   "meaning": "trick / cheat",
    "kind": "word"
   },
   {
@@ -1604,6 +1628,14 @@
    "id": "A0306",
    "say": "DEE-tah",
    "meaning": "finger / toe / digit",
+   "kind": "word"
+  },
+  {
+   "word": "divano",
+   "id": "A1106",
+   "new": true,
+   "say": "dee-VAH-noh",
+   "meaning": "sofa",
    "kind": "word"
   },
   {
@@ -2502,6 +2534,14 @@
    "now": "floratano"
   },
   {
+   "word": "gari",
+   "id": "A1112",
+   "new": true,
+   "say": "GAH-ree",
+   "meaning": "car",
+   "kind": "word"
+  },
+  {
    "word": "gazeto",
    "id": "A1068",
    "say": "gah-ZEH-toh",
@@ -2671,6 +2711,22 @@
    "week1Day": 1
   },
   {
+   "word": "harufu",
+   "id": "A1119",
+   "new": true,
+   "say": "hah-ROO-foo",
+   "meaning": "smell",
+   "kind": "word"
+  },
+  {
+   "word": "hata",
+   "id": "A1122",
+   "new": true,
+   "say": "HAH-tah",
+   "meaning": "even: even at night",
+   "kind": "word"
+  },
+  {
    "word": "he",
    "id": "A0336",
    "say": "heh",
@@ -2697,6 +2753,14 @@
    "id": "A0395",
    "say": "HEHR-bah",
    "meaning": "grass / herb",
+   "kind": "word"
+  },
+  {
+   "word": "heya",
+   "id": "A1105",
+   "new": true,
+   "say": "HEH-yah",
+   "meaning": "room",
    "kind": "word"
   },
   {
@@ -3027,18 +3091,35 @@
    "week1Day": 2
   },
   {
-   "word": "itino",
-   "id": "A0560",
-   "say": "ee-TEE-noh",
-   "meaning": "these. For writing: out loud it is the same as iti no, this is not",
-   "kind": "word"
-  },
-  {
    "word": "-iva",
    "id": "A0070",
    "say": "EE-vah",
    "meaning": "done to: koka-iva, cooked",
    "kind": "ending"
+  },
+  {
+   "word": "jaibu",
+   "id": "A1111",
+   "new": true,
+   "say": "jah-EE-boo",
+   "meaning": "pocket",
+   "kind": "word"
+  },
+  {
+   "word": "jaketi",
+   "id": "A1110",
+   "new": true,
+   "say": "jah-KEH-tee",
+   "meaning": "jacket",
+   "kind": "word"
+  },
+  {
+   "word": "jatu",
+   "id": "A1120",
+   "new": true,
+   "say": "JAH-too",
+   "meaning": "fall",
+   "kind": "word"
   },
   {
    "word": "jetao",
@@ -3156,6 +3237,14 @@
    "id": "A0780",
    "say": "kahn-DEE-dah",
    "meaning": "candidate",
+   "kind": "word"
+  },
+  {
+   "word": "kanisa",
+   "id": "A1113",
+   "new": true,
+   "say": "kah-NEE-sah",
+   "meaning": "church",
    "kind": "word"
   },
   {
@@ -3355,6 +3444,14 @@
    "id": "A0133",
    "say": "KEE-rah",
    "meaning": "consciousness / living knowledge / awareness-field",
+   "kind": "word"
+  },
+  {
+   "word": "kiraya",
+   "id": "A1108",
+   "new": true,
+   "say": "kee-RAH-yah",
+   "meaning": "rent",
    "kind": "word"
   },
   {
@@ -3820,6 +3917,14 @@
    "meaning": "I was wrong, a correction",
    "kind": "word",
    "week1Day": 4
+  },
+  {
+   "word": "korokoro",
+   "id": "A1100",
+   "new": true,
+   "say": "koh-roh-KOH-roh",
+   "meaning": "throat",
+   "kind": "word"
   },
   {
    "word": "korpo",
@@ -4705,6 +4810,14 @@
    ]
   },
   {
+   "word": "mazoezi",
+   "id": "A1115",
+   "new": true,
+   "say": "mah-zoh-EH-zee",
+   "meaning": "exercise, for your body",
+   "kind": "word"
+  },
+  {
    "word": "medi",
    "id": "A0565",
    "say": "MEH-dee",
@@ -5131,6 +5244,14 @@
    "kind": "word"
   },
   {
+   "word": "nakili",
+   "id": "A1116",
+   "new": true,
+   "say": "nah-KEE-lee",
+   "meaning": "copy",
+   "kind": "word"
+  },
+  {
    "word": "nasita",
    "id": "A0417",
    "say": "nah-SEE-tah",
@@ -5228,6 +5349,14 @@
    "id": "A0392",
    "say": "NEE-doh",
    "meaning": "nest",
+   "kind": "word"
+  },
+  {
+   "word": "nilai",
+   "id": "A1114",
+   "new": true,
+   "say": "nee-LAH-ee",
+   "meaning": "grade / mark",
    "kind": "word"
   },
   {
@@ -6447,13 +6576,6 @@
    "now": "masekura"
   },
   {
-   "word": "prova",
-   "id": "A0122",
-   "say": "PROH-vah",
-   "meaning": "prove",
-   "kind": "word"
-  },
-  {
    "word": "prudenta",
    "id": "A0974",
    "say": "proo-DEHN-tah",
@@ -6466,7 +6588,7 @@
    "say": "PROO-voh",
    "meaning": "proof / evidence object",
    "kind": "older",
-   "now": "prova"
+   "now": "masuro"
   },
   {
    "word": "publika",
@@ -6897,6 +7019,14 @@
    "kind": "word"
   },
   {
+   "word": "rubineto",
+   "id": "A1107",
+   "new": true,
+   "say": "roo-bee-NEH-toh",
+   "meaning": "water tap",
+   "kind": "word"
+  },
+  {
    "word": "sabar",
    "id": "A0175",
    "say": "SAH-bahr",
@@ -6934,6 +7064,22 @@
    "id": "A0202",
    "say": "sah-BOH-rah",
    "meaning": "flavor / taste",
+   "kind": "word"
+  },
+  {
+   "word": "sahani",
+   "id": "A1104",
+   "new": true,
+   "say": "sah-HAH-nee",
+   "meaning": "plate / dish",
+   "kind": "word"
+  },
+  {
+   "word": "saji",
+   "id": "A1102",
+   "new": true,
+   "say": "SAH-jee",
+   "meaning": "spoon",
    "kind": "word"
   },
   {
@@ -7143,6 +7289,14 @@
    "kind": "word"
   },
   {
+   "word": "selewa",
+   "id": "A1121",
+   "new": true,
+   "say": "seh-LEH-wah",
+   "meaning": "late",
+   "kind": "word"
+  },
+  {
    "word": "sema",
    "id": "A0697",
    "say": "SEH-mah",
@@ -7226,6 +7380,14 @@
    "id": "A0364",
    "say": "seh-PAH-ree",
    "meaning": "separate / divide",
+   "kind": "word"
+  },
+  {
+   "word": "sepatu",
+   "id": "A1109",
+   "new": true,
+   "say": "seh-PAH-too",
+   "meaning": "shoe",
    "kind": "word"
   },
   {
@@ -7827,6 +7989,14 @@
    "kind": "joined"
   },
   {
+   "word": "sufuria",
+   "id": "A1103",
+   "new": true,
+   "say": "soo-foo-REE-ah",
+   "meaning": "cooking pot",
+   "kind": "word"
+  },
+  {
    "word": "sulo",
    "id": "A0703",
    "say": "SOO-loh",
@@ -7923,6 +8093,14 @@
    "id": "A1003",
    "say": "TAH-bloh",
    "meaning": "table (furniture)",
+   "kind": "word"
+  },
+  {
+   "word": "takataka",
+   "id": "A1099",
+   "new": true,
+   "say": "tah-kah-TAH-kah",
+   "meaning": "trash",
    "kind": "word"
   },
   {
@@ -8899,6 +9077,16 @@
    "word": "ruma",
    "id": "A0126",
    "now": "sonia"
+  },
+  {
+   "word": "itino",
+   "id": "A0560",
+   "now": "iti"
+  },
+  {
+   "word": "prova",
+   "id": "A0122",
+   "now": "masuro"
   }
  ],
  "retiredEarlier": {
@@ -8927,7 +9115,7 @@
   "kapo": "kabesa",
   "kura": "kuidao",
   "mui": "supero",
-  "itili": "itino",
+  "itili": "iti",
   "hori": "horono",
   "nudi": "makarona",
   "peli": "kapelo",

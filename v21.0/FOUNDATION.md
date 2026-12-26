@@ -37,7 +37,7 @@ The action word never changes. One word can be the action and the thing: `kanta`
 
 ### 5. One or many
 
-A bare word can mean one or many. If it matters, count, or say `molta`. Only six words have their own plural: mili, tuli, tali, itali, akuli, sinali. `iti` and `ita` point at one or at many: `iti libro`, this book or these books, `iti tri libro`, these three books. **Don’t say `itino` out loud.** It has the same sounds as `iti no`, so “these are safe” and “this isn’t safe” come out alike.
+A bare word can mean one or many. If it matters, count, or say `molta`. Only six words have their own plural: mili, tuli, tali, itali, akuli, sinali. `iti` and `ita` point at one or at many: `iti libro`, this book or these books, `iti tri libro`, these three books.
 
 ### 6. di joins an owner
 
@@ -182,7 +182,7 @@ Some short words are one sound apart. Say the long way when it matters.
 
 - What exactly `solo`, only, picks out in a long sentence. Say the other half too.
 - Names for the letters. Fractions beyond `medi` and `kuarta`.
-- [Fifteen everyday words](LOOKING-FOR-SPEAKERS.md).
+- [Eleven everyday words](LOOKING-FOR-SPEAKERS.md).
 - Who decides if Peter no longer can. This needs his answer. [One idea](GROW.md)
 
 Harder cases, like when `no` is unclear, are in the [grammar notes of version 19](../v19.0/GRAMMAR.md). They still hold where this page says nothing else.

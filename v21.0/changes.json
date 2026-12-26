@@ -43,6 +43,18 @@
    "old": "ruma",
    "new": "sonia",
    "meaning": "dream"
+  },
+  {
+   "id": "A0560",
+   "old": "itino",
+   "new": "iti",
+   "meaning": "this"
+  },
+  {
+   "id": "A0122",
+   "old": "prova",
+   "new": "masuro",
+   "meaning": "make sure, confirm"
   }
  ],
  "meaning": [
@@ -130,9 +142,29 @@
    "meaning": "even so, still"
   },
   {
+   "id": "A1101",
+   "word": "bibira",
+   "meaning": "lips"
+  },
+  {
+   "id": "A1118",
+   "word": "bohongi",
+   "meaning": "lie, on purpose"
+  },
+  {
    "id": "A1090",
    "word": "dadisi",
    "meaning": "curious"
+  },
+  {
+   "id": "A1117",
+   "word": "damasi",
+   "meaning": "trick / cheat"
+  },
+  {
+   "id": "A1106",
+   "word": "divano",
+   "meaning": "sofa"
   },
   {
    "id": "A1098",
@@ -145,9 +177,29 @@
    "meaning": "follow"
   },
   {
+   "id": "A1112",
+   "word": "gari",
+   "meaning": "car"
+  },
+  {
    "id": "A1095",
    "word": "hanini",
    "meaning": "miss somebody"
+  },
+  {
+   "id": "A1119",
+   "word": "harufu",
+   "meaning": "smell"
+  },
+  {
+   "id": "A1122",
+   "word": "hata",
+   "meaning": "even: even at night"
+  },
+  {
+   "id": "A1105",
+   "word": "heya",
+   "meaning": "room"
   },
   {
    "id": "A1088",
@@ -155,14 +207,94 @@
    "meaning": "although"
   },
   {
+   "id": "A1111",
+   "word": "jaibu",
+   "meaning": "pocket"
+  },
+  {
+   "id": "A1110",
+   "word": "jaketi",
+   "meaning": "jacket"
+  },
+  {
+   "id": "A1120",
+   "word": "jatu",
+   "meaning": "fall"
+  },
+  {
+   "id": "A1113",
+   "word": "kanisa",
+   "meaning": "church"
+  },
+  {
+   "id": "A1108",
+   "word": "kiraya",
+   "meaning": "rent"
+  },
+  {
    "id": "A1092",
    "word": "komika",
    "meaning": "funny"
   },
   {
+   "id": "A1100",
+   "word": "korokoro",
+   "meaning": "throat"
+  },
+  {
+   "id": "A1115",
+   "word": "mazoezi",
+   "meaning": "exercise, for your body"
+  },
+  {
+   "id": "A1116",
+   "word": "nakili",
+   "meaning": "copy"
+  },
+  {
+   "id": "A1114",
+   "word": "nilai",
+   "meaning": "grade / mark"
+  },
+  {
+   "id": "A1107",
+   "word": "rubineto",
+   "meaning": "water tap"
+  },
+  {
+   "id": "A1104",
+   "word": "sahani",
+   "meaning": "plate / dish"
+  },
+  {
+   "id": "A1102",
+   "word": "saji",
+   "meaning": "spoon"
+  },
+  {
+   "id": "A1121",
+   "word": "selewa",
+   "meaning": "late"
+  },
+  {
+   "id": "A1109",
+   "word": "sepatu",
+   "meaning": "shoe"
+  },
+  {
    "id": "A1089",
    "word": "sote",
    "meaning": "all of us, everyone alive"
+  },
+  {
+   "id": "A1103",
+   "word": "sufuria",
+   "meaning": "cooking pot"
+  },
+  {
+   "id": "A1099",
+   "word": "takataka",
+   "meaning": "trash"
   },
   {
    "id": "A1096",
@@ -683,7 +815,7 @@
   {
    "id": "A0904",
    "old": "pruvo",
-   "now": "prova",
+   "now": "masuro",
    "meaning": "proof / evidence object"
   },
   {

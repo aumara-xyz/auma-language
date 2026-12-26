@@ -1,6 +1,6 @@
 # Small questions, short answers
 
-Things a learner asks in the first weeks. Most of them the language already did in every sentence, and nobody had written it down. **No new words here.** The big rules are in [FOUNDATION](FOUNDATION.md).
+Things a learner asks in the first weeks. Most of them the language already did in every sentence, and nobody had written it down. The big rules are in [FOUNDATION](FOUNDATION.md).
 
 > Five answers are our reading and not old habit: your age, “within two minutes”, `un-imo` for dates only, where `neva` stands when `pasa` is there, and roasting. Nobody has tried them yet. If you’d say it another way, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 
@@ -35,7 +35,7 @@ Things a learner asks in the first weeks. Most of them the language already did 
 | **How many, and what it’s like?** | How many in front, what it’s like behind: `tri libro nova` |
 | **`pasa` and `fura` with `-iva`?** | In front of `esi`, like always: `aviono pasa esi kansela-iva`, the flight was cancelled |
 | **`moga`?** | In front of everything it’s a wish: `moga tu esi sana`, may you be well. After the person it’s might: `ta moga beni`, they might come |
-| **These and those?** | `iti` and `ita`, for one or for many: `iti flora esi belao`. If it matters, count: `iti tri flora`. `itino`, these, is only for writing, because out loud it is the same as `iti no` |
+| **These and those?** | `iti` and `ita`, for one or for many: `iti flora esi belao`. If it matters, count: `iti tri flora` |
 | **First, last, other?** | In front, like a number: `prima paso`, `fina vorto`, `altera libro` |
 
 ## Things English has a word for
@@ -75,8 +75,11 @@ AI writers put 300 everyday sentences into Auma, and AI readers put them back. T
 | **Lonely, or alone** | `mi senti sola` · `mi esi sola` |
 | **Brother, sister** | `sibra viro`, `sibra femina` |
 | **Hear, listen** | `mi pude rongo tu` · `mi rongo tota vorto di tu` |
-| **Shoes off, shoes along** | `prende vesti de podia` can be both. Say `separi` for off, `porta` for along |
-| **A lie** | `pali falsa` can be an honest mistake. On purpose: `ta sabe verasa e pali falsa` |
+| **Shoes off, shoes along** | `prende` can be both. Say `separi sepatu` for off, `porta sepatu` for along |
+| **Drop something** | `majatu`, make it fall: `mi pasa majatu telefona` |
+| **A lie, or a mistake** | `bohongi` is on purpose: `ta pasa bohongi`. `pali falsa` can be an honest mistake |
+| **Even** | In front, like `solo`: `hata en noka`, even at night. `anke` is also |
+| **You’re late** | `tu esi selewa` |
 | **My own, their own** | `Ravi domi en tomo di siri`, at Ravi’s own house. `tomo di ta` can be somebody else’s |
 
 ## Asking and answering

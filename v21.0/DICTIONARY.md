@@ -1,6 +1,6 @@
 # The dictionary
 
-**919 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 63. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
+**941 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 63. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
 
 - Lean on the part in capitals. A wrong lean is never a mistake.
 - **Built** words come apart into pieces. They are here to show the pattern. You can build many more, and they count right away.
@@ -143,6 +143,7 @@
 | **benzina** | behn-ZEE-nah | petrol / gasoline |
 | **besa** | BEH-sah | kiss |
 | **beva** | BEH-vah | drink |
+| **bibira** | bee-BEE-rah | lips |
 | **bileto** | bee-LEH-toh | ticket |
 | **bilona** | bee-LOH-nah | billion |
 | **bisiklo** | bee-SEE-kloh | bicycle |
@@ -152,6 +153,7 @@
 | **bloka** | BLOH-kah | block (action) |
 | **bloko** | BLOH-koh | block (noun). *Older. Now say* **bloka**. |
 | **blu** | bloo | blue |
+| **bohongi** | boh-HOHN-ghee | lie, on purpose |
 | **boka** | BOH-kah | mouth |
 | **bona** | BOH-nah | good |
 | **bonasa** | boh-NAH-sah | goodness. *Built:* bona + -sa. |
@@ -176,6 +178,7 @@
 | Word | Say | Meaning |
 | --- | --- | --- |
 | **dadisi** | dah-DEE-see | curious |
+| **damasi** | dah-MAH-see | trick / cheat |
 | **damu** | DAH-moo | **Swear word.** damn / damn it / frustration |
 | **dansa** | DAHN-sah | dance |
 | **datos** | DAH-tohs | data |
@@ -221,6 +224,7 @@
 | **diskonto** | dees-KOHN-toh | discount |
 | **distra** | DEES-trah | distracted |
 | **dita** | DEE-tah | finger / toe / digit |
+| **divano** | dee-VAH-noh | sofa |
 | **divida** | dee-VEE-dah | divide / division |
 | **doktoro** | dohk-TOH-roh | doctor (medical practitioner). *Older. Now say* **masanari**. |
 | **dokumento** | doh-koo-MEHN-toh | document |
@@ -359,6 +363,7 @@
 | **gamba** | GAHM-bah | leg |
 | **gana** | GAH-nah | win / earn |
 | **gardi** | GAHR-dee | garden. *Older. Now say* **floratano**. |
+| **gari** | GAH-ree | car |
 | **gazeto** | gah-ZEH-toh | newspaper |
 | **gelo** | GHEH-loh | ice |
 | **gemelo** | gheh-MEH-loh | twin |
@@ -387,10 +392,13 @@
 | **hana** | HAH-nah | do / make / act |
 | **hanini** | hah-NEE-nee | miss somebody |
 | **hapi** | HAH-pee | happy |
+| **harufu** | hah-ROO-foo | smell |
+| **hata** | HAH-tah | even: even at night |
 | **he** | heh | hey / attention |
 | **heksa** | HEHK-sah | six |
 | **heksa-des** | HEHK-sah dehs | sixty |
 | **herba** | HEHR-bah | grass / herb |
+| **heya** | HEH-yah | room |
 | **hipnoso** | heep-NOH-soh | trance |
 | **hiro** | HEE-roh | here |
 | **hiverno** | hee-VEHR-noh | winter |
@@ -440,12 +448,14 @@
 | **ita** | EE-tah | that |
 | **itali** | ee-TAH-lee | those (plural) |
 | **iti** | EE-tee | this |
-| **itino** | ee-TEE-noh | these. For writing: out loud it is the same as iti no, this is not |
 
 ## J
 
 | Word | Say | Meaning |
 | --- | --- | --- |
+| **jaibu** | jah-EE-boo | pocket |
+| **jaketi** | jah-KEH-tee | jacket |
+| **jatu** | JAH-too | fall |
 | **jetao** | jeh-TAH-oh | throw |
 | **joka** | JOH-kah | joke / jest |
 | **juga** | JOO-gah | play / game |
@@ -467,6 +477,7 @@
 | **kampo** | KAHM-poh | field / countryside |
 | **kandela** | kahn-DEH-lah | candle |
 | **kandida** | kahn-DEE-dah | candidate |
+| **kanisa** | kah-NEE-sah | church |
 | **kanon** | KAH-nohn | canon / official source of the language |
 | **kanonduba** | kah-nohn-DOO-bah | canon doubt / uncertain whether a word is canon |
 | **kansela** | kahn-SEH-lah | cancel |
@@ -495,6 +506,7 @@
 | **kilometro** | kee-loh-MEH-troh | kilometer |
 | **kina** | KEE-nah | move / stir |
 | **kira** | KEE-rah | consciousness / living knowledge / awareness-field |
+| **kiraya** | kee-RAH-yah | rent |
 | **klara** | KLAH-rah | clear, in your head or in words. At the front: of course |
 | **klarao** | klah-RAH-oh | clarity (noun). *Older. Now say* **klarasa**. |
 | **klarasa** | klah-RAH-sah | clarity (noun). *Built:* klara + -sa. |
@@ -557,6 +569,7 @@
 | **korali** | koh-RAH-lee | coral |
 | **kori** | KOH-ree | kind. *In version 20:* courageous / brave-hearted. |
 | **korigo** | koh-REE-goh | I was wrong, a correction |
+| **korokoro** | koh-roh-KOH-roh | throat |
 | **korpo** | KOHR-poh | body |
 | **kortea** | kohr-TEH-ah | cut / slice |
 | **korvo** | KOHR-voh | crow / raven |
@@ -682,6 +695,7 @@
 | **masuro** | mah-SOO-roh | make sure, confirm. *Built:* ma- + suro. |
 | **matina** | mah-TEE-nah | morning |
 | **mavela** | mah-VEH-lah | show. *Built:* ma- + vela. |
+| **mazoezi** | mah-zoh-EH-zee | exercise, for your body |
 | **medi** | MEH-dee | half |
 | **mediao** | meh-dee-AH-oh | media |
 | **medidina** | meh-dee-DEE-nah | midday / noon |
@@ -746,6 +760,7 @@
 | Word | Say | Meaning |
 | --- | --- | --- |
 | **nada** | NAH-dah | swim |
+| **nakili** | nah-KEE-lee | copy |
 | **nasita** | nah-SEE-tah | birth. *Older. Now say* **naska**. |
 | **naska** | NAHS-kah | be born |
 | **naso** | NAH-soh | nose |
@@ -760,6 +775,7 @@
 | **neva** | NEH-vah | never |
 | **nevidi** | neh-VEE-dee | not witnessed / unseen |
 | **nido** | NEE-doh | nest |
+| **nilai** | nee-LAH-ee | grade / mark |
 | **no** | noh | not |
 | **noalta** | noh-AHL-tah | low / short (height). *Built:* no- + alta. |
 | **nofasila** | noh-fah-SEE-lah | difficult. *Built:* no- + fasila. |
@@ -933,9 +949,8 @@
 | **prosa** | PROH-sah | process |
 | **prosento** | proh-SEHN-toh | percent |
 | **protekta** | proh-TEHK-tah | protect. *Older. Now say* **masekura**. |
-| **prova** | PROH-vah | prove |
 | **prudenta** | proo-DEHN-tah | careful / cautious |
-| **pruvo** | PROO-voh | proof / evidence object. *Older. Now say* **prova**. |
+| **pruvo** | PROO-voh | proof / evidence object. *Older. Now say* **masuro**. |
 | **publika** | poo-BLEE-kah | public |
 | **pude** | POO-deh | can / able to |
 | **purifika** | poo-ree-FEE-kah | purify / cleanse. *Older. Now say* **malimpa**. |
@@ -998,6 +1013,7 @@
 | **rongo** | ROHN-goh | hear / listen |
 | **rotunda** | roh-TOON-dah | round (shape) |
 | **roza** | ROH-zah | pink / rose |
+| **rubineto** | roo-bee-NEH-toh | water tap |
 
 ## S
 
@@ -1008,6 +1024,8 @@
 | **sabesa** | sah-BEH-sah | wisdom. *Built:* sabe + -sa. |
 | **sabina** | sah-BEE-nah | wisdom. *Older. Now say* **sabesa**. |
 | **sabora** | sah-BOH-rah | flavor / taste |
+| **sahani** | sah-HAH-nee | plate / dish |
+| **saji** | SAH-jee | spoon |
 | **salada** | sah-LAH-dah | salad |
 | **salama** | sah-LAH-mah | hello / peace |
 | **salero** | sah-LEH-roh | salt |
@@ -1035,6 +1053,7 @@
 | **sekura** | seh-KOO-rah | secure / safe |
 | **sekuratano** | seh-koo-rah-TAH-noh | shelter / refuge. *Built:* sekura + -tano. |
 | **selebra** | seh-LEH-brah | celebrate |
+| **selewa** | seh-LEH-wah | late |
 | **sema** | SEH-mah | seed |
 | **semana** | seh-MAH-nah | week |
 | **sembla** | SEHM-blah | seem / appear |
@@ -1047,6 +1066,7 @@
 | **sentimetro** | sehn-tee-MEH-troh | centimeter |
 | **sento** | SEHN-toh | one hundred |
 | **separi** | seh-PAH-ree | separate / divide |
+| **sepatu** | seh-PAH-too | shoe |
 | **sera** | SEH-rah | evening |
 | **seremoni** | seh-reh-MOH-nee | ceremony |
 | **sereni** | seh-REH-nee | serene / at peace |
@@ -1130,6 +1150,7 @@
 | **sudi** | SOO-dee | south |
 | **sudiesti** | soo-dee-EHS-tee | southeast |
 | **sudiwesti** | soo-dee-WEHS-tee | southwest |
+| **sufuria** | soo-foo-REE-ah | cooking pot |
 | **sulo** | SOO-loh | soil / ground. *Older. Now say* **tera**. |
 | **suloa** | soo-LOH-ah | floor / ground level |
 | **suna** | SOO-nah | nine |
@@ -1148,6 +1169,7 @@
 | **tabera** | tah-BEH-rah | eat |
 | **taberatano** | tah-beh-rah-TAH-noh | restaurant. *Built:* tabera + -tano. |
 | **tablo** | TAH-bloh | table (furniture) |
+| **takataka** | tah-kah-TAH-kah | trash |
 | **taksi** | TAHK-see | taxi |
 | **tala** | TAH-lah | such / so that |
 | **tali** | TAH-lee | they (plural) |
@@ -1321,7 +1343,8 @@ You may still meet these in older texts. They never come back with another meani
 | fo-des | **kuatro-des** |
 | hori | **horono** |
 | ira | **ikari** |
-| itili | **itino** |
+| itili | **iti** |
+| itino | **iti** |
 | justa | **te** |
 | kani | **tabera** |
 | kapo | **kabesa** |
@@ -1351,6 +1374,7 @@ You may still meet these in older texts. They never come back with another meani
 | peto | **torako** |
 | pika | **mikro** |
 | proda | **fiero** |
+| prova | **masuro** |
 | punta | **pointo** |
 | ruma | **sonia** |
 | sala | **salono** |

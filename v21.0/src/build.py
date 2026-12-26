@@ -19,7 +19,7 @@ FORTY = json.loads((OUT.parent/'v20.0/changes.json').read_bytes())['renamed']
 STORIES = json.loads((OUT.parent/'v20.0/readers-v3.1.json').read_text().replace(' — ', ', '))
 WAS = {x['token']: x for x in OLD['vocab']}
 RENAMED = {'ira': 'ikari', 'bora': 'bosani', 'proda': 'fiero', 'feka': 'tazga', 'abri': 'buka'}
-MERGED = {'beta': 'buka', 'ruma': 'sonia'}
+MERGED = {'beta': 'buka', 'ruma': 'sonia', 'itino': 'iti', 'prova': 'masuro'}
 # Spellings that went before version 20, for looking up. Version 20's own forty are read from its changes.json.
 EARLIER = dict(deja='suda', agon='ante', skirvi='skrivi', lingua='lingwa', despues='pos', siti='tirsta', justa='te', pasuna='pasa', nu='nau', todi='bado')
 SWEAR = ('tazga', 'damu', 'skata', 'skota')
@@ -27,7 +27,6 @@ SWEAR = ('tazga', 'damu', 'skata', 'skota')
 BOTH = {'orisana': 'get well again, healing', 'maklara': 'explain, explanation', 'masuro': 'make sure, confirm', 'reusa': 'use again', 'finasa': 'an end, being over',
         'malura': 'very bad, evil', 'ikarira': 'furious', 'amira': 'a dear friend', 'mavela': 'show', 'noforta': 'weak'}
 MEANING = {'teni': 'have, hold', 'klara': 'clear, in your head or in words. At the front: of course', 'proba': 'try, test',
-           'itino': 'these. For writing: out loud it is the same as iti no, this is not',
            '-iva': 'done to: koka-iva, cooked', '-imo': 'first, second and so on: un-imo', '-li': 'more than one, on six words only',
            'ama': 'love, care', 'sana': 'healthy', 'kori': 'kind', 'brani': 'brave', 'amala': 'love ya, I like', 'amara': 'I love you deeply', 'amana': 'I am devoted to you',
            'fabulo': 'it never happened (a story, a joke, a made-up picture)', 'nuna': 'I was there', 'udito': 'someone told me', 'padi': 'I worked it out', 'intu': 'I just feel it',
@@ -214,7 +213,8 @@ def notes_page(ch):
 
 WHY = {'ira': 'irana, holding a grudge, means “of Iran” in several languages', 'bora': 'borana, a boredom that stays, is the name of a people in Ethiopia and Kenya',
        'proda': 'prodana, proud for good, means “sold” in several Slavic languages', 'feka': 'It was the English word in disguise. tazga is only Auma’s: no body, no sex, no god, no illness, no group of people in it',
-       'abri': 'January’s word for open, with the soft sound', 'beta': 'The same idea as abri. One word is enough', 'ruma': 'The same idea twice'}
+       'abri': 'January’s word for open, with the soft sound', 'beta': 'The same idea as abri. One word is enough', 'ruma': 'The same idea twice',
+       'itino': 'Out loud it is the same as `iti no`, this isn’t. Say iti for one or for many', 'prova': 'One sound from `proba`, try, and the same sound for many Spanish speakers'}
 INSTEAD = {'kori': 'brani', 'sana': 'masana', 'suba': 'sub', 'sanatano': 'templo', 'tano': 'tera', 'timi': 'tempo', 'sorta': 'destina', 'susa': 'nomoda, not wet', 'amala': 'say it in words: `mi sempre ama tu`',
            'amara': 'say it in words: `mi ama tu e mi voli besa tu`', 'amana': 'say it in words: `we ama vila di we`'}
 FROM = {'tari': 'January’s word', 'bado': 'Swahili bado, still'}

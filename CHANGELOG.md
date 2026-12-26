@@ -17,7 +17,7 @@
 
 It is an open edition. No learner, native speaker or Deaf signer has tested it.
 
-**Revision 2, the same day:** rules on one page that had been cut too short are back, [small questions](v21.0/QUESTIONS.md) have answers, `clear.py` takes `udito de Nami.` as a whole answer, and day 7 has no new words. No word changed. [What was mended](v21.0/RELEASE-NOTES.md#mended-the-same-day)
+**Revision 2, 26 December 2026:** 24 everyday words that were missing, like `sepatu` shoe and `takataka` trash. `itino` and `prova` are gone, because they sounded like something else. The rules that had been cut too short are back, [small questions](v21.0/QUESTIONS.md) and [words that sound alike](v21.0/MISHEARD.md) have a page, and 300 everyday sentences were tried by AIs. No person has tried it. [What was mended](v21.0/RELEASE-NOTES.md#mended-the-same-week)
 
 ## v20.0: A clean start
 

@@ -41,7 +41,7 @@ You can stop after any layer and already speak. The next one adds depth and chan
 ## Shape it
 
 - [GROW](GROW.md): how a word gets in, changes and fades
-- [LOOKING-FOR-SPEAKERS](LOOKING-FOR-SPEAKERS.md): fifteen everyday words without a pick
+- [LOOKING-FOR-SPEAKERS](LOOKING-FOR-SPEAKERS.md): eleven everyday words without a pick
 - [OPEN](OPEN.md) and [OFFER](OFFER.md): what is not settled
 - [HEART](HEART.md): what may never be dropped again, and the check that guards it
 

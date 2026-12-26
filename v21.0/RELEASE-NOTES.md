@@ -1,10 +1,10 @@
 # Auma 21.0: what changed
 
-25 December 2026. Every change since [20.0](../v20.0/README.md), in plain words.
+25 December 2026, revision 2 on 26 December. Every change since [20.0](../v20.0/README.md), in plain words.
 
 > **Nobody has tried it yet.** No learner, no native speaker and no Deaf signer. It is an open edition: the pattern holds, the words are free to change with use. The [hand signs](HANDS.md) are not to be taught yet.
 
-**In numbers:** 7 words are spelled another way, 11 mean something else, 12 are new, and 120 no longer have to be learned.
+**In numbers:** 9 words are spelled another way, 11 mean something else, 36 are new, and 120 no longer have to be learned.
 
 ## What came back
 
@@ -36,6 +36,8 @@ Version 20 promised that rules can grow and never turn around. **We broke that, 
 | abri | **buka** | open | January’s word for open, with the soft sound |
 | beta | **buka** | open | The same idea as abri. One word is enough |
 | ruma | **sonia** | dream | The same idea twice |
+| itino | **iti** | this | Out loud it is the same as `iti no`, this isn’t. Say iti for one or for many |
+| prova | **masuro** | make sure, confirm | One sound from `proba`, try, and the same sound for many Spanish speakers |
 
 ## Mean something else
 
@@ -62,13 +64,37 @@ Version 20 promised that rules can grow and never turn around. **We broke that, 
 | **adilu** | fair | Arabic ʿādil, Swahili adili, just |
 | **ajabu** | strange, weird | Swahili ajabu, a wonder or something strange. Arabic ʿajab |
 | **bado** | even so, still | Swahili bado, still |
+| **bibira** | lips | Indonesian bibir, lips |
+| **bohongi** | lie, on purpose | Indonesian bohong, a lie |
 | **dadisi** | curious | Swahili dadisi, to ask questions, and also to pry [read] |
+| **damasi** | trick / cheat | Japanese damasu, to deceive |
+| **divano** | sofa | Italian divano, from Persian through Turkish |
 | **fabulo** | it never happened (a story, a joke, a made-up picture) | Latin fabula, a story. Spanish fábula, English fable |
 | **fuata** | follow | Swahili fuata, to follow [read] |
+| **gari** | car | Swahili gari, Hindi gāṛī |
 | **hanini** | miss somebody | Arabic ḥanīn, longing |
+| **harufu** | smell | Swahili harufu, smell |
+| **hata** | even: even at night | Swahili hata and Arabic ḥattā, even |
+| **heya** | room | Japanese heya, room |
 | **ingawa** | although | Swahili ingawa, although [read] |
+| **jaibu** | pocket | Arabic jayb, Hindi jeb |
+| **jaketi** | jacket | Swahili jaketi, English jacket |
+| **jatu** | fall | Indonesian jatuh, to fall |
+| **kanisa** | church | Swahili kanisa, Arabic kanīsa |
+| **kiraya** | rent | Hindi and Urdu kirāyā, from Arabic |
 | **komika** | funny | comic, in many European languages |
+| **korokoro** | throat | Māori korokoro, throat |
+| **mazoezi** | exercise, for your body | Swahili mazoezi, exercise |
+| **nakili** | copy | Swahili nakili, from Arabic naql |
+| **nilai** | grade / mark | Indonesian nilai, value or mark |
+| **rubineto** | water tap | Italian rubinetto, French robinet |
+| **sahani** | plate / dish | Swahili sahani, from Arabic ṣaḥn |
+| **saji** | spoon | Japanese saji, spoon |
+| **selewa** | late | Swahili chelewa, to be late |
+| **sepatu** | shoe | Indonesian sepatu. Portuguese sapato, Spanish zapato |
 | **sote** | all of us, everyone alive | Swahili sisi sote, all of us [read] |
+| **sufuria** | cooking pot | Swahili sufuria, a metal pot |
+| **takataka** | trash | Swahili takataka, rubbish |
 | **tari** | would, if things were different | January’s word |
 | **uyana** | wake up | Turkish uyan, wake up [read], and close to it in the languages around it |
 
@@ -162,7 +188,7 @@ Each has a word that does the job. Most of those you can build. The old ones are
 | promeso | **promisa** | vow / oath / solemn promise |
 | pronta | **yari** | ready |
 | protekta | **masekura** | protect |
-| pruvo | **prova** | proof / evidence object |
+| pruvo | **masuro** | proof / evidence object |
 | purifika | **malimpa** | purify / cleanse |
 | rapi | **rapidara** | swift / agile |
 | refujio | **sekuratano** | shelter / refuge |
@@ -199,9 +225,9 @@ Each has a word that does the job. Most of those you can build. The old ones are
 | verita | **verasa** | truthfulness / factual truth |
 | wata | **akwa** | water (element) |
 
-## Mended the same day
+## Mended the same week
 
-Writing the lessons showed what was missing. No word, no meaning and nothing in the heart changed.
+Writing the lessons showed what was missing. Nothing in the heart changed. Texts written in the first days of 21.0 stay readable: only two words went, and both are in the dictionary’s list of dropped spellings.
 
 - **The rules on one page** had lost things version 20 said: that time words can stay out when the time is clear, that `ketu` questions go both ways, what to do on a bad line, and more examples for `no`. They are back.
 - **[Small questions](QUESTIONS.md)** is new: your age, tomorrow, how long, in two minutes, first. Also there is, each other, bake, clear and costs nothing, all said with words that were there.
@@ -209,9 +235,10 @@ Writing the lessons showed what was missing. No word, no meaning and nothing in 
 - **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
 - **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
 - **Passing on** what somebody worked out has an example in [KNOWING](KNOWING.md).
-- **Seven more words are looking for speakers:** birthday, bowl, the floor you live on, trash, smell, copy and even. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
-- **[Words that sound alike](MISHEARD.md)** is new. `itino`, these, has the same sounds as `iti no`, this isn’t, and that was my mistake in version 20. Say `iti` for one or many. `uditola de Ravi` and `uditora de Ravi` are nearly opposite and one sound apart, so out loud take the long way.
-- **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, and small rules that are in [Small questions](QUESTIONS.md) now. [The ones that worked](EVERYDAY.md).
+- **Five more words are looking for speakers:** birthday, bowl, the floor you live on, smoke and worry. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
+- **[Words that sound alike](MISHEARD.md)** is new, and two words are gone because of it. `itino`, these, had the same sounds as `iti no`, this isn’t. That was my mistake in version 20. Say `iti`, for one or many. `prova`, prove, was one sound from `proba`, try. Say `masuro`, confirm. Out loud, `uditola de Ravi` and `uditora de Ravi` are still nearly opposite and one sound apart, so take the long way.
+- **24 new everyday words:** trash, throat, lips, spoon, pot, plate, room, sofa, tap, rent, shoe, jacket, pocket, car, church, grade, exercise, copy, cheat, lie, smell, fall, late and even. They are in the table above, with where they come from. Each has the soft sound, is free, and has no word one sound away that could stand in its place. A computer found none of them in the rude-word lists I have. Those cover 27 languages, but not Swahili, Indonesian or Māori, and they miss a lot. So **no speaker of any of these languages has been asked.** If one is wrong at home, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
+- **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, 24 of which are here now, and small rules that are in [Small questions](QUESTIONS.md). [The ones that worked](EVERYDAY.md).
 - **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
 
 ## What stays as it is
