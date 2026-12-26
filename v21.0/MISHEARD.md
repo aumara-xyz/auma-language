@@ -1,6 +1,6 @@
 # Words that sound alike, worst first
 
-Auma has 1,027 words in use without a hyphen. **569 pairs of them are one sound apart.** Most can’t do harm, because they never stand in the same place. This page is about the ones that can.
+Auma has 1,026 words in use without a hyphen. **569 pairs of them are one sound apart.** Most can’t do harm, because they never stand in the same place. This page is about the ones that can.
 
 > **How it was done, and what it isn’t.** A program put every pair, and every two or three words run together, into about 4,100 sentences from the lessons and these pages. Then an AI read the rest one by one and asked: do both make sense here? Nobody has listened to anything. How close two sounds are is a guess from the letters. If your ear says something else, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 

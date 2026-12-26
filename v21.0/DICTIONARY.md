@@ -1,6 +1,6 @@
 # The dictionary
 
-**941 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 63. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
+**940 words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses 63. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).
 
 - Lean on the part in capitals. A wrong lean is never a mistake.
 - **Built** words come apart into pieces. They are here to show the pattern. You can build many more, and they count right away.
@@ -1053,7 +1053,6 @@
 | **sekura** | seh-KOO-rah | secure / safe |
 | **sekuratano** | seh-koo-rah-TAH-noh | shelter / refuge. *Built:* sekura + -tano. |
 | **selebra** | seh-LEH-brah | celebrate |
-| **selewa** | seh-LEH-wah | late |
 | **sema** | SEH-mah | seed |
 | **semana** | seh-MAH-nah | week |
 | **sembla** | SEHM-blah | seem / appear |

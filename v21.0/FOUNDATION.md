@@ -182,7 +182,7 @@ Some short words are one sound apart. Say the long way when it matters.
 
 - What exactly `solo`, only, picks out in a long sentence. Say the other half too.
 - Names for the letters. Fractions beyond `medi` and `kuarta`.
-- [Eleven everyday words](LOOKING-FOR-SPEAKERS.md).
+- [Twelve everyday words](LOOKING-FOR-SPEAKERS.md).
 - Who decides if Peter no longer can. This needs his answer. [One idea](GROW.md)
 
 Harder cases, like when `no` is unclear, are in the [grammar notes of version 19](../v19.0/GRAMMAR.md). They still hold where this page says nothing else.

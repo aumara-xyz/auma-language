@@ -1,6 +1,6 @@
 # Words looking for speakers
 
-Eleven things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
+Twelve things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
 
 Each candidate that is there has the soft sound and is free. We looked up where they come from. No native speaker has been asked. If you are one, a single line from you is worth more than all of this.
 
@@ -9,6 +9,7 @@ Each candidate that is there has the soft sound and is free. We looked up where 
 | **cool** | `mi amala iti!` I like this! | **suteki**, Japanese, lovely, great<br>**poa**, Swahili slang, cool. One letter from seven other words, like `por` and `poka` |
 | **cute** | `mi amala iti!` | **kawahi**, from Japanese kawaii, respelled to fit the sound |
 | **busy** | `mi no teni tempo` I don’t have time | **sibuka**, from Indonesian sibuk |
+| **late** | `mi fura no beni en tempo` I won’t come in time | **selewa**, from Swahili chelewa. The same word also means a hangover there |
 | **smart** | `ta sabe molta` they know a lot | **kasiko**, from Japanese kashikoi. Cut short, so a Japanese speaker may not hear it |
 | **jealous** | `mi anke voli iti` I want this too | **hasadi**, from Arabic ḥasad. That is envy, wanting what somebody has. Being afraid to lose somebody is something else, and has no candidate |
 | **lie down** | show it with your hand | **nekoro**, from Japanese nekorobu |
@@ -18,9 +19,9 @@ Each candidate that is there has the soft sound and is free. We looked up where 
 | **smoke** | `wenta de fira`, air from a fire | **kemuri**, Japanese |
 | **worry** | `mi esi timiola`, I’m nervous | **wasiwasi**, Swahili, from Arabic |
 
-Birthday, bowl and floor turned up while the first twelve weeks of lessons were written. Smoke and worry are where AI writers got stuck in 300 everyday sentences. Twenty-four others from there [have a word now](RELEASE-NOTES.md#mended-the-same-week). If one of those is wrong in your language, it can still change.
+Birthday, bowl and floor turned up while the first twelve weeks of lessons were written. Smoke and worry are where AI writers got stuck in 300 everyday sentences. Twenty-three others from there [have a word now](RELEASE-NOTES.md#mended-the-same-week). If one of those is wrong in your language, it can still change.
 
-Five of the ten candidates come from Japanese. Better ones from other places are welcome, from languages with fewer speakers above all.
+Five of the eleven candidates come from Japanese. Better ones from other places are welcome, from languages with fewer speakers above all.
 
 ## How one of these gets in
 

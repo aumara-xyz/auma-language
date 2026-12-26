@@ -4,7 +4,7 @@
 
 > **Nobody has tried it yet.** No learner, no native speaker and no Deaf signer. It is an open edition: the pattern holds, the words are free to change with use. The [hand signs](HANDS.md) are not to be taught yet.
 
-**In numbers:** 9 words are spelled another way, 11 mean something else, 36 are new, and 120 no longer have to be learned.
+**In numbers:** 9 words are spelled another way, 11 mean something else, 35 are new, and 120 no longer have to be learned.
 
 ## What came back
 
@@ -90,7 +90,6 @@ Version 20 promised that rules can grow and never turn around. **We broke that, 
 | **rubineto** | water tap | Italian rubinetto, French robinet |
 | **sahani** | plate / dish | Swahili sahani, from Arabic ṣaḥn |
 | **saji** | spoon | Japanese saji, spoon |
-| **selewa** | late | Swahili chelewa, to be late |
 | **sepatu** | shoe | Indonesian sepatu. Portuguese sapato, Spanish zapato |
 | **sote** | all of us, everyone alive | Swahili sisi sote, all of us [read] |
 | **sufuria** | cooking pot | Swahili sufuria, a metal pot |
@@ -235,10 +234,11 @@ Writing the lessons showed what was missing. Nothing in the heart changed. Texts
 - **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
 - **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
 - **Passing on** what somebody worked out has an example in [KNOWING](KNOWING.md).
+- **Late stays yours to make.** The lessons we are writing ask for that one, so there is a candidate and no pick.
 - **Five more words are looking for speakers:** birthday, bowl, the floor you live on, smoke and worry. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
 - **[Words that sound alike](MISHEARD.md)** is new, and two words are gone because of it. `itino`, these, had the same sounds as `iti no`, this isn’t. That was my mistake in version 20. Say `iti`, for one or many. `prova`, prove, was one sound from `proba`, try. Say `masuro`, confirm. Out loud, `uditola de Ravi` and `uditora de Ravi` are still nearly opposite and one sound apart, so take the long way.
-- **24 new everyday words:** trash, throat, lips, spoon, pot, plate, room, sofa, tap, rent, shoe, jacket, pocket, car, church, grade, exercise, copy, cheat, lie, smell, fall, late and even. They are in the table above, with where they come from. Each has the soft sound, is free, and has no word one sound away that could stand in its place. A computer found none of them in the rude-word lists I have. Those cover 27 languages, but not Swahili, Indonesian or Māori, and they miss a lot. So **no speaker of any of these languages has been asked.** If one is wrong at home, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
-- **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, 24 of which are here now, and small rules that are in [Small questions](QUESTIONS.md). [The ones that worked](EVERYDAY.md).
+- **23 new everyday words:** trash, throat, lips, spoon, pot, plate, room, sofa, tap, rent, shoe, jacket, pocket, car, church, grade, exercise, copy, cheat, lie, smell, fall and even. They are in the table above, with where they come from. Each has the soft sound, is free, and has no word one sound away that could stand in its place. A computer found none of them in the rude-word lists I have. Those cover 27 languages, but not Swahili, Indonesian or Māori, and they miss a lot. So **no speaker of any of these languages has been asked.** If one is wrong at home, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
+- **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, 23 of which are here now, and small rules that are in [Small questions](QUESTIONS.md). [The ones that worked](EVERYDAY.md).
 - **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
 
 ## What stays as it is

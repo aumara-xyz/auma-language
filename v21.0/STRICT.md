@@ -12,7 +12,7 @@ Everyday Auma stays loose. **Strict Auma is for what must not be misread:** a re
 
 Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and dates work as they do today.
 
-**Why it is needed.** Of the 1,115 words here, **268 look as if they carry a piece**, because they happen to begin or end with the same letters. In **36 of them** what is left over is a real word or piece, so a reader could truly be fooled:
+**Why it is needed.** Of the 1,114 words here, **268 look as if they carry a piece**, because they happen to begin or end with the same letters. In **36 of them** what is left over is a real word or piece, so a reader could truly be fooled:
 
 | Word | Is | Could be read as |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Out loud, leave a small gap where the hyphen is. Hyphens inside numbers and date
 
 `vera` looks like one too, but `ve` is no word. `kemo` carries no piece at all. Under the rule none of the 268 is a problem: no hyphen, so it is one word. `noma` is a name. `no-ma` would be the built one.
 
-**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 835 words that can take one gives 34 forms that sound like another word, such as `kesari` (keso or kesi, and -ari).
+**In everyday speech** use the same idea by ear: *whole word first*. If the list has the word, it is that word. Only if it doesn’t, take it apart. If two ways are left, ask. Building with one piece on the 834 words that can take one gives 34 forms that sound like another word, such as `kesari` (keso or kesi, and -ari).
 
 ## Habit 2. One claim to a sentence, every place filled in order
 

@@ -308,7 +308,7 @@
   }
  },
  "count": {
-  "word": 941,
+  "word": 940,
   "number": 31,
   "joined": 17,
   "ending": 3,
@@ -2720,7 +2720,7 @@
   },
   {
    "word": "hata",
-   "id": "A1122",
+   "id": "A1121",
    "new": true,
    "say": "HAH-tah",
    "meaning": "even: even at night",
@@ -7286,14 +7286,6 @@
    "id": "A0236",
    "say": "seh-LEH-brah",
    "meaning": "celebrate",
-   "kind": "word"
-  },
-  {
-   "word": "selewa",
-   "id": "A1121",
-   "new": true,
-   "say": "seh-LEH-wah",
-   "meaning": "late",
    "kind": "word"
   },
   {

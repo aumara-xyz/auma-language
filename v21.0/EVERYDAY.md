@@ -2,7 +2,7 @@
 
 **An AI wrote these in Auma, and two other AIs who saw only the Auma read them back right.** They had the pages here and nothing else. Out of 300 sentences, these 240 came back with the same meaning both times and with no second meaning that matters. **No person has said or heard one of them yet.** If one sounds wrong to you, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 
-They are one way to say it, not the only one. They were written before 24 words were added on 26 December, so some of them go around a word that is there now.
+They are one way to say it, not the only one. They were written before 23 words were added on 26 December, so some of them go around a word that is there now.
 
 ## Home
 

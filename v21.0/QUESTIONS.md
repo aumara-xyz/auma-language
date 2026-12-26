@@ -79,7 +79,7 @@ AI writers put 300 everyday sentences into Auma, and AI readers put them back. T
 | **Drop something** | `majatu`, make it fall: `mi pasa majatu telefona` |
 | **A lie, or a mistake** | `bohongi` is on purpose: `ta pasa bohongi`. `pali falsa` can be an honest mistake |
 | **Even** | In front, like `solo`: `hata en noka`, even at night. `anke` is also |
-| **You’re late** | `tu esi selewa` |
+| **You’re late** | `tu pasa no beni en tempo`, you didn’t come in time. There is no word for late yet. [Want to make one?](LOOKING-FOR-SPEAKERS.md) |
 | **My own, their own** | `Ravi domi en tomo di siri`, at Ravi’s own house. `tomo di ta` can be somebody else’s |
 
 ## Asking and answering

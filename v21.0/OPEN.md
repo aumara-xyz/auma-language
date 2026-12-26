@@ -15,7 +15,7 @@
 ## What the speakers can settle
 
 - `huga`, cosy together, waits for a Bengali speaker. The number words could get a softer spelling. Both are in [OFFER](OFFER.md).
-- [Eleven everyday words](LOOKING-FOR-SPEAKERS.md) are looking for speakers.
+- [Twelve everyday words](LOOKING-FOR-SPEAKERS.md) are looking for speakers.
 - 60 softer words for the first stage are in [SOUND](SOUND.md). They are ideas, not part of this edition.
 - The [hand signs](HANDS.md) are **not to be taught yet**. Deaf signers have to look at them first.
 
