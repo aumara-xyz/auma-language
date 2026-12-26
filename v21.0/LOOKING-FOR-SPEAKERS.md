@@ -1,6 +1,6 @@
 # Words looking for speakers
 
-Eleven things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
+Fifteen things people say every day that Auma has no word for yet. **We don’t pick one. You do, by using it.**
 
 Each candidate that is there has the soft sound and is free. We looked up where they come from. No native speaker has been asked. If you are one, a single line from you is worth more than all of this.
 
@@ -17,8 +17,12 @@ Each candidate that is there has the soft sound and is free. We looked up where 
 | **birthday** | `hodi esi dina di naska di tu!` Today is the day of your birth! | no candidate yet. What do you say at home? |
 | **bowl** | `tasa granda` a big cup, or `tasa di sopa` | no candidate yet. What do you say at home? |
 | **floor**, the one you live on | `suloa-tri`, floor three. But `suloa` is first of all what you stand on, and people don’t agree if the street is floor one or nought | no candidate yet. What do you say at home? |
+| **trash** | `objeto por jetao`, things to throw out. Not `objeto susa`, which sounds like the laundry | no candidate yet. What do you say at home? |
+| **smell** | `mi senti ita kon naso`, I feel it with my nose | no candidate yet. What do you say at home? |
+| **copy** | `skrivi sama`, write the same | no candidate yet. What do you say at home? |
+| **even**, as in even at night | `anke en noka`, at night too | no candidate yet. What do you say at home? |
 
-The last three are holes that turned up while the first twelve weeks of lessons were written.
+Birthday, bowl and floor turned up while the first twelve weeks of lessons were written. The last four are where AI writers got stuck in 300 everyday sentences. **They also had no word for** spoon, pot, throat, lips, pocket, shoe, jacket, sofa, tap, church, rent, a grade, cheating or exercise. A throat is `denta kuelo`, inside the neck.
 
 Five of the nine candidates come from Japanese. Better ones from other places are welcome, from languages with fewer speakers above all.
 

@@ -24,7 +24,7 @@ First in the sentence, then a pause. One start covers one sentence. On your own 
 
 **One name, never a crowd.** `uditora de Lumi e Tavo` counts as uditola, and so does `de molta persona`. Forty accounts that say the same thing are not forty witnesses. And never `uditora de tu`: nobody can be made the witness of their own words. **If the name is also a word, say persona first:** `de persona Vera`. Without it people hear “the truth told me”, or a doctor where there is only an account called Doktoro.
 
-**To keep it back:** `no pali,` I’m not saying how I know.
+**To keep it back:** `no pali,` I’m not saying how I know. As an answer to `nuna?` say all of it, `mi no voli pali`. Otherwise it sounds like `no. padi.`, no, I worked it out.
 
 **To take something back:** `korigo.` I was wrong. Then say what was wrong. In a record it has to be the exact claim: `korigo, nuna, ponta te rompi.` The good answer is `gratao`. Version 20 taught it on day 84. The [first week](WEEK-ONE.md) has it on day 4.
 
@@ -65,4 +65,4 @@ Eleven of its twelve points fit as they were.
 - **One choice.** The study asks with `nuna?`, the core with `ka nuna?`. Both stay: the short one in everyday talk, the full one in the strict form.
 - **One step further than the study.** There, -la sticks on uditola. Here it sticks on every start, or a rough guess would turn into plain hearsay.
 - **One stretch.** January said -na is an enduring quality and “not temporal duration”. On feelings version 21 goes back to that. Here it has to mean again and again.
-- **One danger.** `uditola` and `uditora` differ by l and r, which many Japanese and Korean speakers don’t hear apart, and here a mix-up matters. The name saves it: uditora always has one. `padila` and `padira` have no such net, so ask back: `ka tu pude mavela?`, can you show it?
+- **One danger.** `uditola` and `uditora` differ by l and r, which many Japanese and Korean speakers don’t hear apart, and here a mix-up matters. **The name doesn’t save it,** because `uditola de Ravi` and `uditora de Ravi` are both right and nearly opposite. So write them, and out loud take the long way: `udito de Ravi, ta pensa ke…`, Ravi told me they think so. Or leave the name out: `uditola,` with no name can’t be uditora. `padila` and `padira` have no such net, so ask back: `ka tu pude mavela?`, can you show it?

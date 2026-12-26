@@ -16,7 +16,7 @@ Say every letter, always the same way. 23 letters, five vowels: a, e, i, o, u, a
 
 ### 3. Who, does, what
 
-The action word never changes. One word can be the action and the thing: `kanta` is sing and song, `orisana` is get well again and healing. To ask someone to do something, start with the action. `we` has the person you talk to in it. `mili` leaves them out.
+The action word never changes. One word can be the action and the thing: `kanta` is sing and song, `orisana` is get well again and healing. To ask someone to do something, start with the action. Put `no` in front to stop them: `no toka iti!` `we` has the person you talk to in it. `mili` leaves them out.
 
 | Auma | English |
 | --- | --- |
@@ -24,6 +24,7 @@ The action word never changes. One word can be the action and the thing: `kanta`
 | `we tabera` | we eat, and you are with us |
 | `mili tabera` | we eat, without you |
 | `beni, plisa` | come, please |
+| `beni, we koka!` | let’s cook! |
 
 ### 4. Count and point before, describe after
 
@@ -32,11 +33,11 @@ The action word never changes. One word can be the action and the thing: `kanta`
 | `du tomo alta` | two tall houses |
 | `tri persona esi en tomo` | there are three people in the house |
 | `iti libro nova` | this new book |
-| `prima paso` | the first step |
+| `prima paso` | the first step. `fina`, last, and `altera`, other, go in front too |
 
 ### 5. One or many
 
-A bare word can mean one or many. If it matters, count, or say `molta`. Only six words have their own plural: mili, tuli, tali, itali, akuli, sinali. For these things close by, say `itino`.
+A bare word can mean one or many. If it matters, count, or say `molta`. Only six words have their own plural: mili, tuli, tali, itali, akuli, sinali. `iti` and `ita` point at one or at many: `iti libro`, this book or these books, `iti tri libro`, these three books. **Don’t say `itino` out loud.** It has the same sounds as `iti no`, so “these are safe” and “this isn’t safe” come out alike.
 
 ### 6. di joins an owner
 
@@ -78,7 +79,7 @@ When safety depends on it, ask the speaker to say it a second way.
 
 ### 10. Time goes before the action
 
-`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `ven` about to. If you use two, `pasa` or `fura` comes first. **Leave them out when the time is clear.** `hodi`, `doma`, `yesta` and `nau` stand first or last. `neva`, `sempre` and `ankora` stand right before the action, or before `esi`. **New:** `tari`, would, if things were different.
+`pasa` past, `fura` future, `suda` already done, `abi` goes on or keeps happening, `te` a moment ago, `sta` right now, `ven` about to. If you use two, `pasa` or `fura` comes first. **Leave them out when the time is clear.** `hodi`, `doma`, `yesta` and `nau` stand first or last. `neva`, `sempre` and `ankora` stand right before the action, or before `esi`. **New:** `tari`, would, if things were different.
 
 | Auma | English |
 | --- | --- |
@@ -86,6 +87,7 @@ When safety depends on it, ask the speaker to say it a second way.
 | `mi no suda tabera` | I haven’t eaten yet |
 | `doma mi anda` `mi anda doma` | tomorrow I’ll go |
 | `si mi tari teni tempo, mi tari beni` | if I had time, I would come |
+| `si mi pasa tari sabe, mi pasa tari beni` | if I had known, I would have come |
 
 ### 11. Turn it around with -iva
 
@@ -156,11 +158,16 @@ Some short words are one sound apart. Say the long way when it matters.
 | --- | --- |
 | `kemo` when, `keno` why | `en kosa tempo?` `por kosa?` |
 | `nau` now, `no` not | put `nau` at the end: `mi tabera nau` |
+| `no` not, `o` or: `kuatro, no soka` | `kuatro, e no soka` |
+| `ta no esi…` they aren’t, `tano esi…` the place is | `iti tano esi…` |
+| `uditora de Nami` Nami was there, `uditola de Nami` it was only in Nami’s head | `udito de Nami, ta pensa ke…` |
+| `neva` never, `neda` need | before an action, say `debe` for need: `mi debe domi` |
+| `sana` healthy, `sama` same | `ta esi bona` · `ta esi koma yesta` |
 | `we` with you, `mili` without you | `tu e mi` · `mi e ami di mi, no tu` |
 | `amala` I like, `amara` I love deeply | `mi ama tu koma ami`, I love you as a friend |
-| any number | say it again digit by digit: `tri-des. tri, nula.` |
+| any number, `du-des` 20 and `des-du` 12 above all | say it again digit by digit: `tri-des. tri, nula.` |
 
-**Small questions,** like how to say your age, “there is” or “each other”, have [a page of their own](QUESTIONS.md).
+**Small questions,** like how to say your age, “there is” or “each other”, have [a page of their own](QUESTIONS.md). So do [all the words that sound alike](MISHEARD.md), worst first.
 
 ## What you can count on
 
@@ -175,7 +182,7 @@ Some short words are one sound apart. Say the long way when it matters.
 
 - What exactly `solo`, only, picks out in a long sentence. Say the other half too.
 - Names for the letters. Fractions beyond `medi` and `kuarta`.
-- [Eleven everyday words](LOOKING-FOR-SPEAKERS.md).
+- [Fifteen everyday words](LOOKING-FOR-SPEAKERS.md).
 - Who decides if Peter no longer can. This needs his answer. [One idea](GROW.md)
 
 Harder cases, like when `no` is unclear, are in the [grammar notes of version 19](../v19.0/GRAMMAR.md). They still hold where this page says nothing else.

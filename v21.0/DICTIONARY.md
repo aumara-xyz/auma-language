@@ -440,7 +440,7 @@
 | **ita** | EE-tah | that |
 | **itali** | ee-TAH-lee | those (plural) |
 | **iti** | EE-tee | this |
-| **itino** | ee-TEE-noh | these (plural) |
+| **itino** | ee-TEE-noh | these. For writing: out loud it is the same as iti no, this is not |
 
 ## J
 
@@ -495,7 +495,7 @@
 | **kilometro** | kee-loh-MEH-troh | kilometer |
 | **kina** | KEE-nah | move / stir |
 | **kira** | KEE-rah | consciousness / living knowledge / awareness-field |
-| **klara** | KLAH-rah | clear, in your head or in words |
+| **klara** | KLAH-rah | clear, in your head or in words. At the front: of course |
 | **klarao** | klah-RAH-oh | clarity (noun). *Older. Now say* **klarasa**. |
 | **klarasa** | klah-RAH-sah | clarity (noun). *Built:* klara + -sa. |
 | **klare** | KLAH-reh | clearly / plainly (adverb derived from klara). *Older. Now say* **klara**. |
@@ -915,7 +915,7 @@
 | **priora** | pree-OH-rah | prior / previous |
 | **priskribo** | prees-KREE-boh | descriptor / describing word |
 | **privata** | pree-VAH-tah | private. *Older. Now say* **nopublika**. |
-| **proba** | PROH-bah | try |
+| **proba** | PROH-bah | try, test |
 | **probabla** | proh-BAH-blah | probably |
 | **problemo** | proh-BLEH-moh | problem |
 | **profilo** | proh-FEE-loh | profile |

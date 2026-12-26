@@ -33,13 +33,15 @@ You can stop after any layer and already speak. The next one adds depth and chan
 - [DICTIONARY](DICTIONARY.md)
 - [MACHINE](MACHINE.md): the ten pieces, how they join, and what goes wrong
 - [FEELINGS](FEELINGS.md): 31 feelings with three strengths each
+- [EVERYDAY](EVERYDAY.md): everyday sentences that strangers read back right
+- [MISHEARD](MISHEARD.md): words that sound alike, worst first
 - [KNOWING](KNOWING.md): how you know, who told you, and passing it on
 - [BACK](BACK.md): would, even so, at last, right?, may you
 
 ## Shape it
 
 - [GROW](GROW.md): how a word gets in, changes and fades
-- [LOOKING-FOR-SPEAKERS](LOOKING-FOR-SPEAKERS.md): eleven everyday words without a pick
+- [LOOKING-FOR-SPEAKERS](LOOKING-FOR-SPEAKERS.md): fifteen everyday words without a pick
 - [OPEN](OPEN.md) and [OFFER](OFFER.md): what is not settled
 - [HEART](HEART.md): what may never be dropped again, and the check that guards it
 

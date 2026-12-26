@@ -209,7 +209,9 @@ Writing the lessons showed what was missing. No word, no meaning and nothing in 
 - **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
 - **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
 - **Passing on** what somebody worked out has an example in [KNOWING](KNOWING.md).
-- **Three more words are looking for speakers:** birthday, bowl, and the floor you live on. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
+- **Seven more words are looking for speakers:** birthday, bowl, the floor you live on, trash, smell, copy and even. [We didn’t pick any.](LOOKING-FOR-SPEAKERS.md)
+- **[Words that sound alike](MISHEARD.md)** is new. `itino`, these, has the same sounds as `iti no`, this isn’t, and that was my mistake in version 20. Say `iti` for one or many. `uditola de Ravi` and `uditora de Ravi` are nearly opposite and one sound apart, so out loud take the long way.
+- **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, and small rules that are in [Small questions](QUESTIONS.md) now. [The ones that worked](EVERYDAY.md).
 - **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
 
 ## What stays as it is
