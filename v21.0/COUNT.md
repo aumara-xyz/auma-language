@@ -12,7 +12,7 @@ Counted by [count.py](src/count.py) from a list I wrote by hand, [recipes.txt](s
 | In there: new words for ideas that had none, see [HOLES](HOLES.md), [BACK](BACK.md) and [what was mended](RELEASE-NOTES.md#mended-the-same-week) | 35 |
 | Eight words gave way: `ruma` to `sonia`, `beta` and `abri` to `buka`, `ira` to `ikari`, `bora` to `bosani`, `proda` to `fiero`, `itino` to `iti`, `prova` to `masuro` | |
 
-The dictionary says 940, because it also counts six plurals like `mili` and lists the three written endings apart.
+The word list says 940, because it also counts six plurals like `mili` and lists the three written endings apart.
 
 So **126 words no longer have to be memorized**, about one in eight. My first count said 171. A fresh reader found built words that felt forced and twins that were not twins, and I took them out. That is less than I hoped, and here is why: much of the dictionary is things (`limono`, `treno`, `kamero`) and app words (`kanonduba`, `valideso`). No small piece builds a lemon.
 

@@ -259,29 +259,4 @@ submitted text must pass the same day-gate lint as these.*
   console.log('docs/CORPUS.md');
 }
 
-// ---------------------------------------------------------------------------
-// DICTIONARY.md — the full lexicon, alphabetical
-// ---------------------------------------------------------------------------
-{
-  const entries = [...canon.vocab].sort((a: any, b: any) => a.token.localeCompare(b.token));
-  let letter = '';
-  let body = '';
-  for (const v of entries) {
-    const first = (v.token.replace(/^-/, '')[0] ?? '').toUpperCase();
-    if (first !== letter) { letter = first; body += `\n### ${letter}\n\n| Word | Pronunciation | Meaning | Day | Mode |\n| --- | --- | --- | --- | --- |\n`; }
-    const day = v.introducedDay != null ? String(v.introducedDay) : '—';
-    const flags = [v.sacredCore ? '**sacred**' : '', v.secondarySense ? `*${v.secondarySense}*` : ''].filter(Boolean).join(' ');
-    body += `| \`${v.token}\` | ${v.pronunciation ?? ''} | ${v.translation}${flags ? ' — ' + flags : ''} | ${day} | ${v.teachingMode ?? ''} |\n`;
-  }
-  const md = `# The AUMA Dictionary — all ${entries.length} words
-
-${STAMP}Every canonical word, alphabetically. **Day** is the lesson day that introduces it
-(— means it is recognition canon outside the 84-day course). **Mode** is how it is taught:
-\`card\` (flashcard lesson), \`pattern\` (pattern teaching, with registered exemplars), \`recognition\`
-(in the canon for models and the community).
-${body}`;
-  writeFileSync(join(OUT, 'DICTIONARY.md'), md);
-  console.log('docs/DICTIONARY.md (' + entries.length + ' entries)');
-}
-
 console.log('done — docs regenerated from ' + canon.version);

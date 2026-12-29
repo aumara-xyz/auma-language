@@ -1,6 +1,6 @@
 # Auma 21.0: what changed
 
-25 December 2026, revision 2 on 26 December. Every change since [20.0](../v20.0/README.md), in plain words.
+25 December 2026, revision 2 on 26 December, revision 3 on 29 December. Every change since [20.0](../v20.0/README.md), in plain words.
 
 > **Nobody has tried it yet.** No learner, no native speaker and no Deaf signer. It is an open edition: the pattern holds, the words are free to change with use. The [hand signs](HANDS.md) are not to be taught yet.
 
@@ -41,18 +41,18 @@ Version 20 promised that rules can grow and never turn around. **We broke that, 
 
 ## Words you no longer need to learn
 
-Each has a word that does the job. Most of those you can build. The old ones are still understood and stay in the dictionary, marked *older*.
+Each has a word that does the job. Most of those you can build. The old ones are still understood and stay on [the list](../AUMA.md#older-words), marked *older*.
 
 <!-- OLDER -->
 
 ## Mended the same week
 
-Writing the lessons showed what was missing. Nothing in the heart changed. Texts written in the first days of 21.0 stay readable: only two words went, and both are in the dictionary’s list of dropped spellings.
+Writing the lessons showed what was missing. Nothing in the heart changed. Texts written in the first days of 21.0 stay readable: only two words went, and both are in the list of [dropped spellings](../AUMA.md#dropped-spellings).
 
 - **The rules on one page** had lost things version 20 said: that time words can stay out when the time is clear, that `ketu` questions go both ways, what to do on a bad line, and more examples for `no`. They are back.
 - **[Small questions](QUESTIONS.md)** is new: your age, tomorrow, how long, in two minutes, first. Also there is, each other, bake, clear and costs nothing, all said with words that were there.
 - **The everyday reader** (`clear.py`) didn’t accept `udito de Nami.` as a whole answer. It does now.
-- **The dictionary** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
+- **The word list** now says that `teni` is have as well as hold, the way every sentence used it, and that `klara` is clear in words too, not only in your head. And it says for eight built words what they do, and not only what an old word meant: `orisana` is get well again, and healing.
 - **Bad or not good:** say `iti no esi bona`, with `no` in front of `esi`, and it can’t be heard as `nobona`.
 - **Passing on** what somebody worked out has an example in [KNOWING](KNOWING.md).
 - **Late stays yours to make.** The lessons we are writing ask for that one, so there is a candidate and no pick.
@@ -61,6 +61,8 @@ Writing the lessons showed what was missing. Nothing in the heart changed. Texts
 - **23 new everyday words:** trash, throat, lips, spoon, pot, plate, room, sofa, tap, rent, shoe, jacket, pocket, car, church, grade, exercise, copy, cheat, lie, smell, fall and even. They are in the table above, with where they come from. Each has the soft sound, is free, and has no word one sound away that could stand in its place. A computer found none of them in the rude-word lists I have. Those cover 27 languages, but not Swahili, Indonesian or Māori, and they miss a lot. So **no speaker of any of these languages has been asked.** If one is wrong at home, [tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).
 - **300 everyday sentences** went into Auma and back, by AIs that saw only these pages. Of 400 readings of the first 200, 367 were right, 29 lost a detail and 4 were wrong. The other 100 were harder: of 200 readings 163 were right, 33 lost a detail and 4 were wrong. The grammar held. What was missing were words, 23 of which are here now, and small rules that are in [Small questions](QUESTIONS.md). [The ones that worked](EVERYDAY.md).
 - **The first week** has no new words on day 7. `padi` and `intu` moved to day 4, `e` to day 2, `hanini` to day 5. `fura` and `fabulo` come the week after.
+
+**Revision 3, 29 December 2026. No word, meaning or rule changed.** The whole language is on [one page](../AUMA.md) now: the sound, the rules, the endings, the feelings, how you know, the numbers and every word, by subject. The separate alphabetical word page is gone, because everything it had is there.
 
 ## What stays as it is
 

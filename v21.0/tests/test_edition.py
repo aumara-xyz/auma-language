@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT/'src'))
 import build  # noqa: E402
 import clear  # noqa: E402
 import machine as M  # noqa: E402
+import page  # noqa: E402
 import twenty  # noqa: E402
 import week  # noqa: E402
 import word  # noqa: E402
@@ -19,8 +20,8 @@ V20 = json.loads((REPO/'v20.0/auma-canon-v20.0.json').read_bytes())
 BY = {x['word']: x for x in ED['words']}
 OLDER = {x['word'] for x in ED['words'] if x['kind'] == 'older'}
 DAYS = ['DAY-ONE.md', 'DAY-TWO.md', 'DAY-THREE.md', 'DAY-FOUR.md', 'DAY-FIVE.md', 'DAY-SIX.md', 'DAY-SEVEN.md']
-LEARN = [REPO/'README.md', *(ROOT/f for f in (*DAYS, 'WEEK-ONE.md', 'FOUNDATION.md', 'QUESTIONS.md', 'READERS.md', 'LOOKING-FOR-SPEAKERS.md', 'GROW.md', 'BACK.md', 'FEELINGS.md'))]
-FRONT = [REPO/'README.md', REPO/'CONTRIBUTING.md', REPO/'VISION.md', REPO/'docs/README.md', REPO/'app/README.md', *sorted(p for p in ROOT.rglob('*.md') if 'src' not in p.parts), *sorted((REPO/'v21-draft').rglob('*.md'))]
+LEARN = [REPO/'README.md', REPO/'AUMA.md', *(ROOT/f for f in (*DAYS, 'WEEK-ONE.md', 'FOUNDATION.md', 'QUESTIONS.md', 'READERS.md', 'LOOKING-FOR-SPEAKERS.md', 'GROW.md', 'BACK.md', 'FEELINGS.md'))]
+FRONT = [REPO/'README.md', REPO/'AUMA.md', REPO/'CONTRIBUTING.md', REPO/'VISION.md', REPO/'docs/README.md', REPO/'app/README.md', *sorted(p for p in ROOT.rglob('*.md') if 'src' not in p.parts), *sorted((REPO/'v21-draft').rglob('*.md'))]
 
 
 def rows(text):
@@ -60,8 +61,28 @@ class Data(unittest.TestCase):
     def test_no_word_carries_an_age(self):
         self.assertNotIn('adult', (ROOT/'auma-canon-v21.0.json').read_text())
         self.assertEqual({x['word'] for x in ED['words'] if x.get('swearWord')}, {'tazga', 'damu', 'skata', 'skota'})
-        for p in (*LEARN, REPO/'CONTRIBUTING.md', *(ROOT/f for f in ('README.md', 'DICTIONARY.md', 'RELEASE-NOTES.md', 'MIGRATION.md', 'OPEN.md'))):
+        for p in (*LEARN, REPO/'CONTRIBUTING.md', *(ROOT/f for f in ('README.md', 'RELEASE-NOTES.md', 'MIGRATION.md', 'OPEN.md'))):
             self.assertFalse(re.search(r'\badults?\b|year-old|for kids', p.read_text()), p)
+
+    def test_every_word_is_on_the_one_page_with_its_meaning(self):
+        text = (REPO/'AUMA.md').read_text()
+        words, older = text.split('\n## The words\n')[1].split('\n## Older words\n')
+        older, gone = older.split('\n## Dropped spellings\n')
+        row = r'^\| \*\*([^*|]+)\*\* \| ([^|]+) \| (.*) \|$'
+        found = re.findall(row, words, re.M)+re.findall(row, older, re.M)+re.findall(row, text.split('\n### Three more endings\n')[1].split('\n### ')[0], re.M)
+        self.assertEqual(sorted(w for w, _, _ in found), sorted(BY))
+        for w, sound, meaning in found:
+            with self.subTest(w):
+                self.assertEqual(sound, BY[w]['say'])
+                plain = meaning.removeprefix('**Swear word.** ')
+                self.assertTrue(plain == BY[w]['meaning'] or plain.startswith(BY[w]['meaning'].rstrip('.')+'. '), meaning)
+        self.assertEqual({w for w, _, _ in re.findall(row, older, re.M)}, OLDER)
+        self.assertEqual(dict(re.findall(r'^\| ([^*|]+) \| \*\*(.+)\*\* \|$', gone, re.M)), {x['word']: x['now'] for x in ED['retired']} | ED['retiredEarlier'])
+
+    def test_there_is_no_second_word_page(self):
+        self.assertFalse((ROOT/'DICTIONARY.md').exists() or (REPO/'docs/DICTIONARY.md').exists())
+        self.assertNotRegex((REPO/'README.md').read_text()+(REPO/'AUMA.md').read_text(), '(?i)dictionary')
+        self.assertIn('](AUMA.md)', (REPO/'README.md').read_text().split('\n## ')[1])
 
     def test_a_word_can_be_looked_up_built_or_checked(self):
         self.assertIn('hello', word.look('salama')[0])
@@ -98,7 +119,7 @@ class Pages(unittest.TestCase):
 
     def test_the_sound_beside_a_line_is_right(self):
         seen = 0
-        for p in LEARN:
+        for p in LEARN[:1]+LEARN[2:]:  # AUMA.md has its own test, for every word.
             for auma, sound in rows(p.read_text()):
                 with self.subTest(page=p.name, line=auma):
                     self.assertEqual(sound, ' '.join(build.say(w) for w in re.findall('[a-z]+(?:-[a-z]+)*', auma.lower())))
@@ -141,6 +162,15 @@ class Pages(unittest.TestCase):
         for p in FRONT:
             for name in re.findall(r'template=([\w.-]+)', p.read_text()):
                 self.assertIn(name, forms, p)
+
+    def test_links_inside_the_one_page_lead_somewhere(self):
+        text = (REPO/'AUMA.md').read_text()
+        there = [page.anchor(h) for h in re.findall(r'^#+ (.*)$', text, re.M)]
+        self.assertEqual(len(there), len(set(there)))
+        self.assertLessEqual(set(re.findall(r'\]\((#[^)]+)\)', text)), set(there))
+        for p in FRONT:
+            for to in re.findall(r'\]\((?:\.\./)*AUMA\.md(#[^)]+)\)', p.read_text()):
+                self.assertIn(to, there, p)
 
     def test_the_front_page_and_the_edition_say_nobody_tried_it(self):
         for p in (REPO/'README.md', ROOT/'README.md', ROOT/'RELEASE-NOTES.md', ROOT/'FOUNDATION.md', ROOT/'WEEK-ONE.md'):

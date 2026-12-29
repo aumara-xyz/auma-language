@@ -1,0 +1,48 @@
+# Which subject each word stands under in AUMA.md. One line for each subject. Every word that is not an ending or older stands here once.
+Hello, yes and no: salama adio beni plisa gratao ya no sori yei wa opa autsi uf hm sh he fin ripeta silenso
+Me, you, us: mi tu ta we mili tuli tali siri weto uno-uno sote sapa nosapa
+This, that and which: iti ita itali aku akuli altera sama nosama ambi
+Question words: ka kosa kemo keno ketu komo kwanto
+Little words that join: e o pero ke si enton porke di de a en kon sen por par koma suba ankora anke hata solo asta esepte altramente anstata ingawa bado ademas sinembargo inter tala kwando kontra aparte porekzemplo tipo konklusio aktua basika beno efektive honesta serio strikte opte nomodo nokeno nulao
+Before the action: pasa fura suda abi te sta ven tari moga debe devri pude
+Being, having, doing: esi teni hana neda voli prefera usa reusa poseda manea inisa reinisa termina finasa kesi proba kambio atenda kansela mavela subtena sembla kresa bloka dele minu dekreso
+How much: molta poka basta supero tro plu maks min minim tota kelka almena kasi aproksime egala parta
+Counting: nula un du tri kuatro han heksa seti soka suna des du-des tri-des kuatro-des han-des heksa-des seti-des soka-des suna-des sento mila milona bilona trilona un-imo du-imo des-imo prima fina medi kuarta pointo numero konta adita subtra multa divida prosento
+Measures and shapes: metro kilometro sentimetro gramo kilogramo litro degreo dimensio forma sirkulo kvadrato triangulo rotunda linio angulo
+Hours, days, years: tempo nau hodi doma yesta sempre neva nokemo vesa ofta rara kutime ante pos dum durante intertempe pronto priora sekunda minuta horono horlojo horaro dina matina medidina posmedi sera noka semana findina mensa anua festa apunto samtempo tempsigno
+Days and months: dina-un dina-du dina-tri dina-kuatro dina-han dina-heksa dina-seti mensa-un mensa-du mensa-tri mensa-kuatro mensa-han mensa-heksa mensa-seti mensa-soka mensa-suna mensa-des mensa-des-un mensa-des-du
+Where: hiro tiro tano sub supra apuda denta eksta avanti senta sirka lonta tra destra sinistra nori sudi esti westi noriesti noriwesti sudiesti sudiwesti
+Family and friends: amili mama papa sina sinali nuri sibra gemelo tana marito esposa sposo luma novio ekso viduo ami amira alohi kolego ekipo
+People: persona viro femina yuna ansiano noma pasajero komunita
+Love and closeness: ama amala amara amana huga abraso besa intima hanini kuidao kori konfida fida interfida pardona sintoniza rekonekta onora
+Feelings: emosio senti hapi trisa trisara ikari ikarira timi timio timiola timiora lasa grata sereni kalma konfu enti sola solasa kontenta frustra honta kulpa spera brani branisa kompato respeta tensa foka inspira fiero bosani pasi despa komika riso sorio laka joka dadisi lamenta apego
+True, false, not sure: nuna udito padi intu fabulo korigo vera verasa falsa fakta suro duba kreda probabla posibla forsi klara klarasa signifa masuro bohongi damasi sekreta nevidi verifi akurata raporto spuro fonto
+Saying and hearing: pali parla kunparla demanda responda apela rongo storia opina promisa vorto nomvorto vervorto pronoma priskribo frasa gramaro silaba vokalo konsono lingwa angla leksiko traduka letera mesaja signo signalo sora
+Thinking and learning: pensa mente idea sabe komprende konviva sabesa memo rememo olvida lero lerari malero malerari lerotano lesono pratika maklara projekto nilai libro legi skrivi foliano papero kultura deside elekta problemo kauzo purpusa sonia
+Going and moving: anda kuri parti arivada retorna turna kina seda standi salta jatu fuata paso empura jetao lani eskapa eskondi flugi nada rapida rapidara lenta
+Getting around: via ponta gari buso treno taksi bisiklo aviono navisa konduka transporto bileto pasporto bagajo hotelo maparo benzina
+With your hands: prende dona pona porta senda resiva toka tupa rompi repari konstrui kortea miksa klosa buka serka trova perda perdita separi uni retoka karga
+Home: tomo heya pora intrada fena muro plafono teto suloa kokatano lavatano salono floratano kama domi uyana reposa sejo divano tablo lampada blanketo tualo sapone rubineto seruro klefa habita kiraya takataka
+Things and what they are made of: objeto paketo tasa sahani saji sufuria bastono kandela sonilo metalo ferumo goldo silva plastiko makino bateria elektro
+Clothes: vesti sepatu jaketi jaibu
+Food: tabera hambre koka bulira pano risao makarona fazolo legu salada sopa keso ovo mantega faruno karni galino pesao fruta mango banana papaya koko limono tomato patato oniono maizo nosela kokoa miela salero spisa sauso oleo dulsa asido bitera pikanta sabora taberatano
+Drinks: akwa beva tirsta teo kopi kopitano lakto juisi alkolo
+Body: korpo kabesa kapelo visajo oki oreki naso boka bibira denti lisana menta kuelo korokoro spala torako dorso brasa mano dita gamba podia stoma osi derma sanga respira vela harufu kora supi
+Health: sana sanasa nosana orisana dolo febro tuse vomita diarea vertiga aleria vulnera lesiona vulno bruluro medika medikatano pilula masanari nursa sanatano gravida naska vita viva mori morta mazoezi lomi trauma vindelo
+Danger and help: aida salvara emerjensa ambulansa polisi pompiero aksidento nosekurasa sekura masekura sekuratano riska prudenta ataka defensa evada asekuro avizo pesta
+Nature: natura tera monta monteto vala kampo boski nomodatano kaverno isla playa kosta mara onda korali lako rivo arbo palma bambu flora loto fola herba radi sema petra sanda polvera
+Sky and weather: sielo solar solosa luna stela lumo oska ombra klima wenta ventosa nuba nubosa pluva pluvino sekino torma fulmo tondro arkoiris nebla snova gelo frosta inundo sismo sezoni verino estino otunio hiverno
+Hot, cold, wet, dry: fira varma frida moda nomoda
+Animals: anima hundo feli avi korvo kavalo bovino kuniklo elefanto delfina pesa tortu serpa rana insekto abelo formiko maripi moskito araneo nido
+Colours: kolori roja orani yela verda blu turki purpura roza bruna nera blanka gri dora
+What it is like: bona bonasa malu malura belao belaosa granda mikro alta noalta longa nolonga kurta larga nolarga pesada nopesada forta fortasa noforta rigida norigida kati fasila nofasila simpla nosimpla nova anti plena noplena manka limpa malimpa lava susa kruda ajabu importa urjenta kreati profunda libre libresa malibre
+What a person is like: adilu humi fidela sabar yari distra molakora mianzi
+Town and work: urbano pola vila plasa parko lando gazeto labori laborari laboritano laborina gida gidari adreso kanisa rezerva
+Money and shops: moneta monero kontanto preka presioso brata diskonto kompra komprari venda kompratano lipa pagado fakturo kvitanso bankaro konto imposto riko noriko
+Law and living together: governo kanuni regulo justia justiatano armeo konflikto kontrato permisa rifuza rejekta aksepta akorda konsento konsensa konsilio kunvoto delibera propono apruva kandida promota publika nopublika furti gotong tradisa delega
+Meeting and playing: renkonta invita selebra juga gana musika kanta dansa tamburo arto pinta poema filma
+Phone and computer: telefona ordenato skirmo tekla foto kamero video televido audio mediao sosia reta wifai enreta linka klika kargador pasvordo subi agordo ensaluta nakili
+Machines, records and AI: modelo aplika servilo sesiono usari profilo instruo kontrolo datos dokumento dosio arkiva logio eniro noto audita reviza versio valideso skopo kovrado konfido konfidenso klereso lokala imuta integra konekta katena prosa kondisio eskalti aborti defekto nulo nontenta defino efiko projeta kanon nokanon kanonduba erointu erokatena eropermisa eroporta erosalama erospeka erovalida
+Spirit and ceremony: au ma auma alma spirito kira santa templo altaro ofero insenso orakla ritua ritovorto seremoni mansigno konsekra invoka vigilo medita hipnoso sigilo armoni balansa eneria forsa flua destina sorta ikigai wabi ubuntu ankro
+Inner work: limina espaso retiro neado trogarda reakta forglisa kolapsa forlaso
+Swearing: tazga damu skata skota

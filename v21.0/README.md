@@ -1,6 +1,6 @@
 # Auma 21.0
 
-**The open edition.** 25 December 2026 · [What changed](RELEASE-NOTES.md) · [The rules](FOUNDATION.md) · [Dictionary](DICTIONARY.md) · [Day one](DAY-ONE.md) · [How you can shape it](GROW.md)
+**The open edition.** 25 December 2026 · [What changed](RELEASE-NOTES.md) · [The rules](FOUNDATION.md) · [Everything on one page](../AUMA.md) · [Day one](DAY-ONE.md) · [How you can shape it](GROW.md)
 
 > **Nobody has tried it yet.** No learner, no native speaker, no Deaf signer. The pattern holds, the words are free to change with use. [What is still open](OPEN.md)
 
@@ -30,7 +30,7 @@ You can stop after any layer and already speak. The next one adds depth and chan
 - [READERS](READERS.md): eight short stories
 - [FOUNDATION](FOUNDATION.md): the rules on one page
 - [QUESTIONS](QUESTIONS.md): your age, tomorrow, there is, each other, and other small things
-- [DICTIONARY](DICTIONARY.md)
+- [AUMA](../AUMA.md): the whole language on one page, with every word
 - [MACHINE](MACHINE.md): the ten pieces, how they join, and what goes wrong
 - [FEELINGS](FEELINGS.md): 31 feelings with three strengths each
 - [EVERYDAY](EVERYDAY.md): everyday sentences that strangers read back right

@@ -1,6 +1,6 @@
 """Look up a word, take a built one apart, or check a new one.
 
-    python3 word.py salama        in the dictionary
+    python3 word.py salama        a word on the list
     python3 word.py librotano     built: libro + -tano
     python3 word.py suteki        free: does it sound right, and what is it close to?
 """

@@ -88,7 +88,7 @@ class V17Tests(unittest.TestCase):
    for i in range(2):
     dest=pathlib.Path(tmp)/str(i);subprocess.run(['bun','tools/renderDocs.ts','v17.0/auma-canon-v17.json',str(dest)],cwd=ROOT,stdout=subprocess.DEVNULL,check=True)
     outputs.append({p.name:p.read_bytes() for p in dest.glob('*.md')})
-   self.assertEqual(outputs[0],outputs[1]);self.assertEqual(len(outputs[0]),4)
+   self.assertEqual(outputs[0],outputs[1]);self.assertEqual(set(outputs[0]),{"GRAMMAR.md","GOVERNANCE.md","CORPUS.md"})
    for name,blob in outputs[0].items():self.assertEqual((ROOT/'docs'/name).read_bytes(),blob,name)
    self.assertEqual((ROOT/'v17.0/GRAMMAR-v17.md').read_bytes(),outputs[0]['GRAMMAR.md']);self.assertNotIn(b'omitted..',outputs[0]['GRAMMAR.md'])
  def test_release_gate_and_snapshot(self):

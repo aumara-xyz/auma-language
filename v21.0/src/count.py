@@ -1,4 +1,4 @@
-"""Count how far the ten pieces go on today's dictionary. Writes ../COUNT.json and prints the totals."""
+"""Count how far the ten pieces go on today's words. Writes ../COUNT.json and prints the totals."""
 from pathlib import Path
 import collections
 import json

@@ -1,5 +1,5 @@
-"""Build edition 21.0 from version 20's dictionary and the changes in changes/. Writes the data files, DICTIONARY.md, READERS.md
-and RELEASE-NOTES.md. Version 20 is only read.
+"""Build edition 21.0 from version 20's words and the changes in changes/. Writes the data files, READERS.md,
+RELEASE-NOTES.md and AUMA.md, the one page at the top of the repository. Version 20 is only read.
 
     python3 build.py           write
     python3 build.py --check   say what is out of date, write nothing
@@ -10,6 +10,7 @@ import re
 import sys
 import count as C
 import machine as M
+import page as P
 import spec as S
 import week as W
 
@@ -60,7 +61,7 @@ def built_from(parts):
     return ' + '.join(p+'-' if p in M.FRONT else '-'+p if p in {*M.STRENGTH, *M.BUILDER} else p for p in parts)
 
 
-def dictionary():
+def word_list():
     """Every word: the ones to learn, the ones that are built, and the older ones that a shorter list no longer needs."""
     _, table, learn, _, joined, grammar = C.work()
     week = {w: n for n, (_, new, _, _) in enumerate(W.DAYS, 1) for w in new.split()}
@@ -130,50 +131,25 @@ def stories():
 
 def edition():
     spec = json.loads(json.dumps({k: v for k, v in S.SPEC.items() if k not in ('softCore', 'softToday')}))
-    words = dictionary()
+    words = word_list()
     kinds = {k: sum(x['kind'] == k for x in words) for k in ('word', 'number', 'joined', 'ending', 'built', 'older')}
-    return dict(version='canon-v21.0', revision=2, date='2026-12-25', status='open edition', license='CC BY-SA 4.0',
+    return dict(version='canon-v21.0', revision=3, date='2026-12-25', status='open edition', license='CC BY-SA 4.0',
                 note='The pattern holds, the words are free to change with use. No learner, no native speaker and no Deaf signer has tried it yet.',
                 design=spec, count=kinds, words=words, retired=[dict(word=w, id=WAS[w]['id'], now=n) for w, n in {**RENAMED, **MERGED}.items()], retiredEarlier=dropped(words),
                 week=[dict(day=n, title=t, words=new.split(), pieces=more.split(), say=[dict(zip(('auma', 'english'), x.split('|'))) for x in lines]) for n, (t, new, more, lines) in enumerate(W.DAYS, 1)])
 
 
-def dictionary_page(ed):
+def words_page(ed):
     def cell(x):
         bits = ['**Swear word.** '+x['meaning'] if x.get('swearWord') else x['meaning']]
         if x['kind'] == 'older':
             bits.append(f'*Older. Now say* **{x["now"]}**')
         elif x['kind'] == 'built':
             bits.append(f'*Built:* {built_from(x["parts"])}')
-        if 'meantInVersion20' in x:
-            bits.append(f'*In version 20:* {x["meantInVersion20"]}')
         if 'note' in x:
             bits.append(x['note'])
         return '. '.join(b.rstrip('.') for b in bits)+('.' if len(bits) > 1 else '')
-    n = ed['count']
-    out = ['# The dictionary', '',
-           f'**{n["word"]:,} words to learn, and ten pieces that build the rest.** You don’t need them all: [the first week](WEEK-ONE.md) uses {sum(len(d["words"]) for d in ed["week"])}. If a word you want isn’t here, [build it](MACHINE.md) or [ask for one](GROW.md).', '',
-           '- Lean on the part in capitals. A wrong lean is never a mistake.',
-           '- **Built** words come apart into pieces. They are here to show the pattern. You can build many more, and they count right away.',
-           f'- **Older** words, {n["older"]} of them, are still understood. You don’t need to learn them, because another word does the job.',
-           '- Each feeling also has a light, a deep and a lasting form: [FEELINGS](FEELINGS.md).',
-           '- A few words may sound bad in a language we don’t know. [Tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml).', '',
-           '## The ten pieces', '', '| Piece | Say | What it does |', '| --- | --- | --- |',
-           *(f'| **-{p}** | {say(p)} | {x} |' for p, x in {**M.STRENGTH, **M.BUILDER}.items()), *(f'| **{p}-** | {say(p)} | {x} |' for p, x in M.FRONT.items()), '',
-           '## Three more endings', '', '| Word | Say | Meaning |', '| --- | --- | --- |']
-    row = lambda x: f'| **{x["word"]}** | {x["say"]} | {cell(x)} |'
-    out += [row(x) for x in ed['words'] if x['kind'] == 'ending']
-    letter = ''
-    for x in ed['words']:
-        if x['kind'] == 'ending':
-            continue
-        if x['word'][0] != letter:
-            letter = x['word'][0]
-            out += ['', f'## {letter.upper()}', '', '| Word | Say | Meaning |', '| --- | --- | --- |']
-        out.append(row(x))
-    gone = {**{x['word']: x['now'] for x in ed['retired']}, **ed['retiredEarlier']}
-    out += ['', '## Dropped spellings', '', 'You may still meet these in older texts. They never come back with another meaning.', '', '| Before | Now say |', '| --- | --- |', *(f'| {a} | **{b}** |' for a, b in sorted(gone.items()))]
-    return '\n'.join(out)+'\n'
+    return P.page(ed, say, cell, {**{x['word']: x['now'] for x in ed['retired']}, **ed['retiredEarlier']})
 
 
 def readers_page(tales):
@@ -225,7 +201,7 @@ def pages():
     ch = changes(ed)
     show = lambda x: json.dumps(x, ensure_ascii=False, indent=1)+'\n'
     return {'auma-canon-v21.0.json': show(ed), 'readers-v21.0.json': show(dict(version='readers-v21.0', canonVersion='canon-v21.0', readers=tales)), 'changes.json': show(ch),
-            'DICTIONARY.md': dictionary_page(ed), 'READERS.md': readers_page(tales), 'RELEASE-NOTES.md': notes_page(ch)}
+            '../AUMA.md': words_page(ed), 'READERS.md': readers_page(tales), 'RELEASE-NOTES.md': notes_page(ch)}
 
 
 if __name__ == '__main__':
