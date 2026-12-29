@@ -37,6 +37,6 @@ Take one word and add to it, one piece each, in turns: `lero`, `malero`, `malera
 1. **What do you still know from day one?**
 2. **Would you keep going?** A no is worth more than a polite yes.
 
-Next: [small questions](QUESTIONS.md), like how to say your age and what time it is. Then [eight short stories](READERS.md), [the dictionary](DICTIONARY.md), and [how you can shape this language](GROW.md).
+Next: [small questions](QUESTIONS.md), like how to say your age and what time it is. Then [eight short stories](READERS.md), [every word](../AUMA.md#the-words), and [how you can shape this language](GROW.md).
 
 *Nobody has tried this page yet, so what goes wrong is the useful part. [Tell us](https://github.com/aumara-xyz/auma-language/issues/new?template=went-wrong.yml), and leave names out.*

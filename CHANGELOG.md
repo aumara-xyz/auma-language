@@ -19,6 +19,8 @@ It is an open edition. No learner, native speaker or Deaf signer has tested it.
 
 **Revision 2, 26 December 2026:** 23 everyday words that were missing, like `sepatu` shoe and `takataka` trash. `itino` and `prova` are gone, because they sounded like something else. The rules that had been cut too short are back, [small questions](v21.0/QUESTIONS.md) and [words that sound alike](v21.0/MISHEARD.md) have a page, and 300 everyday sentences were tried by AIs. No person has tried it. [What was mended](v21.0/RELEASE-NOTES.md#mended-the-same-week)
 
+**Revision 3, 29 December 2026:** the whole language is on one page, [AUMA](AUMA.md), with every word by subject. The separate word pages of versions 17 and 21 are gone. No word, meaning or rule changed.
+
 ## v20.0: A clean start
 
 25 December 2026 · [What changed](v20.0/RELEASE-NOTES.md) · [Edition](v20.0/README.md) · [The Foundation](v20.0/FOUNDATION.md) · [Migration notes](v20.0/MIGRATION.md) · [What could still break](v20.0/WHAT-COULD-BREAK.md)

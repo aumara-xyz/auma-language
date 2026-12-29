@@ -17,6 +17,10 @@ Say this out loud, to somebody you love:
 
 That was your first sentence.
 
+## [Everything is on one page: AUMA](AUMA.md)
+
+How it sounds, the rules, the endings, the feelings, how you know, the numbers, and every word.
+
 ## nuna?
 
 Somebody tells you a wild story. In Auma you ask one word.
@@ -55,7 +59,7 @@ Three endings go on every feeling: **-la** light, **-ra** deep, **-na** lasting.
 | | |
 | --- | --- |
 | **Learn** | [The first week](v21.0/WEEK-ONE.md) · [Eight short stories](v21.0/READERS.md) |
-| **Look up** | [Dictionary](v21.0/DICTIONARY.md) · [The rules on one page](v21.0/FOUNDATION.md) · [Small questions](v21.0/QUESTIONS.md) · [Feelings, four strengths each](v21.0/FEELINGS.md) |
+| **Look up** | [Every word](AUMA.md#the-words) · [The rules on one page](v21.0/FOUNDATION.md) · [Small questions](v21.0/QUESTIONS.md) · [Feelings, four strengths each](v21.0/FEELINGS.md) |
 | **Understand** | [All of edition 21](v21.0/README.md) · [What changed](v21.0/RELEASE-NOTES.md) · [What is still open](v21.0/OPEN.md) · [The vision](VISION.md) |
 | **Contribute** | [How to](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 
@@ -67,7 +71,7 @@ Three endings go on every feeling: **-la** light, **-ra** deep, **-na** lasting.
 
 ```sh
 python3 v21.0/src/word.py lerotano     # look up a word, take it apart, or check a new one
-bun tools/aumaCanonLint.ts             # check the dictionary
+bun tools/aumaCanonLint.ts             # check the words
 sh v21.0/verify.sh                     # check this edition and every older one
 ```
 

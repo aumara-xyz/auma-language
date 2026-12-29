@@ -1,6 +1,6 @@
 # The rules on one page
 
-*Edition 21.0. If another page disagrees with this one, this one wins.* The words in it are in the [dictionary](DICTIONARY.md).
+*Edition 21.0. If another page disagrees with this one, this one wins.* Every word is [here](../AUMA.md#the-words).
 
 **The bones hold, the words are free.** The pattern stays: ten pieces, light, deep, lasting, and how you know. A program [checks](HEART.md) that nobody drops one by accident. Single words can still change while people try them. **Nobody has tried them yet.**
 
@@ -176,7 +176,7 @@ Some short words are one sound apart. Say the long way when it matters.
 3. **A spelling that was dropped never comes back with another meaning.**
 4. **Every learned word has a number for life,** like A0001. Apps can store it.
 5. **No teacher invents Auma without saying so,** human or machine. A guess is called a guess.
-6. **Nothing is erased.** Old words stay in the dictionary, marked. Dropped spellings are listed at its end.
+6. **Nothing is erased.** [Old words](../AUMA.md#older-words) stay on the list, marked. [Dropped spellings](../AUMA.md#dropped-spellings) are listed too.
 
 ## What we know is missing
 

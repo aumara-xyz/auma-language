@@ -9,7 +9,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = 2  # 1 was the release, commit 7f66619. What was mended since is at the end of RELEASE-NOTES.md.
+REVISION = 3  # 1 was the release, commit 7f66619. What was mended since is at the end of RELEASE-NOTES.md.
 CANON, READERS = 'auma-canon-v21.0.json', 'readers-v21.0.json'
 
 

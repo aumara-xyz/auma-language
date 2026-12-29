@@ -19,7 +19,7 @@ body:
     id: correct
     attributes:
       label: The correct canonical form
-      description: "Check v21.0/DICTIONARY.md. For the app and its lessons, check v20.0/DICTIONARY.md."
+      description: "Check AUMA.md. For the app and its lessons, check version 20."
     validations:
       required: true
   - type: textarea

@@ -23,7 +23,7 @@ body:
         - "Day 1"
         - "Day 2 to 7"
         - "A word sounds bad in a language I know"
-        - "The dictionary, a story or a rule"
+        - "A word, a story or a rule"
         - "Somewhere else"
     validations:
       required: true

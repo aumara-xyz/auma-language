@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Nothing is erased in Auma. A word that goes is marked "older" and stays in the dictionary, and its spelling never comes back with another meaning. See [GROW](https://github.com/aumara-xyz/auma-language/blob/main/v21.0/GROW.md). Everything here is public, so leave out names and private things.
+        Nothing is erased in Auma. A word that goes is marked "older" and stays on the list, and its spelling never comes back with another meaning. See [GROW](https://github.com/aumara-xyz/auma-language/blob/main/v21.0/GROW.md). Everything here is public, so leave out names and private things.
   - type: input
     id: token
     attributes:
