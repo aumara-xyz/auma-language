@@ -17,6 +17,8 @@ Say this out loud, to somebody you love:
 
 That was your first sentence.
 
+**[Watch the v22 course](https://github.com/aumara-xyz/auma-language/releases/tag/auma-course-v22)** · Start with [Day 0](https://www.youtube.com/watch?v=HLkCNNtRkLc), then follow 84 daily lessons and [practice on auma.one](https://auma.one/).
+
 ## nuna?
 
 Somebody tells you a wild story. In Auma you ask one word.
